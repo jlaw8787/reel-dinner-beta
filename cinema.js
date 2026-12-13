@@ -38,6 +38,9 @@
     doc.querySelectorAll(".ch-big").forEach(b=>fitBig(b,210));
   }
   let fitT=0;addEventListener("resize",()=>{clearTimeout(fitT);fitT=setTimeout(fitAll,120)});
+  /* the drop-in animation runs with wide letter spacing, so measure again once it has landed */
+  doc.addEventListener("animationend",e=>{const t=e.target;if(!t||!t.classList)return;
+    if(t.classList.contains("ch-big"))fitBig(t,210);else if(t.classList.contains("crv-big"))fitBig(t,300,rv);else if(t.classList.contains("cine-big"))fitBig(t,300,cine)},true);
   if(doc.fonts&&doc.fonts.ready)doc.fonts.ready.then(()=>setTimeout(fitAll,50));
 
   /* glow from the film's palette accent, lifted so it reads on a dark stage */
@@ -118,7 +121,7 @@
 
   function wire(){
     $("cineSpin").onclick=()=>toWheel(()=>{const b=$("spin");if(b&&!b.disabled)b.click()});
-    $("cineMenu").onclick=()=>{const f=films[at];if(f&&typeof openFilm==="function")openFilm(f)};
+    $("cineMenu").onclick=()=>{const f=films[at];if(f&&typeof openFilm==="function"){openFilm(f);if(typeof seeWholeMenu==="function")seeWholeMenu(f,$("cineMenu"))}};
     $("cineDown").onclick=()=>toWheel();
     cine.addEventListener("keydown",e=>{if(e.key==="ArrowRight"){e.preventDefault();slideTo(at+1)}else if(e.key==="ArrowLeft"){e.preventDefault();slideTo(at-1)}});
     if(!RM)addEventListener("pointermove",e=>{if(e.pointerType!=="mouse"||!slides[at])return;const r=cine.getBoundingClientRect();if(e.clientY>r.bottom)return;
@@ -157,11 +160,11 @@
   }
   function hideReveal(){if(rv.hidden)return;rv.hidden=true;rv.classList.remove("landed");doc.documentElement.classList.remove("crv-open");
     doc.querySelectorAll("[data-crv-inert]").forEach(el=>{el.inert=false;delete el.dataset.crvInert});
-    if(lastFocus&&lastFocus.focus&&lastFocus!==doc.body)try{lastFocus.focus({preventScroll:true})}catch(e){}}
+    const back=lastFocus&&lastFocus.focus&&lastFocus!==doc.body&&lastFocus.isConnected?lastFocus:$("spin");if(back)try{back.focus({preventScroll:true})}catch(e){}}
 
   function wireReveal(){
     doc.body.appendChild(rv);
-    $("crvOpen").onclick=()=>{hideReveal();setTimeout(()=>{const h=$("cineHead"),t=h&&!h.hidden?h:($("easel")||$("theatre"));if(t){const y=t.getBoundingClientRect().top+scrollY-((doc.querySelector(".top")||{}).offsetHeight||0)-8;scrollTo({top:Math.max(0,y),behavior:RM?"auto":"smooth"})}},80)};
+    $("crvOpen").onclick=()=>{hideReveal();if(typeof seeWholeMenu==="function"){let f=null;try{f=current}catch(e){}seeWholeMenu(f,$("cineHead"))}setTimeout(()=>{const h=$("cineHead"),t=h&&!h.hidden?h:($("easel")||$("theatre"));if(t){const y=t.getBoundingClientRect().top+scrollY-((doc.querySelector(".top")||{}).offsetHeight||0)-8;scrollTo({top:Math.max(0,y),behavior:RM?"auto":"smooth"})}},80)};
     $("crvAgain").onclick=()=>{hideReveal();toWheel(()=>{const b=$("spin");if(b&&!b.disabled)b.click();else setTimeout(()=>{const c=$("spin");if(c&&!c.disabled)c.click()},1500)})};
     doc.addEventListener("focusin",e=>{if(!rv.hidden&&!rv.contains(e.target))$("crvOpen").focus({preventScroll:true})});
     rv.addEventListener("keydown",e=>{if(e.key==="Escape"){e.preventDefault();hideReveal()}
@@ -188,7 +191,8 @@
     <button type="button" class="ch-menu" aria-label="Read the printed menu"><img alt="" decoding="async"></button><div class="ch-big line" aria-hidden="true"></div></div>
   <div class="ch-body"><div class="ch-kick"></div><h2 class="ch-title"></h2><p class="ch-tag"></p>
     <div class="ch-cue"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><span class="ch-cue-k">Tonight's cue</span><span class="ch-cue-t"></span></div></div>
-    <div class="ch-stats"><div><b class="ch-n"></b><span>On the menu</span></div><div><b class="ch-c"></b><span>To cook</span></div><div><b class="ch-y"></b><span>Released</span></div></div></div>`;
+    <div class="ch-stats"><button type="button" class="ch-st" data-go="menu"><b class="ch-n"></b><span>On the menu</span><i aria-hidden="true">See it</i></button><button type="button" class="ch-st" data-go="prep"><b class="ch-c"></b><span>To cook</span><i aria-hidden="true">Prep sheet</i></button><div><b class="ch-y"></b><span>Released</span></div></div>
+    <button type="button" class="cine-btn gold ch-see">See the whole menu</button></div>`;
   let shown=null;
   const slugOf=f=>fid(f).toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
   function renderHead(f){
@@ -213,6 +217,7 @@
       cookCount(f);}).catch(()=>{});
     head.hidden=false;
     requestAnimationFrame(()=>head.querySelectorAll(".ch-big").forEach(b=>fitBig(b,210)));
+    setTimeout(()=>head.querySelectorAll(".ch-big").forEach(b=>fitBig(b,210)),1300);
   }
   function cookCount(f){
     try{if(typeof ensureExact!=="function"||typeof planDishes!=="function")return;
@@ -224,9 +229,16 @@
     tabs.before(head);
     /* every way into a film (See the menu, history, search, the shop) lands on the header, not past it */
     if(typeof toMenu==="function"&&!toMenu.__cine){const orig=toMenu;const nu=function(){orig.apply(this,arguments);setTimeout(()=>{const h=$("cineHead");if(h&&!h.hidden){const y=h.getBoundingClientRect().top+scrollY-((doc.querySelector(".top")||{}).offsetHeight||0)-8;scrollTo({top:Math.max(0,y),behavior:RM?"auto":"smooth"})}},120)};nu.__cine=true;try{window.toMenu=nu}catch(e){}}
-    head.querySelector(".ch-menu").onclick=()=>{const t=$("theatre");if(t){const y=t.getBoundingClientRect().top+scrollY-((doc.querySelector(".top")||{}).offsetHeight||0)-8;scrollTo({top:Math.max(0,y),behavior:RM?"auto":"smooth"})}};
+    /* the printed menu picture, the On the menu tile and the big button all open the whole menu in the pop-up */
+    const whole=b=>{let f=null;try{f=current}catch(e){}if(typeof seeWholeMenu==="function")seeWholeMenu(f,b)};
+    head.querySelector(".ch-menu").onclick=e=>whole(e.currentTarget);
+    head.querySelector(".ch-see").onclick=e=>whole(e.currentTarget);
+    head.querySelector('.ch-st[data-go="menu"]').onclick=e=>whole(e.currentTarget);
+    head.querySelector('.ch-st[data-go="prep"]').onclick=()=>{if(typeof setTab==="function")setTab("prep");const t=$("theatre")||doc.querySelector(".side .tabs");if(t){const y=t.getBoundingClientRect().top+scrollY-((doc.querySelector(".top")||{}).offsetHeight||0)-8;scrollTo({top:Math.max(0,y),behavior:RM?"auto":"smooth"})}};
     /* the film dressed behind the curtain on a first visit isn't anyone's pick yet, so no header for it */
     const check=()=>{let f=null;try{f=typeof current!=="undefined"?current:null}catch(e){}renderHead(doc.body.classList.contains("staged")?null:f)};
+    /* the floating spin bar steps aside while the film header is on screen, so it never sits over the title */
+    new IntersectionObserver(es=>es.forEach(e=>doc.body.classList.toggle("ch-in",e.isIntersecting&&!head.hidden)),{threshold:0}).observe(head);
     const pv=$("preview");if(pv)new MutationObserver(check).observe(pv,{childList:true,subtree:true});
     new MutationObserver(check).observe(doc.body,{attributes:true,attributeFilter:["class"]});
     check();
