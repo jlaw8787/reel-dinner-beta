@@ -1,0 +1,586 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0d0508">
+<title>Reel Dinner cinematic preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Bungee&family=Oswald:wght@400;500;600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--night:#0d0508;--base:13,5,8;--text:#f4ede3;--muted:#c4b3a4;--soft:#a89d90;--brass:#d9a441;--ink:#1d1404;--glow:232,176,74;--tab:64px;--sb:env(safe-area-inset-bottom);--st:env(safe-area-inset-top)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:var(--night);color:var(--text);font-family:Jost,sans-serif;overflow:hidden;-webkit-tap-highlight-color:transparent;overscroll-behavior:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+img{display:block}
+.lbl{font-family:Oswald,sans-serif;font-size:11px;letter-spacing:.24em;text-transform:uppercase}
+.anton{font-family:Anton,sans-serif;font-weight:400}
+.stage{position:fixed;inset:0;background:radial-gradient(60% 45% at 50% 36%,rgba(var(--glow),.55),rgba(var(--glow),.12) 55%,transparent 80%),rgb(var(--base));transition:background 1s ease}
+.grain{position:fixed;inset:0;pointer-events:none;opacity:.07;background-image:radial-gradient(rgba(255,255,255,.6) 1px,transparent 1px);background-size:3px 3px;z-index:1}
+header.top{position:fixed;top:0;left:0;right:0;z-index:30;display:flex;align-items:center;justify-content:space-between;padding:calc(var(--st) + 14px) 20px 16px;pointer-events:none;background:linear-gradient(rgba(var(--base),.92) 60%,rgba(var(--base),0))}
+header.top>*{pointer-events:auto}
+.brand{display:flex;align-items:center;gap:10px;font-family:Oswald,sans-serif;font-weight:600;letter-spacing:.2em;font-size:15px}
+.brand img{width:38px;height:38px;object-fit:contain}
+.icon{width:44px;height:44px;border-radius:50%;border:1px solid rgba(244,237,227,.25);display:grid;place-items:center;background:rgba(13,5,8,.35);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);flex:none}
+.btn{height:52px;border-radius:26px;display:flex;align-items:center;justify-content:center;gap:8px;font-family:Oswald,sans-serif;font-weight:600;font-size:14px;letter-spacing:.1em;padding:0 22px;transition:transform .15s;flex:none}
+.btn:active{transform:scale(.96)}
+.gold{background:var(--brass);color:var(--ink)}
+.ghost{border:1px solid rgba(244,237,227,.35)}
+.row{display:flex;gap:10px}.row .btn{flex:1;padding:0 12px;white-space:nowrap;font-size:13.5px}
+/* views */
+.view{position:fixed;inset:0;z-index:5;display:none}
+.view.show{display:block;animation:vin .6s cubic-bezier(.2,.8,.2,1)}
+@keyframes vin{from{opacity:0;transform:scale(1.03)}to{opacity:1;transform:none}}
+.scroll{overflow-y:auto;-webkit-overflow-scrolling:touch;padding:calc(var(--st) + 84px) 0 calc(var(--tab) + var(--sb) + 30px)}
+.wrap{padding:0 20px;max-width:720px;margin:0 auto}
+/* tab bar */
+nav.tabs{position:fixed;left:12px;right:12px;bottom:calc(var(--sb) + 10px);height:var(--tab);z-index:30;display:flex;justify-content:space-around;align-items:center;border-radius:32px;background:rgba(18,10,12,.72);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(244,237,227,.1);max-width:560px;margin:0 auto}
+nav.tabs button{display:flex;flex-direction:column;align-items:center;gap:4px;font-family:Oswald,sans-serif;font-size:9.5px;letter-spacing:.14em;color:var(--soft);min-width:56px;height:56px;justify-content:center;border-radius:28px;transition:color .3s}
+nav.tabs button svg{width:21px;height:21px}
+nav.tabs button.on{color:rgb(var(--glow))}
+/* cinema slider */
+.track{position:absolute;inset:0;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.track::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;height:100%;scroll-snap-align:center;position:relative;overflow:hidden}
+.scene{position:absolute;left:0;right:0;top:calc(var(--st) + 13vh);height:44vh;min-height:340px}
+.big{position:absolute;left:50%;top:12%;white-space:nowrap;font-family:Anton,sans-serif;font-size:clamp(110px,33vw,300px);line-height:1;letter-spacing:.02em;transform:translateX(-50%);color:rgba(var(--g),.92);transition:opacity .9s,translate .9s cubic-bezier(.2,.8,.2,1)}
+.big.line{color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.35);z-index:3;pointer-events:none}
+.poster{position:absolute;left:50%;top:2%;width:min(50vw,290px);aspect-ratio:2/3;transform:translateX(-50%);z-index:2;transition:opacity 1s .15s,translate 1s cubic-bezier(.2,.8,.2,1) .15s}
+.poster img,.fl img{width:100%;height:100%;object-fit:cover;border-radius:6px;box-shadow:0 34px 70px rgba(0,0,0,.75),0 0 0 1px rgba(255,255,255,.08);animation:float 6s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-14px) rotate(-2deg)}}
+.slide .big{opacity:0;translate:90px 0}.slide.on .big{opacity:1;translate:0 0}
+.slide .poster{opacity:0;translate:0 50px}.slide.on .poster{opacity:1;translate:0 0}
+.slide .copy{opacity:0;translate:0 20px;transition:all .8s cubic-bezier(.2,.8,.2,1) .3s}.slide.on .copy{opacity:1;translate:0 0}
+.copy{position:absolute;left:20px;right:20px;bottom:calc(var(--tab) + var(--sb) + 132px);z-index:4;max-width:520px}
+.copy h2{font-size:clamp(32px,8.5vw,56px);line-height:1.04;margin:6px 0}
+.copy p{color:var(--muted);font-size:15px;line-height:1.45;max-width:420px}
+.cin-actions{position:absolute;left:20px;right:20px;bottom:calc(var(--tab) + var(--sb) + 52px);z-index:6;max-width:520px}
+.dots{position:absolute;left:0;right:0;bottom:calc(var(--tab) + var(--sb) + 26px);display:flex;gap:6px;justify-content:center;z-index:6}
+.dot{height:6px;width:6px;border-radius:3px;background:rgba(244,237,227,.3);transition:all .35s;padding:0}
+.dot.on{width:24px;background:rgb(var(--glow))}
+.meta{position:absolute;top:calc(var(--st) + 76px);left:20px;right:20px;z-index:6;display:flex;justify-content:space-between;color:var(--muted)}
+.fade{position:absolute;left:0;right:0;bottom:0;height:52vh;background:linear-gradient(transparent,rgb(var(--base)) 68%);z-index:3;pointer-events:none}
+/* reveal */
+.reveal{position:fixed;inset:0;z-index:60;background:var(--night);display:none;flex-direction:column;align-items:center;overflow:hidden}
+.reveal.show{display:flex}
+.rglow{position:absolute;inset:0;background:radial-gradient(70% 45% at 50% 42%,rgba(var(--rg),.6),rgba(var(--rg),.14) 55%,transparent 82%);opacity:0;transition:opacity 1.2s}
+.reveal.landed .rglow{opacity:1}
+.bulbs{position:absolute;top:calc(var(--st) + 18px);left:20px;right:20px;display:flex;justify-content:space-between}
+.bulbs i{width:9px;height:9px;border-radius:50%;background:#ffe3a1;box-shadow:0 0 10px 2px rgba(255,210,120,.7);animation:blink 1s infinite}
+.bulbs i:nth-child(odd){animation-delay:.5s}
+@keyframes blink{50%{opacity:.3}}
+.rtop{position:relative;margin-top:calc(var(--st) + 52px);text-align:center}
+.rscene{position:relative;width:100%;height:48vh;min-height:340px;margin-top:2vh}
+.rbig{position:absolute;left:50%;top:16%;transform:translateX(-50%);white-space:nowrap;font-family:Anton,sans-serif;font-size:clamp(110px,34vw,300px);line-height:1;color:rgba(var(--rg),.92);opacity:0}
+.rbig.line{color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.35);z-index:3}
+.reveal.landed .rbig{animation:drop 1.1s cubic-bezier(.2,.8,.2,1) both}
+@keyframes drop{from{opacity:0;letter-spacing:.5em}to{opacity:1;letter-spacing:.02em}}
+.rposter{position:absolute;left:50%;top:2%;width:min(58vw,290px);aspect-ratio:2/3;transform:translateX(-50%) rotate(3deg);z-index:2}
+.rposter img{width:100%;height:100%;object-fit:cover;border-radius:6px;box-shadow:0 40px 80px rgba(0,0,0,.75)}
+.reveal.spinning .rposter img{filter:blur(2px) brightness(.8)}
+.reveal.landed .rposter{animation:rise 1s cubic-bezier(.2,.8,.2,1) both}
+@keyframes rise{from{transform:translateX(-50%) translateY(60px) scale(.88)}to{transform:translateX(-50%) rotate(3deg)}}
+.rcopy{position:relative;z-index:4;text-align:center;padding:0 20px;opacity:0;transition:opacity .8s .5s}
+.rcopy h2{font-size:clamp(34px,9vw,56px);line-height:1.04}
+.rcopy p{color:var(--muted);font-size:15px;margin-top:8px}
+.ractions{position:absolute;left:20px;right:20px;bottom:calc(var(--sb) + 24px);display:flex;flex-direction:column;gap:10px;max-width:520px;margin:0 auto;opacity:0;transition:opacity .8s .8s;z-index:5}
+.reveal.landed .rcopy,.reveal.landed .ractions{opacity:1}
+/* film sheet */
+.sheet{position:fixed;inset:0;z-index:50;background:var(--night);overflow-y:auto;transform:translateY(100%);transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.sheet.show{transform:none}
+.shero{position:relative;height:calc(var(--st) + 360px);overflow:hidden}
+.shero .still{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.38;filter:saturate(1.1);transform:scale(1.08);transition:transform 8s linear}
+.sheet.show .shero .still{transform:scale(1)}
+.shero .sg{position:absolute;inset:0;background:radial-gradient(80% 60% at 50% 45%,rgba(var(--sgc),.45),transparent 75%),linear-gradient(rgba(13,5,8,.2),rgba(13,5,8,.1) 50%,var(--night))}
+.shead{position:absolute;top:0;left:0;right:0;z-index:6;display:flex;justify-content:space-between;align-items:center;padding:calc(var(--st) + 14px) 20px 10px}
+.sbig{position:absolute;left:50%;top:calc(var(--st) + 80px);transform:translateX(-50%);white-space:nowrap;font-family:Anton,sans-serif;font-size:clamp(110px,33vw,260px);line-height:1;color:rgba(var(--sgc),.9)}
+.sbig.line{color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.3);z-index:4}
+.sp{position:absolute;top:calc(var(--st) + 74px);left:max(26px,calc(50% - 170px));width:140px;z-index:2;animation:f2 6s ease-in-out infinite}
+.sm{position:absolute;top:calc(var(--st) + 150px);left:max(130px,calc(50% - 60px));width:min(230px,58vw);z-index:3;animation:f3 7s ease-in-out infinite;cursor:zoom-in}
+.sp img,.sm img{width:100%;border-radius:5px;box-shadow:0 26px 50px rgba(0,0,0,.7)}
+@keyframes f2{0%,100%{transform:translateY(0) rotate(-6deg)}50%{transform:translateY(-8px) rotate(-4deg)}}
+@keyframes f3{0%,100%{transform:translateY(0) rotate(5deg)}50%{transform:translateY(-10px) rotate(7deg)}}
+.sbody{position:relative;padding:0 20px calc(var(--sb) + 50px);max-width:680px;margin:0 auto}
+.sbody h2{font-size:42px;line-height:1.05;margin:6px 0 4px}
+.tagline{color:var(--muted);font-size:16px;line-height:1.45}
+.cue{margin:16px 0;padding:14px 16px;border-radius:14px;background:rgba(var(--sgc),.14);border:1px solid rgba(var(--sgc),.35);display:flex;gap:12px;align-items:flex-start;font-size:14px;line-height:1.45}
+.cue svg{flex:none;margin-top:2px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0 18px}
+.stat{border:1px solid rgba(244,237,227,.15);border-radius:12px;padding:10px 12px;background:rgba(255,255,255,.03)}
+.stat b{display:block;font-family:Anton,sans-serif;font-weight:400;font-size:24px}
+.stat span{color:var(--soft);font-size:10px}
+.stabs{display:flex;gap:6px;margin-bottom:16px;position:sticky;top:0;z-index:5;padding:10px 0;background:linear-gradient(var(--night) 75%,transparent)}
+.stab{height:42px;padding:0 16px;border-radius:21px;border:1px solid rgba(244,237,227,.25);font-family:Oswald,sans-serif;font-size:13px;letter-spacing:.08em}
+.stab.on{background:var(--text);color:var(--night);border-color:var(--text)}
+.menuimg{width:100%;border-radius:14px;box-shadow:0 20px 50px rgba(0,0,0,.5);cursor:zoom-in}
+.course{margin-top:22px}
+.course>.lbl{color:rgb(var(--sgc));margin-bottom:8px;display:block}
+.dish{padding:12px 0;border-bottom:1px solid rgba(244,237,227,.1)}
+.dish b{font-family:Oswald,sans-serif;font-weight:500;font-size:17px;letter-spacing:.02em}
+.dish p{color:var(--muted);font-size:14px;margin-top:3px;font-style:italic}
+details.rec{border:1px solid rgba(244,237,227,.14);border-radius:14px;margin-bottom:10px;background:rgba(255,255,255,.025);overflow:hidden}
+details.rec summary{list-style:none;padding:14px 16px;display:flex;justify-content:space-between;align-items:center;gap:12px;cursor:pointer}
+details.rec summary::-webkit-details-marker{display:none}
+details.rec summary b{font-family:Oswald,sans-serif;font-weight:500;font-size:16px}
+details.rec summary small{display:block;color:var(--soft);font-family:Oswald,sans-serif;font-size:10px;letter-spacing:.2em;margin-bottom:2px}
+details.rec[open] summary svg{transform:rotate(180deg)}
+.recbody{padding:0 16px 16px;font-size:14px;line-height:1.5;color:var(--muted)}
+.recbody h4{font-family:Oswald,sans-serif;font-weight:500;letter-spacing:.16em;font-size:11px;color:var(--text);margin:14px 0 6px}
+.recbody ul{padding-left:18px}.recbody ol{padding-left:20px}.recbody li{margin:4px 0}
+.shopgrp{margin-bottom:18px}
+.shopgrp .lbl{color:rgb(var(--sgc));display:block;margin-bottom:6px}
+.item{display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid rgba(244,237,227,.08);font-size:15px;cursor:pointer}
+.item input{appearance:none;-webkit-appearance:none;width:22px;height:22px;border-radius:6px;border:1.5px solid rgba(244,237,227,.4);flex:none;display:grid;place-items:center;transition:all .2s}
+.item input:checked{background:rgb(var(--sgc));border-color:rgb(var(--sgc))}
+.item input:checked::after{content:"";width:6px;height:11px;border:solid #0d0508;border-width:0 2.5px 2.5px 0;transform:rotate(45deg) translate(-1px,-1px)}
+.item input:checked+span{text-decoration:line-through;color:var(--soft)}
+.zoom{position:fixed;inset:0;z-index:80;background:rgba(0,0,0,.92);display:none;overflow:auto}
+.zoom.show{display:block}
+.zoom img{width:100%;max-width:1100px;margin:calc(var(--st) + 70px) auto 40px}
+/* menu overlay */
+.menuov{position:fixed;inset:0;z-index:70;background:rgba(13,5,8,.97);display:flex;flex-direction:column;padding:calc(var(--st) + 90px) 24px calc(var(--sb) + 30px);clip-path:circle(0 at calc(100% - 42px) 40px);transition:clip-path .7s cubic-bezier(.7,0,.2,1)}
+.menuov.show{clip-path:circle(150% at calc(100% - 42px) 40px)}
+.menuov a{display:flex;align-items:baseline;gap:16px;padding:10px 0;border-bottom:1px solid rgba(244,237,227,.08);color:var(--text);text-decoration:none;opacity:0;translate:0 20px;transition:all .5s}
+.menuov.show a{opacity:1;translate:0 0}
+.menuov a span:first-child{font-family:Oswald,sans-serif;font-size:12px;color:var(--soft);letter-spacing:.2em;width:24px}
+.menuov a b{font-family:Anton,sans-serif;font-weight:400;font-size:clamp(38px,11vw,70px);line-height:1.05}
+.menuov a small{display:block;font-size:13px;color:var(--soft);margin-top:2px}
+/* wipe */
+.wipe{position:fixed;inset:0;z-index:90;pointer-events:none;background:rgb(var(--wc,232,176,74));clip-path:inset(0 100% 0 0)}
+.wipe.go{animation:wipe .8s cubic-bezier(.7,0,.3,1)}
+@keyframes wipe{0%{clip-path:inset(0 100% 0 0)}45%,55%{clip-path:inset(0 0 0 0)}100%{clip-path:inset(0 0 0 100%)}}
+/* section heads */
+.shbig{font-family:Anton,sans-serif;font-size:clamp(90px,28vw,240px);line-height:.9;white-space:nowrap;position:absolute;left:50%;transform:translateX(-50%);color:rgba(var(--glow),.85);pointer-events:none}
+.shbig.line{color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.3);z-index:3}
+.intro{text-align:center;position:relative;z-index:4}
+.intro h2{font-size:clamp(34px,9vw,54px);line-height:1.05;margin:6px 0}
+.intro p{color:var(--muted);line-height:1.45;max-width:440px;margin:0 auto}
+/* match */
+.deck{position:relative;width:min(70vw,300px);aspect-ratio:2/3;margin:0 auto;z-index:2}
+.card{position:absolute;inset:0;border-radius:12px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.7);touch-action:none;user-select:none;transition:transform .45s cubic-bezier(.2,.8,.2,1),opacity .45s;background:#222}
+.card img{width:100%;height:100%;object-fit:cover;pointer-events:none}
+.card .stamp{position:absolute;top:22px;padding:6px 12px;border:3px solid;border-radius:8px;font-family:Anton,sans-serif;font-size:28px;letter-spacing:.06em;opacity:0}
+.card .keep{left:18px;color:#7ee08a;border-color:#7ee08a;transform:rotate(-12deg)}
+.card .pass{right:18px;color:#ff6b6b;border-color:#ff6b6b;transform:rotate(12deg)}
+.card .cap{position:absolute;left:0;right:0;bottom:0;padding:40px 14px 14px;background:linear-gradient(transparent,rgba(0,0,0,.85));font-family:Oswald,sans-serif;font-size:15px;letter-spacing:.04em}
+.mbtns{display:flex;justify-content:center;gap:22px;margin-top:24px;position:relative;z-index:4}
+.mbtn{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;border:1px solid rgba(244,237,227,.25);background:rgba(13,5,8,.5)}
+.mbtn.k{background:#d9a441;border-color:#d9a441}
+.shortlist{display:flex;justify-content:center;margin:24px 0 10px;height:200px;position:relative}
+.shortlist img{width:120px;height:180px;object-fit:cover;border-radius:8px;box-shadow:0 20px 40px rgba(0,0,0,.7);margin:0 -22px}
+/* quiz */
+.qfilms{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px}
+.qfilm{position:relative;height:130px;border-radius:14px;overflow:hidden;text-align:left}
+.qfilm img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.6;transition:transform .5s}
+.qfilm:active img{transform:scale(1.06)}
+.qfilm span{position:absolute;left:12px;right:12px;bottom:10px;font-family:Anton,sans-serif;font-size:20px;line-height:1.05;text-shadow:0 2px 10px rgba(0,0,0,.8)}
+.qfilm::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 30%,rgba(0,0,0,.7));pointer-events:none}
+.qplay{position:fixed;inset:0;z-index:55;background:var(--night);display:none}
+.qplay.show{display:block}
+.qplay .qbg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.3;filter:blur(2px)}
+.qplay .qg{position:absolute;inset:0;background:radial-gradient(70% 50% at 50% 30%,rgba(var(--qg),.45),transparent 75%),linear-gradient(rgba(13,5,8,.3),var(--night) 75%)}
+.qinner{position:relative;z-index:3;height:100%;display:flex;flex-direction:column;padding:calc(var(--st) + 16px) 20px calc(var(--sb) + 24px);max-width:640px;margin:0 auto}
+.qbar{height:4px;border-radius:2px;background:rgba(244,237,227,.15);margin:16px 0 0;overflow:hidden}
+.qbar i{display:block;height:100%;background:rgb(var(--qg));transition:width .5s}
+.qq{margin-top:auto;font-size:clamp(28px,7.5vw,44px);line-height:1.12}
+.qans{display:grid;gap:10px;margin-top:22px}
+.qa{min-height:56px;border-radius:16px;border:1px solid rgba(244,237,227,.22);background:rgba(13,5,8,.55);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);text-align:left;padding:12px 18px;font-size:16px;display:flex;align-items:center;gap:12px;transition:all .25s}
+.qa i{font-style:normal;font-family:Oswald,sans-serif;color:var(--soft);font-size:13px;width:18px}
+.qa.right{background:#2e7d3c;border-color:#5fc46a}
+.qa.wrong{background:#8a2323;border-color:#ff6b6b}
+.qa.dim{opacity:.4}
+.qscore{font-family:Anton,sans-serif;font-size:clamp(130px,40vw,240px);line-height:1;color:rgb(var(--qg));text-align:center;margin-top:auto}
+/* galaxy */
+#v-galaxy{--gt:40,210,200}
+.gv-hero{position:relative;height:500px}
+.gv-logo{position:absolute;left:50%;top:70px;width:min(78vw,420px);transform:translateX(-50%);z-index:2;filter:drop-shadow(0 30px 40px rgba(0,0,0,.6));animation:gfl 6s ease-in-out infinite}
+@keyframes gfl{0%,100%{translate:0 0}50%{translate:0 -12px}}
+.gv-big{position:absolute;left:50%;top:40px;transform:translateX(-50%);font-family:Bungee,sans-serif;font-size:clamp(100px,30vw,250px);line-height:1;white-space:nowrap;color:rgba(255,190,60,.16);letter-spacing:.02em}
+.gv-big.line{color:transparent;-webkit-text-stroke:1px rgba(120,240,230,.35);z-index:3;top:300px;font-size:clamp(70px,21vw,180px)}
+.stripes{height:10px;background:linear-gradient(#f0507a 0 33%,#ffb547 33% 66%,#2ed3c8 66%);margin:0 auto;border-radius:5px}
+.neon{position:relative;border-radius:18px;overflow:hidden;box-shadow:0 0 0 1px rgba(160,120,255,.5),0 0 40px rgba(150,90,255,.35),0 30px 60px rgba(0,0,0,.6)}
+.neon img{width:100%;height:auto}
+.neon .tag{position:absolute;left:14px;top:14px;background:#ff3d6e;color:#fff;font-family:Bungee,sans-serif;font-size:12px;padding:6px 10px;border-radius:6px;box-shadow:0 0 18px rgba(255,61,110,.8);animation:blink 1.6s infinite}
+.gsec{margin-top:40px}
+.gsec h3{font-family:Bungee,sans-serif;font-weight:400;font-size:22px;color:#ffc04d;margin-bottom:4px}
+.gsec .sub{color:var(--soft);font-size:14px;margin-bottom:14px}
+.aisles{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding:4px 20px 10px;scrollbar-width:none}
+.aisles::-webkit-scrollbar{display:none}
+.aisle{flex:0 0 84%;max-width:460px;scroll-snap-align:center;height:380px;border-radius:22px;position:relative;overflow:hidden;background:radial-gradient(90% 70% at 50% 30%,rgba(var(--ac),.5),rgba(var(--ac),.08) 70%),#160b33;border:1px solid rgba(var(--ac),.4)}
+.aisle .an{position:absolute;left:18px;right:18px;top:18px;font-family:Bungee,sans-serif;font-size:30px;line-height:1.05;color:rgb(var(--ac));text-shadow:0 0 24px rgba(var(--ac),.6)}
+.aisle .ac{position:absolute;left:18px;top:86px;font-family:Oswald,sans-serif;font-size:12px;letter-spacing:.2em;color:var(--muted)}
+.fan{position:absolute;left:50%;bottom:72px;width:1px;height:1px}
+.vhs{position:absolute;width:118px;height:190px;bottom:0;left:-59px;border-radius:6px;background:#0b0b12;padding:6px 6px 22px;box-shadow:0 20px 40px rgba(0,0,0,.6);transform-origin:50% 120%}
+.vhs img{width:100%;height:100%;object-fit:cover;border-radius:3px}
+.vhs::after{content:"GALAXY";position:absolute;left:0;right:0;bottom:5px;text-align:center;font-family:Bungee,sans-serif;font-size:9px;color:#ffc04d;letter-spacing:.1em}
+.aisle .go{position:absolute;left:18px;right:18px;bottom:16px;height:44px;border-radius:22px;background:rgba(var(--ac),.18);border:1px solid rgba(var(--ac),.5);font-family:Oswald,sans-serif;letter-spacing:.12em;font-size:13px}
+.shelf{display:flex;gap:12px;overflow-x:auto;padding:6px 20px 24px;scrollbar-width:none}
+.shelf::-webkit-scrollbar{display:none}
+.shelf .vhs{position:relative;left:0;flex:0 0 110px;height:178px;transition:transform .25s}
+.shelf .vhs:active{transform:translateY(-8px) rotate(-2deg)}
+.cardwrap{perspective:1000px;margin:24px auto 0;max-width:420px}
+.mcard{width:100%;aspect-ratio:1000/630;border-radius:18px;position:relative;transform-style:preserve-3d;transition:transform .2s;box-shadow:0 40px 80px rgba(0,0,0,.65)}
+.mcard img{width:100%;height:100%;border-radius:18px;object-fit:cover}
+.mcard .shine{position:absolute;inset:0;border-radius:18px;background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.35) 48%,transparent 60%);background-size:250% 100%;animation:shine 4s ease-in-out infinite;mix-blend-mode:overlay}
+@keyframes shine{0%{background-position:120% 0}60%,100%{background-position:-60% 0}}
+.mcard .num{position:absolute;right:7%;bottom:13%;font-family:Oswald,sans-serif;font-size:clamp(11px,3vw,15px);letter-spacing:.18em;color:#1d1430}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px}
+.tile{border-radius:16px;padding:16px;background:rgba(255,255,255,.04);border:1px solid rgba(244,237,227,.12);text-align:left}
+.tile b{display:block;font-family:Anton,sans-serif;font-weight:400;font-size:34px}
+.tile span{color:var(--soft)}
+.sample{display:inline-block;margin-top:10px;padding:4px 8px;border-radius:6px;background:rgba(244,237,227,.08);color:var(--soft)}
+@media (min-width:900px){
+ .scene{top:12vh;height:62vh}.poster{width:min(22vw,330px)}
+ .copy{left:56px;bottom:170px}.cin-actions{left:56px;right:auto;width:440px;bottom:110px}
+ .meta{left:56px;right:56px}header.top{padding:18px 56px}.dots{bottom:90px}
+ .aisle{flex-basis:420px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="stage" id="stage"></div>
+<div class="grain"></div>
+
+<header class="top">
+  <button class="brand" data-go="cinema" aria-label="Reel Dinner home"><img src="img/logo.png" alt=""><span>REEL DINNER</span></button>
+  <button class="icon" id="menuBtn" aria-label="Open menu"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f4ede3" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg></button>
+</header>
+
+<!-- CINEMA -->
+<section class="view" id="v-cinema" aria-label="Cinema">
+  <div class="track" id="track"></div>
+  <div class="fade"></div>
+  <div class="meta lbl"><span>Now showing</span><span id="count"></span></div>
+  <div class="cin-actions row">
+    <button class="btn gold" id="spin"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1d1404" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 3v9l6 4"/></svg>SPIN THE WHEEL</button>
+    <button class="btn ghost" id="seeMenu">SEE THE MENU</button>
+  </div>
+  <div class="dots" id="dots"></div>
+</section>
+
+<!-- MATCH NIGHT -->
+<section class="view scroll" id="v-match" aria-label="Match night">
+  <div style="position:relative">
+    <div class="shbig" style="top:150px">MATCH</div>
+    <div class="intro wrap" id="mIntro"><div class="lbl" style="color:rgb(var(--glow))">Match night . Just me</div><h2 class="anton">Swipe the deck</h2><p>Keep what you'd watch tonight. Your keeps go on the wheel.</p></div>
+    <div id="mPlay" style="margin-top:26px">
+      <div class="deck" id="deck"></div>
+      <div class="shbig line" style="top:150px">MATCH</div>
+      <div class="mbtns">
+        <button class="mbtn" id="mPass" aria-label="Pass"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#ff6b6b" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+        <div class="lbl" id="mCount" style="align-self:center;color:var(--soft);min-width:70px;text-align:center"></div>
+        <button class="mbtn k" id="mKeep" aria-label="Keep"><svg width="26" height="26" viewBox="0 0 24 24" fill="#1d1404"><path d="M12 21s-7.5-4.6-9.5-9.2C1 8.1 3.3 4.5 7 4.5c2 0 3.6 1.1 5 3 1.4-1.9 3-3 5-3 3.7 0 6 3.6 4.5 7.3C19.5 16.4 12 21 12 21z"/></svg></button>
+      </div>
+    </div>
+    <div id="mDone" class="wrap intro" style="display:none;margin-top:20px">
+      <div class="lbl" style="color:rgb(var(--glow))">Your shortlist</div>
+      <div class="shortlist" id="mList"></div>
+      <h2 class="anton" id="mHead"></h2>
+      <p>Put them on the wheel and let it decide.</p>
+      <div class="row" style="margin-top:20px;max-width:440px;margin-left:auto;margin-right:auto"><button class="btn gold" id="mSpin">SPIN MY KEEPS</button><button class="btn ghost" id="mAgain">NEW DECK</button></div>
+    </div>
+  </div>
+</section>
+
+<!-- QUIZ NIGHT -->
+<section class="view scroll" id="v-quiz" aria-label="Quiz night">
+  <div style="position:relative">
+    <div class="shbig" style="top:-10px">QUIZ</div>
+    <div class="shbig line" style="top:-10px">QUIZ</div>
+    <div class="intro wrap" style="padding-top:150px"><div class="lbl" style="color:rgb(var(--glow))">Quiz night</div><h2 class="anton">How well do you know it?</h2><p>Three questions a film. Pass the phone or play solo.</p></div>
+    <div class="wrap">
+      <button class="btn gold" id="qDaily" style="width:100%;margin-top:22px">PLAY TODAY'S DAILY QUIZ</button>
+      <div class="qfilms" id="qFilms"></div>
+    </div>
+  </div>
+</section>
+
+<!-- GALAXY VIDEO -->
+<section class="view scroll" id="v-galaxy" aria-label="Galaxy Video">
+  <div class="gv-hero">
+    <div class="gv-big">GALAXY</div>
+    <img class="gv-logo" src="img/gv-logo.png" alt="Galaxy Video, entertainment out of this world">
+    <div class="gv-big line">VIDEO</div>
+  </div>
+  <div class="wrap" style="margin-top:-40px;position:relative;z-index:4;text-align:center">
+    <div class="stripes" style="width:120px"></div>
+    <p style="color:var(--muted);margin:14px auto 0;max-width:420px;line-height:1.45">The video store inside the cinema. Walk the aisles, grab a tape, take the menu home.</p>
+  </div>
+  <div class="wrap gsec">
+    <div class="neon"><img src="img/gv-front.jpg" alt="Galaxy Video shopfront at night"><span class="tag">OPEN LATE</span></div>
+  </div>
+  <div class="gsec">
+    <div class="wrap"><h3>Walk the aisles</h3><div class="sub">Swipe through the shop. Christmas shelf is up.</div></div>
+    <div class="aisles" id="aisles"></div>
+  </div>
+  <div class="gsec">
+    <div class="wrap"><h3>Staff picks</h3><div class="sub">Tap a tape to open its menu.</div></div>
+    <div class="shelf" id="shelf"></div>
+  </div>
+  <div class="wrap gsec" style="text-align:center">
+    <h3>Rent it. Watch it. Rewind it.</h3>
+    <div class="sub">Sign up and your member card lives here.</div>
+    <div class="cardwrap"><div class="mcard tilt"><img src="img/member-card.png" alt="Galaxy Video member card"><div class="shine"></div></div></div>
+    <button class="btn gold" data-go="card" style="margin:22px auto 0">GET MY MEMBER CARD</button>
+  </div>
+</section>
+
+<!-- MY CARD -->
+<section class="view scroll" id="v-card" aria-label="My card">
+  <div class="wrap" style="text-align:center">
+    <div class="lbl" style="color:rgb(var(--glow))">My card</div>
+    <h2 class="anton" style="font-size:clamp(34px,9vw,54px);margin-top:6px">Galaxy Video member</h2>
+    <div class="cardwrap"><div class="mcard tilt"><img src="img/member-card.png" alt="Your Galaxy Video member card"><div class="shine"></div><div class="num">RD 0042 1985</div></div></div>
+    <p style="color:var(--soft);font-size:13px;margin-top:14px">Tilt your phone. It moves.</p>
+    <div class="tiles">
+      <button class="tile"><b>12</b><span class="lbl">Films seen</span></button>
+      <button class="tile"><b>9</b><span class="lbl">Ratings</span></button>
+      <button class="tile"><b>3</b><span class="lbl">Dinner duels</span></button>
+      <button class="tile"><b>5</b><span class="lbl">Quiz streak</span></button>
+    </div>
+    <span class="lbl sample">Sample numbers for the preview</span>
+    <div style="display:grid;gap:10px;margin-top:24px">
+      <button class="btn gold">CONTINUE WITH GOOGLE</button>
+      <button class="btn ghost">EMAIL ME A CODE</button>
+    </div>
+  </div>
+</section>
+
+<nav class="tabs" aria-label="Sections">
+  <button data-go="cinema"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3 8h18v12H3zM3 8l3-4h12l3 4M8 4v4M16 4v4"/></svg>CINEMA</button>
+  <button data-go="match"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="6" y="3" width="12" height="17" rx="2" transform="rotate(8 12 12)"/><rect x="4" y="4" width="12" height="17" rx="2" transform="rotate(-6 10 12)"/></svg>MATCH</button>
+  <button data-go="quiz"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.7M12 17h.01"/></svg>QUIZ</button>
+  <button data-go="galaxy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="5"/><ellipse cx="12" cy="12" rx="10" ry="3.5" transform="rotate(-20 12 12)"/></svg>GALAXY</button>
+  <button data-go="card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h4"/></svg>MY CARD</button>
+</nav>
+
+<!-- overlays -->
+<div class="menuov" id="menuOv" aria-hidden="true">
+  <a href="#cinema" data-go="cinema"><span>01</span><span><b>Cinema</b><small>Spin the wheel, get tonight's menu</small></span></a>
+  <a href="#match" data-go="match"><span>02</span><span><b>Match night</b><small>Swipe a deck, solo or with someone</small></span></a>
+  <a href="#quiz" data-go="quiz"><span>03</span><span><b>Quiz night</b><small>Three questions a film</small></span></a>
+  <a href="#galaxy" data-go="galaxy"><span>04</span><span><b>Galaxy Video</b><small>The video store, aisle by aisle</small></span></a>
+  <a href="#card" data-go="card"><span>05</span><span><b>My card</b><small>Your member card and stats</small></span></a>
+</div>
+
+<section class="reveal" id="reveal" aria-live="polite">
+  <div class="rglow"></div>
+  <div class="bulbs" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="rtop"><div class="lbl" id="rhead" style="color:#ffe3a1;letter-spacing:.32em">Spinning</div><div class="lbl" style="color:var(--soft);margin-top:6px">Tonight's feature</div></div>
+  <div class="rscene"><div class="rbig" id="rbig"></div><div class="rposter"><img id="rimg" alt=""></div><div class="rbig line" id="rbig2" aria-hidden="true"></div></div>
+  <div class="rcopy"><h2 class="anton" id="rtitle"></h2><p id="rline"></p></div>
+  <div class="ractions"><button class="btn gold" id="rOpen">OPEN TONIGHT'S MENU</button><button class="btn ghost" id="rAgain">SPIN AGAIN</button></div>
+</section>
+
+<section class="sheet" id="sheet" aria-label="Film page">
+  <div class="shero">
+    <img class="still" id="sstill" alt="">
+    <div class="sg"></div>
+    <div class="shead">
+      <button class="icon" id="sClose" aria-label="Back"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f4ede3" stroke-width="2" stroke-linecap="round"><path d="M15 6l-6 6 6 6"/></svg></button>
+      <span class="lbl" style="color:var(--muted)">Now showing</span>
+      <button class="icon" aria-label="Save film"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f4ede3" stroke-width="2" stroke-linejoin="round"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button>
+    </div>
+    <div class="sbig" id="sbig"></div>
+    <div class="sp"><img id="sposter" alt=""></div>
+    <div class="sm" id="smWrap"><img id="smenu" alt=""></div>
+    <div class="sbig line" id="sbig2" aria-hidden="true"></div>
+  </div>
+  <div class="sbody">
+    <div class="lbl" id="skick"></div>
+    <h2 class="anton" id="stitle"></h2>
+    <p class="tagline" id="stag"></p>
+    <div class="cue"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><span class="lbl" style="display:block;margin-bottom:3px">Tonight's cue</span><span id="scue"></span></div></div>
+    <div class="stats">
+      <div class="stat"><b id="sdish"></b><span class="lbl">On the menu</span></div>
+      <div class="stat"><b id="sserve"></b><span class="lbl">Serves</span></div>
+      <div class="stat"><b id="smins"></b><span class="lbl">Minutes</span></div>
+    </div>
+    <div class="stabs" role="tablist"><button class="stab on" data-t="menu">MENU</button><button class="stab" data-t="recipes">RECIPES</button><button class="stab" data-t="shop">SHOPPING</button></div>
+    <div id="sTab"></div>
+    <button class="btn ghost" id="sQuiz" style="width:100%;margin-top:26px">QUIZ ON THIS FILM</button>
+  </div>
+</section>
+
+<section class="qplay" id="qplay" aria-live="polite">
+  <img class="qbg" id="qbg" alt="">
+  <div class="qg"></div>
+  <div class="qinner" id="qinner"></div>
+</section>
+
+<div class="zoom" id="zoom"><button class="icon" id="zClose" aria-label="Close" style="position:fixed;top:calc(var(--st) + 14px);right:20px;z-index:2"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f4ede3" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button><img id="zimg" alt="Printed menu, full size"></div>
+<div class="wipe" id="wipe"></div>
+
+<script src="data.js"></script>
+<script>
+const D=window.RD_DATA;
+const FILMS=[
+ {key:'The Big Lebowski (1998)',big:'LEBOWSKI',title:'The Big Lebowski',year:1998,mins:117,kick:'Tonight at Hollywood Star Lanes',venue:'Hollywood Star Lanes',line:'White Russians, lane burgers and a rug that really tied the room together.',g:'232,176,74',s:'lebowski',menuImg:'img/the-big-lebowski-1998-m.jpg'},
+ {key:'Back to the Future (1985)',big:'88 MPH',title:'Back to the Future',year:1985,mins:116,kick:"Tonight at Lou's Cafe, 1955",venue:"Lou's Cafe",line:'Diner classics from Hill Valley. Pepsi Free not available.',g:'255,106,43',s:'bttf',menuImg:'img/back-to-the-future-1985-m.jpg'},
+ {key:'Jurassic Park (1993)',big:'JURASSIC',title:'Jurassic Park',year:1993,mins:127,kick:'Tonight at the Visitor Centre',venue:'the Visitor Centre',line:'Spared no expense. Dinner on Isla Nublar, before the power goes out.',g:'95,196,106',s:'jurassic',menuImg:'img/jurassic-park-1993-m.jpg'},
+ {key:'Ghostbusters (1984)',big:'SLIMED',title:'Ghostbusters',year:1984,mins:105,kick:'Firehouse night shift',venue:'the firehouse',line:'Slime dip, meatball subs and Stay Puft s\'mores at the firehouse.',g:'188,44,40',s:'ghostbusters',menuImg:'img/ghostbusters-1984-m.jpg'}
+].map(f=>({...f,poster:`img/${f.s}-p.jpg`,stills:[`img/still-${f.s}-0.jpg`,`img/still-${f.s}-1.jpg`],data:D[f.key]}));
+const EXTRA=[
+ {title:'Die Hard',big:'NAKATOMI',year:1988,g:'90,140,255',poster:'img/deck-diehard.jpg'},
+ {title:"Ferris Bueller's Day Off",big:'BUELLER',year:1986,g:'255,90,140',poster:'img/deck-ferris.jpg'},
+ {title:'Pulp Fiction',big:'PULP',year:1994,g:'240,200,60',poster:'img/deck-pulp.jpg'},
+ {title:'Dumb and Dumber',big:'MUTTS',year:1994,g:'90,200,255',poster:'img/deck-dumb.jpg'},
+ {title:'Home Alone',big:'KEVIN',year:1990,g:'220,50,60',poster:'img/deck-home.jpg'},
+ {title:'E.T. the Extra-Terrestrial',big:'PHONE HOME',year:1982,g:'120,110,255',poster:'img/deck-et.jpg'}
+];
+const ALL=[...FILMS,...EXTRA];
+const $=id=>document.getElementById(id), root=document.documentElement;
+const VIEWCOL={cinema:null,match:'214,70,140',quiz:'140,110,255',galaxy:'46,211,200',card:'217,164,65'};
+const VIEWBASE={galaxy:'22,11,51'};
+let view='cinema',cur=0;
+
+/* ---------- navigation ---------- */
+function setGlow(g){root.style.setProperty('--glow',g)}
+function go(v,instant){if(!$('v-'+v))v='cinema';closeMenu();
+ const doSwap=()=>{document.querySelectorAll('.view').forEach(x=>x.classList.toggle('show',x.id==='v-'+v));view=v;
+  document.querySelectorAll('nav.tabs button').forEach(b=>b.classList.toggle('on',b.dataset.go===v));
+  setGlow(v==='cinema'?FILMS[cur].g:VIEWCOL[v]);root.style.setProperty('--base',VIEWBASE[v]||'13,5,8');
+  const el=$('v-'+v);if(el.classList.contains('scroll'))el.scrollTop=0;if(v==='match'&&!deckBuilt)newDeck();
+  if(location.hash!=='#'+v)history.replaceState(null,'','#'+v)};
+ if(instant||v===view){doSwap();return}
+ const w=$('wipe');w.style.setProperty('--wc',v==='cinema'?FILMS[cur].g:VIEWCOL[v]);w.classList.remove('go');void w.offsetWidth;w.classList.add('go');setTimeout(doSwap,360)}
+document.addEventListener('click',e=>{const t=e.target.closest('[data-go]');if(t){e.preventDefault();go(t.dataset.go)}});
+function closeMenu(){$('menuOv').classList.remove('show');$('menuOv').setAttribute('aria-hidden','true')}
+$('menuBtn').onclick=()=>{const m=$('menuOv');const open=!m.classList.contains('show');m.classList.toggle('show',open);m.setAttribute('aria-hidden',String(!open));
+ [...m.children].forEach((a,i)=>a.style.transitionDelay=open?(0.15+i*0.06)+'s':'0s')};
+
+/* ---------- cinema slider ---------- */
+const track=$('track');
+track.innerHTML=FILMS.map((f,i)=>`<section class="slide" style="--g:${f.g}" aria-label="${f.title}">
+ <div class="scene"><div class="big">${f.big}</div><div class="poster"><img src="${f.poster}" alt="${f.title} poster"></div><div class="big line" aria-hidden="true">${f.big}</div></div>
+ <div class="copy"><div class="lbl" style="color:rgb(${f.g})">${f.kick}</div><h2 class="anton">${f.title}</h2><p>${f.line}</p></div></section>`).join('');
+$('dots').innerHTML=FILMS.map((f,i)=>`<button class="dot" aria-label="${f.title}" data-i="${i}"></button>`).join('');
+const slides=[...track.children],dots=[...$('dots').children];
+function setActive(i){cur=i;slides.forEach((s,k)=>s.classList.toggle('on',k===i));dots.forEach((d,k)=>d.classList.toggle('on',k===i));
+ if(view==='cinema')setGlow(FILMS[i].g);$('count').textContent='0'+(i+1)+' / 0'+FILMS.length}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)setActive(slides.indexOf(e.target))}),{root:track,threshold:.6});slides.forEach(s=>io.observe(s));
+const slideTo=i=>track.scrollTo({left:((i+FILMS.length)%FILMS.length)*track.clientWidth,behavior:'smooth'});
+dots.forEach(d=>d.onclick=()=>slideTo(+d.dataset.i));
+addEventListener('keydown',e=>{if(view!=='cinema')return;if(e.key==='ArrowRight')slideTo(cur+1);if(e.key==='ArrowLeft')slideTo(cur-1)});
+addEventListener('pointermove',e=>{if(view!=='cinema'||e.pointerType!=='mouse')return;const x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;
+ const s=slides[cur];s.querySelector('.poster img').style.translate=`${x*-18}px ${y*-12}px`;s.querySelectorAll('.big').forEach(b=>b.style.marginLeft=(x*30)+'px')});
+$('seeMenu').onclick=()=>openSheet(FILMS[cur]);
+$('spin').onclick=()=>spin(FILMS);
+
+/* ---------- spin and reveal ---------- */
+let landedFilm=null,pool=FILMS;
+function spin(list){pool=list;const r=$('reveal');r.className='reveal show spinning';$('rhead').textContent='Spinning';
+ let t=0,k=Math.floor(Math.random()*list.length),steps=12+Math.floor(Math.random()*list.length*2);
+ (function tick(){k=(k+1)%list.length;$('rimg').src=list[k].poster;t++;if(t<steps)setTimeout(tick,55+t*t*1.5);else land(list[k])})()}
+function land(f){landedFilm=f;const r=$('reveal');r.style.setProperty('--rg',f.g);$('rbig').textContent=$('rbig2').textContent=f.big;
+ $('rimg').alt=f.title+' poster';$('rtitle').textContent=f.title;
+ $('rline').textContent=f.data?`${f.year}. Your menu from ${f.venue} is set and ready to print.`:`${f.year}. Its menu is in the full site.`;
+ $('rOpen').textContent=f.data?"OPEN TONIGHT'S MENU":'BACK TO THE CINEMA';
+ $('rhead').textContent='The wheel has spoken';r.className='reveal show';void r.offsetWidth;r.classList.add('landed')}
+$('rAgain').onclick=()=>spin(pool);
+$('rOpen').onclick=()=>{$('reveal').className='reveal';if(landedFilm.data)openSheet(landedFilm);else go('cinema')};
+
+/* ---------- film page ---------- */
+const COURSE={s:'Starters',m:'Mains',w:'Sweets',d:'Drinks'};
+function recipe(how){let desc,steps;const m=how.match(/^(.*?)\s*For \d+[^:]*:\s*([\s\S]*)$/);
+ if(m){desc=m[1];const r=m[2];const i=r.search(/\.\s+[A-Z]/);steps=i>=0?r.slice(i+1):''}
+ else{const i=how.search(/\.\s+[A-Z]/);desc=i>=0?how.slice(0,i+1):how;steps=i>=0?how.slice(i+1):''}
+ return {desc,steps:(steps.match(/[^.!?]+[.!?]+/g)||[]).map(s=>s.trim()).filter(s=>s.length>3)}}
+function clean(s){return s.replace(/@.*$/,'')}
+let sheetFilm=null;
+function openSheet(f){sheetFilm=f;const s=$('sheet'),d=f.data;s.style.setProperty('--sgc',f.g);
+ $('sstill').src=f.stills[0];$('sbig').textContent=$('sbig2').textContent=f.big;$('sposter').src=f.poster;$('sposter').alt=f.title+' poster';
+ $('smenu').src=f.menuImg;$('smenu').alt=f.title+' printed menu';
+ $('skick').textContent=f.year+'. '+f.kick;$('skick').style.color='rgb('+f.g+')';$('stitle').textContent=f.title;$('stag').textContent=d.tagline;$('scue').textContent=d.cue;
+ $('sdish').textContent=Object.values(d.menu).reduce((a,c)=>a+c.length,0);$('sserve').textContent=d.servings||4;$('smins').textContent=f.mins;
+ tab('menu');s.scrollTop=0;s.classList.add('show')}
+function tab(t){document.querySelectorAll('.stab').forEach(b=>b.classList.toggle('on',b.dataset.t===t));const f=sheetFilm,d=f.data,el=$('sTab');
+ if(t==='menu'){el.innerHTML=`<img class="menuimg" src="${f.menuImg}" alt="${f.title} printed menu" id="mImg">`+
+  Object.entries(d.menu).filter(([c,v])=>v.length).map(([c,v])=>`<div class="course"><span class="lbl">${COURSE[c]}</span>${v.map(x=>`<div class="dish"><b>${x.n}</b><p>${x.note}</p></div>`).join('')}</div>`).join('');
+  $('mImg').onclick=()=>zoom(f.menuImg)}
+ if(t==='recipes'){el.innerHTML=Object.entries(d.menu).flatMap(([c,v])=>v.map(x=>{const r=recipe(x.how||'');
+  return `<details class="rec"><summary><span><small>${COURSE[c].toUpperCase()}</small><b>${x.n}</b></span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></summary><div class="recbody"><p>${r.desc}</p>${x.shop&&x.shop.length?`<h4>YOU NEED</h4><ul>${x.shop.map(i=>`<li>${clean(i)}</li>`).join('')}</ul>`:''}${r.steps.length?`<h4>METHOD</h4><ol>${r.steps.map(s=>`<li>${s}</li>`).join('')}</ol>`:''}</div></details>`})).join('');
+  const first=el.querySelector('details');if(first)first.open=true}
+ if(t==='shop'){let list=d.shopping&&d.shopping.length?d.shopping:[...new Set(Object.values(d.menu).flat().flatMap(x=>x.shop||[]))];
+  const g={};list.forEach(i=>{const [n,c]=i.split('@');(g[c||'Other']=g[c||'Other']||[]).push(n)});
+  el.innerHTML=Object.entries(g).map(([c,v])=>`<div class="shopgrp"><span class="lbl">${c}</span>${v.map(n=>`<label class="item"><input type="checkbox"><span>${n}</span></label>`).join('')}</div>`).join('')}}
+document.querySelectorAll('.stab').forEach(b=>b.onclick=()=>tab(b.dataset.t));
+$('smWrap').onclick=()=>zoom(sheetFilm.menuImg);
+$('sClose').onclick=()=>$('sheet').classList.remove('show');
+$('sQuiz').onclick=()=>{$('sheet').classList.remove('show');startQuiz(sheetFilm)};
+function zoom(src){$('zimg').src=src;$('zoom').classList.add('show')}
+$('zClose').onclick=()=>$('zoom').classList.remove('show');
+
+/* ---------- match night ---------- */
+let deckBuilt=false,deckList=[],keeps=[],di=0;
+function newDeck(){deckBuilt=true;deckList=[...ALL].sort(()=>Math.random()-.5).slice(0,8);keeps=[];di=0;
+ $('mPlay').style.display='';$('mDone').style.display='none';$('mIntro').style.display='';
+ $('deck').innerHTML=deckList.map((f,i)=>`<div class="card" data-i="${i}" style="z-index:${20-i};transform:translateY(${Math.min(i,3)*10}px) scale(${1-Math.min(i,3)*.04})"><img src="${f.poster}" alt="${f.title} poster"><span class="stamp keep">KEEP</span><span class="stamp pass">PASS</span><div class="cap">${f.title} . ${f.year}</div></div>`).join('');
+ [...$('deck').children].forEach(bindDrag);count()}
+function count(){$('mCount').textContent=Math.min(di+1,deckList.length)+' of '+deckList.length;
+ const top=deckList[di];if(top&&view==='match')setGlow(top.g)}
+function layout(){[...$('deck').children].forEach((c,i)=>{const k=i-di;if(k<0)return;c.style.transform=`translateY(${Math.min(k,3)*10}px) scale(${1-Math.min(k,3)*.04})`})}
+function decide(keep){const c=$('deck').children[di];if(!c)return;c.style.transform=`translateX(${keep?140:-140}%) rotate(${keep?24:-24}deg)`;c.style.opacity='0';
+ c.querySelector(keep?'.keep':'.pass').style.opacity=1;if(keep)keeps.push(deckList[di]);di++;layout();count();
+ if(di>=deckList.length||keeps.length>=4)setTimeout(done,450)}
+function bindDrag(c){let sx=0,dx=0,drag=false;
+ c.addEventListener('pointerdown',e=>{if(+c.dataset.i!==di)return;drag=true;sx=e.clientX;c.setPointerCapture(e.pointerId);c.style.transition='none'});
+ c.addEventListener('pointermove',e=>{if(!drag)return;dx=e.clientX-sx;c.style.transform=`translateX(${dx}px) rotate(${dx/14}deg)`;
+  c.querySelector('.keep').style.opacity=Math.max(0,dx/100);c.querySelector('.pass').style.opacity=Math.max(0,-dx/100)});
+ c.addEventListener('pointerup',()=>{if(!drag)return;drag=false;c.style.transition='';if(Math.abs(dx)>90)decide(dx>0);else{c.style.transform='';c.querySelectorAll('.stamp').forEach(s=>s.style.opacity=0)}dx=0})}
+$('mKeep').onclick=()=>decide(true);$('mPass').onclick=()=>decide(false);
+function done(){$('mPlay').style.display='none';$('mIntro').style.display='none';$('mDone').style.display='';
+ if(!keeps.length)keeps=[deckList[0]];
+ $('mList').innerHTML=keeps.map((f,i)=>`<img src="${f.poster}" alt="${f.title}" style="transform:rotate(${(i-(keeps.length-1)/2)*8}deg) translateY(${Math.abs(i-(keeps.length-1)/2)*10}px)">`).join('');
+ $('mHead').textContent=keeps.length+(keeps.length===1?' keeper':' keepers')}
+$('mSpin').onclick=()=>spin(keeps);$('mAgain').onclick=newDeck;
+
+/* ---------- quiz night ---------- */
+$('qFilms').innerHTML=FILMS.map((f,i)=>`<button class="qfilm" data-q="${i}"><img src="${f.stills[1]}" alt=""><span>${f.title}</span></button>`).join('');
+document.querySelectorAll('.qfilm').forEach(b=>b.onclick=()=>startQuiz(FILMS[+b.dataset.q]));
+$('qDaily').onclick=()=>startQuiz(FILMS[new Date().getDate()%FILMS.length]);
+let qf,qi,qs;
+function startQuiz(f){qf=f;qi=0;qs=0;const p=$('qplay');p.style.setProperty('--qg',f.g);$('qbg').src=f.stills[1];p.classList.add('show');q()}
+function q(){const Q=qf.data.quiz,el=$('qinner');
+ if(qi>=Q.length){el.innerHTML=`<div style="display:flex;justify-content:space-between;align-items:center"><span class="lbl">${qf.title}</span><button class="icon" id="qX" aria-label="Close"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f4ede3" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <div class="qscore">${qs}/${Q.length}</div><p class="anton" style="text-align:center;font-size:30px;margin-top:6px">${qs===Q.length?'Perfect score.':qs?'Not bad at all.':'Time for a rewatch.'}</p>
+  <div style="display:grid;gap:10px;margin-top:auto"><button class="btn gold" id="qCook">COOK THIS FILM</button><button class="btn ghost" id="qRe">PLAY AGAIN</button></div>`;
+  $('qX').onclick=()=>$('qplay').classList.remove('show');$('qRe').onclick=()=>startQuiz(qf);$('qCook').onclick=()=>{$('qplay').classList.remove('show');openSheet(qf)};return}
+ const x=Q[qi];el.innerHTML=`<div style="display:flex;justify-content:space-between;align-items:center"><span class="lbl">${qf.title} . Q${qi+1} of ${Q.length}</span><button class="icon" id="qX" aria-label="Close"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f4ede3" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <div class="qbar"><i style="width:${qi/Q.length*100}%"></i></div>
+  <div class="shbig" style="top:24%;color:rgba(${qf.g},.25);font-size:clamp(90px,28vw,220px)">${qf.big}</div>
+  <h2 class="anton qq" style="position:relative;z-index:2">${x.q}</h2>
+  <div class="qans">${x.a.map((a,i)=>`<button class="qa" data-i="${i}"><i>${'ABCD'[i]}</i>${a}</button>`).join('')}</div>`;
+ $('qX').onclick=()=>$('qplay').classList.remove('show');
+ el.querySelectorAll('.qa').forEach(b=>b.onclick=()=>{const i=+b.dataset.i;el.querySelectorAll('.qa').forEach((o,k)=>{o.disabled=true;o.classList.add(k===x.c?'right':k===i?'wrong':'dim')});
+  if(i===x.c)qs++;setTimeout(()=>{qi++;q()},1100)})}
+
+/* ---------- galaxy video ---------- */
+const AISLES=[
+ {n:'Christmas shelf',c:42,ac:'230,60,70',films:['Home Alone'],note:'On the shelf since 1 November'},
+ {n:'Comedy and teen',c:137,ac:'255,181,71',films:['The Big Lebowski','Ghostbusters',"Ferris Bueller's Day Off",'Dumb and Dumber']},
+ {n:'Sci-fi',c:32,ac:'46,211,200',films:['Jurassic Park','E.T. the Extra-Terrestrial']},
+ {n:'Action and cops',c:109,ac:'90,140,255',films:['Die Hard']},
+ {n:'Fantasy and adventure',c:94,ac:'190,120,255',films:['Back to the Future']},
+ {n:'Crime and mob',c:48,ac:'240,80,122',films:['Pulp Fiction']}
+];
+const byTitle=t=>ALL.find(f=>f.title===t);
+$('aisles').innerHTML=AISLES.map(a=>{const fs=a.films.map(byTitle),n=fs.length;
+ return `<div class="aisle" style="--ac:${a.ac}"><div class="an">${a.n}</div><div class="ac">${a.c} TAPES${a.note?' . '+a.note.toUpperCase():''}</div>
+ <div class="fan">${fs.map((f,i)=>{const o=i-(n-1)/2;return `<div class="vhs" style="transform:translateX(${o*62}px) rotate(${o*9}deg);z-index:${10-Math.abs(Math.round(o))}"><img src="${f.poster}" alt="${f.title}"></div>`}).join('')}</div>
+ <button class="go">BROWSE THE AISLE</button></div>`}).join('');
+$('shelf').innerHTML=ALL.map((f,i)=>`<button class="vhs" data-s="${i}" aria-label="${f.title}"><img src="${f.poster}" alt=""></button>`).join('');
+document.querySelectorAll('#shelf .vhs').forEach(b=>b.onclick=()=>{const f=ALL[+b.dataset.s];if(f.data)openSheet(f);else{land(f);$('reveal').classList.add('show')}});
+
+/* ---------- member card tilt ---------- */
+function tiltAll(x,y){document.querySelectorAll('.mcard.tilt').forEach(c=>c.style.transform=`rotateY(${x*16}deg) rotateX(${-y*12}deg)`)}
+addEventListener('pointermove',e=>{if(view==='galaxy'||view==='card')tiltAll(e.clientX/innerWidth-.5,e.clientY/innerHeight-.5)});
+addEventListener('deviceorientation',e=>{if(e.gamma==null)return;tiltAll(Math.max(-1,Math.min(1,e.gamma/30))/2,Math.max(-1,Math.min(1,(e.beta-45)/30))/2)});
+
+/* ---------- start ---------- */
+setActive(0);go((location.hash||'#cinema').slice(1),true);
+</script>
+</body>
+</html>
