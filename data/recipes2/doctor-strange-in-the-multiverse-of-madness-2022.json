@@ -1,0 +1,649 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Pizza Poppa's pizza balls",
+   "course": "s",
+   "prep_min": 33,
+   "cook_min": 15,
+   "make_ahead": "Up to 1 day, reheat in the oven",
+   "ingredients": [
+    {
+     "q": 500,
+     "u": "g",
+     "item": "pizza dough",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "mozzarella",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "pepperoni",
+     "aisle": "Deli"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "garlic cloves",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "jar pizza sauce",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cube the mozzarella and heat the oven to 200C.",
+     "min": 8
+    },
+    {
+     "text": "Cut the dough into small pieces and wrap each around a cube of cheese and a slice of pepperoni.",
+     "min": 15
+    },
+    {
+     "text": "Roll into balls and pack into a greased tin.",
+     "min": 5
+    },
+    {
+     "text": "Bake until golden.",
+     "min": 15
+    },
+    {
+     "text": "Melt the butter with crushed garlic and brush over the balls. Warm the sauce for dipping.",
+     "min": 5
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Pizza balls (vegetarian)",
+     "prep_min": 33,
+     "cook_min": 15,
+     "make_ahead": "Up to 1 day, reheat in the oven",
+     "ingredients": [
+      {
+       "q": 500,
+       "u": "g",
+       "item": "pizza dough",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 250,
+       "u": "g",
+       "item": "mozzarella",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "roasted red capsicum",
+       "aisle": "Deli"
+      },
+      {
+       "q": 0.5,
+       "u": "tsp",
+       "item": "smoked paprika",
+       "aisle": "Spices"
+      },
+      {
+       "q": 60,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "garlic cloves",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "jar pizza sauce",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Cube the mozzarella, cut the capsicum into small pieces and heat the oven to 200C.",
+       "min": 8
+      },
+      {
+       "text": "Cut the dough into small pieces and wrap each around a cube of cheese, a piece of capsicum and a pinch of smoked paprika.",
+       "min": 15
+      },
+      {
+       "text": "Roll into balls and pack into a greased tin.",
+       "min": 5
+      },
+      {
+       "text": "Bake until golden.",
+       "min": 15
+      },
+      {
+       "text": "Melt the butter with crushed garlic and brush over the balls. Warm the sauce for dipping.",
+       "min": 5
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Chicken momo dumplings",
+   "course": "s",
+   "prep_min": 31,
+   "cook_min": 10,
+   "make_ahead": "Fill and pleat the momos up to 1 day ahead on a floured tray, covered in the fridge; make the achar up to 3 days ahead and steam to serve",
+   "ingredients": [
+    {
+     "q": 400,
+     "u": "g",
+     "item": "chicken mince",
+     "aisle": "Meat"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch spring onions",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "grated ginger",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "packet dumpling wrappers",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "tomatoes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "chilli flakes",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "garlic clove",
+     "aisle": "Produce"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "salt, to taste",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the mince with sliced spring onion and ginger.",
+     "min": 8
+    },
+    {
+     "text": "Fill the wrappers and pleat closed.",
+     "min": 15
+    },
+    {
+     "text": "Steam the momos.",
+     "min": 10
+    },
+    {
+     "text": "Char the tomatoes in a dry pan, then blitz with chilli flakes, salt and garlic for the achar.",
+     "min": 8
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Mushroom momo dumplings",
+     "prep_min": 30,
+     "cook_min": 18,
+     "make_ahead": "Make the filling and fill the momos up to 1 day ahead on a floured tray, covered in the fridge; make the achar up to 3 days ahead and steam to serve",
+     "ingredients": [
+      {
+       "q": 250,
+       "u": "g",
+       "item": "mushrooms, finely chopped",
+       "aisle": "Produce"
+      },
+      {
+       "q": 200,
+       "u": "g",
+       "item": "cabbage, finely shredded",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bunch spring onions",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "grated ginger",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "packet dumpling wrappers",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "tomatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "chilli flakes",
+       "aisle": "Spices"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "garlic clove",
+       "aisle": "Produce"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "salt, to taste",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Fry the mushrooms and cabbage in the oil until soft and dry, then cool.",
+       "min": 10
+      },
+      {
+       "text": "Mix with the soy sauce, sliced spring onion and ginger.",
+       "min": 5
+      },
+      {
+       "text": "Fill the wrappers and pleat closed.",
+       "min": 15
+      },
+      {
+       "text": "Steam the momos.",
+       "min": 10
+      },
+      {
+       "text": "Char the tomatoes in a dry pan, then blitz with chilli flakes, salt and garlic for the achar.",
+       "min": 8
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Multiverse noodle bowls",
+   "course": "m",
+   "prep_min": 26,
+   "cook_min": 120,
+   "make_ahead": "Braise the pork and soft-boil the eggs up to 2 days ahead, chilled; heat the stock and cook the noodles on the night",
+   "ingredients": [
+    {
+     "q": 600,
+     "u": "g",
+     "item": "pork belly",
+     "aisle": "Meat"
+    },
+    {
+     "q": 100,
+     "u": "ml",
+     "item": "soy sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "portions ramen noodles",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "white miso",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "l",
+     "item": "chicken stock",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "can corn kernels",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "sheets nori",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Braise the pork belly in soy and water until tender, then slice.",
+     "min": 90
+    },
+    {
+     "text": "Simmer the pork.",
+     "min": 120
+    },
+    {
+     "text": "Soft-boil the eggs, cool and halve.",
+     "min": 8
+    },
+    {
+     "text": "Heat the stock and whisk in the miso.",
+     "min": 5
+    },
+    {
+     "text": "Cook the noodles and build each bowl differently with pork, eggs, corn and nori.",
+     "min": 8
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Multiverse noodle bowls (vegetarian)",
+     "prep_min": 16,
+     "cook_min": 30,
+     "make_ahead": "Fry the tofu and simmer the shiitake up to 1 day ahead, chilled; soft-boil the eggs, heat the stock and cook the noodles on the night",
+     "ingredients": [
+      {
+       "q": 400,
+       "u": "g",
+       "item": "firm tofu, sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 200,
+       "u": "g",
+       "item": "shiitake mushrooms",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 100,
+       "u": "ml",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "brown sugar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 200,
+       "u": "ml",
+       "item": "water",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "portions ramen noodles",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "white miso",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "l",
+       "item": "vegetable stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "eggs",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "can corn kernels",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "sheets nori",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Fry the tofu in the oil until golden on both sides.",
+       "min": 10
+      },
+      {
+       "text": "Add the shiitake, soy sauce, sugar and water and simmer, turning, until sticky.",
+       "min": 15
+      },
+      {
+       "text": "Soft-boil the eggs, cool and halve.",
+       "min": 8
+      },
+      {
+       "text": "Heat the stock and whisk in the miso.",
+       "min": 5
+      },
+      {
+       "text": "Cook the noodles and build each bowl differently with tofu, shiitake, eggs, corn and nori.",
+       "min": 8
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Kamar-Taj sel roti",
+   "course": "w",
+   "prep_min": 8,
+   "cook_min": 80,
+   "make_ahead": "Mix the batter up to 1 day ahead and rest it covered in the fridge; fry on the day, best eaten warm",
+   "ingredients": [
+    {
+     "q": 300,
+     "u": "g",
+     "item": "rice flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "butter, melted",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "ground cardamom",
+     "aisle": "Spices"
+    },
+    {
+     "q": 250,
+     "u": "ml",
+     "item": "full cream milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "l",
+     "item": "vegetable oil, for frying",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the rice flour, sugar, butter, cardamom and milk into a thick batter.",
+     "min": 8
+    },
+    {
+     "text": "Rest the batter.",
+     "min": 60
+    },
+    {
+     "text": "Pour rings of batter into oil at 175C and fry until golden on both sides.",
+     "min": 20
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Kamar-Taj masala chai",
+   "course": "d",
+   "prep_min": 3,
+   "cook_min": 10,
+   "make_ahead": "Best made fresh and served hot; crush the cardamom and slice the ginger up to 1 day ahead",
+   "ingredients": [
+    {
+     "q": 500,
+     "u": "ml",
+     "item": "water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "cardamom pods",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "cinnamon stick",
+     "aisle": "Spices"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "slices fresh ginger",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "whole cloves",
+     "aisle": "Spices"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "black tea bags",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 500,
+     "u": "ml",
+     "item": "full cream milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Crush the cardamom pods.",
+     "min": 2
+    },
+    {
+     "text": "Simmer the water with the cardamom, cinnamon stick, cloves and ginger.",
+     "min": 5
+    },
+    {
+     "text": "Add the tea bags and milk, bring just to the boil and sweeten with the caster sugar.",
+     "min": 5
+    },
+    {
+     "text": "Strain into cups.",
+     "min": 1
+    }
+   ],
+   "veg": true,
+   "af": true
+  }
+ ]
+}

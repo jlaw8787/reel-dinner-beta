@@ -1,0 +1,447 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Bartertown trade platter",
+   "course": "s",
+   "prep_min": 18,
+   "cook_min": 0,
+   "make_ahead": "Fill the dates with goat's cheese and almond up to 1 day ahead and keep covered in the fridge. Halve the figs and lay the board out on the night",
+   "ingredients": [
+    {
+     "q": 12,
+     "u": "",
+     "item": "medjool dates",
+     "aisle": "Produce"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "goat's cheese",
+     "aisle": "Deli"
+    },
+    {
+     "q": 12,
+     "u": "",
+     "item": "almonds, toasted",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 8,
+     "u": "",
+     "item": "dried figs",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "vintage cheddar",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "packet crackers",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Split the dates and fill each with goat's cheese and a toasted almond.",
+     "min": 12
+    },
+    {
+     "text": "Halve the dried figs.",
+     "min": 3
+    },
+    {
+     "text": "Lay out on a rough board with shards of cheddar and crackers.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Flatbread with wild herbs",
+   "course": "s",
+   "prep_min": 15,
+   "cook_min": 15,
+   "make_ahead": "Make the dough up to 4 hours ahead and chill; cook to order",
+   "ingredients": [
+    {
+     "q": 300,
+     "u": "g",
+     "item": "self-raising flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "Greek yoghurt",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 4,
+     "u": "tbsp",
+     "item": "olive oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "tbsp",
+     "item": "dried herbs",
+     "aisle": "Spices"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the flour, yoghurt and a pinch of salt into a soft dough.",
+     "min": 5
+    },
+    {
+     "text": "Divide into 6 and roll each out thin.",
+     "min": 8
+    },
+    {
+     "text": "Cook in a dry hot pan for 2 minutes a side until blistered.",
+     "min": 14
+    },
+    {
+     "text": "Brush with oil and serve with dried herbs and more oil to dip.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Aunty Entity's lamb",
+   "course": "m",
+   "prep_min": 20,
+   "cook_min": 110,
+   "make_ahead": "Stud and rub the lamb up to 1 day ahead and keep covered in the fridge; make the mint sauce up to 2 days ahead. Roast on the day",
+   "ingredients": [
+    {
+     "q": 2,
+     "u": "kg",
+     "item": "lamb leg",
+     "aisle": "Meat"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "garlic cloves, sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "rosemary sprigs",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "olive oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "salt",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "potatoes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 0.5,
+     "u": "cup",
+     "item": "mint leaves, chopped",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "white wine vinegar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "boiling water",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Stud the lamb with garlic and rosemary, rub with oil and salt.",
+     "min": 10
+    },
+    {
+     "text": "Roast at 180C until 58C inside, with the potatoes alongside.",
+     "min": 80
+    },
+    {
+     "text": "Rest.",
+     "min": 20
+    },
+    {
+     "text": "Mix the mint with sugar, vinegar and boiling water for mint sauce.",
+     "min": 5
+    },
+    {
+     "text": "Carve and serve.",
+     "min": 5
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Aunty Entity's whole roast cauliflower",
+     "prep_min": 20,
+     "cook_min": 60,
+     "make_ahead": "Stud and rub the cauliflowers up to 1 day ahead and keep covered in the fridge; make the mint sauce up to 2 days ahead. Roast on the night",
+     "ingredients": [
+      {
+       "q": 2,
+       "u": "",
+       "item": "small whole cauliflowers, leaves trimmed",
+       "aisle": "Produce"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "garlic cloves, sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "rosemary sprigs",
+       "aisle": "Produce"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "salt",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "potatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 0.5,
+       "u": "cup",
+       "item": "mint leaves, chopped",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "caster sugar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "white wine vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "boiling water",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Poke small cuts all over the cauliflowers and stud with the garlic and rosemary. Rub with the olive oil and salt, and halve the potatoes.",
+       "min": 10
+      },
+      {
+       "text": "Roast at 200C with the potatoes alongside, turning the potatoes once, until the cauliflowers are deep golden and a knife slides into the centre.",
+       "min": 60
+      },
+      {
+       "text": "Mix the mint with sugar, vinegar and boiling water for mint sauce.",
+       "min": 5
+      },
+      {
+       "text": "Cut the cauliflowers into wedges and serve with the potatoes and mint sauce.",
+       "min": 5
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Thunderdome rock cakes",
+   "course": "w",
+   "prep_min": 15,
+   "cook_min": 15,
+   "make_ahead": "Bake up to 2 days ahead and keep airtight",
+   "ingredients": [
+    {
+     "q": 125,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "self-raising flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 110,
+     "u": "g",
+     "item": "sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "currants",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "mixed spice",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "egg",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 4,
+     "u": "tbsp",
+     "item": "milk",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 190C. Rub the butter into the flour, then stir in 100g of the sugar, the currants and spice.",
+     "min": 8
+    },
+    {
+     "text": "Mix in the egg and milk to a stiff dough and drop rough heaps on a lined tray.",
+     "min": 7
+    },
+    {
+     "text": "Sprinkle with the rest of the sugar and bake until golden.",
+     "min": 15
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Fiery fresh ginger beer",
+   "course": "d",
+   "prep_min": 15,
+   "cook_min": 40,
+   "make_ahead": "Simmer, cool and strain the ginger syrup up to 5 days ahead and keep in the fridge; add the lemon juice then. Top with soda water and ice to order",
+   "ingredients": [
+    {
+     "q": 100,
+     "u": "g",
+     "item": "fresh ginger, grated",
+     "aisle": "Produce"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "brown sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 300,
+     "u": "ml",
+     "item": "water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "lemons, juiced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 800,
+     "u": "ml",
+     "item": "soda water, cold",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lime",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "cup",
+     "item": "ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Grate the ginger.",
+     "min": 5
+    },
+    {
+     "text": "Simmer with the sugar and water.",
+     "min": 10
+    },
+    {
+     "text": "Cool, then strain, pressing hard on the ginger.",
+     "min": 20
+    },
+    {
+     "text": "Stir in the lemon juice.",
+     "min": 1
+    },
+    {
+     "text": "Divide the syrup between tall glasses of ice and top with soda water.",
+     "min": 3
+    },
+    {
+     "text": "Stir and add a lime wedge and a thin slice of ginger.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  }
+ ]
+}

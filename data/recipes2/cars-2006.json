@@ -1,0 +1,401 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Sally's Cozy Cone curly fries",
+   "course": "s",
+   "prep_min": 14,
+   "cook_min": 20,
+   "make_ahead": "Mix the seasoning and the lemon aioli up to 2 days ahead, aioli chilled; bake the chips on the night",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "frozen curly chips",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "smoked paprika",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "sea salt flakes",
+     "aisle": "Spices"
+    },
+    {
+     "q": 0.25,
+     "u": "tsp",
+     "item": "garlic powder",
+     "aisle": "Spices"
+    },
+    {
+     "q": 0.5,
+     "u": "",
+     "item": "lemon, zested",
+     "aisle": "Produce"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "garlic aioli",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Spread the chips on 2 lined trays.",
+     "min": 3
+    },
+    {
+     "text": "Bake at 220C, turning once, until crisp.",
+     "min": 20
+    },
+    {
+     "text": "Mix the paprika, salt and garlic powder and toss through the hot chips.",
+     "min": 4
+    },
+    {
+     "text": "Stir the lemon zest into the aioli.",
+     "min": 2
+    },
+    {
+     "text": "Roll baking paper into cones, fill with chips and serve with the aioli for dipping.",
+     "min": 5
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Tractor tipping corn",
+   "course": "s",
+   "prep_min": 6,
+   "cook_min": 14,
+   "make_ahead": "Mix the chilli lime butter up to 3 days ahead and keep it chilled; boil and char the corn on the night",
+   "ingredients": [
+    {
+     "q": 4,
+     "u": "",
+     "item": "corn cobs",
+     "aisle": "Produce"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "butter, soft",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 0.25,
+     "u": "tsp",
+     "item": "chilli flakes",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lime",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Boil the corn cobs, then drain.",
+     "min": 6
+    },
+    {
+     "text": "Mix the butter with the chilli flakes and the lime zest and juice.",
+     "min": 4
+    },
+    {
+     "text": "Brush over the corn and char on a hot grill, turning, until blistered all over.",
+     "min": 8
+    },
+    {
+     "text": "Brush with more butter to serve.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Flo's café burgers",
+   "course": "m",
+   "prep_min": 30,
+   "cook_min": 40,
+   "make_ahead": "Shape the patties up to 1 day ahead and keep them chilled; fry the chips and cook the burgers on the night",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "potatoes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "l",
+     "item": "vegetable oil, for frying",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 600,
+     "u": "g",
+     "item": "beef mince",
+     "aisle": "Meat"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "salt",
+     "aisle": "Spices"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "slices cheddar",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "bacon",
+     "aisle": "Meat"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "brown onions, sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "burger buns",
+     "aisle": "Bakery"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cut the potatoes into crinkle chips.",
+     "min": 15
+    },
+    {
+     "text": "Fry the chips twice in the oil until crisp.",
+     "min": 18
+    },
+    {
+     "text": "Shape the mince into patties and season.",
+     "min": 8
+    },
+    {
+     "text": "Grill the patties, melting cheddar on top at the end.",
+     "min": 10
+    },
+    {
+     "text": "Fry the bacon and onion until golden.",
+     "min": 12
+    },
+    {
+     "text": "Toast the buns.",
+     "min": 3
+    },
+    {
+     "text": "Stack it all in the buns and serve with the chips.",
+     "min": 4
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Flo's café mushroom and halloumi burgers",
+     "prep_min": 30,
+     "cook_min": 35,
+     "make_ahead": "Slice the onions and haloumi up to 1 day ahead and keep chilled; fry the chips and grill the mushrooms on the night",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "potatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "l",
+       "item": "vegetable oil, for frying",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "large portobello mushrooms",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "salt",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "slices cheddar",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 250,
+       "u": "g",
+       "item": "haloumi, cut into 4 slices",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "brown onions, sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "burger buns",
+       "aisle": "Bakery"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Cut the potatoes into crinkle chips.",
+       "min": 15
+      },
+      {
+       "text": "Fry the chips twice in the oil until crisp.",
+       "min": 18
+      },
+      {
+       "text": "Trim the mushroom stems, brush with 1 tbsp of the oil and season with salt.",
+       "min": 5
+      },
+      {
+       "text": "Grill the mushrooms until tender, melting cheddar on top at the end.",
+       "min": 10
+      },
+      {
+       "text": "Fry the haloumi and onion in a little oil until golden.",
+       "min": 10
+      },
+      {
+       "text": "Toast the buns.",
+       "min": 3
+      },
+      {
+       "text": "Stack it all in the buns and serve with the chips.",
+       "min": 4
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Piston Cup sundae",
+   "course": "w",
+   "prep_min": 10,
+   "cook_min": 4,
+   "make_ahead": "Make the hot fudge up to 3 days ahead, keep it chilled and warm gently; scoop and build to serve",
+   "ingredients": [
+    {
+     "q": 150,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "dark chocolate, chopped",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 500,
+     "u": "ml",
+     "item": "vanilla ice cream",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 150,
+     "u": "ml",
+     "item": "whipped cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "maraschino cherries",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the cream until steaming.",
+     "min": 4
+    },
+    {
+     "text": "Pour over the chocolate and stir until glossy hot fudge.",
+     "min": 3
+    },
+    {
+     "text": "Scoop ice cream into tall glasses.",
+     "min": 3
+    },
+    {
+     "text": "Pour over the fudge and top with whipped cream and a cherry.",
+     "min": 4
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Flo's oil can float",
+   "course": "d",
+   "prep_min": 7,
+   "cook_min": 0,
+   "make_ahead": "Chill the cola and glasses up to 1 day ahead; add the ice cream just before serving so it fizzes",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "l",
+     "item": "cold cola",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 500,
+     "u": "ml",
+     "item": "vanilla ice cream",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Pour the cola into tall glasses, leaving room at the top.",
+     "min": 3
+    },
+    {
+     "text": "Gently add a scoop of ice cream to each so it fizzes and foams up dark like an oil can.",
+     "min": 3
+    },
+    {
+     "text": "Serve with a long spoon and a straw straight away.",
+     "min": 1
+    }
+   ],
+   "veg": true,
+   "af": true
+  }
+ ]
+}

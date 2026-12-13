@@ -1,0 +1,579 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "North Pole elf cookies",
+   "course": "w",
+   "prep_min": 40,
+   "cook_min": 40,
+   "make_ahead": "Up to 3 days, keep in an airtight container",
+   "ingredients": [
+    {
+     "q": 200,
+     "u": "g",
+     "item": "butter, soft",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 350,
+     "u": "g",
+     "item": "icing sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "egg yolk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "pack food colouring (red and green)",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Beat the butter with some of the icing sugar, add the egg yolk and flour and mix to a dough.",
+     "min": 8
+    },
+    {
+     "text": "Chill the dough.",
+     "min": 30
+    },
+    {
+     "text": "Roll out and cut stars and trees.",
+     "min": 10
+    },
+    {
+     "text": "Bake at 170C and cool completely.",
+     "min": 20
+    },
+    {
+     "text": "Mix the remaining icing sugar with water, tint red and green and ice the biscuits.",
+     "min": 12
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Faculty party cranberry cheese ball",
+   "course": "s",
+   "prep_min": 20,
+   "cook_min": 55,
+   "make_ahead": "Up to 2 days, keep wrapped and chilled",
+   "ingredients": [
+    {
+     "q": 250,
+     "u": "g",
+     "item": "cream cheese, soft",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "vintage cheddar, grated",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "dried cranberries, chopped",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "small bunch chives, chopped",
+     "aisle": "Produce"
+    },
+    {
+     "q": 0.5,
+     "u": "tsp",
+     "item": "garlic powder",
+     "aisle": "Spices"
+    },
+    {
+     "q": 70,
+     "u": "g",
+     "item": "walnuts",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "small bunch parsley, chopped",
+     "aisle": "Produce"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "crackers",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Beat the cream cheese with the cheddar, cranberries, chives and garlic powder.",
+     "min": 5
+    },
+    {
+     "text": "Shape into a ball, wrap in cling film and chill until firm.",
+     "min": 60
+    },
+    {
+     "text": "Toast the walnuts in a dry pan, chop finely and mix with the parsley.",
+     "min": 7
+    },
+    {
+     "text": "Roll the ball in the walnut mix until coated and serve with crackers.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "North Pole pumpkin and sage soup",
+   "course": "s",
+   "prep_min": 10,
+   "cook_min": 42,
+   "make_ahead": "Make the soup up to 2 days ahead; fry the sage to serve",
+   "ingredients": [
+    {
+     "q": 1.2,
+     "u": "kg",
+     "item": "pumpkin, peeled and cubed",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "onion, quartered",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "olive oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "l",
+     "item": "vegetable stock",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 30,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "bunch",
+     "item": "sage",
+     "aisle": "Produce"
+    },
+    {
+     "q": 40,
+     "u": "g",
+     "item": "pepitas",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 200C. Roast the pumpkin and onion with the oil and salt for 35 minutes.",
+     "min": 37
+    },
+    {
+     "text": "Blend with the stock until smooth, then heat through with the cream. Season.",
+     "min": 8
+    },
+    {
+     "text": "Fry the sage leaves in the butter until crisp and toast the pepitas in the same pan.",
+     "min": 5
+    },
+    {
+     "text": "Serve topped with the sage butter and pepitas.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Mrs Claus roast chicken",
+   "course": "m",
+   "prep_min": 15,
+   "cook_min": 75,
+   "make_ahead": "Rub the chicken with the butter, thyme and salt up to 1 day ahead and leave it uncovered in the fridge; roast on the day",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "",
+     "item": "whole chicken",
+     "aisle": "Meat"
+    },
+    {
+     "q": 40,
+     "u": "g",
+     "item": "butter, soft",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "small bunch thyme",
+     "aisle": "Produce"
+    },
+    {
+     "q": 800,
+     "u": "g",
+     "item": "potatoes, halved",
+     "aisle": "Produce"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "carrots, cut into chunks",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rub the chicken with the butter, thyme and salt.",
+     "min": 5
+    },
+    {
+     "text": "Roast at 200C.",
+     "min": 25
+    },
+    {
+     "text": "Add the potatoes and carrots to the tray and keep roasting.",
+     "min": 50
+    },
+    {
+     "text": "Rest the chicken before carving.",
+     "min": 10
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Mrs Claus roast cauliflower",
+     "prep_min": 15,
+     "cook_min": 70,
+     "make_ahead": "Rub the cauliflower with the butter, thyme and salt up to 1 day ahead, covered in the fridge; roast on the day",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "",
+       "item": "large whole cauliflower",
+       "aisle": "Produce"
+      },
+      {
+       "q": 40,
+       "u": "g",
+       "item": "butter, soft",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "small bunch thyme",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "salt",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 800,
+       "u": "g",
+       "item": "potatoes, halved",
+       "aisle": "Produce"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "carrots, cut into chunks",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Rub the cauliflower with the butter, thyme leaves and salt.",
+       "min": 5
+      },
+      {
+       "text": "Roast at 200C, covered with foil.",
+       "min": 25
+      },
+      {
+       "text": "Uncover, add the potatoes and carrots tossed in the oil to the tray and keep roasting.",
+       "min": 50
+      },
+      {
+       "text": "Rest the cauliflower, then cut into wedges.",
+       "min": 5
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Mother Nature's maple roast vegetables",
+   "course": "m",
+   "prep_min": 15,
+   "cook_min": 40,
+   "make_ahead": "Cut the vegetables up to 1 day ahead; roast on the night",
+   "ingredients": [
+    {
+     "q": 800,
+     "u": "g",
+     "item": "pumpkin, cut in wedges",
+     "aisle": "Produce"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "carrots, halved lengthways",
+     "aisle": "Produce"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "parsnips, halved lengthways",
+     "aisle": "Produce"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "olive oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "maple syrup",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "sprigs thyme",
+     "aisle": "Produce"
+    },
+    {
+     "q": 40,
+     "u": "g",
+     "item": "pecans, chopped",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cut the pumpkin, carrots and parsnips.",
+     "min": 10
+    },
+    {
+     "text": "Toss with the oil and salt and roast at 210C until browned and tender.",
+     "min": 30
+    },
+    {
+     "text": "Drizzle with the maple, add the thyme and pecans and roast until sticky.",
+     "min": 8
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Toy Santa candy cane brownies",
+   "course": "w",
+   "prep_min": 25,
+   "cook_min": 50,
+   "make_ahead": "Up to 3 days, keep in an airtight container",
+   "ingredients": [
+    {
+     "q": 200,
+     "u": "g",
+     "item": "dark chocolate",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 0.5,
+     "u": "tsp",
+     "item": "peppermint extract",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 30,
+     "u": "g",
+     "item": "cocoa powder",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 120,
+     "u": "g",
+     "item": "white chocolate",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "candy canes, crushed",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Melt the dark chocolate with the butter. Whisk in the sugar, eggs, peppermint extract and a pinch of salt, then fold in the flour and cocoa.",
+     "min": 10
+    },
+    {
+     "text": "Spread into a lined 20cm square tin and bake at 170C until just set.",
+     "min": 25
+    },
+    {
+     "text": "Cool completely.",
+     "min": 15
+    },
+    {
+     "text": "Melt the white chocolate, spread over the top and scatter with crushed candy canes.",
+     "min": 5
+    },
+    {
+     "text": "Chill, then cut into squares.",
+     "min": 20
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Abby's designer bean peppermint cocoa",
+   "course": "d",
+   "prep_min": 5,
+   "cook_min": 7,
+   "make_ahead": "Chop the chocolates up to 2 days ahead and whip the cream up to 2 hours ahead; heat the milk and whisk on the night",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "l",
+     "item": "full cream milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "milk chocolate, chopped",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "dark chocolate, chopped",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "cocoa powder",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 0.25,
+     "u": "tsp",
+     "item": "peppermint extract",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "ml",
+     "item": "thickened cream, whipped",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "candy canes",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the milk with the sugar until steaming but not boiling.",
+     "min": 6
+    },
+    {
+     "text": "Whisk in the chocolates and cocoa until smooth and frothy, then stir in the peppermint extract.",
+     "min": 3
+    },
+    {
+     "text": "Pour into mugs, top with whipped cream and hang a candy cane on each mug to stir.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": true
+  }
+ ]
+}

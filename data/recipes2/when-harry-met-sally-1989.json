@@ -1,0 +1,478 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Fried deli pickles with mustard mayo",
+   "course": "s",
+   "prep_min": 15,
+   "cook_min": 12,
+   "make_ahead": "Mix the mustard mayo up to 2 days ahead; batter and fry just before serving",
+   "ingredients": [
+    {
+     "q": 4,
+     "u": "",
+     "item": "half-sour or dill pickles",
+     "aisle": "Deli"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 40,
+     "u": "g",
+     "item": "rye flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 0.5,
+     "u": "tsp",
+     "item": "paprika",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "ml",
+     "item": "cold soda water",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 1,
+     "u": "l",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "mayonnaise",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "yellow mustard",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cut the pickles into spears and pat them very dry. Keep a teaspoon of the brine.",
+     "min": 6
+    },
+    {
+     "text": "Whisk the plain flour, rye flour, paprika and cold soda water into a thin batter.",
+     "min": 3
+    },
+    {
+     "text": "Dip the spears and fry at 180C for about 2 minutes until crisp, in batches. Drain on a rack and salt lightly.",
+     "min": 10
+    },
+    {
+     "text": "Stir the mayonnaise with the mustard and the pickle brine and serve alongside.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Sally's chef salad",
+   "course": "m",
+   "prep_min": 18,
+   "cook_min": 10,
+   "make_ahead": "Boil the eggs up to 2 days ahead and keep chilled",
+   "ingredients": [
+    {
+     "q": 4,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "cos lettuces",
+     "aisle": "Produce"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "sliced leg ham",
+     "aisle": "Deli"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "sliced turkey",
+     "aisle": "Deli"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "swiss cheese, cut into strips",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "tomatoes, sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 0.5,
+     "u": "",
+     "item": "cucumber, sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 60,
+     "u": "ml",
+     "item": "olive oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 30,
+     "u": "ml",
+     "item": "red wine vinegar",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Hard-boil the eggs for 10 minutes, cool in cold water, peel and halve.",
+     "min": 15
+    },
+    {
+     "text": "Wash the cos lettuces, dry well and tear into a large platter.",
+     "min": 3
+    },
+    {
+     "text": "Arrange the leg ham, turkey, swiss cheese strips, halved eggs, tomatoes and cucumber in rows over the lettuce.",
+     "min": 8
+    },
+    {
+     "text": "Pour the olive oil and red wine vinegar into two little jugs and serve them on the side.",
+     "min": 2
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Sally's chef salad (vegetarian)",
+     "prep_min": 18,
+     "cook_min": 15,
+     "make_ahead": "Boil the eggs up to 2 days ahead and keep chilled",
+     "ingredients": [
+      {
+       "q": 4,
+       "u": "",
+       "item": "eggs",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "cos lettuces",
+       "aisle": "Produce"
+      },
+      {
+       "q": 300,
+       "u": "g",
+       "item": "smoked tofu",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "avocado",
+       "aisle": "Produce"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "swiss cheese, cut into strips",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "tomatoes, sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 0.5,
+       "u": "",
+       "item": "cucumber, sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 60,
+       "u": "ml",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 30,
+       "u": "ml",
+       "item": "red wine vinegar",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Hard-boil the eggs for 10 minutes, cool in cold water, peel and halve.",
+       "min": 15
+      },
+      {
+       "text": "Wash the cos lettuces, dry well and tear into a large platter.",
+       "min": 3
+      },
+      {
+       "text": "Cut the smoked tofu into thin strips and slice the avocado.",
+       "min": 5
+      },
+      {
+       "text": "Arrange the smoked tofu, swiss cheese strips, avocado, halved eggs, tomatoes and cucumber in rows over the lettuce.",
+       "min": 8
+      },
+      {
+       "text": "Pour the olive oil and red wine vinegar into two little jugs and serve them on the side.",
+       "min": 2
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Pastrami on rye",
+   "course": "m",
+   "prep_min": 10,
+   "cook_min": 10,
+   "make_ahead": "Best steamed just before serving; set out the mustard and pickles ahead",
+   "ingredients": [
+    {
+     "q": 600,
+     "u": "g",
+     "item": "sliced pastrami",
+     "aisle": "Meat"
+    },
+    {
+     "q": 8,
+     "u": "",
+     "item": "slices seeded rye bread",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 40,
+     "u": "g",
+     "item": "yellow mustard",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "full sour dill pickles",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Steam the pastrami over gently boiling water until glossy, soft and piping hot.",
+     "min": 10
+    },
+    {
+     "text": "Spread the rye with mustard.",
+     "min": 3
+    },
+    {
+     "text": "Pile the pastrami high on four slices and close the sandwiches.",
+     "min": 4
+    },
+    {
+     "text": "Serve each with a pickle on the side.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Beetroot pastrami on rye",
+     "prep_min": 15,
+     "cook_min": 64,
+     "make_ahead": "Roast and slice the beetroot up to 2 days ahead, sear to serve",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "beetroot (about 4 medium)",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "cracked black pepper",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "ground coriander",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tsp",
+       "item": "smoked paprika",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "brown sugar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "red wine vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 8,
+       "u": "",
+       "item": "slices seeded rye bread",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 40,
+       "u": "g",
+       "item": "yellow mustard",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "full sour dill pickles",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Wrap the beetroot in foil and roast at 200C until a knife slides in easily.",
+       "min": 55
+      },
+      {
+       "text": "Cool the beetroot a little, rub off the skins and slice as thin as you can.",
+       "min": 8
+      },
+      {
+       "text": "Mix the olive oil, cracked black pepper, ground coriander, smoked paprika, brown sugar and red wine vinegar, toss the beetroot through and sear in a hot pan until sticky at the edges.",
+       "min": 6
+      },
+      {
+       "text": "Spread the rye with mustard.",
+       "min": 3
+      },
+      {
+       "text": "Pile the beetroot high on four slices and close the sandwiches.",
+       "min": 4
+      },
+      {
+       "text": "Serve each with a pickle on the side.",
+       "min": 3
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Apple pie à la mode, her way",
+   "course": "w",
+   "prep_min": 5,
+   "cook_min": 15,
+   "make_ahead": "Cut the pie into slices up to 1 day ahead and keep covered; warm in the oven just before serving",
+   "ingredients": [
+    {
+     "q": 600,
+     "u": "g",
+     "item": "ready-baked apple pie",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 300,
+     "u": "ml",
+     "item": "strawberry ice cream, or 150ml thickened cream if unavailable",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cut four slices from the pie.",
+     "min": 2
+    },
+    {
+     "text": "Warm on a tray at 180C.",
+     "min": 10
+    },
+    {
+     "text": "Serve with the strawberry ice cream in a separate small bowl beside each slice.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Egg cream",
+   "course": "d",
+   "prep_min": 5,
+   "cook_min": 0,
+   "make_ahead": "Chill the milk, syrup and soda water well ahead; build each glass to order",
+   "ingredients": [
+    {
+     "q": 120,
+     "u": "ml",
+     "item": "chocolate syrup",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 400,
+     "u": "ml",
+     "item": "full cream milk, ice cold",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "l",
+     "item": "soda water, ice cold",
+     "aisle": "Drinks"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Pour 30ml chocolate syrup into each of four tall glasses and add 100ml ice cold milk.",
+     "min": 2
+    },
+    {
+     "text": "Blast the soda water in hard from a height until the foam reaches the rim, stirring fast with a long spoon as it goes. Serve straight away. No egg, no cream.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": true
+  }
+ ]
+}

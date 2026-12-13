@@ -1,0 +1,913 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Maple cheddar apple grilled sandwiches",
+   "course": "s",
+   "prep_min": 12,
+   "cook_min": 7,
+   "make_ahead": "Mix the maple butter up to 3 days ahead; slice the apples and cook the toasties just before serving",
+   "ingredients": [
+    {
+     "q": 50,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "maple syrup",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "crisp apples",
+     "aisle": "Produce"
+    },
+    {
+     "q": 8,
+     "u": "",
+     "item": "slices sourdough",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "aged cheddar",
+     "aisle": "Dairy"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "wholegrain mustard, to taste",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the soft butter with the maple syrup.",
+     "min": 2
+    },
+    {
+     "text": "Core the crisp apples and slice very thin.",
+     "min": 2
+    },
+    {
+     "text": "Fill the slices of sourdough with the sliced aged cheddar and the apple, spreading a little wholegrain mustard inside.",
+     "min": 2
+    },
+    {
+     "text": "Brush the outsides with the maple butter.",
+     "min": 2
+    },
+    {
+     "text": "Cook in a pan over medium-low heat 3 to 4 minutes a side, pressing down, until golden and melting.",
+     "min": 8
+    },
+    {
+     "text": "Cut into triangles.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Shenanigans loaded cheese fries",
+   "course": "s",
+   "prep_min": 10,
+   "cook_min": 33,
+   "make_ahead": "Make the cheese sauce up to 2 days ahead and reheat with a splash of milk; bake the chips and crisp the bacon on the night",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "frozen thick-cut chips",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "diced bacon",
+     "aisle": "Meat"
+    },
+    {
+     "q": 20,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 250,
+     "u": "ml",
+     "item": "milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "cheddar",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "jar pickled jalapeños",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "spring onions",
+     "aisle": "Produce"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "sour cream",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Bake the frozen thick-cut chips at 220C for 25 minutes until crisp.",
+     "min": 26
+    },
+    {
+     "text": "Fry the diced bacon until crisp.",
+     "min": 7
+    },
+    {
+     "text": "Melt the butter, stir in the flour, whisk in the milk and simmer 2 minutes, then stir in the grated cheddar until smooth.",
+     "min": 5
+    },
+    {
+     "text": "Pile the chips on a platter, pour over the cheese sauce and top with bacon, sliced pickled jalapeños and spring onion.",
+     "min": 3
+    },
+    {
+     "text": "Serve with the sour cream.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Shenanigans loaded cheese fries (vegetarian)",
+     "prep_min": 11,
+     "cook_min": 33,
+     "make_ahead": "Make the cheese sauce up to 2 days ahead and reheat with a splash of milk; bake the chips and fry the tofu on the night",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "frozen thick-cut chips",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "smoked tofu",
+       "aisle": "Deli"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 20,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 250,
+       "u": "ml",
+       "item": "milk",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "cheddar",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "jar pickled jalapeños",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "spring onions",
+       "aisle": "Produce"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "sour cream",
+       "aisle": "Dairy"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Bake the frozen thick-cut chips at 220C for 25 minutes until crisp.",
+       "min": 26
+      },
+      {
+       "text": "Dice the smoked tofu small and fry in the oil until crisp.",
+       "min": 7
+      },
+      {
+       "text": "Melt the butter, stir in the flour, whisk in the milk and simmer 2 minutes, then stir in the grated cheddar until smooth.",
+       "min": 5
+      },
+      {
+       "text": "Pile the chips on a platter, pour over the cheese sauce and top with the tofu, sliced pickled jalapeños and spring onion.",
+       "min": 3
+      },
+      {
+       "text": "Serve with the sour cream.",
+       "min": 3
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Double bacon cheeseburgers",
+   "course": "m",
+   "prep_min": 20,
+   "cook_min": 15,
+   "make_ahead": "Mix the burger sauce up to 3 days ahead and roll the beef into balls up to 1 day ahead; grill the bacon and smash the patties on the night",
+   "ingredients": [
+    {
+     "q": 8,
+     "u": "",
+     "item": "bacon rashers",
+     "aisle": "Meat"
+    },
+    {
+     "q": 800,
+     "u": "g",
+     "item": "beef mince",
+     "aisle": "Meat"
+    },
+    {
+     "q": 8,
+     "u": "",
+     "item": "slices cheddar",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 4,
+     "u": "tbsp",
+     "item": "mayonnaise",
+     "aisle": "Pantry"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "tomato sauce, to taste",
+     "aisle": "Pantry"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "mustard, to taste",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "jar dill pickles",
+     "aisle": "Deli"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "white onion",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "burger buns",
+     "aisle": "Bakery"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Grill the bacon rashers until crisp.",
+     "min": 10
+    },
+    {
+     "text": "Roll the beef mince into balls and smash flat on a very hot plate, season and cook 2 minutes.",
+     "min": 7
+    },
+    {
+     "text": "Flip, top each with cheddar and cook 1 minute.",
+     "min": 6
+    },
+    {
+     "text": "Mix the mayo, the tomato sauce, the mustard and the chopped pickles.",
+     "min": 5
+    },
+    {
+     "text": "Toast the burger buns, spread with sauce and stack the patties, bacon, pickles and diced onion in.",
+     "min": 6
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Farva's double cheeseburgers with smoky mushrooms",
+     "prep_min": 20,
+     "cook_min": 14,
+     "make_ahead": "Mix the burger sauce up to 3 days ahead and roll the plant-based mince into balls up to 1 day ahead; fry the mushrooms and smash the patties on the night",
+     "ingredients": [
+      {
+       "q": 250,
+       "u": "g",
+       "item": "mushrooms, sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "smoked paprika",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 800,
+       "u": "g",
+       "item": "plant-based mince",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 8,
+       "u": "",
+       "item": "slices cheddar",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 4,
+       "u": "tbsp",
+       "item": "mayonnaise",
+       "aisle": "Pantry"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "tomato sauce, to taste",
+       "aisle": "Pantry"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "mustard, to taste",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "jar dill pickles",
+       "aisle": "Deli"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "white onion",
+       "aisle": "Produce"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "burger buns",
+       "aisle": "Bakery"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Fry the mushrooms in half the oil with the smoked paprika until crisp at the edges.",
+       "min": 10
+      },
+      {
+       "text": "Roll the plant-based mince into balls and smash flat on a very hot plate oiled with the rest of the oil, season and cook 2 minutes.",
+       "min": 7
+      },
+      {
+       "text": "Flip, top each with cheddar and cook 1 minute.",
+       "min": 6
+      },
+      {
+       "text": "Mix the mayo, the tomato sauce, the mustard and the chopped pickles.",
+       "min": 5
+      },
+      {
+       "text": "Toast the burger buns, spread with sauce and stack the patties, mushrooms, pickles and diced onion in.",
+       "min": 6
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Rabbit's first week chicken pot pie",
+   "course": "m",
+   "prep_min": 25,
+   "cook_min": 45,
+   "make_ahead": "Make the filling up to 2 days ahead; top and bake on the night",
+   "ingredients": [
+    {
+     "q": 800,
+     "u": "g",
+     "item": "chicken thigh fillets, diced",
+     "aisle": "Meat"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "onion, diced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "carrots, diced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "frozen peas",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 40,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 400,
+     "u": "ml",
+     "item": "chicken stock",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "sprigs thyme",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "sheets frozen puff pastry",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "egg",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "green beans",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Brown the chicken in half the butter, add the onion and carrot and cook until soft.",
+     "min": 12
+    },
+    {
+     "text": "Stir in the flour, then the stock, cream and thyme, simmer until thick, then add the peas.",
+     "min": 8
+    },
+    {
+     "text": "Heat the oven to 200°C. Spoon into a pie dish, cover with pastry and brush with egg.",
+     "min": 5
+    },
+    {
+     "text": "Bake until golden.",
+     "min": 30
+    },
+    {
+     "text": "Boil the beans and toss with the rest of the butter.",
+     "min": 5
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Rabbit's first week mushroom pot pie",
+     "prep_min": 25,
+     "cook_min": 45,
+     "make_ahead": "Make the filling up to 2 days ahead; top and bake on the night",
+     "ingredients": [
+      {
+       "q": 600,
+       "u": "g",
+       "item": "mushrooms, quartered",
+       "aisle": "Produce"
+      },
+      {
+       "q": 400,
+       "u": "g",
+       "item": "tin cannellini beans, drained",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "onion, diced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "carrots, diced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "frozen peas",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 40,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 400,
+       "u": "ml",
+       "item": "vegetable stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 100,
+       "u": "ml",
+       "item": "thickened cream",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "sprigs thyme",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "sheets frozen puff pastry",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "egg",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 300,
+       "u": "g",
+       "item": "green beans",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Brown the mushrooms in half the butter, add the onion and carrot and cook until soft.",
+       "min": 12
+      },
+      {
+       "text": "Stir in the flour, then the stock, cream, beans and thyme, simmer until thick, then add the peas.",
+       "min": 8
+      },
+      {
+       "text": "Heat the oven to 200°C. Spoon into a pie dish, cover with pastry and brush with egg.",
+       "min": 5
+      },
+      {
+       "text": "Bake until golden.",
+       "min": 30
+      },
+      {
+       "text": "Boil the green beans and toss with the rest of the butter.",
+       "min": 5
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Syrup-chug maple bacon pancakes",
+   "course": "w",
+   "prep_min": 15,
+   "cook_min": 15,
+   "make_ahead": "Beat the butter up to 3 days ahead and keep chilled; whisk the batter, grill the bacon and cook the pancakes on the night",
+   "ingredients": [
+    {
+     "q": 300,
+     "u": "g",
+     "item": "self-raising flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 400,
+     "u": "ml",
+     "item": "buttermilk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 8,
+     "u": "",
+     "item": "bacon rashers",
+     "aisle": "Meat"
+    },
+    {
+     "q": 200,
+     "u": "ml",
+     "item": "maple syrup",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Whisk the self-raising flour, the sugar, the eggs, the buttermilk and the melted butter into a thick batter.",
+     "min": 4
+    },
+    {
+     "text": "Grill the bacon rashers until crisp.",
+     "min": 12
+    },
+    {
+     "text": "Cook ladles of batter in a buttered pan over medium heat for 2 minutes a side until golden and risen.",
+     "min": 7
+    },
+    {
+     "text": "Beat the soft butter until fluffy.",
+     "min": 4
+    },
+    {
+     "text": "Stack the pancakes per plate with bacon and a spoon of butter, and pour over warm maple syrup.",
+     "min": 4
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Syrup-chug maple pecan pancakes",
+     "prep_min": 13,
+     "cook_min": 15,
+     "make_ahead": "Toast the pecans in the maple up to 2 days ahead, airtight, and beat the butter up to 3 days ahead; make the batter and cook the pancakes on the night",
+     "ingredients": [
+      {
+       "q": 300,
+       "u": "g",
+       "item": "self-raising flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "sugar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "eggs",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 400,
+       "u": "ml",
+       "item": "buttermilk",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "pecans",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 0.5,
+       "u": "tsp",
+       "item": "smoked paprika",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 200,
+       "u": "ml",
+       "item": "maple syrup",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Whisk the self-raising flour, the sugar, the eggs, the buttermilk and 50g of the melted butter into a thick batter.",
+       "min": 4
+      },
+      {
+       "text": "Toast the pecans in a dry pan for 4 minutes, add 2 tablespoons of the maple syrup, the smoked paprika and a pinch of salt and stir until sticky, then tip onto baking paper to cool.",
+       "min": 8
+      },
+      {
+       "text": "Cook ladles of batter in a buttered pan over medium heat for 2 minutes a side until golden and risen.",
+       "min": 8
+      },
+      {
+       "text": "Beat the rest of the soft butter until fluffy.",
+       "min": 4
+      },
+      {
+       "text": "Stack the pancakes per plate with the smoky pecans and a spoon of butter, and pour over the warm maple syrup.",
+       "min": 4
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Homemade spiced cola",
+   "course": "d",
+   "prep_min": 10,
+   "cook_min": 15,
+   "make_ahead": "Make, strain and cool the spiced syrup up to 1 week ahead and keep chilled; mix with soda water and ice on the night",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "",
+     "item": "orange",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "limes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "cinnamon stick",
+     "aisle": "Spices"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "coriander seeds, to taste",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "star anise",
+     "aisle": "Spices"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "vanilla extract, to taste",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "l",
+     "item": "soda water",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 4,
+     "u": "cup",
+     "item": "ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Put the zest of the orange, the lime and the lemon in a saucepan with the cinnamon stick, a little coriander seeds, the star anise and the water.",
+     "min": 2
+    },
+    {
+     "text": "Simmer 10 minutes.",
+     "min": 16
+    },
+    {
+     "text": "Melt the sugar until dark amber, carefully pour in the spiced water and stir until smooth.",
+     "min": 2
+    },
+    {
+     "text": "Add the vanilla and the juice of the lime.",
+     "min": 2
+    },
+    {
+     "text": "Strain and cool.",
+     "min": 2
+    },
+    {
+     "text": "Mix the syrup with the soda water in a 1 litre jug full of ice.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  }
+ ]
+}

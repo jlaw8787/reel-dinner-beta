@@ -1,0 +1,576 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Clown nose cherry tomatoes",
+   "course": "s",
+   "prep_min": 30,
+   "cook_min": 0,
+   "make_ahead": "Up to 3 hours, keep chilled",
+   "ingredients": [
+    {
+     "q": 24,
+     "u": "",
+     "item": "cherry tomatoes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "feta",
+     "aisle": "Deli"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "handful basil, plus 24 small leaves",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon, zested",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "olive oil",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cut the tops off the tomatoes and scoop out the seeds.",
+     "min": 12
+    },
+    {
+     "text": "Blitz the feta with a handful of basil, the lemon zest and the oil until smooth.",
+     "min": 5
+    },
+    {
+     "text": "Pipe into the tomatoes and top each with a small basil leaf.",
+     "min": 13
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Airport bar chilli-lime wings",
+   "course": "s",
+   "prep_min": 10,
+   "cook_min": 55,
+   "make_ahead": "Dry the wings and toss with the baking powder and salt up to 1 day ahead, uncovered on a rack in the fridge; roast and toss in the glaze on the night",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "chicken wings",
+     "aisle": "Meat"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "baking powder",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "salt",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 30,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "honey",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "sweet chilli sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "chilli flakes",
+     "aisle": "Spices"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "limes, zested and juiced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "handful coriander",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Pat the wings dry and toss with the baking powder and salt.",
+     "min": 5
+    },
+    {
+     "text": "Roast on a rack at 220C, turning once, until crisp and cooked through.",
+     "min": 45
+    },
+    {
+     "text": "Melt the butter with the honey, sweet chilli sauce, chilli flakes, lime zest and juice.",
+     "min": 3
+    },
+    {
+     "text": "Toss the wings through and scatter with coriander.",
+     "min": 2
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Airport bar chilli-lime paneer wings",
+     "prep_min": 10,
+     "cook_min": 25,
+     "make_ahead": "Cut and toss the paneer in the cornflour up to 1 day ahead and keep it covered in the fridge. Bake and glaze just before serving.",
+     "ingredients": [
+      {
+       "q": 500,
+       "u": "g",
+       "item": "paneer",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "cornflour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 0.5,
+       "u": "tsp",
+       "item": "salt",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 30,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "honey",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "sweet chilli sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "chilli flakes",
+       "aisle": "Spices"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "limes, zested and juiced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "handful coriander",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Cut the paneer into thick fingers and toss with the cornflour, olive oil and salt.",
+       "min": 5
+      },
+      {
+       "text": "Bake on a lined tray at 220C for 20 minutes, turning once, until golden and crisp.",
+       "min": 20
+      },
+      {
+       "text": "Melt the butter with the honey, sweet chilli sauce, chilli flakes, lime zest and lime juice.",
+       "min": 4
+      },
+      {
+       "text": "Toss the paneer through the glaze and scatter with the coriander.",
+       "min": 3
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Bodega sandwiches",
+   "course": "m",
+   "prep_min": 15,
+   "cook_min": 0,
+   "make_ahead": "Up to 2 hours, wrapped",
+   "ingredients": [
+    {
+     "q": 4,
+     "u": "",
+     "item": "kaiser rolls",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "mayonnaise",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "yellow mustard",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 400,
+     "u": "g",
+     "item": "sliced turkey",
+     "aisle": "Deli"
+    },
+    {
+     "q": 8,
+     "u": "",
+     "item": "slices Swiss cheese",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 0.5,
+     "u": "",
+     "item": "iceberg lettuce, shredded",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "tomatoes, sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "salt and pepper, to taste",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Split the rolls and spread with mayonnaise and mustard.",
+     "min": 3
+    },
+    {
+     "text": "Fill with turkey, Swiss, lettuce and tomato and season.",
+     "min": 8
+    },
+    {
+     "text": "Wrap each tightly in paper and cut in half.",
+     "min": 4
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Bodega sandwiches (vegetarian)",
+     "prep_min": 15,
+     "cook_min": 0,
+     "make_ahead": "Up to 2 hours, wrapped",
+     "ingredients": [
+      {
+       "q": 4,
+       "u": "",
+       "item": "kaiser rolls",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 80,
+       "u": "g",
+       "item": "mayonnaise",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "yellow mustard",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 300,
+       "u": "g",
+       "item": "smoked tofu, thinly sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 8,
+       "u": "",
+       "item": "slices Swiss cheese",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 0.5,
+       "u": "",
+       "item": "iceberg lettuce, shredded",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "tomatoes, sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "salt and pepper, to taste",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Split the rolls and spread with mayonnaise and mustard.",
+       "min": 3
+      },
+      {
+       "text": "Fill with smoked tofu, Swiss, lettuce and tomato and season with salt and pepper.",
+       "min": 8
+      },
+      {
+       "text": "Wrap each tightly in paper and cut in half.",
+       "min": 4
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Clown cake",
+   "course": "w",
+   "prep_min": 30,
+   "cook_min": 10,
+   "make_ahead": "Up to 1 day, keep covered",
+   "ingredients": [
+    {
+     "q": 400,
+     "u": "g",
+     "item": "sponge cake",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "raspberry jam",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "butter, softened",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 400,
+     "u": "g",
+     "item": "icing sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "drop food colouring",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "maraschino cherry",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Split the sponge and fill with jam.",
+     "min": 8
+    },
+    {
+     "text": "Beat the butter with the icing sugar and spread all over the cake.",
+     "min": 10
+    },
+    {
+     "text": "Tint a little buttercream with the food colouring and pipe a clown face on top.",
+     "min": 10
+    },
+    {
+     "text": "Press in the cherry for the nose.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Wheels-up bourbon smash",
+   "course": "d",
+   "prep_min": 10,
+   "cook_min": 0,
+   "make_ahead": "Cut the lemon and pick the mint up to 1 day ahead in the fridge; muddle and shake to order",
+   "ingredients": [
+    {
+     "q": 12,
+     "u": "",
+     "item": "mint leaves, plus 4 sprigs",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon, cut into 4 wedges",
+     "aisle": "Produce"
+    },
+    {
+     "q": 40,
+     "u": "ml",
+     "item": "sugar syrup",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 180,
+     "u": "ml",
+     "item": "bourbon",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bag crushed ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Muddle the mint leaves and lemon wedges with the syrup in a shaker.",
+     "min": 3
+    },
+    {
+     "text": "Add the bourbon and ice and shake hard.",
+     "min": 1
+    },
+    {
+     "text": "Double strain into 4 glasses filled with crushed ice.",
+     "min": 3
+    },
+    {
+     "text": "Top with a sprig of mint and serve with short straws.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Wheels-up mint tea smash",
+     "prep_min": 10,
+     "cook_min": 20,
+     "make_ahead": "Steep, flavour and chill the tea up to 2 days ahead in the fridge; muddle and shake to order",
+     "ingredients": [
+      {
+       "q": 2,
+       "u": "",
+       "item": "black tea bags",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 250,
+       "u": "ml",
+       "item": "boiling water",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 0.5,
+       "u": "tsp",
+       "item": "vanilla extract",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 12,
+       "u": "",
+       "item": "mint leaves, plus 4 sprigs",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "lemon, cut into 4 wedges",
+       "aisle": "Produce"
+      },
+      {
+       "q": 40,
+       "u": "ml",
+       "item": "sugar syrup",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bag crushed ice",
+       "aisle": "Frozen"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Steep the tea bags in the boiling water for 5 minutes, lift them out, stir in the vanilla and chill.",
+       "min": 20
+      },
+      {
+       "text": "Muddle the mint leaves and lemon wedges with the syrup in a shaker.",
+       "min": 3
+      },
+      {
+       "text": "Add 180ml of the tea and ice and shake hard.",
+       "min": 1
+      },
+      {
+       "text": "Double strain into 4 glasses filled with crushed ice.",
+       "min": 3
+      },
+      {
+       "text": "Top with a sprig of mint and serve with short straws.",
+       "min": 3
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

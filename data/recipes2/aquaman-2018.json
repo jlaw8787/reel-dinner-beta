@@ -1,0 +1,769 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Lighthouse dad's fish bites",
+   "course": "s",
+   "prep_min": 10,
+   "cook_min": 10,
+   "make_ahead": "Cut the cod up to 4 hours ahead and keep chilled; batter and fry just before serving",
+   "ingredients": [
+    {
+     "q": 500,
+     "u": "g",
+     "item": "cod fillets",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 300,
+     "u": "ml",
+     "item": "ice-cold lager",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 1,
+     "u": "l",
+     "item": "vegetable oil for frying",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "lemons",
+     "aisle": "Produce"
+    },
+    {
+     "q": 120,
+     "u": "g",
+     "item": "tartare sauce",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cut the cod into bite-sized pieces.",
+     "min": 5
+    },
+    {
+     "text": "Whisk some of the flour with the lager to a thin batter.",
+     "min": 5
+    },
+    {
+     "text": "Dust the fish in flour, dip in batter and fry in the vegetable oil at 180C until crisp.",
+     "min": 8
+    },
+    {
+     "text": "Drain and serve with lemon wedges and tartare.",
+     "min": 2
+    }
+   ],
+   "veg": false,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Lighthouse dad's fish bites",
+     "prep_min": 10,
+     "cook_min": 10,
+     "make_ahead": "Best battered and fried just before serving; cut the cod and chill the soda water up to 4 hours ahead",
+     "ingredients": [
+      {
+       "q": 500,
+       "u": "g",
+       "item": "cod fillets",
+       "aisle": "Seafood"
+      },
+      {
+       "q": 300,
+       "u": "g",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 300,
+       "u": "ml",
+       "item": "ice-cold soda water",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 1,
+       "u": "l",
+       "item": "vegetable oil for frying",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "lemons",
+       "aisle": "Produce"
+      },
+      {
+       "q": 120,
+       "u": "g",
+       "item": "tartare sauce",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Cut the cod into bite-sized pieces.",
+       "min": 5
+      },
+      {
+       "text": "Whisk some of the flour with the soda water to a thin batter.",
+       "min": 5
+      },
+      {
+       "text": "Dust the fish in flour, dip in batter and fry in the vegetable oil at 180C until crisp.",
+       "min": 8
+      },
+      {
+       "text": "Drain and serve with lemon wedges and tartare.",
+       "min": 2
+      }
+     ]
+    },
+    "veg": {
+     "n": "Lighthouse dad's beer-battered halloumi",
+     "prep_min": 10,
+     "cook_min": 10,
+     "make_ahead": "Cut the haloumi into fingers up to 1 day ahead in the fridge; batter and fry just before serving",
+     "ingredients": [
+      {
+       "q": 500,
+       "u": "g",
+       "item": "haloumi",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 300,
+       "u": "g",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 300,
+       "u": "ml",
+       "item": "ice-cold lager",
+       "aisle": "Bottle shop"
+      },
+      {
+       "q": 1,
+       "u": "l",
+       "item": "vegetable oil for frying",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "lemons",
+       "aisle": "Produce"
+      },
+      {
+       "q": 120,
+       "u": "g",
+       "item": "tartare sauce",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Cut the haloumi into bite-sized fingers.",
+       "min": 5
+      },
+      {
+       "text": "Whisk most of the flour with the lager to a thin batter.",
+       "min": 5
+      },
+      {
+       "text": "Dust the haloumi in the rest of the flour, dip in batter and fry in the oil at 180C until crisp.",
+       "min": 8
+      },
+      {
+       "text": "Drain and serve with lemon wedges and tartare.",
+       "min": 2
+      }
+     ],
+     "af": false
+    },
+    "veg_af": {
+     "n": "Lighthouse dad's battered halloumi (vegetarian, alcohol-free)",
+     "prep_min": 10,
+     "cook_min": 10,
+     "make_ahead": "Cut the haloumi up to 1 day ahead in the fridge; make the soda water batter and fry just before serving",
+     "ingredients": [
+      {
+       "q": 500,
+       "u": "g",
+       "item": "haloumi",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 300,
+       "u": "g",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 300,
+       "u": "ml",
+       "item": "ice-cold soda water",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 1,
+       "u": "l",
+       "item": "vegetable oil for frying",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "lemons",
+       "aisle": "Produce"
+      },
+      {
+       "q": 120,
+       "u": "g",
+       "item": "tartare sauce",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Cut the haloumi into bite-sized fingers.",
+       "min": 5
+      },
+      {
+       "text": "Whisk most of the flour with the soda water to a thin batter.",
+       "min": 5
+      },
+      {
+       "text": "Dust the haloumi in the rest of the flour, dip in batter and fry in the oil at 180C until crisp.",
+       "min": 8
+      },
+      {
+       "text": "Drain and serve with lemon wedges and tartare.",
+       "min": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "n": "Tom and Arthur's bar wings",
+   "course": "s",
+   "prep_min": 5,
+   "cook_min": 55,
+   "make_ahead": "Wings can dry overnight in the fridge",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "chicken wings",
+     "aisle": "Meat"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 100,
+     "u": "ml",
+     "item": "hot sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "blue cheese",
+     "aisle": "Deli"
+    },
+    {
+     "q": 200,
+     "u": "ml",
+     "item": "sour cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "celery sticks",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Pat the wings dry and leave uncovered in the fridge overnight if you can.",
+     "min": 5
+    },
+    {
+     "text": "Bake at 220C until crisp.",
+     "min": 45
+    },
+    {
+     "text": "Melt the butter with the hot sauce and toss the wings through.",
+     "min": 5
+    },
+    {
+     "text": "Mash the blue cheese into the sour cream and serve with celery.",
+     "min": 5
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Bikers' bar cauliflower wings",
+     "prep_min": 15,
+     "cook_min": 40,
+     "make_ahead": "Cut the cauliflower into florets and make the blue cheese dip up to 1 day ahead and keep both chilled. Batter, bake and toss on the night.",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "",
+       "item": "large cauliflower",
+       "aisle": "Produce"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 120,
+       "u": "ml",
+       "item": "water",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "garlic powder",
+       "aisle": "Spices"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "salt",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 50,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 100,
+       "u": "ml",
+       "item": "hot sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "blue cheese",
+       "aisle": "Deli"
+      },
+      {
+       "q": 200,
+       "u": "ml",
+       "item": "sour cream",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "celery sticks",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Cut the cauliflower into large florets.",
+       "min": 5
+      },
+      {
+       "text": "Whisk the flour, water, garlic powder and salt into a smooth batter and coat each floret.",
+       "min": 5
+      },
+      {
+       "text": "Bake on a lined tray at 220C for 35 minutes, turning once, until crisp.",
+       "min": 35
+      },
+      {
+       "text": "Melt the butter with the hot sauce and toss the florets through.",
+       "min": 3
+      },
+      {
+       "text": "Mash the blue cheese into the sour cream and serve with the celery sticks.",
+       "min": 5
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Atlantis seafood platter",
+   "course": "m",
+   "prep_min": 10,
+   "cook_min": 15,
+   "make_ahead": "Scrub the mussels and peel the prawns up to 4 hours ahead and keep chilled; roast just before serving",
+   "ingredients": [
+    {
+     "q": 400,
+     "u": "g",
+     "item": "green prawns",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 500,
+     "u": "g",
+     "item": "mussels, scrubbed",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "scallops",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 400,
+     "u": "g",
+     "item": "white fish fillets, in chunks",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "garlic butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "loaf of crusty bread",
+     "aisle": "Bakery"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Spread the green prawns, mussels, scallops and white fish in a big roasting tray and dot with garlic butter.",
+     "min": 10
+    },
+    {
+     "text": "Roast at 220C until the mussels open.",
+     "min": 10
+    },
+    {
+     "text": "Squeeze over lemon and serve with crusty bread.",
+     "min": 5
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Atlantis garlic butter roast platter (vegetarian)",
+     "prep_min": 10,
+     "cook_min": 20,
+     "make_ahead": "Slice the mushrooms and cut the haloumi up to 1 day ahead in the fridge; roast just before serving",
+     "ingredients": [
+      {
+       "q": 400,
+       "u": "g",
+       "item": "king oyster mushrooms, thickly sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 300,
+       "u": "g",
+       "item": "button mushrooms",
+       "aisle": "Produce"
+      },
+      {
+       "q": 250,
+       "u": "g",
+       "item": "haloumi, in chunks",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 250,
+       "u": "g",
+       "item": "cherry tomatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "garlic butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "lemon",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "loaf of crusty bread",
+       "aisle": "Bakery"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Spread the mushrooms, haloumi and tomatoes in a big roasting tray and dot with garlic butter.",
+       "min": 10
+      },
+      {
+       "text": "Roast at 220C until the mushrooms are golden and the tomatoes burst.",
+       "min": 18
+      },
+      {
+       "text": "Squeeze over lemon and serve with crusty bread.",
+       "min": 2
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Trident sea salt caramel tart",
+   "course": "w",
+   "prep_min": 25,
+   "cook_min": 295,
+   "make_ahead": "Up to 2 days, keep chilled",
+   "ingredients": [
+    {
+     "q": 2,
+     "u": "",
+     "item": "sheets sweet shortcrust pastry",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "ml",
+     "item": "cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "dark chocolate, chopped",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "ml",
+     "item": "cream for ganache",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "sea salt flakes",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Blind bake a pastry case.",
+     "min": 25
+    },
+    {
+     "text": "Melt the sugar to amber caramel, whisk in the cream and butter and pour into the case.",
+     "min": 15
+    },
+    {
+     "text": "Chill until firm.",
+     "min": 30
+    },
+    {
+     "text": "Pour hot cream over the chocolate and stir to a ganache, then pour over the caramel.",
+     "min": 10
+    },
+    {
+     "text": "Set overnight.",
+     "min": 480
+    },
+    {
+     "text": "Finish with sea salt flakes.",
+     "min": 0
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Ocean Master Blue Hawaiian with rum and pineapple",
+   "course": "d",
+   "prep_min": 12,
+   "cook_min": 0,
+   "make_ahead": "Mix the rum, curacao, pineapple juice and coconut cream in a jug up to 1 day ahead in the fridge; shake with ice to serve",
+   "ingredients": [
+    {
+     "q": 120,
+     "u": "ml",
+     "item": "white rum",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 80,
+     "u": "ml",
+     "item": "blue curacao",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 360,
+     "u": "ml",
+     "item": "pineapple juice",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 120,
+     "u": "ml",
+     "item": "coconut cream",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "pineapple wedges",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "maraschino cherries",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bag crushed ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "For each drink, measure 30ml white rum, 20ml blue curacao, 90ml pineapple juice and 30ml coconut cream into a shaker.",
+     "min": 2
+    },
+    {
+     "text": "Shake each drink hard with ice until frothy.",
+     "min": 8
+    },
+    {
+     "text": "Strain into tall glasses full of crushed ice and garnish with a pineapple wedge and a cherry.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Blue Hawaiian with pineapple (alcohol-free)",
+     "prep_min": 12,
+     "cook_min": 0,
+     "make_ahead": "Mix the curacao syrup, coconut water, pineapple juice and coconut cream up to 1 day ahead in the fridge; shake with ice to serve",
+     "ingredients": [
+      {
+       "q": 60,
+       "u": "ml",
+       "item": "blue curacao syrup, alcohol-free",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 120,
+       "u": "ml",
+       "item": "coconut water",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 360,
+       "u": "ml",
+       "item": "pineapple juice",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 120,
+       "u": "ml",
+       "item": "coconut cream",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 0.5,
+       "u": "tsp",
+       "item": "vanilla extract",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "pineapple wedges",
+       "aisle": "Produce"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "maraschino cherries",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bag crushed ice",
+       "aisle": "Frozen"
+      }
+     ],
+     "steps": [
+      {
+       "text": "For each drink, measure 15ml blue curacao syrup, 30ml coconut water, 90ml pineapple juice, 30ml coconut cream and a drop of vanilla into a shaker.",
+       "min": 2
+      },
+      {
+       "text": "Shake each drink hard with ice until frothy.",
+       "min": 8
+      },
+      {
+       "text": "Strain into tall glasses full of crushed ice and garnish with a pineapple wedge and a cherry.",
+       "min": 2
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

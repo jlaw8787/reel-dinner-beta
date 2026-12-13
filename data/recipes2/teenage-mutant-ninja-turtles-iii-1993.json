@@ -1,0 +1,708 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Honour guard yaki onigiri",
+   "course": "s",
+   "prep_min": 25,
+   "cook_min": 20,
+   "make_ahead": "Shape up to 4 hours ahead, grill before serving",
+   "ingredients": [
+    {
+     "q": 2,
+     "u": "cup",
+     "item": "short grain rice",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "white miso",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "soy sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "nori sheets",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cook the rice and cool until you can handle it.",
+     "min": 25
+    },
+    {
+     "text": "With wet salted hands, press into 8 firm triangles.",
+     "min": 8
+    },
+    {
+     "text": "Mix the miso, soy and sugar.",
+     "min": 2
+    },
+    {
+     "text": "Grill the onigiri 4 minutes a side until crisp, brushing with the glaze at the end, then wrap the base in nori.",
+     "min": 10
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Charcoal chicken skewers with tare",
+   "course": "s",
+   "prep_min": 20,
+   "cook_min": 15,
+   "make_ahead": "Thread up to a day ahead, keep chilled",
+   "ingredients": [
+    {
+     "q": 600,
+     "u": "g",
+     "item": "chicken thigh fillets",
+     "aisle": "Meat"
+    },
+    {
+     "q": 1,
+     "u": "bunch",
+     "item": "spring onions",
+     "aisle": "Produce"
+    },
+    {
+     "q": 80,
+     "u": "ml",
+     "item": "soy sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 80,
+     "u": "ml",
+     "item": "mirin",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Simmer the soy, mirin and sugar until syrupy.",
+     "min": 5
+    },
+    {
+     "text": "Cut the chicken and spring onions and thread onto soaked skewers.",
+     "min": 12
+    },
+    {
+     "text": "Grill over high heat, turning and basting with the tare at the end.",
+     "min": 10
+    }
+   ],
+   "veg": false,
+   "af": false,
+   "alt": {
+    "veg": {
+     "n": "Charcoal shiitake skewers with tare",
+     "prep_min": 20,
+     "cook_min": 15,
+     "make_ahead": "Thread up to a day ahead, keep chilled",
+     "ingredients": [
+      {
+       "q": 300,
+       "u": "g",
+       "item": "fresh shiitake",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "zucchini",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "bunch",
+       "item": "spring onions",
+       "aisle": "Produce"
+      },
+      {
+       "q": 80,
+       "u": "ml",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 80,
+       "u": "ml",
+       "item": "mirin",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "caster sugar",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Simmer the soy, mirin and sugar until syrupy.",
+       "min": 5
+      },
+      {
+       "text": "Cut the zucchini and spring onions and thread onto soaked skewers with the shiitake.",
+       "min": 12
+      },
+      {
+       "text": "Grill over high heat, turning and basting with the tare at the end.",
+       "min": 8
+      }
+     ],
+     "af": false
+    },
+    "af": {
+     "n": "Charcoal chicken skewers with tare",
+     "prep_min": 20,
+     "cook_min": 15,
+     "make_ahead": "Thread up to a day ahead, keep chilled",
+     "ingredients": [
+      {
+       "q": 600,
+       "u": "g",
+       "item": "chicken thigh fillets",
+       "aisle": "Meat"
+      },
+      {
+       "q": 1,
+       "u": "bunch",
+       "item": "spring onions",
+       "aisle": "Produce"
+      },
+      {
+       "q": 80,
+       "u": "ml",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "honey",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "rice vinegar",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Simmer the soy, honey and rice vinegar until syrupy.",
+       "min": 5
+      },
+      {
+       "text": "Cut the chicken and spring onions and thread onto soaked skewers.",
+       "min": 12
+      },
+      {
+       "text": "Grill over high heat, turning and basting with the tare at the end.",
+       "min": 10
+      }
+     ],
+     "af": true
+    },
+    "veg_af": {
+     "n": "Charcoal shiitake skewers with tare",
+     "prep_min": 20,
+     "cook_min": 15,
+     "make_ahead": "Thread up to a day ahead, keep chilled",
+     "ingredients": [
+      {
+       "q": 300,
+       "u": "g",
+       "item": "fresh shiitake",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "zucchini",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "bunch",
+       "item": "spring onions",
+       "aisle": "Produce"
+      },
+      {
+       "q": 80,
+       "u": "ml",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "honey",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "rice vinegar",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Simmer the soy, honey and rice vinegar until syrupy.",
+       "min": 5
+      },
+      {
+       "text": "Cut the zucchini and spring onions and thread onto soaked skewers with the shiitake.",
+       "min": 12
+      },
+      {
+       "text": "Grill over high heat, turning and basting with the tare at the end.",
+       "min": 8
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Mitsu's village hotpot",
+   "course": "m",
+   "prep_min": 20,
+   "cook_min": 35,
+   "make_ahead": "Make the dashi a day ahead",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "piece",
+     "item": "kombu",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "soy sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "mirin",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 0.5,
+     "u": "",
+     "item": "daikon",
+     "aisle": "Produce"
+    },
+    {
+     "q": 600,
+     "u": "g",
+     "item": "chicken thigh fillets",
+     "aisle": "Meat"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "fresh shiitake",
+     "aisle": "Produce"
+    },
+    {
+     "q": 0.25,
+     "u": "",
+     "item": "Chinese cabbage",
+     "aisle": "Produce"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "firm tofu",
+     "aisle": "Deli"
+    },
+    {
+     "q": 1,
+     "u": "bunch",
+     "item": "spring onions",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "cup",
+     "item": "short grain rice",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Soak the kombu in 1.5L water, bring to a simmer and lift it out. Add the soy and mirin.",
+     "min": 30
+    },
+    {
+     "text": "Simmer the daikon until starting to soften.",
+     "min": 10
+    },
+    {
+     "text": "Add the chicken and simmer.",
+     "min": 10
+    },
+    {
+     "text": "Add the shiitake, cabbage and tofu, cook through and finish with spring onions. Serve at the table with rice.",
+     "min": 8
+    }
+   ],
+   "veg": false,
+   "af": false,
+   "alt": {
+    "veg": {
+     "n": "Mitsu's village hotpot (vegetarian)",
+     "prep_min": 20,
+     "cook_min": 35,
+     "make_ahead": "Make the dashi a day ahead",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "piece",
+       "item": "kombu",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "mirin",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 0.5,
+       "u": "",
+       "item": "daikon",
+       "aisle": "Produce"
+      },
+      {
+       "q": 600,
+       "u": "g",
+       "item": "firm tofu",
+       "aisle": "Deli"
+      },
+      {
+       "q": 250,
+       "u": "g",
+       "item": "fresh shiitake",
+       "aisle": "Produce"
+      },
+      {
+       "q": 0.25,
+       "u": "",
+       "item": "Chinese cabbage",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "bunch",
+       "item": "spring onions",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "cup",
+       "item": "short grain rice",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Soak the kombu in 1.5L water, bring to a simmer and lift it out. Add the soy and mirin.",
+       "min": 30
+      },
+      {
+       "text": "Simmer the daikon until starting to soften.",
+       "min": 10
+      },
+      {
+       "text": "Add the shiitake, cabbage and tofu, cook through and finish with spring onions. Serve at the table with rice.",
+       "min": 10
+      }
+     ],
+     "af": false
+    },
+    "af": {
+     "n": "Mitsu's village hotpot",
+     "prep_min": 20,
+     "cook_min": 35,
+     "make_ahead": "Make the dashi a day ahead",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "piece",
+       "item": "kombu",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "honey",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 0.5,
+       "u": "",
+       "item": "daikon",
+       "aisle": "Produce"
+      },
+      {
+       "q": 600,
+       "u": "g",
+       "item": "chicken thigh fillets",
+       "aisle": "Meat"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "fresh shiitake",
+       "aisle": "Produce"
+      },
+      {
+       "q": 0.25,
+       "u": "",
+       "item": "Chinese cabbage",
+       "aisle": "Produce"
+      },
+      {
+       "q": 300,
+       "u": "g",
+       "item": "firm tofu",
+       "aisle": "Deli"
+      },
+      {
+       "q": 1,
+       "u": "bunch",
+       "item": "spring onions",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "cup",
+       "item": "short grain rice",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Soak the kombu in 1.5L water, bring to a simmer and lift it out. Add the soy and honey.",
+       "min": 30
+      },
+      {
+       "text": "Simmer the daikon until starting to soften.",
+       "min": 10
+      },
+      {
+       "text": "Add the chicken and simmer.",
+       "min": 10
+      },
+      {
+       "text": "Add the shiitake, cabbage and tofu, cook through and finish with spring onions. Serve at the table with rice.",
+       "min": 8
+      }
+     ],
+     "af": true
+    },
+    "veg_af": {
+     "n": "Mitsu's village hotpot (vegetarian)",
+     "prep_min": 20,
+     "cook_min": 35,
+     "make_ahead": "Make the dashi a day ahead",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "piece",
+       "item": "kombu",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "honey",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 0.5,
+       "u": "",
+       "item": "daikon",
+       "aisle": "Produce"
+      },
+      {
+       "q": 600,
+       "u": "g",
+       "item": "firm tofu",
+       "aisle": "Deli"
+      },
+      {
+       "q": 250,
+       "u": "g",
+       "item": "fresh shiitake",
+       "aisle": "Produce"
+      },
+      {
+       "q": 0.25,
+       "u": "",
+       "item": "Chinese cabbage",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "bunch",
+       "item": "spring onions",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "cup",
+       "item": "short grain rice",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Soak the kombu in 1.5L water, bring to a simmer and lift it out. Add the soy and honey.",
+       "min": 30
+      },
+      {
+       "text": "Simmer the daikon until starting to soften.",
+       "min": 10
+      },
+      {
+       "text": "Add the shiitake, cabbage and tofu, cook through and finish with spring onions. Serve at the table with rice.",
+       "min": 10
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Kinako dango with brown sugar syrup",
+   "course": "w",
+   "prep_min": 20,
+   "cook_min": 10,
+   "make_ahead": "Make the syrup a week ahead. Cook the dango on the day",
+   "ingredients": [
+    {
+     "q": 100,
+     "u": "g",
+     "item": "dark brown sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "glutinous rice flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 40,
+     "u": "g",
+     "item": "kinako (roasted soybean flour)",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Simmer the brown sugar with 80ml water until syrupy and cool.",
+     "min": 5
+    },
+    {
+     "text": "Mix the rice flour with water to a soft dough and roll into 24 dimpled balls.",
+     "min": 10
+    },
+    {
+     "text": "Boil until they float, 1 minute more, then into iced water.",
+     "min": 6
+    },
+    {
+     "text": "Roll in kinako and sugar, skewer and pour the syrup over.",
+     "min": 4
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Cold roasted barley tea",
+   "course": "d",
+   "prep_min": 5,
+   "cook_min": 20,
+   "make_ahead": "Make up to 3 days ahead",
+   "ingredients": [
+    {
+     "q": 60,
+     "u": "g",
+     "item": "pearl barley",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Toast the barley in a dry pan until dark golden.",
+     "min": 8
+    },
+    {
+     "text": "Simmer in 1.5L water, cool, strain and chill.",
+     "min": 12
+    },
+    {
+     "text": "Serve over ice.",
+     "min": 1
+    }
+   ],
+   "veg": true,
+   "af": true
+  }
+ ]
+}

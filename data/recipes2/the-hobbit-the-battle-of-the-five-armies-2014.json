@@ -1,0 +1,615 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Lake-town smoked fish",
+   "course": "s",
+   "prep_min": 15,
+   "cook_min": 0,
+   "make_ahead": "Up to 4 hours, keep chilled",
+   "ingredients": [
+    {
+     "q": 200,
+     "u": "g",
+     "item": "smoked trout",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "packet rye crispbread",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 200,
+     "u": "ml",
+     "item": "crème fraîche",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch dill",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "jar pickled onions",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Slice a few pickled onions into thin rings and pick the dill into small sprigs.",
+     "min": 5
+    },
+    {
+     "text": "Spread each rye crispbread with crème fraîche.",
+     "min": 4
+    },
+    {
+     "text": "Flake the smoked trout over the top and finish with a dill sprig and a few onion rings.",
+     "min": 4
+    },
+    {
+     "text": "Arrange on a wooden board and serve cold.",
+     "min": 2
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Lake-town smoked tofu",
+     "prep_min": 16,
+     "cook_min": 0,
+     "make_ahead": "Up to 4 hours, keep chilled",
+     "ingredients": [
+      {
+       "q": 200,
+       "u": "g",
+       "item": "smoked tofu",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "packet rye crispbread",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 200,
+       "u": "ml",
+       "item": "crème fraîche",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bunch dill",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "jar pickled onions",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 0.5,
+       "u": "",
+       "item": "lemon",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Slice a few pickled onions into thin rings and pick the dill into small sprigs.",
+       "min": 5
+      },
+      {
+       "text": "Spread each rye crispbread with crème fraîche.",
+       "min": 4
+      },
+      {
+       "text": "Crumble the smoked tofu over the top, squeeze over a little lemon and finish with a dill sprig and a few onion rings.",
+       "min": 5
+      },
+      {
+       "text": "Arrange on a wooden board and serve cold.",
+       "min": 2
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Dáin's Iron Hills meat pies",
+   "course": "s",
+   "prep_min": 20,
+   "cook_min": 50,
+   "make_ahead": "Up to 1 day, keep chilled (bake fresh)",
+   "ingredients": [
+    {
+     "q": 500,
+     "u": "g",
+     "item": "beef mince",
+     "aisle": "Meat"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "brown onion",
+     "aisle": "Produce"
+    },
+    {
+     "q": 250,
+     "u": "ml",
+     "item": "beef stock",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "sheets shortcrust pastry",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "sheets puff pastry",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bottle tomato sauce",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Dice the onion and cut the pastry into rounds to fit a 12-hole muffin tin.",
+     "min": 10
+    },
+    {
+     "text": "Brown the mince and onion in oil, add the stock and simmer until thick.",
+     "min": 15
+    },
+    {
+     "text": "Cool the filling for 15 minutes while you line the tin with shortcrust rounds.",
+     "min": 15
+    },
+    {
+     "text": "Fill each case, top with a puff pastry lid and cut a small steam hole.",
+     "min": 10
+    },
+    {
+     "text": "Bake at 200C until golden, then serve with tomato sauce.",
+     "min": 20
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Dáin's Iron Hills mushroom and lentil pies",
+     "prep_min": 20,
+     "cook_min": 50,
+     "make_ahead": "Up to 1 day, keep chilled (bake fresh)",
+     "ingredients": [
+      {
+       "q": 300,
+       "u": "g",
+       "item": "mushrooms, finely chopped",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "can brown lentils (400g), drained",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "brown onion",
+       "aisle": "Produce"
+      },
+      {
+       "q": 250,
+       "u": "ml",
+       "item": "vegetable stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "sheets shortcrust pastry",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "sheets puff pastry",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bottle tomato sauce",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Dice the onion and cut the pastry into rounds to fit a 12-hole muffin tin.",
+       "min": 10
+      },
+      {
+       "text": "Brown the mushrooms and onion in oil, add the lentils, stock and soy sauce and simmer until thick.",
+       "min": 15
+      },
+      {
+       "text": "Cool the filling for 15 minutes while you line the tin with shortcrust rounds.",
+       "min": 15
+      },
+      {
+       "text": "Fill each case, top with a puff pastry lid and cut a small steam hole.",
+       "min": 10
+      },
+      {
+       "text": "Bake at 200C until golden, then serve with tomato sauce.",
+       "min": 20
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Erebor roast beef and Yorkshire puddings",
+   "course": "m",
+   "prep_min": 25,
+   "cook_min": 95,
+   "make_ahead": "Season the beef and make the batter up to 1 day ahead and keep both in the fridge; roast and bake the puddings on the night",
+   "ingredients": [
+    {
+     "q": 1.5,
+     "u": "kg",
+     "item": "beef sirloin",
+     "aisle": "Meat"
+    },
+    {
+     "q": 140,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 200,
+     "u": "ml",
+     "item": "full cream milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 300,
+     "u": "ml",
+     "item": "beef stock",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "salt and pepper, to taste",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Take the beef out of the fridge, season well and make the batter by whisking flour, eggs and milk. Rest the batter while the beef cooks.",
+     "min": 15
+    },
+    {
+     "text": "Roast the beef at 220C.",
+     "min": 20
+    },
+    {
+     "text": "Drop to 180C and keep roasting.",
+     "min": 40
+    },
+    {
+     "text": "Rest the beef under foil, then heat oil in a muffin tin at 230C.",
+     "min": 15
+    },
+    {
+     "text": "Pour the batter into the hot tin and bake until puffed and golden.",
+     "min": 20
+    },
+    {
+     "text": "Make gravy from the pan juices and stock, then carve the beef.",
+     "min": 10
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Erebor mushroom Wellington and Yorkshire puddings",
+     "prep_min": 30,
+     "cook_min": 75,
+     "make_ahead": "Wellington can be assembled up to 1 day ahead",
+     "ingredients": [
+      {
+       "q": 6,
+       "u": "",
+       "item": "large portobello mushrooms",
+       "aisle": "Produce"
+      },
+      {
+       "q": 300,
+       "u": "g",
+       "item": "button mushrooms, finely chopped",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "brown onion, finely chopped",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "vegetable oil, for the mushrooms",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "sheet puff pastry",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 140,
+       "u": "g",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 5,
+       "u": "",
+       "item": "eggs",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 200,
+       "u": "ml",
+       "item": "full cream milk",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 300,
+       "u": "ml",
+       "item": "vegetable stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 60,
+       "u": "ml",
+       "item": "vegetable oil, for the tin",
+       "aisle": "Pantry"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "salt and pepper, to taste",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Make the batter by whisking the flour, 4 eggs and milk and rest it. Fry the chopped mushrooms and onion in the 2 tbsp oil until dry and dark, then season.",
+       "min": 20
+      },
+      {
+       "text": "Sear the portobellos, then lay them in a line on the pastry with the mushroom mix, roll up and brush with the last egg, beaten.",
+       "min": 15
+      },
+      {
+       "text": "Bake at 200C until the pastry is deep golden.",
+       "min": 40
+      },
+      {
+       "text": "Heat the oil for the tin in a muffin tin at 230C.",
+       "min": 10
+      },
+      {
+       "text": "Pour the batter into the hot tin and bake until puffed and golden.",
+       "min": 20
+      },
+      {
+       "text": "Make gravy by boiling the stock with the soy sauce and any mushroom juices, then slice the Wellington.",
+       "min": 5
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Bag End auction day crumble",
+   "course": "w",
+   "prep_min": 18,
+   "cook_min": 45,
+   "make_ahead": "Up to 1 day, keep chilled (bake fresh)",
+   "ingredients": [
+    {
+     "q": 4,
+     "u": "",
+     "item": "green apples",
+     "aisle": "Produce"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "blackberries",
+     "aisle": "Produce"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "brown sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "rolled oats",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 500,
+     "u": "ml",
+     "item": "custard",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Peel and slice the apples.",
+     "min": 10
+    },
+    {
+     "text": "Cook the apples with the blackberries and some of the sugar until just soft, then spoon into a dish.",
+     "min": 5
+    },
+    {
+     "text": "Rub the cold butter into the oats, flour and remaining sugar and scatter over the fruit.",
+     "min": 8
+    },
+    {
+     "text": "Bake at 180C until golden and bubbling.",
+     "min": 35
+    },
+    {
+     "text": "Warm the custard and serve over the crumble.",
+     "min": 5
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Bag End hot spiced apple cider",
+   "course": "d",
+   "prep_min": 6,
+   "cook_min": 15,
+   "make_ahead": "Simmer the juice with the spices, zest and sugar up to 2 days ahead and keep it in the fridge; reheat gently and strain into mugs to serve",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "l",
+     "item": "cloudy apple juice",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "cinnamon sticks",
+     "aisle": "Spices"
+    },
+    {
+     "q": 5,
+     "u": "",
+     "item": "whole cloves",
+     "aisle": "Spices"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "star anise",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "orange",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "brown sugar",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Peel three strips of zest from the orange and slice the rest of it thinly.",
+     "min": 3
+    },
+    {
+     "text": "Simmer the apple juice with the cinnamon, cloves, star anise, zest and sugar over low heat, without boiling hard.",
+     "min": 15
+    },
+    {
+     "text": "Strain into mugs and add a fresh cinnamon stick and an orange slice to each.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": true
+  }
+ ]
+}

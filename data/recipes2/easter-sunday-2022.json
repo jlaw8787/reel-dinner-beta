@@ -1,0 +1,858 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Valencia family pork lumpia",
+   "course": "s",
+   "prep_min": 41,
+   "cook_min": 4,
+   "make_ahead": "Roll up to 1 day ahead, fry fresh",
+   "ingredients": [
+    {
+     "q": 500,
+     "u": "g",
+     "item": "pork mince",
+     "aisle": "Meat"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "carrot",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "onion",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "garlic cloves",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "spring onions",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "egg",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "soy sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 20,
+     "u": "",
+     "item": "spring roll wrappers",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 100,
+     "u": "ml",
+     "item": "white vinegar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "red chilli",
+     "aisle": "Produce"
+    },
+    {
+     "q": 150,
+     "u": "ml",
+     "item": "sweet chilli sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "l",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the pork mince with grated carrot, onion, garlic, spring onions, egg, soy and pepper.",
+     "min": 10
+    },
+    {
+     "text": "Lay filling along the edge of each wrapper in a thin line and roll up tightly, sealing with water.",
+     "min": 25
+    },
+    {
+     "text": "Fry in the vegetable oil at 180C until deep golden.",
+     "min": 4
+    },
+    {
+     "text": "Mix the white vinegar with crushed garlic, chilli and pepper.",
+     "min": 4
+    },
+    {
+     "text": "Serve with the vinegar and sweet chilli sauce.",
+     "min": 2
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Valencia family mushroom and cabbage lumpia",
+     "prep_min": 39,
+     "cook_min": 14,
+     "make_ahead": "Roll up to 1 day ahead, fry fresh",
+     "ingredients": [
+      {
+       "q": 300,
+       "u": "g",
+       "item": "Swiss brown mushrooms, finely chopped",
+       "aisle": "Produce"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "cabbage, finely shredded",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "carrot",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "onion",
+       "aisle": "Produce"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "garlic cloves",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "spring onions",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "egg",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 20,
+       "u": "",
+       "item": "spring roll wrappers",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 100,
+       "u": "ml",
+       "item": "white vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "red chilli",
+       "aisle": "Produce"
+      },
+      {
+       "q": 150,
+       "u": "ml",
+       "item": "sweet chilli sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "l",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Fry the mushrooms in a tablespoon of the oil until dry, add the cabbage for a minute, then cool.",
+       "min": 10
+      },
+      {
+       "text": "Mix with grated carrot and onion, most of the garlic, spring onions, egg, soy and pepper.",
+       "min": 8
+      },
+      {
+       "text": "Lay filling along the edge of each wrapper in a thin line and roll up tightly, sealing with water.",
+       "min": 25
+      },
+      {
+       "text": "Fry in the rest of the oil at 180C until deep golden.",
+       "min": 4
+      },
+      {
+       "text": "Mix the white vinegar with the remaining crushed garlic, chilli and pepper.",
+       "min": 4
+      },
+      {
+       "text": "Serve with the vinegar and sweet chilli sauce.",
+       "min": 2
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Easter party pancit with calamansi",
+   "course": "s",
+   "prep_min": 18,
+   "cook_min": 16,
+   "make_ahead": "Up to 1 day, keep chilled and reheat",
+   "ingredients": [
+    {
+     "q": 250,
+     "u": "g",
+     "item": "rice vermicelli",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "chicken thigh fillets",
+     "aisle": "Meat"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "Chinese sausage",
+     "aisle": "Deli"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "onion",
+     "aisle": "Produce"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "garlic cloves",
+     "aisle": "Produce"
+    },
+    {
+     "q": 0.25,
+     "u": "",
+     "item": "cabbage",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "carrot",
+     "aisle": "Produce"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "snow peas",
+     "aisle": "Produce"
+    },
+    {
+     "q": 250,
+     "u": "ml",
+     "item": "chicken stock",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "soy sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "oyster sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "limes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "spring onions",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Soak the vermicelli in hot water, then drain.",
+     "min": 5
+    },
+    {
+     "text": "Slice the chicken, sausage, onion, cabbage and carrot.",
+     "min": 15
+    },
+    {
+     "text": "Stir-fry the chicken and sausage in oil.",
+     "min": 4
+    },
+    {
+     "text": "Add the onion, garlic, cabbage, carrot and snow peas.",
+     "min": 2
+    },
+    {
+     "text": "Add the stock, soy and oyster sauce, then the noodles, and toss until absorbed.",
+     "min": 5
+    },
+    {
+     "text": "Serve with lime or calamansi wedges and spring onion.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Easter party pancit with calamansi (vegetarian)",
+     "prep_min": 23,
+     "cook_min": 11,
+     "make_ahead": "Up to 1 day, keep chilled and reheat",
+     "ingredients": [
+      {
+       "q": 250,
+       "u": "g",
+       "item": "rice vermicelli",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 300,
+       "u": "g",
+       "item": "firm tofu",
+       "aisle": "Produce"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "fresh shiitake mushrooms",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "onion",
+       "aisle": "Produce"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "garlic cloves",
+       "aisle": "Produce"
+      },
+      {
+       "q": 0.25,
+       "u": "",
+       "item": "cabbage",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "carrot",
+       "aisle": "Produce"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "snow peas",
+       "aisle": "Produce"
+      },
+      {
+       "q": 250,
+       "u": "ml",
+       "item": "vegetable stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "vegetarian mushroom oyster sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "limes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "spring onions",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Soak the vermicelli in hot water, then drain.",
+       "min": 5
+      },
+      {
+       "text": "Cut the tofu into strips and slice the mushrooms, onion, cabbage and carrot.",
+       "min": 15
+      },
+      {
+       "text": "Stir-fry the tofu and mushrooms in oil until golden.",
+       "min": 4
+      },
+      {
+       "text": "Add the onion, garlic, cabbage, carrot and snow peas.",
+       "min": 2
+      },
+      {
+       "text": "Add the stock, soy and mushroom oyster sauce, then the noodles, and toss until absorbed.",
+       "min": 5
+      },
+      {
+       "text": "Serve with lime or calamansi wedges and spring onion.",
+       "min": 3
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Mom's Easter chicken adobo",
+   "course": "m",
+   "prep_min": 14,
+   "cook_min": 60,
+   "make_ahead": "Adobo up to 2 days ahead, fry the rice fresh",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "bone-in chicken thighs",
+     "aisle": "Meat"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 12,
+     "u": "",
+     "item": "garlic cloves",
+     "aisle": "Produce"
+    },
+    {
+     "q": 120,
+     "u": "ml",
+     "item": "white vinegar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 80,
+     "u": "ml",
+     "item": "soy sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "bay leaves",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "black peppercorns",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "jasmine rice",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Crush the garlic.",
+     "min": 10
+    },
+    {
+     "text": "Brown the chicken in oil.",
+     "min": 8
+    },
+    {
+     "text": "Add the garlic, vinegar, soy, bay leaves, peppercorns and water.",
+     "min": 2
+    },
+    {
+     "text": "Simmer uncovered, turning, until the sauce is sticky.",
+     "min": 40
+    },
+    {
+     "text": "Fry the cooked rice with crushed garlic in oil until crisp in spots.",
+     "min": 8
+    },
+    {
+     "text": "Fry the eggs.",
+     "min": 4
+    },
+    {
+     "text": "Serve the adobo over the rice with an egg on top.",
+     "min": 2
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Mom's Easter tofu adobo",
+     "prep_min": 15,
+     "cook_min": 54,
+     "make_ahead": "Adobo up to 2 days ahead, fry the rice fresh",
+     "ingredients": [
+      {
+       "q": 800,
+       "u": "g",
+       "item": "firm tofu",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 12,
+       "u": "",
+       "item": "garlic cloves",
+       "aisle": "Produce"
+      },
+      {
+       "q": 120,
+       "u": "ml",
+       "item": "white vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 80,
+       "u": "ml",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "bay leaves",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "black peppercorns",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 250,
+       "u": "ml",
+       "item": "water",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 300,
+       "u": "g",
+       "item": "jasmine rice",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "eggs",
+       "aisle": "Dairy"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Cook the rice and spread it on a tray to cool.",
+       "min": 15
+      },
+      {
+       "text": "Crush the garlic. Pat the tofu dry and cut into large cubes.",
+       "min": 10
+      },
+      {
+       "text": "Brown the tofu in 2 tbsp of the oil until golden on all sides.",
+       "min": 10
+      },
+      {
+       "text": "Add two thirds of the garlic, the vinegar, soy sauce, bay leaves, peppercorns and water, and simmer uncovered, turning gently, until the sauce is sticky.",
+       "min": 20
+      },
+      {
+       "text": "Fry the cooled rice with the rest of the garlic in the remaining oil until crisp in spots.",
+       "min": 8
+      },
+      {
+       "text": "Fry the eggs and serve the adobo over the rice with an egg on top.",
+       "min": 6
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Valencia family garlic fried rice",
+   "course": "m",
+   "prep_min": 10,
+   "cook_min": 15,
+   "make_ahead": "Cook the rice 1 day ahead and keep it in the fridge; fry on the night",
+   "ingredients": [
+    {
+     "q": 300,
+     "u": "g",
+     "item": "jasmine rice",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 8,
+     "u": "",
+     "item": "garlic cloves, chopped",
+     "aisle": "Produce"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "spring onions, sliced",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cook the rice the day before, spread it out and chill it uncovered so it dries.",
+     "min": 15
+    },
+    {
+     "text": "Fry the garlic in the oil over medium heat until golden. Lift out half for the top.",
+     "min": 4
+    },
+    {
+     "text": "Add the cold rice, break up any clumps and fry hot with salt until it crackles.",
+     "min": 6
+    },
+    {
+     "text": "Fry the eggs and serve on the rice with the crisp garlic and spring onion.",
+     "min": 4
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Tita's silky leche flan",
+   "course": "w",
+   "prep_min": 16,
+   "cook_min": 538,
+   "make_ahead": "Up to 2 days, keep chilled",
+   "ingredients": [
+    {
+     "q": 150,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 6,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 395,
+     "u": "g",
+     "item": "condensed milk (tin)",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 370,
+     "u": "ml",
+     "item": "evaporated milk (tin)",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "vanilla extract",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Melt the sugar in a pan until deep amber and pour into a 20cm dish, tilting to coat.",
+     "min": 8
+    },
+    {
+     "text": "Whisk the egg yolks with condensed milk, evaporated milk and vanilla without making bubbles, then strain over the caramel.",
+     "min": 10
+    },
+    {
+     "text": "Cover with foil.",
+     "min": 3
+    },
+    {
+     "text": "Bake in a water bath at 160C until just set.",
+     "min": 50
+    },
+    {
+     "text": "Cool, then chill overnight.",
+     "min": 480
+    },
+    {
+     "text": "Turn out onto a plate.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Calamansi lime and honey cooler",
+   "course": "d",
+   "prep_min": 18,
+   "cook_min": 33,
+   "make_ahead": "Up to 1 day, keep chilled",
+   "ingredients": [
+    {
+     "q": 4,
+     "u": "tbsp",
+     "item": "honey",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "ml",
+     "item": "calamansi juice",
+     "aisle": "Produce"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "limes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "mandarin",
+     "aisle": "Produce"
+    },
+    {
+     "q": 800,
+     "u": "ml",
+     "item": "soda water",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bag of crushed ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Stir the honey into hot water until dissolved.",
+     "min": 3
+    },
+    {
+     "text": "Squeeze the calamansi juice, or use lime and mandarin juice.",
+     "min": 10
+    },
+    {
+     "text": "Mix the juice and honey syrup in a jug.",
+     "min": 2
+    },
+    {
+     "text": "Chill until cold.",
+     "min": 30
+    },
+    {
+     "text": "Fill glasses with crushed ice, add the juice and top with cold soda water.",
+     "min": 5
+    },
+    {
+     "text": "Garnish with lime wheels.",
+     "min": 1
+    }
+   ],
+   "veg": true,
+   "af": true
+  }
+ ]
+}

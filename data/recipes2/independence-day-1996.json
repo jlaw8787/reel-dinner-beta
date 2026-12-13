@@ -1,0 +1,721 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Area 51 green chilli potato chips",
+   "course": "s",
+   "prep_min": 15,
+   "cook_min": 15,
+   "make_ahead": "Up to 1 day, airtight",
+   "ingredients": [
+    {
+     "q": 600,
+     "u": "g",
+     "item": "potatoes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "l",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "fine salt",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "green chilli powder",
+     "aisle": "Spices"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Slice the potatoes very thin on a mandoline, rinse and dry well.",
+     "min": 13
+    },
+    {
+     "text": "Heat the vegetable oil to 170C and fry in batches until golden and crisp.",
+     "min": 15
+    },
+    {
+     "text": "Toss with salt and green chilli powder while hot.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Fireworks popcorn",
+   "course": "s",
+   "prep_min": 15,
+   "cook_min": 25,
+   "make_ahead": "Up to 2 days, airtight",
+   "ingredients": [
+    {
+     "q": 100,
+     "u": "g",
+     "item": "popcorn kernels",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "white chocolate",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "red and blue sprinkles",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "packets popping candy",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Pop the kernels in a covered pot and spread on a lined tray.",
+     "min": 8
+    },
+    {
+     "text": "Melt the white chocolate and drizzle over, tossing gently.",
+     "min": 5
+    },
+    {
+     "text": "Scatter with the sprinkles and popping candy before it sets.",
+     "min": 2
+    },
+    {
+     "text": "Let set, then break into clusters.",
+     "min": 25
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Smoky pork ribs, corn and potato salad",
+   "course": "m",
+   "prep_min": 40,
+   "cook_min": 170,
+   "make_ahead": "Ribs up to 1 day ahead, glaze to serve",
+   "ingredients": [
+    {
+     "q": 1.5,
+     "u": "kg",
+     "item": "pork ribs",
+     "aisle": "Meat"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "brown sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "smoked paprika",
+     "aisle": "Spices"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "garlic cloves, crushed",
+     "aisle": "Produce"
+    },
+    {
+     "q": 200,
+     "u": "ml",
+     "item": "barbecue sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "corn cobs",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "potatoes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "Dijon mustard",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "olive oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "white wine vinegar",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rub the ribs with the brown sugar, paprika and garlic, then wrap tightly in foil.",
+     "min": 10
+    },
+    {
+     "text": "Bake at 150C until the meat is very tender.",
+     "min": 150
+    },
+    {
+     "text": "Boil the potatoes until tender, cool slightly, and toss with Dijon, oil and vinegar.",
+     "min": 25
+    },
+    {
+     "text": "Unwrap the ribs, brush with barbecue sauce and glaze under a hot grill.",
+     "min": 8
+    },
+    {
+     "text": "Char the corn on a grill.",
+     "min": 10
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Smoky mushroom ribs, corn and potato salad",
+     "prep_min": 40,
+     "cook_min": 40,
+     "make_ahead": "Mushrooms baked up to 1 day ahead, glaze to serve",
+     "ingredients": [
+      {
+       "q": 800,
+       "u": "g",
+       "item": "king oyster mushrooms",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "brown sugar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "smoked paprika",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "garlic cloves, crushed",
+       "aisle": "Produce"
+      },
+      {
+       "q": 200,
+       "u": "ml",
+       "item": "barbecue sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "corn cobs",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "potatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "Dijon mustard",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "white wine vinegar",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Halve the king oyster mushrooms lengthways, score the cut sides, rub with the brown sugar, paprika, garlic and 1 tbsp of the olive oil, then wrap tightly in foil.",
+       "min": 12
+      },
+      {
+       "text": "Bake at 200C for 25 minutes until tender.",
+       "min": 25
+      },
+      {
+       "text": "Boil the potatoes until tender, cool slightly, and toss with the Dijon, the rest of the oil and the vinegar.",
+       "min": 25
+      },
+      {
+       "text": "Unwrap the mushrooms, brush with barbecue sauce and glaze under a hot grill.",
+       "min": 8
+      },
+      {
+       "text": "Char the corn on a grill.",
+       "min": 10
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Captain Hiller's cookout cheeseburgers",
+   "course": "m",
+   "prep_min": 15,
+   "cook_min": 12,
+   "make_ahead": "Roll the beef into balls and mix the sauce up to 1 day ahead, both chilled; smash and cook just before serving",
+   "ingredients": [
+    {
+     "q": 800,
+     "u": "g",
+     "item": "beef mince, 20% fat",
+     "aisle": "Meat"
+    },
+    {
+     "q": 8,
+     "u": "",
+     "item": "slices American cheese",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "brioche buns",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "iceberg lettuce",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "tomatoes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "red onion",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "jar dill pickles",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "whole egg mayonnaise",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "American mustard",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "tomato sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 20,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Divide the mince into 8 balls and keep them cold.",
+     "min": 4
+    },
+    {
+     "text": "Mix the mayonnaise, mustard, tomato sauce and a chopped pickle for the burger sauce. Slice the tomato and onion and shred the lettuce.",
+     "min": 6
+    },
+    {
+     "text": "Butter and toast the buns cut side down.",
+     "min": 3
+    },
+    {
+     "text": "Smash the balls flat on a very hot greased flat plate or pan, season and cook 2 minutes. Flip, top with cheese and cook 1 minute more.",
+     "min": 8
+    },
+    {
+     "text": "Stack two patties on each bun with the sauce, lettuce, tomato, onion and pickles.",
+     "min": 4
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Captain Hiller's cookout mushroom burgers",
+     "prep_min": 15,
+     "cook_min": 12,
+     "make_ahead": "Chop the mushrooms for the burgers and mix the sauce up to 1 day ahead, both chilled; shape and cook just before serving",
+     "ingredients": [
+      {
+       "q": 8,
+       "u": "",
+       "item": "large flat mushrooms",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 8,
+       "u": "",
+       "item": "slices American cheese",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "brioche buns",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "iceberg lettuce",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "tomatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "red onion",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "jar dill pickles",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "whole egg mayonnaise",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "American mustard",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "tomato sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 20,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Brush the mushrooms with the oil and season.",
+       "min": 3
+      },
+      {
+       "text": "Mix the mayonnaise, mustard, tomato sauce and a chopped pickle for the burger sauce. Slice the tomato and onion and shred the lettuce.",
+       "min": 6
+      },
+      {
+       "text": "Butter and toast the buns cut side down.",
+       "min": 3
+      },
+      {
+       "text": "Cook the mushrooms on a hot flat plate or pan, pressing down, 4 minutes a side. Top with cheese for the last minute.",
+       "min": 9
+      },
+      {
+       "text": "Stack two mushrooms on each bun with the sauce, lettuce, tomato, onion and pickles.",
+       "min": 4
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Flag cake",
+   "course": "w",
+   "prep_min": 30,
+   "cook_min": 0,
+   "make_ahead": "Up to 4 hours, keep chilled",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "",
+     "item": "slab sponge cake",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 600,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "icing sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 125,
+     "u": "g",
+     "item": "blueberries",
+     "aisle": "Produce"
+    },
+    {
+     "q": 500,
+     "u": "g",
+     "item": "strawberries",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Put the sponge on a board. Whip the cream with the icing sugar to soft peaks and spread over the top.",
+     "min": 12
+    },
+    {
+     "text": "Fill the top left corner with blueberries for the stars.",
+     "min": 5
+    },
+    {
+     "text": "Halve the strawberries and lay rows across for the stripes.",
+     "min": 13
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Fourth of July bourbon lemonade",
+   "course": "d",
+   "prep_min": 10,
+   "cook_min": 0,
+   "make_ahead": "Squeeze the lemons and mix the lemonade up to 1 day ahead in the fridge; crush the berries and add ice and bourbon on the night",
+   "ingredients": [
+    {
+     "q": 5,
+     "u": "",
+     "item": "lemons",
+     "aisle": "Produce"
+    },
+    {
+     "q": 120,
+     "u": "ml",
+     "item": "sugar syrup",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 500,
+     "u": "ml",
+     "item": "cold water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "strawberries",
+     "aisle": "Produce"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "blueberries",
+     "aisle": "Produce"
+    },
+    {
+     "q": 180,
+     "u": "ml",
+     "item": "bourbon",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch mint",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bag ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Squeeze four of the lemons, keeping one for wheels, and stir into the syrup and water.",
+     "min": 4
+    },
+    {
+     "text": "Lightly crush the strawberries and blueberries in the bottom of four jars.",
+     "min": 3
+    },
+    {
+     "text": "Fill with ice, add bourbon and top with the lemonade.",
+     "min": 2
+    },
+    {
+     "text": "Stir and garnish with a lemon wheel and mint.",
+     "min": 1
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Fourth of July berry lemonade",
+     "prep_min": 10,
+     "cook_min": 12,
+     "make_ahead": "Steep and cool the tea and mix the lemonade up to 1 day ahead in the fridge; crush the berries and add ice on the night",
+     "ingredients": [
+      {
+       "q": 5,
+       "u": "",
+       "item": "lemons",
+       "aisle": "Produce"
+      },
+      {
+       "q": 120,
+       "u": "ml",
+       "item": "sugar syrup",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 500,
+       "u": "ml",
+       "item": "cold water",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "strawberries",
+       "aisle": "Produce"
+      },
+      {
+       "q": 50,
+       "u": "g",
+       "item": "blueberries",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "black tea bags",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 200,
+       "u": "ml",
+       "item": "boiling water",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 0.5,
+       "u": "tsp",
+       "item": "vanilla extract",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bunch mint",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bag ice",
+       "aisle": "Frozen"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Steep the tea bags in the boiling water for 4 minutes, remove and cool.",
+       "min": 12
+      },
+      {
+       "text": "Squeeze four of the lemons, keeping one for wheels, and stir into the syrup and cold water.",
+       "min": 4
+      },
+      {
+       "text": "Lightly crush the strawberries and blueberries in the bottom of four jars.",
+       "min": 3
+      },
+      {
+       "text": "Fill with ice, add the cold tea and vanilla and top with the lemonade.",
+       "min": 2
+      },
+      {
+       "text": "Stir and garnish with a lemon wheel and mint.",
+       "min": 1
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

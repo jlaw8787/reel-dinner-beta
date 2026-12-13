@@ -1,0 +1,30 @@
+{
+ "notes": {
+  "Hacky sack meatball subs": {
+   "veg": "Crumbed eggplant and provolone rolls."
+  },
+  "Beach day fish tacos": {
+   "veg": "Black bean tacos with slaw, for a day at the beach."
+  }
+ },
+ "text": {
+  "veg": [
+   [
+    "Hacky sack meatball subs",
+    "Hacky sack eggplant parmigiana subs"
+   ],
+   [
+    "Beach day fish tacos",
+    "Beach day black bean tacos"
+   ],
+   [
+    "Meatball and provolone rolls.",
+    "Crumbed eggplant and provolone rolls."
+   ],
+   [
+    "Grilled fish tacos.",
+    "Black bean tacos with slaw."
+   ]
+  ]
+ }
+}

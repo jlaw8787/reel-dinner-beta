@@ -1,0 +1,592 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Desk pop smoked salmon bagel bites",
+   "course": "s",
+   "prep_min": 15,
+   "cook_min": 25,
+   "make_ahead": "Pickle the red onion up to 3 days ahead in the fridge and beat the cream cheese up to 1 day ahead; toast the bagels and build on the day",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "",
+     "item": "red onion",
+     "aisle": "Produce"
+    },
+    {
+     "q": 80,
+     "u": "ml",
+     "item": "white vinegar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "cream cheese",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "capers",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch dill",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon",
+     "aisle": "Produce"
+    },
+    {
+     "q": 8,
+     "u": "",
+     "item": "mini bagels",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "smoked salmon",
+     "aisle": "Deli"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Slice the red onion thin and cover with the white vinegar, the sugar and a pinch of salt for 20 minutes.",
+     "min": 29
+    },
+    {
+     "text": "Beat the cream cheese with the chopped capers, the chopped dill and lemon zest.",
+     "min": 4
+    },
+    {
+     "text": "Split and toast 8 mini bagels.",
+     "min": 4
+    },
+    {
+     "text": "Spread each half with the cream cheese, fold on smoked salmon, top with drained pickled onion and dill and grind over pepper.",
+     "min": 4
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Desk pop beetroot cured bagel bites",
+     "prep_min": 16,
+     "cook_min": 25,
+     "make_ahead": "Pickle the onion up to 3 days ahead and dress the beetroot up to 1 day ahead, both in the fridge; toast the bagels and build on the day",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "",
+       "item": "red onion",
+       "aisle": "Produce"
+      },
+      {
+       "q": 80,
+       "u": "ml",
+       "item": "white vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "sugar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 250,
+       "u": "g",
+       "item": "cooked beetroot",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 200,
+       "u": "g",
+       "item": "cream cheese",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "capers",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bunch dill",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "lemon",
+       "aisle": "Produce"
+      },
+      {
+       "q": 8,
+       "u": "",
+       "item": "mini bagels",
+       "aisle": "Bakery"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Slice the red onion thin and cover with the white vinegar, the sugar and a pinch of salt for 20 minutes. Slice the cooked beetroot paper thin and dress with the soy sauce and a squeeze of lemon.",
+       "min": 29
+      },
+      {
+       "text": "Beat the cream cheese with the chopped capers, the chopped dill and lemon zest.",
+       "min": 4
+      },
+      {
+       "text": "Split and toast the mini bagels.",
+       "min": 4
+      },
+      {
+       "text": "Spread each half with the cream cheese, fold on the beetroot slices, top with drained pickled onion and dill and grind over pepper.",
+       "min": 4
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Hoitz's pakoras",
+   "course": "s",
+   "prep_min": 15,
+   "cook_min": 12,
+   "make_ahead": "Mix the mint yoghurt up to 1 day ahead in the fridge; make the batter and fry just before serving",
+   "ingredients": [
+    {
+     "q": 150,
+     "u": "g",
+     "item": "chickpea flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "jar ground cumin",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "jar chilli powder",
+     "aisle": "Spices"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "onions",
+     "aisle": "Produce"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "spinach",
+     "aisle": "Produce"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "Greek yoghurt",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch mint",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "l",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 180,
+     "u": "ml",
+     "item": "water",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the chickpea flour, the cumin, the chilli, salt and the water into a batter.",
+     "min": 6
+    },
+    {
+     "text": "Stir in the sliced onions and the chopped spinach.",
+     "min": 6
+    },
+    {
+     "text": "Fry spoonfuls in the vegetable oil at 180C for 4 minutes and serve with the yoghurt mixed with mint.",
+     "min": 14
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Gamble's sesame tuna bowls",
+   "course": "m",
+   "prep_min": 30,
+   "cook_min": 20,
+   "make_ahead": "Whisk the dressing up to 2 days ahead in the fridge and cook the rice up to 3 hours ahead; sear the tuna and slice the avocado just before serving",
+   "ingredients": [
+    {
+     "q": 2,
+     "u": "cup",
+     "item": "sushi rice",
+     "aisle": "Pantry"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "rice vinegar, to taste",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 600,
+     "u": "g",
+     "item": "sashimi-grade tuna steaks",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "sesame seeds",
+     "aisle": "Pantry"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "soy sauce, to taste",
+     "aisle": "Pantry"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "sesame oil, to taste",
+     "aisle": "Pantry"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "wasabi paste, to taste",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "frozen edamame",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "avocados",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "continental cucumber",
+     "aisle": "Produce"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "pickled ginger, to taste",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cook the sushi rice and season with the rice vinegar and the sugar.",
+     "min": 15
+    },
+    {
+     "text": "Coat the tuna steaks in the mixed sesame seeds.",
+     "min": 7
+    },
+    {
+     "text": "Sear in a very hot oiled pan 45 seconds a side and slice.",
+     "min": 6
+    },
+    {
+     "text": "Whisk the soy, the rice vinegar, the sesame oil and a little wasabi.",
+     "min": 7
+    },
+    {
+     "text": "Boil the frozen edamame 3 minutes.",
+     "min": 7
+    },
+    {
+     "text": "Build bowls with rice, tuna, sliced avocado, cucumber, edamame and pickled ginger and spoon over the dressing.",
+     "min": 7
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Lion versus tuna sesame tofu bowls",
+     "prep_min": 30,
+     "cook_min": 19,
+     "make_ahead": "Whisk the dressing up to 2 days ahead in the fridge and cook the rice up to 3 hours ahead; coat and sear the tofu just before serving",
+     "ingredients": [
+      {
+       "q": 2,
+       "u": "cup",
+       "item": "sushi rice",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "tbsp",
+       "item": "rice vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "sugar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 600,
+       "u": "g",
+       "item": "firm tofu, in 4 thick slabs",
+       "aisle": "Produce"
+      },
+      {
+       "q": 60,
+       "u": "g",
+       "item": "sesame seeds",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "sesame oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "wasabi paste",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 200,
+       "u": "g",
+       "item": "frozen edamame",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "avocados",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "continental cucumber",
+       "aisle": "Produce"
+      },
+      {
+       "q": 40,
+       "u": "g",
+       "item": "pickled ginger",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Cook the sushi rice and season with 3 tbsp of the rice vinegar and the sugar.",
+       "min": 15
+      },
+      {
+       "text": "Pat the tofu dry, brush with a little of the soy and press into the sesame seeds.",
+       "min": 7
+      },
+      {
+       "text": "Sear in the hot oil for 2 minutes a side until golden and slice.",
+       "min": 8
+      },
+      {
+       "text": "Whisk the rest of the soy and rice vinegar with the sesame oil and wasabi.",
+       "min": 5
+      },
+      {
+       "text": "Boil the frozen edamame 3 minutes.",
+       "min": 7
+      },
+      {
+       "text": "Build bowls with rice, tofu, sliced avocado, cucumber, edamame and pickled ginger and spoon over the dressing.",
+       "min": 7
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Bike messenger brownies",
+   "course": "w",
+   "prep_min": 15,
+   "cook_min": 58,
+   "make_ahead": "Bake up to 3 days ahead, cool completely and keep airtight; cut on the day",
+   "ingredients": [
+    {
+     "q": 200,
+     "u": "g",
+     "item": "dark chocolate",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 180,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 30,
+     "u": "g",
+     "item": "cocoa",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Melt the dark chocolate with the butter.",
+     "min": 6
+    },
+    {
+     "text": "Whisk in the sugar and the eggs, then fold in the flour and the cocoa.",
+     "min": 6
+    },
+    {
+     "text": "Bake in a lined 20cm tin at 170C for 28 minutes and cool before cutting.",
+     "min": 61
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Gator's cherry limeade",
+   "course": "d",
+   "prep_min": 5,
+   "cook_min": 0,
+   "make_ahead": "Squeeze the limes ahead; build to serve",
+   "ingredients": [
+    {
+     "q": 4,
+     "u": "",
+     "item": "limes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 80,
+     "u": "ml",
+     "item": "cherry syrup",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 600,
+     "u": "ml",
+     "item": "soda water",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "cocktail cherries",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bag ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Stir the lime juice with the cherry syrup.",
+     "min": 2
+    },
+    {
+     "text": "Pour over crushed ice, top with soda and add a cherry.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": true
+  }
+ ]
+}

@@ -1,0 +1,403 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Jambon-beurre baguette bites",
+   "course": "s",
+   "prep_min": 10,
+   "cook_min": 5,
+   "make_ahead": "Best eaten the day they are made",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "",
+     "item": "baguette",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "soft cultured butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "thinly sliced leg ham",
+     "aisle": "Meat"
+    },
+    {
+     "q": 8,
+     "u": "",
+     "item": "cornichons, sliced",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "pinch cracked black pepper",
+     "aisle": "Spices"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "Dijon mustard",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Warm the baguette at 200C and cool slightly.",
+     "min": 5
+    },
+    {
+     "text": "Split lengthways and spread both sides generously with butter. Lay the ham inside, add cornichons and pepper.",
+     "min": 5
+    },
+    {
+     "text": "Close, press firmly and cut into 12 pieces. Serve with Dijon on the side.",
+     "min": 5
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Champignon-beurre baguette bites",
+     "prep_min": 10,
+     "cook_min": 15,
+     "make_ahead": "Best eaten the day they are made",
+     "ingredients": [
+      {
+       "q": 300,
+       "u": "g",
+       "item": "Swiss brown mushrooms, sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 20,
+       "u": "g",
+       "item": "butter, extra, for the mushrooms",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "sprigs thyme",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "pinch salt",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "baguette",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 80,
+       "u": "g",
+       "item": "soft cultured butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 8,
+       "u": "",
+       "item": "cornichons, sliced",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "pinch cracked black pepper",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "Dijon mustard",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Fry the mushrooms in the extra butter with the thyme and salt until golden, then cool.",
+       "min": 10
+      },
+      {
+       "text": "Warm the baguette at 200C and cool slightly.",
+       "min": 5
+      },
+      {
+       "text": "Split lengthways and spread both sides generously with the cultured butter. Lay the mushrooms inside, add cornichons and pepper.",
+       "min": 5
+      },
+      {
+       "text": "Close, press firmly and cut into 12 pieces. Serve with Dijon on the side.",
+       "min": 5
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Olives and cornichons",
+   "course": "s",
+   "prep_min": 5,
+   "cook_min": 5,
+   "make_ahead": "Best served warm",
+   "ingredients": [
+    {
+     "q": 300,
+     "u": "g",
+     "item": "mixed olives",
+     "aisle": "Deli"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "olive oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "orange",
+     "aisle": "Produce"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "sprigs thyme",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "garlic clove, crushed",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "jar cornichons",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "jar pickled onions",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Peel a few strips of orange peel.",
+     "min": 3
+    },
+    {
+     "text": "Warm the olives gently in the oil with the peel, thyme and garlic.",
+     "min": 5
+    },
+    {
+     "text": "Tip into a bowl and serve with cornichons and pickled onions in little dishes.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Tony's spaghetti",
+   "course": "m",
+   "prep_min": 10,
+   "cook_min": 40,
+   "make_ahead": "Sauce up to 2 days ahead",
+   "ingredients": [
+    {
+     "q": 4,
+     "u": "",
+     "item": "garlic cloves, sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "tbsp",
+     "item": "olive oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "tins San Marzano tomatoes",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 500,
+     "u": "g",
+     "item": "spaghetti",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch basil",
+     "aisle": "Produce"
+    },
+    {
+     "q": 30,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "parmesan, grated",
+     "aisle": "Dairy"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "salt, to taste",
+     "aisle": "Spices"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Slice the garlic and cook gently in the oil.",
+     "min": 10
+    },
+    {
+     "text": "Crush the tomatoes by hand, add with a good pinch of salt and simmer.",
+     "min": 25
+    },
+    {
+     "text": "Cook the spaghetti, toss through the sauce with basil and butter, and finish with parmesan.",
+     "min": 10
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Potted plant dirt cups",
+   "course": "w",
+   "prep_min": 25,
+   "cook_min": 180,
+   "make_ahead": "Make the day before, keep chilled",
+   "ingredients": [
+    {
+     "q": 200,
+     "u": "g",
+     "item": "dark chocolate",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 300,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "chocolate biscuits, crushed",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch mint",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Melt the chocolate and cool slightly, then whisk in the yolks.",
+     "min": 8
+    },
+    {
+     "text": "Whip the cream and whites separately, then fold both through the chocolate.",
+     "min": 10
+    },
+    {
+     "text": "Layer in four small cups with the crushed biscuits as soil.",
+     "min": 7
+    },
+    {
+     "text": "Chill until set, then plant a mint sprig in each.",
+     "min": 180
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Léon's malted vanilla milkshake",
+   "course": "d",
+   "prep_min": 5,
+   "cook_min": 15,
+   "make_ahead": "Best made fresh",
+   "ingredients": [
+    {
+     "q": 600,
+     "u": "ml",
+     "item": "cold full cream milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 750,
+     "u": "ml",
+     "item": "vanilla ice cream",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 4,
+     "u": "tbsp",
+     "item": "malted milk powder, for the shake",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "honey",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "malted milk powder, for dusting",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Chill 4 tall glasses in the freezer.",
+     "min": 15
+    },
+    {
+     "text": "Blend the milk, ice cream, the 4 tbsp malted milk powder and honey until thick and smooth.",
+     "min": 5
+    },
+    {
+     "text": "Pour into the frosted glasses and dust with the 2 tbsp malted milk powder for dusting.",
+     "min": 0
+    }
+   ],
+   "veg": true,
+   "af": true
+  }
+ ]
+}

@@ -1,0 +1,542 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Chocolate peanut butter buckeyes",
+   "course": "w",
+   "prep_min": 30,
+   "cook_min": 50,
+   "make_ahead": "Up to 5 days chilled",
+   "ingredients": [
+    {
+     "q": 250,
+     "u": "g",
+     "item": "smooth peanut butter",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "butter, soft",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "icing sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "dark chocolate",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Beat the peanut butter with the butter and icing sugar.",
+     "min": 8
+    },
+    {
+     "text": "Roll into 24 small balls and chill.",
+     "min": 30
+    },
+    {
+     "text": "Melt the chocolate.",
+     "min": 5
+    },
+    {
+     "text": "Dip each ball on a toothpick, leaving a round of peanut butter showing at the top.",
+     "min": 10
+    },
+    {
+     "text": "Set on baking paper in the fridge.",
+     "min": 20
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Helen's fryer-on wings",
+   "course": "s",
+   "prep_min": 15,
+   "cook_min": 735,
+   "make_ahead": "Dry the wings overnight",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "chicken wings",
+     "aisle": "Meat"
+    },
+    {
+     "q": 80,
+     "u": "ml",
+     "item": "hot sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 40,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "blue cheese",
+     "aisle": "Deli"
+    },
+    {
+     "q": 125,
+     "u": "g",
+     "item": "sour cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "celery sticks",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Pat the wings dry and leave uncovered in the fridge overnight.",
+     "min": 660
+    },
+    {
+     "text": "Bake on a rack at 220C, turning once, until crisp.",
+     "min": 45
+    },
+    {
+     "text": "Melt the butter with the hot sauce and toss the wings through.",
+     "min": 5
+    },
+    {
+     "text": "Mash the blue cheese into the sour cream for a dip.",
+     "min": 5
+    },
+    {
+     "text": "Serve with celery sticks.",
+     "min": 2
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Diner oyster mushroom wings",
+     "prep_min": 10,
+     "cook_min": 25,
+     "make_ahead": "Make the blue cheese dip up to 2 days ahead and keep it covered in the fridge; trim the mushrooms and cut the celery up to 1 day ahead. Fry and toss just before serving.",
+     "ingredients": [
+      {
+       "q": 600,
+       "u": "g",
+       "item": "oyster mushrooms",
+       "aisle": "Produce"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "salt",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 80,
+       "u": "ml",
+       "item": "hot sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 40,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 80,
+       "u": "g",
+       "item": "blue cheese",
+       "aisle": "Deli"
+      },
+      {
+       "q": 125,
+       "u": "g",
+       "item": "sour cream",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "celery sticks",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Trim the oyster mushrooms into thick clusters.",
+       "min": 4
+      },
+      {
+       "text": "Heat the vegetable oil in a large frying pan over high heat, add the mushrooms in batches, press down with a plate and fry for 5 minutes each side until crisp. Season with the salt.",
+       "min": 16
+      },
+      {
+       "text": "Melt the butter with the hot sauce and toss the mushrooms through.",
+       "min": 3
+      },
+      {
+       "text": "Mash the blue cheese into the sour cream for a dip and serve with the celery sticks.",
+       "min": 4
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Cincinnati chilli spaghetti",
+   "course": "m",
+   "prep_min": 20,
+   "cook_min": 120,
+   "make_ahead": "Chilli keeps up to 3 days chilled or 3 months frozen; reheat and cook the spaghetti fresh",
+   "ingredients": [
+    {
+     "q": 600,
+     "u": "g",
+     "item": "beef mince",
+     "aisle": "Meat"
+    },
+    {
+     "q": 750,
+     "u": "ml",
+     "item": "water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "onion, diced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 400,
+     "u": "g",
+     "item": "crushed tomatoes",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tsp",
+     "item": "chilli powder",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "ground cinnamon",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "ground cumin",
+     "aisle": "Spices"
+    },
+    {
+     "q": 0.5,
+     "u": "tsp",
+     "item": "ground allspice",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "Worcestershire sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 15,
+     "u": "g",
+     "item": "dark chocolate",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 400,
+     "u": "g",
+     "item": "spaghetti",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "cheddar, finely grated",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Simmer the mince in the water, breaking it up fine.",
+     "min": 10
+    },
+    {
+     "text": "Add the onion, tomatoes, chilli powder, cinnamon, cumin, allspice, Worcestershire and chocolate.",
+     "min": 5
+    },
+    {
+     "text": "Simmer until thick.",
+     "min": 90
+    },
+    {
+     "text": "Cook the spaghetti.",
+     "min": 12
+    },
+    {
+     "text": "Ladle the chilli over the spaghetti and pile the cheddar on top.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Cincinnati chilli spaghetti (vegetarian)",
+     "prep_min": 20,
+     "cook_min": 48,
+     "make_ahead": "Make the chilli up to 3 days ahead in the fridge or 2 months ahead frozen; reheat and cook the spaghetti fresh",
+     "ingredients": [
+      {
+       "q": 500,
+       "u": "g",
+       "item": "plant-based mince",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 750,
+       "u": "ml",
+       "item": "vegetable stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "onion, diced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 400,
+       "u": "g",
+       "item": "crushed tomatoes",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tsp",
+       "item": "chilli powder",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "ground cinnamon",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "ground cumin",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 0.5,
+       "u": "tsp",
+       "item": "ground allspice",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 15,
+       "u": "g",
+       "item": "dark chocolate",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 400,
+       "u": "g",
+       "item": "spaghetti",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 200,
+       "u": "g",
+       "item": "cheddar, finely grated",
+       "aisle": "Dairy"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Fry the plant-based mince in the oil, breaking it up fine.",
+       "min": 8
+      },
+      {
+       "text": "Add the stock, onion, tomatoes, chilli powder, cinnamon, cumin, allspice, soy sauce and chocolate.",
+       "min": 5
+      },
+      {
+       "text": "Simmer until thick.",
+       "min": 40
+      },
+      {
+       "text": "Cook the spaghetti.",
+       "min": 12
+      },
+      {
+       "text": "Ladle the chilli over the spaghetti and pile the cheddar on top.",
+       "min": 3
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Diner cherry lattice pie",
+   "course": "w",
+   "prep_min": 30,
+   "cook_min": 110,
+   "make_ahead": "Up to 1 day",
+   "ingredients": [
+    {
+     "q": 800,
+     "u": "g",
+     "item": "frozen cherries, pitted",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 170,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "cornflour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 0.5,
+     "u": "",
+     "item": "lemon, juiced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "sheets sweet shortcrust pastry",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "egg, beaten",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "l",
+     "item": "vanilla ice cream",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Toss the cherries with most of the sugar, cornflour and lemon juice.",
+     "min": 5
+    },
+    {
+     "text": "Line a 23cm pie dish with two pastry sheets and fill with the cherries.",
+     "min": 10
+    },
+    {
+     "text": "Cut the remaining sheets into strips and weave a lattice on top.",
+     "min": 10
+    },
+    {
+     "text": "Brush with egg and sprinkle with the remaining sugar.",
+     "min": 3
+    },
+    {
+     "text": "Bake at 190C until bubbling.",
+     "min": 50
+    },
+    {
+     "text": "Cool and serve with ice cream.",
+     "min": 60
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Fresh-squeezed lemonade",
+   "course": "d",
+   "prep_min": 5,
+   "cook_min": 0,
+   "make_ahead": "Make the lemon syrup up to a day ahead; top with soda to serve",
+   "ingredients": [
+    {
+     "q": 6,
+     "u": "",
+     "item": "lemons",
+     "aisle": "Produce"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 800,
+     "u": "ml",
+     "item": "soda water",
+     "aisle": "Drinks"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Stir the juice of 5 lemons with the sugar until it dissolves.",
+     "min": 3
+    },
+    {
+     "text": "Pour over ice in 4 tall glasses, top with soda and add a lemon wheel.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": true
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "text": {
+  "veg": [
+   [
+    "Clam chowder, cup",
+    "Corn chowder, cup"
+   ],
+   [
+    "Clams, potato and bacon in cream. Oyster crackers.",
+    "Oyster mushrooms, potato and smoked tofu in cream. Oyster crackers."
+   ],
+   [
+    "Academy fish and chips",
+    "Academy haloumi and chips"
+   ],
+   [
+    "White fish in lager batter, chips, minted mushy peas.",
+    "Haloumi in lager batter, chips, minted mushy peas."
+   ],
+   [
+    "Staties’ steak tips",
+    "Staties’ portobello"
+   ],
+   [
+    "Marinated sirloin, grilled onions, baked potato.",
+    "Marinated portobello, grilled onions, baked potato."
+   ],
+   [
+    "Mr C’s lobster",
+    "Mr C’s ravioli"
+   ],
+   [
+    "Split and grilled, drawn butter. Knock first.",
+    "Ricotta, brown butter and sage. Robe optional."
+   ],
+   [
+    "White fish in lager batter, chips, minted mushy peas, malt vinegar.",
+    "Haloumi in lager batter, chips, minted mushy peas, malt vinegar."
+   ]
+  ],
+  "af": [
+   [
+    "White fish in lager batter, chips, minted mushy peas.",
+    "White fish in alcohol-free lager batter, chips, minted mushy peas."
+   ]
+  ],
+  "veg_af": [
+   [
+    "White fish in lager batter, chips, minted mushy peas.",
+    "Haloumi in soda batter, chips, minted mushy peas."
+   ]
+  ]
+ }
+}

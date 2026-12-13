@@ -1,0 +1,624 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Charles's running late canapés",
+   "course": "s",
+   "prep_min": 16,
+   "cook_min": 8,
+   "make_ahead": "Blanch the asparagus up to 1 day ahead and keep chilled; wrap, grill and top the blinis on the night",
+   "ingredients": [
+    {
+     "q": 16,
+     "u": "",
+     "item": "blinis",
+     "aisle": "Deli"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "smoked salmon",
+     "aisle": "Deli"
+    },
+    {
+     "q": 200,
+     "u": "ml",
+     "item": "crème fraîche",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch dill",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch asparagus",
+     "aisle": "Produce"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "prosciutto",
+     "aisle": "Deli"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Trim the asparagus and blanch for a minute.",
+     "min": 4
+    },
+    {
+     "text": "Wrap each spear in prosciutto and grill until crisp.",
+     "min": 7
+    },
+    {
+     "text": "Top the blinis with crème fraîche, salmon and dill.",
+     "min": 10
+    },
+    {
+     "text": "Arrange both on trays.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Charles's running late canapés (vegetarian)",
+     "prep_min": 22,
+     "cook_min": 10,
+     "make_ahead": "Blanch the asparagus and slice and dress the beetroot up to 1 day ahead and keep chilled; wrap, grill and top the blinis on the night",
+     "ingredients": [
+      {
+       "q": 16,
+       "u": "",
+       "item": "blinis",
+       "aisle": "Deli"
+      },
+      {
+       "q": 200,
+       "u": "g",
+       "item": "cooked beetroot",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "lemon",
+       "aisle": "Produce"
+      },
+      {
+       "q": 200,
+       "u": "ml",
+       "item": "crème fraîche",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bunch dill",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bunch asparagus",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "small eggplant",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "smoked paprika",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Trim the asparagus, blanch for a minute and drain.",
+       "min": 4
+      },
+      {
+       "text": "Shave the eggplant lengthways into thin strips with a peeler and brush with the oil and paprika.",
+       "min": 5
+      },
+      {
+       "text": "Wrap each spear in a strip of eggplant and grill until crisp.",
+       "min": 8
+      },
+      {
+       "text": "Slice the beetroot very thin and dress with lemon juice.",
+       "min": 4
+      },
+      {
+       "text": "Top the blinis with crème fraîche, beetroot and dill.",
+       "min": 8
+      },
+      {
+       "text": "Arrange both on trays.",
+       "min": 3
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Goat's cheese oatcakes",
+   "course": "s",
+   "prep_min": 12,
+   "cook_min": 50,
+   "make_ahead": "Roast the beetroot up to 2 days ahead and keep chilled",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "",
+     "item": "packet oatcakes",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "soft goat's cheese",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "beetroot",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch thyme",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "jar honey",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Wrap the beetroot in foil and roast at 200C until tender.",
+     "min": 50
+    },
+    {
+     "text": "Cool, peel and slice the beetroot thin.",
+     "min": 5
+    },
+    {
+     "text": "Spread the oatcakes with goat's cheese.",
+     "min": 4
+    },
+    {
+     "text": "Top with beetroot and thyme leaves, drizzle with honey and lay on a slate.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "English wedding roast beef",
+   "course": "m",
+   "prep_min": 35,
+   "cook_min": 105,
+   "make_ahead": "Make the batter up to 1 day ahead and keep chilled; roast the beef and bake the puddings on the day",
+   "ingredients": [
+    {
+     "q": 1.5,
+     "u": "kg",
+     "item": "beef topside",
+     "aisle": "Meat"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 300,
+     "u": "ml",
+     "item": "full cream milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "potatoes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 500,
+     "u": "ml",
+     "item": "beef stock",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Season the beef. Whisk the flour, eggs and milk into a batter and rest it.",
+     "min": 15
+    },
+    {
+     "text": "Roast the beef at 200C to medium.",
+     "min": 70
+    },
+    {
+     "text": "Peel and chop the potatoes, toss them in some of the vegetable oil and put them in alongside.",
+     "min": 10
+    },
+    {
+     "text": "Rest the beef. Heat the muffin tins with the rest of the vegetable oil.",
+     "min": 15
+    },
+    {
+     "text": "Pour in the batter and bake.",
+     "min": 20
+    },
+    {
+     "text": "Make gravy from the pan juices and stock.",
+     "min": 10
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "English wedding nut roast",
+     "prep_min": 45,
+     "cook_min": 85,
+     "make_ahead": "Shape the nut roast up to 1 day ahead, keep chilled",
+     "ingredients": [
+      {
+       "q": 150,
+       "u": "g",
+       "item": "mixed nuts, chopped",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 250,
+       "u": "g",
+       "item": "mushrooms, finely chopped",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "onion, diced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 400,
+       "u": "g",
+       "item": "can brown lentils, drained",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "fresh breadcrumbs",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "cheddar, grated",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "dried thyme",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 170,
+       "u": "g",
+       "item": "plain flour, 150g for the batter and 20g for the gravy",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 5,
+       "u": "",
+       "item": "eggs, 3 for the batter and 2 for the roast",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 300,
+       "u": "ml",
+       "item": "full cream milk",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "potatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 4,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 20,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 500,
+       "u": "ml",
+       "item": "vegetable stock",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Whisk 150 g of the flour, 3 eggs and the milk into a batter and rest it.",
+       "min": 15
+      },
+      {
+       "text": "Fry the onion and mushrooms in 1 tbsp of the oil until dry, then mix with the lentils, nuts, breadcrumbs, 2 eggs, cheddar, thyme and 1 tbsp of the soy sauce. Press into a lined loaf tin.",
+       "min": 20
+      },
+      {
+       "text": "Roast the nut roast at 200C for 45 minutes until firm and browned.",
+       "min": 45
+      },
+      {
+       "text": "Peel and chop the potatoes and roast them in 2 tbsp of the oil alongside.",
+       "min": 10
+      },
+      {
+       "text": "Rest the nut roast. Heat the rest of the oil in muffin tins.",
+       "min": 10
+      },
+      {
+       "text": "Pour in the batter and bake.",
+       "min": 20
+      },
+      {
+       "text": "Melt the butter, stir in the rest of the flour, whisk in the stock and the rest of the soy sauce and simmer for gravy.",
+       "min": 10
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Four weddings lemon curd cake",
+   "course": "w",
+   "prep_min": 35,
+   "cook_min": 70,
+   "make_ahead": "Up to 2 days",
+   "ingredients": [
+    {
+     "q": 250,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon",
+     "aisle": "Produce"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "self-raising flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "jar lemon curd",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 300,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "icing sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "handful of fresh edible flowers",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 175C and prepare two tins. Beat the butter and sugar, add the eggs and lemon zest, then fold in the flour.",
+     "min": 15
+    },
+    {
+     "text": "Bake in two tins.",
+     "min": 30
+    },
+    {
+     "text": "Cool completely.",
+     "min": 40
+    },
+    {
+     "text": "Whip the cream and sandwich with lemon curd and cream.",
+     "min": 10
+    },
+    {
+     "text": "Ice white with icing sugar and water and decorate with flowers.",
+     "min": 10
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Gareth's waistcoat elderflower fizz",
+   "course": "d",
+   "prep_min": 12,
+   "cook_min": 0,
+   "make_ahead": "Chill the wine and sparkling water up to 1 day ahead and curl the cucumber ribbons up to 3 hours ahead; top up to serve",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "",
+     "item": "Lebanese cucumber",
+     "aisle": "Produce"
+    },
+    {
+     "q": 80,
+     "u": "ml",
+     "item": "elderflower cordial",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon",
+     "aisle": "Produce"
+    },
+    {
+     "q": 750,
+     "u": "ml",
+     "item": "sparkling wine",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 750,
+     "u": "ml",
+     "item": "sparkling water",
+     "aisle": "Drinks"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Peel the cucumber into long ribbons and curl one into each of four glasses.",
+     "min": 6
+    },
+    {
+     "text": "Add cordial and a squeeze of lemon to each.",
+     "min": 3
+    },
+    {
+     "text": "Top slowly with cold sparkling wine.",
+     "min": 2
+    },
+    {
+     "text": "For drivers, use sparkling water and a little extra cordial.",
+     "min": 1
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Gareth's waistcoat elderflower fizz",
+     "prep_min": 12,
+     "cook_min": 0,
+     "make_ahead": "Chill the sparkling wine up to 1 day ahead and curl the cucumber ribbons up to 3 hours ahead; top up to serve",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "",
+       "item": "Lebanese cucumber",
+       "aisle": "Produce"
+      },
+      {
+       "q": 80,
+       "u": "ml",
+       "item": "elderflower cordial",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "lemon",
+       "aisle": "Produce"
+      },
+      {
+       "q": 750,
+       "u": "ml",
+       "item": "alcohol-free sparkling wine",
+       "aisle": "Drinks"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Peel the cucumber into long ribbons and curl one into each of four glasses.",
+       "min": 6
+      },
+      {
+       "text": "Add cordial and a squeeze of lemon to each.",
+       "min": 3
+      },
+      {
+       "text": "Top slowly with cold alcohol-free sparkling wine.",
+       "min": 3
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

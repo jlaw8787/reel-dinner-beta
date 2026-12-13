@@ -1,0 +1,126 @@
+{
+ "s": [
+  {
+   "n": "Moscow cabbage pirozhki",
+   "note": "Soft baked buns filled with buttery cabbage, onion, egg and dill.",
+   "how": "Mix 500g plain flour, 7g dried yeast, 1 tbsp caster sugar and 1 tsp salt with 250ml warm milk, 60g melted butter and 1 egg, and knead for 10 minutes until smooth. Cover and prove for an hour until doubled. Meanwhile boil 2 eggs for 9 minutes, and cook 500g finely shredded white cabbage and 1 diced onion slowly in 40g butter for 25 minutes until soft and sweet. Season with 0.5 tsp salt and 0.5 tsp pepper, cool, then mix in the chopped eggs and 2 tbsp chopped dill. Divide the dough into 16, flatten each, fill, pinch closed and set seam side down on lined trays. Rest 15 minutes, brush with beaten egg and bake at 200C for 18 minutes until golden.",
+   "shop": [
+    "500g plain flour@Pantry",
+    "7g dried yeast@Pantry",
+    "1 packet caster sugar@Pantry",
+    "1 box salt@Pantry",
+    "250ml milk@Dairy",
+    "100g butter@Dairy",
+    "3 eggs@Dairy",
+    "500g white cabbage@Produce",
+    "1 onion@Produce",
+    "1 jar black pepper@Spices",
+    "1 bunch dill@Produce"
+   ]
+  },
+  {
+   "n": "Train carriage herring on black bread",
+   "note": "Pickled herring on buttered rye with red onion and dill, a cold bite for the siding.",
+   "how": "Butter 8 slices of dark rye bread and cut each in half. Lay a piece of pickled herring on each with thin red onion rings and dill. Grind over black pepper and serve cold.",
+   "shop": [
+    "1 loaf dark rye bread@Bakery",
+    "40g butter@Dairy",
+    "300g pickled herring fillets@Deli",
+    "1 red onion@Produce",
+    "1 bunch dill@Produce"
+   ]
+  }
+ ],
+ "m": [
+  {
+   "n": "Kremlin chicken Kiev with buttered peas",
+   "note": "Crumbed chicken breast round a core of garlic butter, with buttered peas, cut at the table.",
+   "how": "Mash 100g soft butter with 2 crushed garlic cloves and chopped parsley, roll into a log and freeze 20 minutes. Butterfly 4 chicken breasts, pound thin, wrap each round a quarter of the butter and chill. Dip in flour, beaten egg and breadcrumbs twice, fry until golden then bake at 200C for 15 minutes. Serve with buttered peas.",
+   "shop": [
+    "4 chicken breasts@Meat",
+    "100g butter@Dairy",
+    "1 garlic bulb@Produce",
+    "1 bunch flat-leaf parsley@Produce",
+    "50g plain flour@Pantry",
+    "3 eggs@Dairy",
+    "150g dried breadcrumbs@Pantry",
+    "500ml vegetable oil@Pantry",
+    "500g frozen peas@Frozen"
+   ]
+  }
+ ],
+ "w": [
+  {
+   "n": "Siding syrniki with sour cream and jam",
+   "note": "Golden cottage cheese pancakes with sour cream and cherry jam, still warm from the pan.",
+   "how": "Mix 500g cottage cheese with 2 eggs, 3 tbsp sugar, a pinch of salt and 100g plain flour. Shape into 12 small thick rounds in more flour. Fry in butter over medium heat for 3 minutes a side until golden. Serve warm with sour cream and cherry jam.",
+   "shop": [
+    "500g cottage cheese@Dairy",
+    "2 eggs@Dairy",
+    "3 tbsp caster sugar@Pantry",
+    "150g plain flour@Pantry",
+    "40g butter@Dairy",
+    "200g sour cream@Dairy",
+    "1 jar cherry jam@Pantry"
+   ]
+  }
+ ],
+ "d": [
+  {
+   "n": "Samovar tea with lemon and jam",
+   "note": "Strong black tea poured hot over lemon, a spoon of jam on the side to stir in.",
+   "how": "Brew 4 tsp strong black tea leaves in 1 litre of boiling water for 4 minutes and strain. Pour into glasses with a slice of lemon in each, and serve with sugar cubes and a little dish of cherry jam to stir in.",
+   "shop": [
+    "1 box strong black tea@Pantry",
+    "2 lemons@Produce",
+    "1 box sugar cubes@Pantry",
+    "1 jar cherry jam@Pantry"
+   ]
+  }
+ ],
+ "shopping": [
+  "750g plain flour@Pantry",
+  "14g dried yeast@Pantry",
+  "1 box salt@Pantry",
+  "250ml milk@Dairy",
+  "100g butter@Dairy",
+  "3 eggs@Dairy",
+  "500g white cabbage@Produce",
+  "7 onions@Produce",
+  "1 jar black pepper@Spices",
+  "1 bunch dill@Produce",
+  "150g chickpea flour@Pantry",
+  "1 packet rice flour@Pantry",
+  "1 jar ground cumin@Spices",
+  "1 jar ground turmeric@Spices",
+  "1 jar chilli powder@Spices",
+  "1 green chilli@Produce",
+  "1 bunch coriander@Produce",
+  "200g Greek yoghurt@Dairy",
+  "1 bunch mint@Produce",
+  "4 limes@Produce",
+  "2l vegetable oil@Pantry",
+  "400g basmati rice@Pantry",
+  "1kg boneless lamb shoulder@Meat",
+  "4 garlic cloves@Produce",
+  "1 knob ginger@Produce",
+  "1 jar ground coriander@Spices",
+  "1 cinnamon stick@Spices",
+  "10 cardamom pods@Spices",
+  "2 dried limes@Spices",
+  "2 tomatoes@Produce",
+  "1 jar tomato paste@Pantry",
+  "50g slivered almonds@Pantry",
+  "50g sultanas@Pantry",
+  "1 jar saffron threads@Spices",
+  "1 packet cornflour@Pantry",
+  "1 jar ground cardamom@Spices",
+  "125ml date syrup@Pantry",
+  "1 packet sesame seeds@Pantry",
+  "60g caster sugar@Pantry",
+  "1 large mango@Produce",
+  "240ml gin@Bottle shop",
+  "1 bag ice@Frozen",
+  "400ml soda water@Drinks"
+ ]
+}

@@ -1,0 +1,506 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Sesame chilli edamame",
+   "course": "s",
+   "prep_min": 4,
+   "cook_min": 9,
+   "make_ahead": "Best boiled and tossed just before serving; mix the sesame oil and chilli flakes up to 2 days ahead",
+   "ingredients": [
+    {
+     "q": 500,
+     "u": "g",
+     "item": "frozen edamame",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "salt, for the water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "sesame oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 0.25,
+     "u": "tsp",
+     "item": "chilli flakes",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "sea salt flakes",
+     "aisle": "Spices"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Bring a pot of salted water to the boil.",
+     "min": 5
+    },
+    {
+     "text": "Boil the edamame and drain.",
+     "min": 4
+    },
+    {
+     "text": "Toss while hot with sesame oil, chilli flakes and sea salt.",
+     "min": 2
+    },
+    {
+     "text": "Pile into small bowls.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Ham and gruyère crêpes",
+   "course": "s",
+   "prep_min": 18,
+   "cook_min": 78,
+   "make_ahead": "Batter up to 1 day, keep chilled",
+   "ingredients": [
+    {
+     "q": 150,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 375,
+     "u": "ml",
+     "item": "milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "leg ham",
+     "aisle": "Deli"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "gruyère, grated",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Whisk the flour, eggs and milk into a smooth batter.",
+     "min": 5
+    },
+    {
+     "text": "Rest the batter.",
+     "min": 60
+    },
+    {
+     "text": "Melt the butter and cook thin crepes in a pan, brushing it with a little butter each time.",
+     "min": 15
+    },
+    {
+     "text": "Fill each with ham and gruyère and fold into quarters.",
+     "min": 6
+    },
+    {
+     "text": "Crisp again in the pan.",
+     "min": 8
+    },
+    {
+     "text": "Cut into triangles and serve hot.",
+     "min": 2
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Mushroom and gruyère crêpes (vegetarian)",
+     "prep_min": 18,
+     "cook_min": 86,
+     "make_ahead": "Batter up to 1 day, keep chilled",
+     "ingredients": [
+      {
+       "q": 150,
+       "u": "g",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "eggs",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 375,
+       "u": "ml",
+       "item": "milk",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 60,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 250,
+       "u": "g",
+       "item": "Swiss brown mushrooms, sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 60,
+       "u": "g",
+       "item": "baby spinach",
+       "aisle": "Produce"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "vegetarian gruyère-style cheese, grated",
+       "aisle": "Dairy"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Whisk the flour, eggs and milk into a smooth batter.",
+       "min": 5
+      },
+      {
+       "text": "Rest the batter.",
+       "min": 60
+      },
+      {
+       "text": "Fry the mushrooms in a little of the butter until golden, then stir in the spinach until wilted.",
+       "min": 8
+      },
+      {
+       "text": "Cook thin crepes in a buttered pan.",
+       "min": 15
+      },
+      {
+       "text": "Fill each with the mushrooms, spinach and cheese and fold into quarters.",
+       "min": 6
+      },
+      {
+       "text": "Crisp again in the pan.",
+       "min": 8
+      },
+      {
+       "text": "Cut into triangles and serve hot.",
+       "min": 2
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Porto Corsa shrimp pasta",
+   "course": "m",
+   "prep_min": 15,
+   "cook_min": 21,
+   "make_ahead": "Peel the prawns and chop the parsley up to 1 day ahead and keep chilled; cook the sauce and pasta on the night",
+   "ingredients": [
+    {
+     "q": 500,
+     "u": "g",
+     "item": "spaghetti",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 400,
+     "u": "g",
+     "item": "green prawns",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "garlic cloves, crushed",
+     "aisle": "Produce"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "pinch of chilli flakes",
+     "aisle": "Spices"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "olive oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "cherry tomatoes, halved",
+     "aisle": "Produce"
+    },
+    {
+     "q": 100,
+     "u": "ml",
+     "item": "chicken stock",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 0.25,
+     "u": "cup",
+     "item": "parsley, chopped",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Peel the prawns, halve the tomatoes and chop the parsley.",
+     "min": 12
+    },
+    {
+     "text": "Boil the spaghetti until al dente.",
+     "min": 12
+    },
+    {
+     "text": "Soften the garlic and chilli in the olive oil.",
+     "min": 3
+    },
+    {
+     "text": "Add the prawns, tomatoes and stock and cook until the prawns turn pink.",
+     "min": 6
+    },
+    {
+     "text": "Toss through the spaghetti with the parsley.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Porto Corsa mushroom pasta",
+     "prep_min": 15,
+     "cook_min": 21,
+     "make_ahead": "Slice the mushrooms, halve the tomatoes and chop the parsley up to 1 day ahead and keep chilled; cook the sauce and pasta on the night",
+     "ingredients": [
+      {
+       "q": 500,
+       "u": "g",
+       "item": "spaghetti",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 400,
+       "u": "g",
+       "item": "king brown mushrooms",
+       "aisle": "Produce"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "garlic cloves, crushed",
+       "aisle": "Produce"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "pinch of chilli flakes",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 250,
+       "u": "g",
+       "item": "cherry tomatoes, halved",
+       "aisle": "Produce"
+      },
+      {
+       "q": 100,
+       "u": "ml",
+       "item": "vegetable stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 0.25,
+       "u": "cup",
+       "item": "parsley, chopped",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Slice the mushrooms into thick coins, halve the tomatoes and chop the parsley.",
+       "min": 12
+      },
+      {
+       "text": "Boil the spaghetti until al dente.",
+       "min": 12
+      },
+      {
+       "text": "Sear the mushrooms in the olive oil until golden, then add the garlic and chilli.",
+       "min": 6
+      },
+      {
+       "text": "Add the tomatoes and stock and cook until the tomatoes soften.",
+       "min": 3
+      },
+      {
+       "text": "Toss through the spaghetti with the parsley.",
+       "min": 3
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Pistachio ice cream",
+   "course": "w",
+   "prep_min": 10,
+   "cook_min": 0,
+   "make_ahead": "Toast and crush the pistachios up to 3 days ahead and store airtight; scoop and serve on the night",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "l",
+     "item": "pistachio ice cream",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "pistachios",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "honey",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Toast the pistachios in a dry pan, then crush.",
+     "min": 5
+    },
+    {
+     "text": "Scoop ice cream into chilled bowls.",
+     "min": 4
+    },
+    {
+     "text": "Scatter with pistachios and drizzle with honey.",
+     "min": 1
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Porto Corsa blood orange soda",
+   "course": "d",
+   "prep_min": 14,
+   "cook_min": 0,
+   "make_ahead": "Make the honey syrup up to 3 days ahead and the juice mix up to 1 day ahead, both chilled; add ice and sparkling water to serve",
+   "ingredients": [
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "honey",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "warm water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 400,
+     "u": "ml",
+     "item": "blood orange juice",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "orange",
+     "aisle": "Produce"
+    },
+    {
+     "q": 400,
+     "u": "ml",
+     "item": "cold sparkling water",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "sprigs mint",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "cup",
+     "item": "ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Stir the honey into the warm water to make a syrup.",
+     "min": 2
+    },
+    {
+     "text": "Mix the blood orange juice, lemon juice and syrup.",
+     "min": 3
+    },
+    {
+     "text": "Slice the orange thinly.",
+     "min": 3
+    },
+    {
+     "text": "Fill stemmed glasses with ice and an orange slice each, pour in the juice mix to half full and top with sparkling water.",
+     "min": 4
+    },
+    {
+     "text": "Finish with a mint sprig and serve straight away.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  }
+ ]
+}

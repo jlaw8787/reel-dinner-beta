@@ -1,0 +1,778 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Stone family pigs in blankets",
+   "course": "s",
+   "prep_min": 18,
+   "cook_min": 30,
+   "make_ahead": "Wrap up to 1 day ahead, roast fresh",
+   "ingredients": [
+    {
+     "q": 20,
+     "u": "",
+     "item": "chipolatas",
+     "aisle": "Meat"
+    },
+    {
+     "q": 10,
+     "u": "",
+     "item": "rashers streaky bacon",
+     "aisle": "Meat"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "maple syrup",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "cranberry sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "wholegrain mustard",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cut the bacon rashers in half and wrap each chipolata.",
+     "min": 15
+    },
+    {
+     "text": "Lay on a lined tray and roast at 200C, turning once, until crisp.",
+     "min": 25
+    },
+    {
+     "text": "Brush with maple syrup for the last few minutes.",
+     "min": 5
+    },
+    {
+     "text": "Mix the cranberry sauce with wholegrain mustard for dipping and serve hot on toothpicks.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Stone family vegetarian sausages in blankets",
+     "prep_min": 21,
+     "cook_min": 27,
+     "make_ahead": "Wrap up to 1 day ahead, roast fresh",
+     "ingredients": [
+      {
+       "q": 20,
+       "u": "",
+       "item": "vegetarian chipolatas",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "sheets puff pastry",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "egg, beaten",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "maple syrup",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "cranberry sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "wholegrain mustard",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Cut the pastry into 20 long strips and wrap one around each vegetarian chipolata.",
+       "min": 15
+      },
+      {
+       "text": "Lay on a lined tray and brush with egg.",
+       "min": 3
+      },
+      {
+       "text": "Roast at 200C until the pastry is puffed and golden.",
+       "min": 22
+      },
+      {
+       "text": "Brush with maple syrup for the last few minutes.",
+       "min": 5
+      },
+      {
+       "text": "Mix the cranberry sauce with wholegrain mustard for dipping and serve hot on toothpicks.",
+       "min": 3
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Dinner table garlic herb pull-apart",
+   "course": "s",
+   "prep_min": 20,
+   "cook_min": 23,
+   "make_ahead": "Prepare up to 1 day ahead, bake fresh",
+   "ingredients": [
+    {
+     "q": 500,
+     "u": "g",
+     "item": "crusty loaf",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "garlic cloves",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch of parsley",
+     "aisle": "Produce"
+    },
+    {
+     "q": 30,
+     "u": "g",
+     "item": "parmesan",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cut the loaf in deep diagonal slices every 2cm, without cutting through the base.",
+     "min": 8
+    },
+    {
+     "text": "Mash the soft butter with crushed garlic, parsley and parmesan.",
+     "min": 7
+    },
+    {
+     "text": "Push the butter into every cut and wrap in foil.",
+     "min": 5
+    },
+    {
+     "text": "Bake at 190C.",
+     "min": 15
+    },
+    {
+     "text": "Open the foil and bake until crisp and golden.",
+     "min": 8
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Ham, spinach and gruyère strata",
+   "course": "m",
+   "prep_min": 27,
+   "cook_min": 175,
+   "make_ahead": "Assemble the night before, bake fresh",
+   "ingredients": [
+    {
+     "q": 20,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 6,
+     "u": "",
+     "item": "thick slices day-old bread",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "leg ham",
+     "aisle": "Deli"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "baby spinach",
+     "aisle": "Produce"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "gruyère",
+     "aisle": "Deli"
+    },
+    {
+     "q": 6,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 500,
+     "u": "ml",
+     "item": "full cream milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "Dijon mustard",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "jar of tomato relish",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Butter a 2L baking dish.",
+     "min": 5
+    },
+    {
+     "text": "Tear the bread and layer with the diced ham, spinach and grated gruyère.",
+     "min": 15
+    },
+    {
+     "text": "Whisk the eggs with milk, Dijon, salt and pepper and pour over.",
+     "min": 5
+    },
+    {
+     "text": "Press down and cover.",
+     "min": 2
+    },
+    {
+     "text": "Chill for at least 2 hours or overnight.",
+     "min": 120
+    },
+    {
+     "text": "Bake at 180C until puffed and golden.",
+     "min": 45
+    },
+    {
+     "text": "Rest before serving with tomato relish.",
+     "min": 10
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Smoked tofu, spinach and gruyère strata",
+     "prep_min": 27,
+     "cook_min": 175,
+     "make_ahead": "Assemble the night before, bake fresh",
+     "ingredients": [
+      {
+       "q": 20,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 6,
+       "u": "",
+       "item": "thick slices day-old bread",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 200,
+       "u": "g",
+       "item": "smoked tofu",
+       "aisle": "Produce"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "baby spinach",
+       "aisle": "Produce"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "vegetarian gruyère-style cheese",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 6,
+       "u": "",
+       "item": "eggs",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 500,
+       "u": "ml",
+       "item": "full cream milk",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "Dijon mustard",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "jar of tomato relish",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Butter a 2L baking dish.",
+       "min": 5
+      },
+      {
+       "text": "Tear the bread and layer with the diced smoked tofu, spinach and grated gruyère.",
+       "min": 15
+      },
+      {
+       "text": "Whisk the eggs with milk, Dijon, salt and pepper and pour over. Press down and cover.",
+       "min": 7
+      },
+      {
+       "text": "Chill for at least 2 hours or overnight.",
+       "min": 120
+      },
+      {
+       "text": "Bake at 180C until puffed and golden.",
+       "min": 45
+      },
+      {
+       "text": "Rest before serving with tomato relish.",
+       "min": 10
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Sybil's lemon and thyme roast chicken",
+   "course": "m",
+   "prep_min": 20,
+   "cook_min": 75,
+   "make_ahead": "Make the garlic butter up to 3 days ahead; butter the chicken up to 1 day ahead and keep it in the fridge",
+   "ingredients": [
+    {
+     "q": 1.8,
+     "u": "kg",
+     "item": "whole chicken",
+     "aisle": "Meat"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "butter, soft",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "garlic cloves, crushed",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "small bunch thyme",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "lemons",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "potatoes, cut in chunks",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "olive oil",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the butter with the garlic, thyme leaves, zest of a lemon and salt.",
+     "min": 5
+    },
+    {
+     "text": "Push the butter under the chicken skin and put the halved lemons and thyme stalks in the cavity.",
+     "min": 8
+    },
+    {
+     "text": "Toss the potatoes with the oil and salt in a roasting tin and sit the chicken on top.",
+     "min": 5
+    },
+    {
+     "text": "Roast at 200C until the juices run clear.",
+     "min": 70
+    },
+    {
+     "text": "Rest for 10 minutes, then carve and spoon the pan juices over.",
+     "min": 10
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Sybil's lemon and thyme roast cauliflower",
+     "prep_min": 15,
+     "cook_min": 50,
+     "make_ahead": "Make the garlic butter up to 3 days ahead; roast on the night",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "",
+       "item": "large cauliflower",
+       "aisle": "Produce"
+      },
+      {
+       "q": 60,
+       "u": "g",
+       "item": "butter, soft",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "garlic cloves, crushed",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "small bunch thyme",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "lemons",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "potatoes, cut in chunks",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Mix the butter with the garlic, thyme leaves, zest of a lemon and salt.",
+       "min": 5
+      },
+      {
+       "text": "Boil the whole cauliflower for 6 minutes, drain well and rub all over with the butter.",
+       "min": 10
+      },
+      {
+       "text": "Roast at 200C on the oiled potatoes with the halved lemons, basting now and then, until deep golden.",
+       "min": 45
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Christmas morning cinnamon rolls",
+   "course": "w",
+   "prep_min": 33,
+   "cook_min": 52,
+   "make_ahead": "Roll the night before and chill, bake fresh",
+   "ingredients": [
+    {
+     "q": 500,
+     "u": "g",
+     "item": "pizza dough",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 90,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "brown sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tsp",
+     "item": "ground cinnamon",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 120,
+     "u": "g",
+     "item": "cream cheese",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "icing sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "vanilla extract",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Roll the dough into a 30 x 40cm rectangle.",
+     "min": 10
+    },
+    {
+     "text": "Spread with soft butter and sprinkle with brown sugar mixed with cinnamon.",
+     "min": 8
+    },
+    {
+     "text": "Roll up from the long side and cut into scrolls.",
+     "min": 7
+    },
+    {
+     "text": "Pack into a greased 24cm tin and cover.",
+     "min": 3
+    },
+    {
+     "text": "Rest until puffy.",
+     "min": 30
+    },
+    {
+     "text": "Bake at 190C until golden.",
+     "min": 22
+    },
+    {
+     "text": "Beat the cream cheese, butter, icing sugar and vanilla and spread over the warm scrolls.",
+     "min": 5
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Stone house eggnog latte",
+   "course": "d",
+   "prep_min": 9,
+   "cook_min": 18,
+   "make_ahead": "Eggnog base up to 1 day, keep chilled",
+   "ingredients": [
+    {
+     "q": 500,
+     "u": "ml",
+     "item": "full cream milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 150,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "cinnamon stick",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "vanilla extract",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 400,
+     "u": "ml",
+     "item": "brewed coffee",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "whole nutmeg",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 80,
+     "u": "ml",
+     "item": "brandy",
+     "aisle": "Bottle shop"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the milk with cream, sugar, cinnamon stick and vanilla until steaming.",
+     "min": 10
+    },
+    {
+     "text": "Whisk the egg yolks in a bowl and pour in the hot milk while whisking.",
+     "min": 5
+    },
+    {
+     "text": "Return to the pan and stir over low heat until slightly thick.",
+     "min": 3
+    },
+    {
+     "text": "Brew strong coffee and divide between mugs.",
+     "min": 5
+    },
+    {
+     "text": "Froth the eggnog milk, pour over and grate nutmeg on top.",
+     "min": 3
+    },
+    {
+     "text": "Add brandy to each mug if wanted.",
+     "min": 1
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Stone house eggnog latte",
+     "prep_min": 9,
+     "cook_min": 18,
+     "make_ahead": "Eggnog base up to 1 day, keep chilled",
+     "ingredients": [
+      {
+       "q": 500,
+       "u": "ml",
+       "item": "full cream milk",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 150,
+       "u": "ml",
+       "item": "thickened cream",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "caster sugar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "cinnamon stick",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "vanilla extract",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "eggs",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 400,
+       "u": "ml",
+       "item": "brewed coffee",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "whole nutmeg",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Heat the milk with cream, sugar, cinnamon stick and vanilla until steaming.",
+       "min": 10
+      },
+      {
+       "text": "Whisk the egg yolks in a bowl and pour in the hot milk while whisking.",
+       "min": 5
+      },
+      {
+       "text": "Return to the pan and stir over low heat until slightly thick.",
+       "min": 3
+      },
+      {
+       "text": "Brew strong coffee and divide between mugs.",
+       "min": 5
+      },
+      {
+       "text": "Froth the eggnog milk, pour over and grate nutmeg on top.",
+       "min": 3
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

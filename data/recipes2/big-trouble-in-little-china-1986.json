@@ -1,0 +1,1276 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Pork and chive dumplings",
+   "course": "s",
+   "prep_min": 40,
+   "cook_min": 15,
+   "make_ahead": "Uncooked up to 1 day, keep chilled",
+   "ingredients": [
+    {
+     "q": 400,
+     "u": "g",
+     "item": "pork mince",
+     "aisle": "Meat"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch garlic chives, chopped",
+     "aisle": "Produce"
+    },
+    {
+     "q": 10,
+     "u": "g",
+     "item": "ginger, grated",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "soy sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "Shaoxing wine",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "sesame oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 30,
+     "u": "",
+     "item": "dumpling wrappers",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "ml",
+     "item": "water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "black vinegar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "chilli oil",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the pork with the chives, ginger, soy, Shaoxing and sesame oil.",
+     "min": 8
+    },
+    {
+     "text": "Pleat spoonfuls into the dumpling wrappers.",
+     "min": 32
+    },
+    {
+     "text": "Fry until the bottoms crisp.",
+     "min": 5
+    },
+    {
+     "text": "Add the water and steam with the lid on.",
+     "min": 4
+    },
+    {
+     "text": "Serve with vinegar and chilli oil.",
+     "min": 6
+    }
+   ],
+   "veg": false,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Pork and chive dumplings",
+     "prep_min": 40,
+     "cook_min": 15,
+     "make_ahead": "Uncooked up to 1 day, keep chilled",
+     "ingredients": [
+      {
+       "q": 400,
+       "u": "g",
+       "item": "pork mince",
+       "aisle": "Meat"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bunch garlic chives, chopped",
+       "aisle": "Produce"
+      },
+      {
+       "q": 10,
+       "u": "g",
+       "item": "ginger, grated",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "chicken stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "sesame oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 30,
+       "u": "",
+       "item": "dumpling wrappers",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 100,
+       "u": "ml",
+       "item": "water",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "black vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "chilli oil",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Mix the pork with the chives, ginger, soy, chicken stock and sesame oil.",
+       "min": 8
+      },
+      {
+       "text": "Pleat spoonfuls into the dumpling wrappers.",
+       "min": 32
+      },
+      {
+       "text": "Fry until the bottoms crisp.",
+       "min": 5
+      },
+      {
+       "text": "Add the water and steam with the lid on.",
+       "min": 4
+      },
+      {
+       "text": "Serve with vinegar and chilli oil.",
+       "min": 6
+      }
+     ]
+    },
+    "veg": {
+     "n": "Mushroom and chive dumplings",
+     "prep_min": 41,
+     "cook_min": 19,
+     "make_ahead": "Uncooked up to 1 day, keep chilled",
+     "ingredients": [
+      {
+       "q": 250,
+       "u": "g",
+       "item": "mushrooms, finely chopped",
+       "aisle": "Produce"
+      },
+      {
+       "q": 200,
+       "u": "g",
+       "item": "firm tofu, crumbled",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bunch garlic chives, chopped",
+       "aisle": "Produce"
+      },
+      {
+       "q": 10,
+       "u": "g",
+       "item": "ginger, grated",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "Shaoxing wine",
+       "aisle": "Bottle shop"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "sesame oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 30,
+       "u": "",
+       "item": "dumpling wrappers",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 100,
+       "u": "ml",
+       "item": "water",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "black vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "chilli oil",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Fry the mushrooms in 1 tbsp of the oil until dry and browned, then cool.",
+       "min": 10
+      },
+      {
+       "text": "Mix the mushrooms with the tofu, chives, ginger, soy, Shaoxing and sesame oil.",
+       "min": 8
+      },
+      {
+       "text": "Pleat spoonfuls into the dumpling wrappers.",
+       "min": 30
+      },
+      {
+       "text": "Fry in the rest of the oil until the bottoms crisp.",
+       "min": 5
+      },
+      {
+       "text": "Add the water and steam with the lid on.",
+       "min": 4
+      },
+      {
+       "text": "Serve with vinegar and chilli oil.",
+       "min": 3
+      }
+     ],
+     "af": false
+    },
+    "veg_af": {
+     "n": "Mushroom and chive dumplings (alcohol-free)",
+     "prep_min": 41,
+     "cook_min": 19,
+     "make_ahead": "Uncooked up to 1 day, keep chilled",
+     "ingredients": [
+      {
+       "q": 250,
+       "u": "g",
+       "item": "mushrooms, finely chopped",
+       "aisle": "Produce"
+      },
+      {
+       "q": 200,
+       "u": "g",
+       "item": "firm tofu, crumbled",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bunch garlic chives, chopped",
+       "aisle": "Produce"
+      },
+      {
+       "q": 10,
+       "u": "g",
+       "item": "ginger, grated",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "vegetable stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "sesame oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 30,
+       "u": "",
+       "item": "dumpling wrappers",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 100,
+       "u": "ml",
+       "item": "water",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "black vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "chilli oil",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Fry the mushrooms in 1 tbsp of the oil until dry and browned, then cool.",
+       "min": 10
+      },
+      {
+       "text": "Mix the mushrooms with the tofu, chives, ginger, soy, stock and sesame oil.",
+       "min": 8
+      },
+      {
+       "text": "Pleat spoonfuls into the dumpling wrappers.",
+       "min": 30
+      },
+      {
+       "text": "Fry in the rest of the oil until the bottoms crisp.",
+       "min": 5
+      },
+      {
+       "text": "Add the water and steam with the lid on.",
+       "min": 4
+      },
+      {
+       "text": "Serve with vinegar and chilli oil.",
+       "min": 3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "n": "Salt and pepper squid",
+   "course": "s",
+   "prep_min": 12,
+   "cook_min": 8,
+   "make_ahead": "Best fried just before serving; score and cut the squid and slice the garlic, chillies and spring onion up to 1 day ahead, keep chilled",
+   "ingredients": [
+    {
+     "q": 500,
+     "u": "g",
+     "item": "squid tubes",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "potato starch",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "salt",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "white pepper",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "pinch five spice",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "l",
+     "item": "vegetable oil for frying",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "garlic cloves, sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "red chillies, sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "spring onions, sliced",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Score the squid and cut into strips.",
+     "min": 8
+    },
+    {
+     "text": "Toss in the starch with salt, white pepper and five spice.",
+     "min": 4
+    },
+    {
+     "text": "Heat the vegetable oil to 190C and fry in batches until crisp.",
+     "min": 4
+    },
+    {
+     "text": "Wok-toss with fried garlic, red chillies and spring onion.",
+     "min": 4
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Salt and pepper tofu",
+     "prep_min": 12,
+     "cook_min": 10,
+     "make_ahead": "Best fried just before serving; press and cut the tofu and slice the garlic, chillies and spring onion up to 1 day ahead, keep chilled",
+     "ingredients": [
+      {
+       "q": 500,
+       "u": "g",
+       "item": "firm tofu",
+       "aisle": "Produce"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "potato starch",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "salt",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "white pepper",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "pinch five spice",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "l",
+       "item": "vegetable oil for frying",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "garlic cloves, sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "red chillies, sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "spring onions, sliced",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Press the tofu dry with paper towel and cut into 2cm pieces.",
+       "min": 8
+      },
+      {
+       "text": "Toss in the starch with salt, white pepper and five spice.",
+       "min": 4
+      },
+      {
+       "text": "Heat the vegetable oil to 190C and fry in batches until crisp.",
+       "min": 6
+      },
+      {
+       "text": "Wok-toss with fried garlic, red chillies and spring onion.",
+       "min": 4
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Wang Chi's beef ho fun",
+   "course": "m",
+   "prep_min": 25,
+   "cook_min": 10,
+   "make_ahead": "Slice and marinate the beef up to 1 day ahead, keep chilled",
+   "ingredients": [
+    {
+     "q": 400,
+     "u": "g",
+     "item": "beef rump, thinly sliced",
+     "aisle": "Meat"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "soy sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "cornflour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 800,
+     "u": "g",
+     "item": "fresh flat rice noodles",
+     "aisle": "Deli"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "brown onion, sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "spring onions, cut into lengths",
+     "aisle": "Produce"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "bean sprouts",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "dark soy sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "sugar",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Toss the beef with 1 tbsp of the soy sauce, the cornflour and 1 tbsp of the oil, and leave for 15 minutes.",
+     "min": 18
+    },
+    {
+     "text": "Loosen the noodles by hand under warm water and drain well.",
+     "min": 5
+    },
+    {
+     "text": "Sear the beef in a smoking hot wok with 1 tbsp of the oil for 1 minute, then tip it out.",
+     "min": 3
+    },
+    {
+     "text": "Fry the onion in the last of the oil, add the noodles and toss over high heat until they catch at the edges.",
+     "min": 5
+    },
+    {
+     "text": "Add the rest of the soy sauce, the dark soy and sugar, then the beef, bean sprouts and spring onion, and toss for 1 minute. Serve straight away.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Wang Chi's mushroom ho fun",
+     "prep_min": 15,
+     "cook_min": 10,
+     "make_ahead": "Slice the mushrooms up to 1 day ahead, keep chilled",
+     "ingredients": [
+      {
+       "q": 400,
+       "u": "g",
+       "item": "mixed mushrooms, sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 800,
+       "u": "g",
+       "item": "fresh flat rice noodles",
+       "aisle": "Deli"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "brown onion, sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "spring onions, cut into lengths",
+       "aisle": "Produce"
+      },
+      {
+       "q": 200,
+       "u": "g",
+       "item": "bean sprouts",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "dark soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "sugar",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Loosen the noodles by hand under warm water and drain well.",
+       "min": 5
+      },
+      {
+       "text": "Fry the mushrooms in a smoking hot wok with 2 tbsp of the oil until browned, then tip them out.",
+       "min": 6
+      },
+      {
+       "text": "Fry the onion in the last of the oil, add the noodles and toss over high heat until they catch at the edges.",
+       "min": 5
+      },
+      {
+       "text": "Add the soy sauce, dark soy and sugar, then the mushrooms, bean sprouts and spring onion, and toss for 1 minute. Serve straight away.",
+       "min": 3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "n": "Pork-Chop Express ribs",
+   "course": "m",
+   "prep_min": 20,
+   "cook_min": 700,
+   "make_ahead": "Marinate the night before",
+   "ingredients": [
+    {
+     "q": 1.5,
+     "u": "kg",
+     "item": "pork ribs",
+     "aisle": "Meat"
+    },
+    {
+     "q": 4,
+     "u": "tbsp",
+     "item": "hoisin sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "honey",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "soy sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "five spice",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "cube red fermented bean curd",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "garlic cloves, crushed",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the hoisin, honey, soy, five spice, bean curd and garlic and rub over the ribs.",
+     "min": 15
+    },
+    {
+     "text": "Marinate in the fridge overnight, at least 8 hours.",
+     "min": 480
+    },
+    {
+     "text": "Roast covered at 160C.",
+     "min": 90
+    },
+    {
+     "text": "Uncover, glaze and blast at 220C until sticky.",
+     "min": 25
+    },
+    {
+     "text": "Rest briefly before serving.",
+     "min": 10
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Pork-Chop Express char siu mushroom ribs",
+     "prep_min": 20,
+     "cook_min": 280,
+     "make_ahead": "Marinate the night before",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "king oyster mushrooms, halved lengthways",
+       "aisle": "Produce"
+      },
+      {
+       "q": 4,
+       "u": "tbsp",
+       "item": "hoisin sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "honey",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "five spice",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "cube red fermented bean curd",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "garlic cloves, crushed",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Score the cut side of the king oyster mushrooms in a criss-cross. Mash the hoisin, honey, soy, five spice, bean curd, garlic and oil together and rub over the mushrooms, keeping a few spoonfuls back for glazing.",
+       "min": 15
+      },
+      {
+       "text": "Marinate in the fridge for at least 4 hours, overnight is better.",
+       "min": 240
+      },
+      {
+       "text": "Lay the mushrooms cut side up in a roasting tin, cover with foil and roast at 180C.",
+       "min": 25
+      },
+      {
+       "text": "Uncover, brush with the saved glaze and blast at 220C until sticky and charred at the edges.",
+       "min": 15
+      },
+      {
+       "text": "Rest for a few minutes before serving.",
+       "min": 5
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Dragon of the Black Pool fried rice",
+   "course": "m",
+   "prep_min": 10,
+   "cook_min": 12,
+   "make_ahead": "Cook the rice the day before. Cold rice chips best",
+   "ingredients": [
+    {
+     "q": 600,
+     "u": "g",
+     "item": "cooked jasmine rice, a day old",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "frozen peas",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "soy sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 0.5,
+     "u": "tsp",
+     "item": "white pepper",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "spring onions, sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "sesame oil",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Beat the eggs and scramble them softly in a hot wok with half the oil, then tip them out.",
+     "min": 4
+    },
+    {
+     "text": "Fry the rice in the rest of the oil over high heat, breaking up the clumps, until it starts to toast.",
+     "min": 6
+    },
+    {
+     "text": "Add the peas, soy sauce and white pepper, then the egg and spring onion, and finish with the sesame oil.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Garlic gai lan",
+   "course": "m",
+   "prep_min": 6,
+   "cook_min": 6,
+   "make_ahead": "Trim the gai lan up to 1 day ahead, keep chilled",
+   "ingredients": [
+    {
+     "q": 2,
+     "u": "",
+     "item": "bunches gai lan",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "garlic cloves, sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "soy sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "water",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Trim the gai lan and halve any thick stems.",
+     "min": 4
+    },
+    {
+     "text": "Blanch in boiling salted water for 1 minute and drain.",
+     "min": 4
+    },
+    {
+     "text": "Fry the garlic in the oil until golden, then toss the gai lan through with the soy, sugar and water for 1 minute.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Fortune cookies",
+   "course": "w",
+   "prep_min": 28,
+   "cook_min": 14,
+   "make_ahead": "Up to 3 days, airtight",
+   "ingredients": [
+    {
+     "q": 3,
+     "u": "",
+     "item": "egg whites",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 40,
+     "u": "g",
+     "item": "butter, melted",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "vanilla extract",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 12,
+     "u": "",
+     "item": "paper fortunes",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Write 12 fortunes on thin paper strips, two of each: It's all in the reflexes. Green eyes mean big trouble. Never lend out your truck. The bag holds six things, don't ask. Pay what you owe before you go underground. Somebody at this table owes you twenty bucks.",
+     "min": 8
+    },
+    {
+     "text": "Whisk the egg whites with the sugar, then stir in the flour, butter and vanilla.",
+     "min": 8
+    },
+    {
+     "text": "Spread 8cm circles on a lined tray, a few at a time.",
+     "min": 8
+    },
+    {
+     "text": "Bake at 180C.",
+     "min": 6
+    },
+    {
+     "text": "Working fast, fold each around a paper fortune while hot.",
+     "min": 12
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Egg Shen's magic potion",
+   "course": "d",
+   "prep_min": 10,
+   "cook_min": 5,
+   "make_ahead": "Make the ginger syrup up to 1 week ahead and keep chilled; shake to order, adding the egg white just before shaking",
+   "ingredients": [
+    {
+     "q": 50,
+     "u": "g",
+     "item": "sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 50,
+     "u": "ml",
+     "item": "water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 20,
+     "u": "g",
+     "item": "ginger, sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 240,
+     "u": "ml",
+     "item": "plum wine",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 60,
+     "u": "ml",
+     "item": "lemon juice",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "egg white",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "pickled plums or cherries",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bag ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Simmer the sugar, water and ginger, then cool and strain.",
+     "min": 8
+    },
+    {
+     "text": "Shake the plum wine, lemon juice, ginger syrup and egg white hard without ice, then with ice.",
+     "min": 3
+    },
+    {
+     "text": "Strain into 4 ice-filled glasses and garnish with a pickled plum.",
+     "min": 4
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Egg Shen's plum and ginger sour",
+     "prep_min": 15,
+     "cook_min": 5,
+     "make_ahead": "Make the ginger syrup up to 1 week ahead and the plum juice up to 1 day ahead, both chilled; shake to order",
+     "ingredients": [
+      {
+       "q": 50,
+       "u": "g",
+       "item": "sugar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 50,
+       "u": "ml",
+       "item": "water",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 20,
+       "u": "g",
+       "item": "ginger, sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "ripe red plums, stoned",
+       "aisle": "Produce"
+      },
+      {
+       "q": 120,
+       "u": "ml",
+       "item": "chilled water",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "rice vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 60,
+       "u": "ml",
+       "item": "lemon juice",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "egg white",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "pickled plums or cherries",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bag ice",
+       "aisle": "Frozen"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Simmer the sugar, water and ginger, then cool and strain.",
+       "min": 8
+      },
+      {
+       "text": "Blitz the plums with the chilled water and push through a sieve.",
+       "min": 5
+      },
+      {
+       "text": "Shake the plum juice, rice vinegar, lemon juice, ginger syrup and egg white hard without ice, then with ice.",
+       "min": 3
+      },
+      {
+       "text": "Strain into 4 ice-filled glasses and garnish with a pickled plum.",
+       "min": 4
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,921 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Rocky Mountain smoked trout pâté",
+   "course": "s",
+   "prep_min": 20,
+   "cook_min": 20,
+   "make_ahead": "Up to 1 day, keep chilled",
+   "ingredients": [
+    {
+     "q": 250,
+     "u": "g",
+     "item": "hot-smoked trout",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "cream cheese",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "tsp",
+     "item": "horseradish",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "small bunch dill",
+     "aisle": "Produce"
+    },
+    {
+     "q": 0.5,
+     "u": "",
+     "item": "red onion",
+     "aisle": "Produce"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "white wine vinegar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "pinch caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "packet rye crackers",
+     "aisle": "Pantry"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "black pepper, to taste",
+     "aisle": "Spices"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Slice the red onion thin and soak in the vinegar with the sugar to pickle.",
+     "min": 20
+    },
+    {
+     "text": "Flake the trout, removing any skin and bones.",
+     "min": 8
+    },
+    {
+     "text": "Blitz half the trout with the cream cheese, lemon juice, horseradish and pepper.",
+     "min": 5
+    },
+    {
+     "text": "Fold in the rest of the trout with chopped dill so it stays chunky.",
+     "min": 3
+    },
+    {
+     "text": "Spread thick on rye crackers and top with the pickled onion.",
+     "min": 5
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Rocky Mountain smoked tofu pâté",
+     "prep_min": 36,
+     "cook_min": 0,
+     "make_ahead": "Up to 1 day, keep chilled",
+     "ingredients": [
+      {
+       "q": 250,
+       "u": "g",
+       "item": "smoked tofu",
+       "aisle": "Produce"
+      },
+      {
+       "q": 200,
+       "u": "g",
+       "item": "cream cheese",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "lemon",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tsp",
+       "item": "horseradish",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "small bunch dill",
+       "aisle": "Produce"
+      },
+      {
+       "q": 0.5,
+       "u": "",
+       "item": "red onion",
+       "aisle": "Produce"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "white wine vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "pinch caster sugar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "packet rye crackers",
+       "aisle": "Pantry"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "black pepper, to taste",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Slice the red onion thin and soak in the vinegar with the sugar to pickle.",
+       "min": 20
+      },
+      {
+       "text": "Crumble the smoked tofu.",
+       "min": 3
+      },
+      {
+       "text": "Blitz half the tofu with the cream cheese, lemon juice, horseradish and pepper.",
+       "min": 5
+      },
+      {
+       "text": "Fold in the rest of the tofu with chopped dill so it stays chunky.",
+       "min": 3
+      },
+      {
+       "text": "Spread thick on rye crackers and top with the pickled onion.",
+       "min": 5
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Ranger hut roast pumpkin soup",
+   "course": "s",
+   "prep_min": 15,
+   "cook_min": 50,
+   "make_ahead": "Make the soup up to 3 days ahead in the fridge, or freeze for up to 1 month; reheat and toast the pepitas on the day",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "pumpkin, diced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "olive oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "onion",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "garlic cloves",
+     "aisle": "Produce"
+    },
+    {
+     "q": 30,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 750,
+     "u": "ml",
+     "item": "chicken stock",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "ml",
+     "item": "cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 40,
+     "u": "g",
+     "item": "pepitas",
+     "aisle": "Pantry"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "salt, to taste",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 200C. Toss the pumpkin with oil and salt.",
+     "min": 10
+    },
+    {
+     "text": "Roast until caramelised.",
+     "min": 30
+    },
+    {
+     "text": "Soften the diced onion and garlic in butter.",
+     "min": 5
+    },
+    {
+     "text": "Add the pumpkin and stock and simmer.",
+     "min": 10
+    },
+    {
+     "text": "Blitz until smooth and stir in the cream.",
+     "min": 5
+    },
+    {
+     "text": "Toast the pepitas in a dry pan.",
+     "min": 3
+    },
+    {
+     "text": "Pour into a warmed thermos and scatter pepitas on each mug.",
+     "min": 2
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Ranger hut roast pumpkin soup (vegetarian)",
+     "prep_min": 15,
+     "cook_min": 50,
+     "make_ahead": "Up to 3 days ahead in the fridge, reheated gently; toast the pepitas fresh on the day",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "pumpkin, diced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "onion",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "garlic cloves",
+       "aisle": "Produce"
+      },
+      {
+       "q": 30,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 750,
+       "u": "ml",
+       "item": "vegetable stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 100,
+       "u": "ml",
+       "item": "cream",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 40,
+       "u": "g",
+       "item": "pepitas",
+       "aisle": "Pantry"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "salt, to taste",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Heat the oven to 200C. Toss the pumpkin with oil and salt.",
+       "min": 10
+      },
+      {
+       "text": "Roast until caramelised.",
+       "min": 30
+      },
+      {
+       "text": "Soften the diced onion and garlic in butter.",
+       "min": 5
+      },
+      {
+       "text": "Add the pumpkin and stock and simmer.",
+       "min": 10
+      },
+      {
+       "text": "Blitz until smooth and stir in the cream.",
+       "min": 5
+      },
+      {
+       "text": "Toast the pepitas in a dry pan.",
+       "min": 3
+      },
+      {
+       "text": "Pour into a warmed thermos and scatter pepitas on each mug.",
+       "min": 2
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Gabe's ranger hut sirloin steak with foil-baked potatoes",
+   "course": "m",
+   "prep_min": 13,
+   "cook_min": 58,
+   "make_ahead": "Wrap the potatoes with the butter in foil up to 1 day ahead in the fridge; rub the steaks up to 4 hours ahead and grill on the night",
+   "ingredients": [
+    {
+     "q": 4,
+     "u": "",
+     "item": "potatoes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 40,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "sirloin steaks",
+     "aisle": "Meat"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "sprigs rosemary",
+     "aisle": "Produce"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "salt and pepper, to taste",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Wrap each potato with a knob of butter in foil.",
+     "min": 8
+    },
+    {
+     "text": "Bake in the coals.",
+     "min": 45
+    },
+    {
+     "text": "Rub the steaks with salt, pepper and chopped rosemary.",
+     "min": 5
+    },
+    {
+     "text": "Grill over hot coals on both sides.",
+     "min": 8
+    },
+    {
+     "text": "Rest on a board.",
+     "min": 5
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Gabe's ranger hut portobello steaks with foil-baked potatoes",
+     "prep_min": 13,
+     "cook_min": 58,
+     "make_ahead": "Wrap the potatoes in foil up to 1 day ahead in the fridge; rub the mushrooms with the oil and rosemary up to 2 hours ahead and grill on the night",
+     "ingredients": [
+      {
+       "q": 4,
+       "u": "",
+       "item": "potatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 40,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 8,
+       "u": "",
+       "item": "large portobello mushrooms",
+       "aisle": "Produce"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "sprigs rosemary",
+       "aisle": "Produce"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "salt and pepper, to taste",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Wrap each potato with a knob of butter in foil.",
+       "min": 8
+      },
+      {
+       "text": "Bake in the coals.",
+       "min": 45
+      },
+      {
+       "text": "Rub the mushrooms with the oil, salt, pepper and chopped rosemary.",
+       "min": 5
+      },
+      {
+       "text": "Grill over hot coals for about 4 minutes a side.",
+       "min": 8
+      },
+      {
+       "text": "Split the potatoes and serve with the mushrooms.",
+       "min": 3
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Hal Tucker's maple mustard chicken with charred corn",
+   "course": "m",
+   "prep_min": 15,
+   "cook_min": 30,
+   "make_ahead": "Mix the glaze and marinate the chicken up to 1 day ahead, keep chilled",
+   "ingredients": [
+    {
+     "q": 800,
+     "u": "g",
+     "item": "chicken thigh fillets",
+     "aisle": "Meat"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "maple syrup",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "wholegrain mustard",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "garlic cloves, crushed",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "olive oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "corn cobs",
+     "aisle": "Produce"
+    },
+    {
+     "q": 30,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lime",
+     "aisle": "Produce"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "salt and pepper, to taste",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the maple syrup, mustard, garlic and oil and coat the chicken.",
+     "min": 5
+    },
+    {
+     "text": "Grill or pan-fry the chicken over medium heat, turning and brushing with the glaze, until sticky and cooked through.",
+     "min": 18
+    },
+    {
+     "text": "Char the corn over the coals or in a hot pan, turning, until blackened in spots.",
+     "min": 12
+    },
+    {
+     "text": "Rub the corn with butter and lime and serve with the chicken.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Hal Tucker's maple mustard halloumi with charred corn",
+     "prep_min": 15,
+     "cook_min": 20,
+     "make_ahead": "Mix the glaze and marinate the haloumi up to 1 day ahead, keep chilled",
+     "ingredients": [
+      {
+       "q": 500,
+       "u": "g",
+       "item": "haloumi, thickly sliced",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "maple syrup",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "wholegrain mustard",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "garlic cloves, crushed",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "corn cobs",
+       "aisle": "Produce"
+      },
+      {
+       "q": 30,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "lime",
+       "aisle": "Produce"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "salt and pepper, to taste",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Mix the maple syrup, mustard, garlic and oil.",
+       "min": 3
+      },
+      {
+       "text": "Char the corn over the coals or in a hot pan, turning, until blackened in spots.",
+       "min": 12
+      },
+      {
+       "text": "Fry the haloumi in a hot pan until golden, then brush with the glaze for the last minute.",
+       "min": 6
+      },
+      {
+       "text": "Rub the corn with butter and lime and serve with the haloumi.",
+       "min": 3
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Treasury cash apple strudel",
+   "course": "w",
+   "prep_min": 28,
+   "cook_min": 50,
+   "make_ahead": "Fry the breadcrumbs up to 2 days ahead in an airtight tub; roll and bake on the day, or bake up to 1 day ahead and warm through",
+   "ingredients": [
+    {
+     "q": 4,
+     "u": "",
+     "item": "green apples",
+     "aisle": "Produce"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "ground cinnamon",
+     "aisle": "Spices"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "raisins",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 40,
+     "u": "g",
+     "item": "breadcrumbs",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 20,
+     "u": "g",
+     "item": "butter, for frying the breadcrumbs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 8,
+     "u": "",
+     "item": "sheets filo pastry",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "butter, melted, for brushing the filo",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "icing sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 200,
+     "u": "ml",
+     "item": "cream",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 190C. Fry the breadcrumbs in the 20g of butter. Toss the sliced apples with the sugar, cinnamon, raisins and crumbs.",
+     "min": 12
+    },
+    {
+     "text": "Layer the filo, brushing each sheet with the melted butter.",
+     "min": 15
+    },
+    {
+     "text": "Pile the apple along one edge and roll up.",
+     "min": 3
+    },
+    {
+     "text": "Bake.",
+     "min": 35
+    },
+    {
+     "text": "Cool a little, dust with icing sugar and serve with cream.",
+     "min": 10
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Gabe Walker's hot buttered rum",
+   "course": "d",
+   "prep_min": 10,
+   "cook_min": 0,
+   "make_ahead": "Beat the spiced butter up to 1 week ahead and keep it chilled; boil the water and build the mugs to order",
+   "ingredients": [
+    {
+     "q": 80,
+     "u": "g",
+     "item": "butter, softened",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "brown sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "ground cinnamon",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "pinch ground nutmeg",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "pinch ground cloves",
+     "aisle": "Spices"
+    },
+    {
+     "q": 180,
+     "u": "ml",
+     "item": "dark rum",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 600,
+     "u": "ml",
+     "item": "boiling water",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Beat the butter with the sugar, cinnamon, nutmeg and cloves.",
+     "min": 8
+    },
+    {
+     "text": "Put a heaped tablespoon in each mug with rum.",
+     "min": 2
+    },
+    {
+     "text": "Top with boiling water and stir until melted.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Gabe Walker's hot buttered tea",
+     "prep_min": 10,
+     "cook_min": 5,
+     "make_ahead": "Beat the spiced butter up to 1 week ahead in the fridge; steep the tea and build the mugs just before serving",
+     "ingredients": [
+      {
+       "q": 80,
+       "u": "g",
+       "item": "butter, softened",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 80,
+       "u": "g",
+       "item": "brown sugar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "ground cinnamon",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "pinch ground nutmeg",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "pinch ground cloves",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "molasses",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "vanilla extract",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "black tea bags",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 600,
+       "u": "ml",
+       "item": "boiling water",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Beat the butter with the sugar, cinnamon, nutmeg, cloves, molasses and vanilla.",
+       "min": 8
+      },
+      {
+       "text": "Steep the tea bags in the boiling water for 3 minutes, then remove.",
+       "min": 4
+      },
+      {
+       "text": "Put a heaped tablespoon of the spiced butter in each mug.",
+       "min": 1
+      },
+      {
+       "text": "Top with the hot tea and stir until melted.",
+       "min": 2
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

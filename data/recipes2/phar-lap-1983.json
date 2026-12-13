@@ -1,0 +1,705 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Members' lawn cold lamb and mint sandwiches",
+   "course": "s",
+   "prep_min": 15,
+   "cook_min": 28,
+   "make_ahead": "Roast the lamb the day before; make the sandwiches up to 3 hours ahead under a damp cloth",
+   "ingredients": [
+    {
+     "q": 500,
+     "u": "g",
+     "item": "lamb backstrap",
+     "aisle": "Meat"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "olive oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 8,
+     "u": "",
+     "item": "slices soft white bread",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "mint sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch mint",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rub the lamb with oil, salt and pepper and sear in a hot pan.",
+     "min": 6
+    },
+    {
+     "text": "Roast at 200C, then rest and chill.",
+     "min": 25
+    },
+    {
+     "text": "Butter the bread, spread half with mint sauce and layer the thinly sliced lamb and mint.",
+     "min": 8
+    },
+    {
+     "text": "Top with the remaining bread, trim the crusts and cut into fingers.",
+     "min": 4
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Members' lawn minted pea and feta sandwiches (vegetarian)",
+     "ingredients": [
+      {
+       "q": 300,
+       "u": "g",
+       "item": "frozen peas",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "feta",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "lemon",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bunch mint",
+       "aisle": "Produce"
+      },
+      {
+       "q": 8,
+       "u": "",
+       "item": "slices soft white bread",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 60,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Simmer the peas for 3 minutes, drain and cool.",
+       "min": 5
+      },
+      {
+       "text": "Mash the peas with the feta, lemon juice, chopped mint, salt and pepper.",
+       "min": 5
+      },
+      {
+       "text": "Butter the bread and spread half with the pea mash.",
+       "min": 6
+      },
+      {
+       "text": "Top with the remaining bread, trim the crusts and cut into fingers.",
+       "min": 4
+      }
+     ],
+     "prep_min": 15,
+     "cook_min": 5,
+     "make_ahead": "Make the sandwiches up to 3 hours ahead under a damp cloth"
+    }
+   }
+  },
+  {
+   "n": "Strapper's apple and cheddar on toast",
+   "course": "s",
+   "prep_min": 26,
+   "cook_min": 8,
+   "make_ahead": "Assemble just before serving",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "",
+     "item": "white sandwich loaf",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "olive oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "red apples",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "jar of fruit chutney",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "vintage cheddar",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch of thyme",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cut the bread into quarters and brush with oil.",
+     "min": 8
+    },
+    {
+     "text": "Bake at 190C until crisp.",
+     "min": 8
+    },
+    {
+     "text": "Thinly slice the apples and toss in lemon juice.",
+     "min": 6
+    },
+    {
+     "text": "Spread each toast with a little fruit chutney, top with cheddar and a slice of apple.",
+     "min": 10
+    },
+    {
+     "text": "Finish with thyme leaves and cracked pepper.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Big Red's Cup day roast beef rolls",
+   "course": "m",
+   "prep_min": 21,
+   "cook_min": 108,
+   "make_ahead": "Beef up to 1 day ahead, assemble fresh",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "beef rump",
+     "aisle": "Meat"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "olive oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "onions",
+     "aisle": "Produce"
+    },
+    {
+     "q": 20,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "sour cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "horseradish cream",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "soft rolls",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "watercress",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "jar of sliced beetroot",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rub the beef with oil, salt and pepper.",
+     "min": 5
+    },
+    {
+     "text": "Sear all over.",
+     "min": 8
+    },
+    {
+     "text": "Roast at 200C for rare.",
+     "min": 20
+    },
+    {
+     "text": "Rest, then chill before slicing thinly.",
+     "min": 60
+    },
+    {
+     "text": "Slice the onions.",
+     "min": 5
+    },
+    {
+     "text": "Slowly fry the onions in butter.",
+     "min": 20
+    },
+    {
+     "text": "Mix the sour cream with horseradish cream.",
+     "min": 3
+    },
+    {
+     "text": "Split the rolls, spread with horseradish cream and fill with beef, onions, shredded lettuce and sliced pickled beetroot.",
+     "min": 8
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Big Red's Cup day roast mushroom rolls",
+     "prep_min": 20,
+     "cook_min": 51,
+     "make_ahead": "Mushrooms up to 1 day ahead, assemble fresh",
+     "ingredients": [
+      {
+       "q": 6,
+       "u": "",
+       "item": "large field mushrooms",
+       "aisle": "Produce"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "onions",
+       "aisle": "Produce"
+      },
+      {
+       "q": 20,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "sour cream",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "horseradish cream",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "soft rolls",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 60,
+       "u": "g",
+       "item": "watercress",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "jar of sliced beetroot",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Rub the mushrooms with the oil, soy sauce, salt and pepper.",
+       "min": 5
+      },
+      {
+       "text": "Roast at 200C until tender and juicy, then cool and slice.",
+       "min": 30
+      },
+      {
+       "text": "Slice the onions.",
+       "min": 5
+      },
+      {
+       "text": "Slowly fry the onions in butter.",
+       "min": 20
+      },
+      {
+       "text": "Mix the sour cream with horseradish cream.",
+       "min": 3
+      },
+      {
+       "text": "Split the rolls, spread with horseradish cream and fill with mushrooms, onions, shredded lettuce and sliced pickled beetroot.",
+       "min": 8
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Stud farm hideout chicken and potato salad",
+   "course": "m",
+   "prep_min": 20,
+   "cook_min": 70,
+   "make_ahead": "Roast the chicken and make the potato salad 1 day ahead; both are served cold",
+   "ingredients": [
+    {
+     "q": 1.6,
+     "u": "kg",
+     "item": "whole chicken",
+     "aisle": "Meat"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "olive oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "waxy potatoes, cut in chunks",
+     "aisle": "Produce"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "mayonnaise",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "Dijon mustard",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "small bunch chives",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rub the chicken with oil and salt, put the halved lemon inside and roast at 200C until the juices run clear.",
+     "min": 65
+    },
+    {
+     "text": "Boil the potatoes until tender with the eggs in for the first 10 minutes. Drain and cool.",
+     "min": 18
+    },
+    {
+     "text": "Peel and chop the eggs and fold through the potatoes with the mayonnaise, mustard and chopped chives.",
+     "min": 6
+    },
+    {
+     "text": "Chill the chicken, then cut into pieces and pack with the potato salad.",
+     "min": 8
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Stud farm hideout egg and potato salad",
+     "prep_min": 15,
+     "cook_min": 18,
+     "make_ahead": "Make 1 day ahead and serve cold",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "waxy potatoes, cut in chunks",
+       "aisle": "Produce"
+      },
+      {
+       "q": 8,
+       "u": "",
+       "item": "eggs",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "mayonnaise",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "Dijon mustard",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "small bunch chives",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "baby cos lettuces",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "lemon",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Boil the potatoes until tender with the eggs in for the first 10 minutes. Drain and cool.",
+       "min": 18
+      },
+      {
+       "text": "Peel the eggs, halve four and chop the rest.",
+       "min": 6
+      },
+      {
+       "text": "Fold the potatoes and chopped egg through the mayonnaise, mustard and chives. Serve on cos leaves with the halved eggs and lemon.",
+       "min": 6
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Cup day passionfruit sponge",
+   "course": "w",
+   "prep_min": 20,
+   "cook_min": 20,
+   "make_ahead": "Bake the sponges a day ahead and keep airtight; fill on the day",
+   "ingredients": [
+    {
+     "q": 4,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "self-raising flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 300,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "icing sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "passionfruit",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 180C. Beat the eggs and sugar until thick and pale.",
+     "min": 10
+    },
+    {
+     "text": "Sift in and fold the flour, then bake in two lined 20cm tins.",
+     "min": 22
+    },
+    {
+     "text": "Cool on a rack.",
+     "min": 30
+    },
+    {
+     "text": "Whip the cream and sandwich the sponges, then ice with the icing sugar mixed with passionfruit pulp.",
+     "min": 10
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Trainer's whisky and dry ginger",
+   "course": "d",
+   "prep_min": 5,
+   "cook_min": 0,
+   "make_ahead": "Pour just before serving",
+   "ingredients": [
+    {
+     "q": 180,
+     "u": "ml",
+     "item": "Scotch whisky",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 480,
+     "u": "ml",
+     "item": "dry ginger ale",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bag of ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Fill the tumblers with ice.",
+     "min": 1
+    },
+    {
+     "text": "Pour in the whisky and top with dry ginger ale.",
+     "min": 2
+    },
+    {
+     "text": "Twist a strip of lemon peel over each glass and drop it in.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Ginger and lemon cooler (alcohol-free)",
+     "prep_min": 5,
+     "cook_min": 0,
+     "make_ahead": "Pour just before serving",
+     "ingredients": [
+      {
+       "q": 640,
+       "u": "ml",
+       "item": "dry ginger ale",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "lemons",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bag of ice",
+       "aisle": "Frozen"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Fill the tumblers with ice.",
+       "min": 1
+      },
+      {
+       "text": "Squeeze in a little lemon juice and top with dry ginger ale.",
+       "min": 2
+      },
+      {
+       "text": "Twist a strip of lemon peel over each glass and drop it in.",
+       "min": 2
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

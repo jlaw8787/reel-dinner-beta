@@ -1,0 +1,623 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Lunch truck tacos",
+   "course": "s",
+   "prep_min": 25,
+   "cook_min": 0,
+   "make_ahead": "Cook the mince filling up to 2 days ahead and keep it chilled to reheat; shred the lettuce and warm the tortillas on the night",
+   "ingredients": [
+    {
+     "q": 500,
+     "u": "g",
+     "item": "beef mince",
+     "aisle": "Meat"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "brown onion",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "cloves garlic",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "ground cumin",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "pinch chilli flakes",
+     "aisle": "Spices"
+    },
+    {
+     "q": 12,
+     "u": "",
+     "item": "corn tortillas",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 0.25,
+     "u": "",
+     "item": "iceberg lettuce",
+     "aisle": "Produce"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "cheddar, grated",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 4,
+     "u": "tbsp",
+     "item": "salsa",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Dice the onion and garlic.",
+     "min": 5
+    },
+    {
+     "text": "Brown the mince with the onion, garlic, cumin and chilli.",
+     "min": 12
+    },
+    {
+     "text": "Shred the lettuce and warm the tortillas.",
+     "min": 3
+    },
+    {
+     "text": "Fill with the beef, lettuce, cheddar and a spoon of salsa.",
+     "min": 5
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Lunch truck tacos (vegetarian)",
+     "prep_min": 13,
+     "cook_min": 12,
+     "make_ahead": "The plant-based mince filling keeps up to 2 days in the fridge; reheat, shred the lettuce and warm the tortillas on the night",
+     "ingredients": [
+      {
+       "q": 500,
+       "u": "g",
+       "item": "plant-based mince",
+       "aisle": "Deli"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "brown onion",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "cloves garlic",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "ground cumin",
+       "aisle": "Spices"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "pinch chilli flakes",
+       "aisle": "Spices"
+      },
+      {
+       "q": 12,
+       "u": "",
+       "item": "corn tortillas",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 0.25,
+       "u": "",
+       "item": "iceberg lettuce",
+       "aisle": "Produce"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "cheddar, grated",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 4,
+       "u": "tbsp",
+       "item": "salsa",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Dice the onion and garlic.",
+       "min": 5
+      },
+      {
+       "text": "Brown the plant-based mince in the oil with the onion, garlic, cumin and chilli.",
+       "min": 12
+      },
+      {
+       "text": "Shred the lettuce and warm the tortillas.",
+       "min": 3
+      },
+      {
+       "text": "Fill with the mince, lettuce, cheddar and a spoon of salsa.",
+       "min": 5
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Mona's diner chilli cheese fries",
+   "course": "s",
+   "prep_min": 25,
+   "cook_min": 28,
+   "make_ahead": "Make the chilli up to 2 days ahead and keep it chilled; fry the chips fresh and grill to serve",
+   "ingredients": [
+    {
+     "q": 300,
+     "u": "g",
+     "item": "beef mince",
+     "aisle": "Meat"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "brown onions",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "chilli powder",
+     "aisle": "Spices"
+    },
+    {
+     "q": 400,
+     "u": "g",
+     "item": "can kidney beans, drained",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "potatoes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "l",
+     "item": "vegetable oil, for frying",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "cheddar, grated",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cut the potatoes into thick chips.",
+     "min": 10
+    },
+    {
+     "text": "Brown the mince with chopped onion and chilli powder.",
+     "min": 8
+    },
+    {
+     "text": "Add the kidney beans and a splash of water and simmer.",
+     "min": 20
+    },
+    {
+     "text": "Fry the chips in the oil until soft, then fry again until crisp.",
+     "min": 10
+    },
+    {
+     "text": "Spoon the chilli over, top with cheddar and grill to melt.",
+     "min": 5
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Mona's diner chilli cheese fries (vegetarian)",
+     "prep_min": 25,
+     "cook_min": 28,
+     "make_ahead": "Chilli up to 2 days ahead",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "vegetable oil, for the chilli",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "brown onions",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "chilli powder",
+       "aisle": "Spices"
+      },
+      {
+       "q": 400,
+       "u": "g",
+       "item": "can kidney beans, drained",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 400,
+       "u": "g",
+       "item": "can black beans, drained",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 400,
+       "u": "g",
+       "item": "can chopped tomatoes",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "potatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "l",
+       "item": "vegetable oil, for frying",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "cheddar, grated",
+       "aisle": "Dairy"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Cut the potatoes into thick chips.",
+       "min": 10
+      },
+      {
+       "text": "Fry the chopped onion in the tablespoon of oil with the chilli powder until soft.",
+       "min": 8
+      },
+      {
+       "text": "Add the kidney beans, black beans and tomatoes and simmer until thick.",
+       "min": 20
+      },
+      {
+       "text": "Fry the chips in the frying oil until soft, then fry again until crisp.",
+       "min": 10
+      },
+      {
+       "text": "Spoon the chilli over, top with cheddar and grill to melt.",
+       "min": 5
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Dee-Luxe hot dogs with the works",
+   "course": "m",
+   "prep_min": 20,
+   "cook_min": 15,
+   "make_ahead": "Simmer the chilli up to 2 days ahead and keep it chilled to reheat; griddle the franks and dice the onion on the night",
+   "ingredients": [
+    {
+     "q": 250,
+     "u": "g",
+     "item": "beef mince",
+     "aisle": "Meat"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "ground cumin",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "chilli powder",
+     "aisle": "Spices"
+    },
+    {
+     "q": 150,
+     "u": "ml",
+     "item": "water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 8,
+     "u": "",
+     "item": "hot dog franks",
+     "aisle": "Meat"
+    },
+    {
+     "q": 8,
+     "u": "",
+     "item": "hot dog buns",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "yellow mustard",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "brown onion",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "sweet relish",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Simmer the mince with cumin, chilli powder and water until loose.",
+     "min": 20
+    },
+    {
+     "text": "Griddle the franks and steam the buns.",
+     "min": 8
+    },
+    {
+     "text": "Dice the onion.",
+     "min": 4
+    },
+    {
+     "text": "Fill the buns with franks and top with chilli, mustard, raw onion and relish.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Dee-Luxe veggie dogs with the works",
+     "prep_min": 20,
+     "cook_min": 10,
+     "make_ahead": "Brown and simmer the chilli up to 2 days ahead and keep it chilled; griddle the hot dogs and dice the onion on the night",
+     "ingredients": [
+      {
+       "q": 250,
+       "u": "g",
+       "item": "plant-based mince",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "ground cumin",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "chilli powder",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 150,
+       "u": "ml",
+       "item": "water",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 8,
+       "u": "",
+       "item": "vegetarian hot dogs",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 8,
+       "u": "",
+       "item": "hot dog buns",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "yellow mustard",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "brown onion",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "sweet relish",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Brown the plant-based mince in the oil, then simmer with the cumin, chilli powder and water until loose.",
+       "min": 15
+      },
+      {
+       "text": "Griddle the vegetarian hot dogs and steam the buns.",
+       "min": 8
+      },
+      {
+       "text": "Dice the onion.",
+       "min": 4
+      },
+      {
+       "text": "Fill the buns with the hot dogs and top with chilli, mustard, raw onion and relish.",
+       "min": 3
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Wilson Sisters fruit popsicles",
+   "course": "w",
+   "prep_min": 10,
+   "cook_min": 416,
+   "make_ahead": "Make the day before",
+   "ingredients": [
+    {
+     "q": 500,
+     "u": "ml",
+     "item": "orange juice",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "mixed frozen berries",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 8,
+     "u": "",
+     "item": "icy pole sticks",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Stir the sugar into the orange juice until dissolved.",
+     "min": 3
+    },
+    {
+     "text": "Drop a few berries into each mould and pour the juice over.",
+     "min": 3
+    },
+    {
+     "text": "Freeze for an hour, then push the sticks in.",
+     "min": 60
+    },
+    {
+     "text": "Freeze solid.",
+     "min": 360
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Lunch truck watermelon agua fresca",
+   "course": "d",
+   "prep_min": 10,
+   "cook_min": 60,
+   "make_ahead": "Up to 1 day chilled",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "seedless watermelon flesh",
+     "aisle": "Produce"
+    },
+    {
+     "q": 500,
+     "u": "ml",
+     "item": "cold water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "limes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bag ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Blend the watermelon with water, lime juice and sugar until smooth.",
+     "min": 5
+    },
+    {
+     "text": "Strain into a jug.",
+     "min": 3
+    },
+    {
+     "text": "Chill.",
+     "min": 60
+    },
+    {
+     "text": "Pour over ice with lime wedges.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  }
+ ]
+}

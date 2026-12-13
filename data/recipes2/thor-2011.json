@@ -1,0 +1,510 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "New Mexico diner hash browns",
+   "course": "s",
+   "prep_min": 25,
+   "cook_min": 20,
+   "make_ahead": "Make fresh",
+   "ingredients": [
+    {
+     "q": 800,
+     "u": "g",
+     "item": "potatoes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "small onion",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "salt",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 300,
+     "u": "ml",
+     "item": "sour cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "snipped chives",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Grate the potatoes and onion, then squeeze out as much liquid as you can. Season well and shape into small flat cakes.",
+     "min": 25
+    },
+    {
+     "text": "Fry in butter over medium heat until deep golden and crisp, in batches, and serve with sour cream and snipped chives.",
+     "min": 20
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Asgard golden honey wings",
+   "course": "s",
+   "prep_min": 10,
+   "cook_min": 50,
+   "make_ahead": "Make fresh",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "chicken wings",
+     "aisle": "Meat"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "salt",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 4,
+     "u": "tbsp",
+     "item": "honey",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "garlic cloves, crushed",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "thyme leaves",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Toss the wings with salt and roast at 220C until crisp.",
+     "min": 45
+    },
+    {
+     "text": "Melt the butter with the honey, garlic and thyme.",
+     "min": 5
+    },
+    {
+     "text": "Toss the hot wings through the glaze until shiny and golden and serve on a big platter.",
+     "min": 10
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Asgard golden honey paneer wings",
+     "prep_min": 10,
+     "cook_min": 20,
+     "make_ahead": "Cut the paneer and crush the garlic up to 1 day ahead and keep them chilled. Fry and glaze just before serving.",
+     "ingredients": [
+      {
+       "q": 500,
+       "u": "g",
+       "item": "paneer",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "cornflour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 0.5,
+       "u": "tsp",
+       "item": "salt",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 50,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 4,
+       "u": "tbsp",
+       "item": "honey",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "garlic cloves, crushed",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "thyme leaves",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Cut the paneer into thick fingers and toss with the cornflour and salt.",
+       "min": 5
+      },
+      {
+       "text": "Pan-fry in the olive oil over medium-high heat for 3 minutes each side until golden.",
+       "min": 8
+      },
+      {
+       "text": "Melt the butter with the honey, garlic and thyme for 2 minutes.",
+       "min": 3
+      },
+      {
+       "text": "Toss the hot paneer through the glaze until shiny and golden and serve on a big platter.",
+       "min": 3
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Asgardian feast beef ribs with roast roots",
+   "course": "m",
+   "prep_min": 13,
+   "cook_min": 300,
+   "make_ahead": "Up to 1 day, reheats well",
+   "ingredients": [
+    {
+     "q": 2,
+     "u": "kg",
+     "item": "beef short ribs",
+     "aisle": "Meat"
+    },
+    {
+     "q": 2,
+     "u": "tsp",
+     "item": "salt",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tsp",
+     "item": "cracked black pepper",
+     "aisle": "Spices"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "carrots, cut into chunks",
+     "aisle": "Produce"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "parsnips, cut into chunks",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "potatoes, cut into chunks",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "loaf crusty bread",
+     "aisle": "Bakery"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rub the ribs with salt and cracked pepper.",
+     "min": 10
+    },
+    {
+     "text": "Roast covered at 140C for 4 hours.",
+     "min": 240
+    },
+    {
+     "text": "Add the carrots, parsnips and potatoes to the tray to roast in the juices for the last hour.",
+     "min": 60
+    },
+    {
+     "text": "Serve on a big board with crusty bread.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Asgardian feast whole roast celeriac with roast roots",
+     "prep_min": 20,
+     "cook_min": 140,
+     "make_ahead": "Rub and wrap the celeriacs in foil up to 1 day ahead in the fridge; roast with the roots on the day",
+     "ingredients": [
+      {
+       "q": 2,
+       "u": "",
+       "item": "medium celeriacs, scrubbed",
+       "aisle": "Produce"
+      },
+      {
+       "q": 4,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tsp",
+       "item": "salt",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tsp",
+       "item": "cracked black pepper",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 40,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "thyme sprigs",
+       "aisle": "Produce"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "carrots, cut into chunks",
+       "aisle": "Produce"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "parsnips, cut into chunks",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "potatoes, cut into chunks",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "loaf crusty bread",
+       "aisle": "Bakery"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Rub the celeriacs with half the oil, the salt and cracked pepper and wrap each in foil with half the butter and thyme.",
+       "min": 10
+      },
+      {
+       "text": "Roast at 200C for 1 and a half hours.",
+       "min": 90
+      },
+      {
+       "text": "Toss the carrots, parsnips and potatoes in the rest of the oil, unwrap the celeriacs and roast everything together, basting with the buttery juices.",
+       "min": 50
+      },
+      {
+       "text": "Cut the celeriacs into wedges and serve on a big board with the roots and crusty bread.",
+       "min": 10
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Puente Antiguo churros with hot chocolate",
+   "course": "w",
+   "prep_min": 25,
+   "cook_min": 20,
+   "make_ahead": "Make fresh",
+   "ingredients": [
+    {
+     "q": 250,
+     "u": "ml",
+     "item": "water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 30,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "caster sugar, for the dough",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "egg",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "l",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "caster sugar, for rolling",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tsp",
+     "item": "ground cinnamon",
+     "aisle": "Spices"
+    },
+    {
+     "q": 150,
+     "u": "ml",
+     "item": "cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "dark chocolate, chopped",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Boil the water with the butter, sugar and a pinch of salt, then beat in the flour until it forms a ball.",
+     "min": 8
+    },
+    {
+     "text": "Cool for 5 minutes and beat in the egg. Pipe long lengths through a star nozzle into oil at 180C.",
+     "min": 17
+    },
+    {
+     "text": "Fry until golden, then roll in the cinnamon sugar.",
+     "min": 3
+    },
+    {
+     "text": "Heat the cream and pour over the chocolate, stirring smooth, for dipping.",
+     "min": 7
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Smashed mug iced coffee float",
+   "course": "d",
+   "prep_min": 15,
+   "cook_min": 65,
+   "make_ahead": "Coffee up to 1 day ahead, build fresh",
+   "ingredients": [
+    {
+     "q": 600,
+     "u": "ml",
+     "item": "strong coffee",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "brown sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 8,
+     "u": "",
+     "item": "scoops vanilla ice cream",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 200,
+     "u": "ml",
+     "item": "cold milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 150,
+     "u": "ml",
+     "item": "cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "dark chocolate, grated",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Brew the coffee, stir in the brown sugar and chill for at least 1 hour.",
+     "min": 65
+    },
+    {
+     "text": "Put the ice cream into four tall glasses, then pour over the coffee and cold milk.",
+     "min": 5
+    },
+    {
+     "text": "Whip the cream to soft peaks, spoon on top and grate over dark chocolate. Serve with a straw and a long spoon.",
+     "min": 5
+    }
+   ],
+   "veg": true,
+   "af": true
+  }
+ ]
+}

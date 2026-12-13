@@ -1,0 +1,514 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Rhode Island clam cakes",
+   "course": "s",
+   "prep_min": 10,
+   "cook_min": 10,
+   "make_ahead": "Drain the clams and mix the dry ingredients up to 1 day ahead; mix the batter and fry just before serving",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "",
+     "item": "tin chopped clams",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tsp",
+     "item": "baking powder",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "egg",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "l",
+     "item": "vegetable oil, for frying",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon, cut into wedges",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "tbsp",
+     "item": "tartare sauce",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Drain the clams, keeping the juice.",
+     "min": 3
+    },
+    {
+     "text": "Mix the flour, baking powder, egg and some of the clam juice, then fold in the clams.",
+     "min": 7
+    },
+    {
+     "text": "Spoon into oil at 180C and fry until puffed and golden.",
+     "min": 10
+    },
+    {
+     "text": "Serve with lemon and tartare sauce.",
+     "min": 0
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Rhode Island oyster mushroom fritters",
+     "prep_min": 12,
+     "cook_min": 12,
+     "make_ahead": "Fry the mushrooms up to 1 day ahead and keep them chilled; mix the batter and fry just before serving",
+     "ingredients": [
+      {
+       "q": 250,
+       "u": "g",
+       "item": "oyster mushrooms, chopped",
+       "aisle": "Produce"
+      },
+      {
+       "q": 20,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 200,
+       "u": "g",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tsp",
+       "item": "baking powder",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "egg",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 150,
+       "u": "ml",
+       "item": "milk",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "nori sheet",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "l",
+       "item": "vegetable oil, for frying",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "lemon, cut into wedges",
+       "aisle": "Produce"
+      },
+      {
+       "q": 4,
+       "u": "tbsp",
+       "item": "tartare sauce",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Fry the mushrooms in the butter for 3 minutes and cool.",
+       "min": 6
+      },
+      {
+       "text": "Mix the flour, baking powder, egg, milk and the nori crumbled fine, then fold in the mushrooms.",
+       "min": 6
+      },
+      {
+       "text": "Spoon into oil at 180C and fry until puffed and golden.",
+       "min": 10
+      },
+      {
+       "text": "Serve with lemon and tartare sauce.",
+       "min": 2
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Hide and clap cornmeal johnnycakes",
+   "course": "s",
+   "prep_min": 8,
+   "cook_min": 15,
+   "make_ahead": "Best cooked just before serving so the edges stay crisp; nothing keeps well once griddled",
+   "ingredients": [
+    {
+     "q": 200,
+     "u": "g",
+     "item": "fine cornmeal",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "pinch fine salt",
+     "aisle": "Spices"
+    },
+    {
+     "q": 300,
+     "u": "ml",
+     "item": "boiling water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "ml",
+     "item": "milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "butter, plus extra to serve",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 4,
+     "u": "tbsp",
+     "item": "maple syrup",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Pour the boiling water over the cornmeal and salt and stir. Loosen with the milk.",
+     "min": 5
+    },
+    {
+     "text": "Cook spoonfuls in butter on a griddle until crisp at the edges.",
+     "min": 15
+    },
+    {
+     "text": "Serve with butter and maple syrup.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Warrens' New England fish bake",
+   "course": "m",
+   "prep_min": 20,
+   "cook_min": 35,
+   "make_ahead": "Mix the crumb topping up to 1 day ahead, covered in the fridge; press it on the cod and bake on the night",
+   "ingredients": [
+    {
+     "q": 4,
+     "u": "",
+     "item": "cod fillets",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "crackers, crushed",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "butter, melted",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon, zested",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "chopped parsley",
+     "aisle": "Produce"
+    },
+    {
+     "q": 800,
+     "u": "g",
+     "item": "potatoes, boiled",
+     "aisle": "Produce"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "frozen peas",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Lay the cod in a dish. Mix the crackers with melted butter, lemon zest and parsley and press on top.",
+     "min": 10
+    },
+    {
+     "text": "Bake at 200C for 15 minutes.",
+     "min": 15
+    },
+    {
+     "text": "Boil the potatoes until tender and cook the peas. Toss both with butter.",
+     "min": 20
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Warrens' New England banana blossom bake",
+     "prep_min": 20,
+     "cook_min": 33,
+     "make_ahead": "Flake the banana blossom and mix the crumb up to 1 day ahead, kept chilled; assemble and bake on the night",
+     "ingredients": [
+      {
+       "q": 2,
+       "u": "",
+       "item": "cans banana blossom in brine (about 510 g each), drained",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "lemon, zested and juiced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "crackers, crushed",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "butter, divided",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "chopped parsley",
+       "aisle": "Produce"
+      },
+      {
+       "q": 800,
+       "u": "g",
+       "item": "potatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 300,
+       "u": "g",
+       "item": "frozen peas",
+       "aisle": "Frozen"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "salt, to taste",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Pat the banana blossom dry, pull into chunky flakes, toss with the lemon juice and salt and lay in a baking dish.",
+       "min": 8
+      },
+      {
+       "text": "Melt 80 g of the butter and mix with the crackers, lemon zest and parsley, then press on top.",
+       "min": 5
+      },
+      {
+       "text": "Bake at 200C until the crust is golden.",
+       "min": 20
+      },
+      {
+       "text": "Boil the potatoes until tender and cook the peas. Toss both with the remaining butter.",
+       "min": 20
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Harrisville farmhouse apple crisp",
+   "course": "w",
+   "prep_min": 18,
+   "cook_min": 40,
+   "make_ahead": "Make the topping up to 3 days ahead in the fridge; slice and toss the apples on the night and bake",
+   "ingredients": [
+    {
+     "q": 6,
+     "u": "",
+     "item": "apples, sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "cinnamon",
+     "aisle": "Spices"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon, juiced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "cold butter, cubed",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "rolled oats",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "brown sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 300,
+     "u": "ml",
+     "item": "pouring cream",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Toss the apples with cinnamon, sugar and lemon juice in a dish.",
+     "min": 8
+    },
+    {
+     "text": "Rub the butter into the flour, oats and brown sugar and scatter over.",
+     "min": 7
+    },
+    {
+     "text": "Bake at 180C for 40 minutes.",
+     "min": 40
+    },
+    {
+     "text": "Serve with pouring cream.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Rhode Island coffee cabinet",
+   "course": "d",
+   "prep_min": 10,
+   "cook_min": 15,
+   "make_ahead": "Syrup up to 1 week ahead",
+   "ingredients": [
+    {
+     "q": 250,
+     "u": "ml",
+     "item": "strong brewed coffee",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 500,
+     "u": "ml",
+     "item": "full cream milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 8,
+     "u": "",
+     "item": "scoops vanilla ice cream",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 4,
+     "u": "tbsp",
+     "item": "whipped cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "dark chocolate, to grate",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Simmer the coffee with the sugar for 10 minutes until syrupy, then cool completely.",
+     "min": 15
+    },
+    {
+     "text": "Blend some of the syrup with the cold milk and ice cream until thick and smooth.",
+     "min": 5
+    },
+    {
+     "text": "Pour into chilled glasses, top with whipped cream and grate chocolate over each.",
+     "min": 5
+    }
+   ],
+   "veg": true,
+   "af": true
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "notes": {
+  "Jesus Quintana's chorizo taquitos": {
+   "veg": "Corn tortillas rolled round black beans, potato and cheddar, fried crisp, with purple pickled onion, lime crema and salsa verde. Rolled tight and dressed in purple. Nobody messes with the Jesus."
+  },
+  "Over the line buffalo wings": {
+   "veg": "Crisp oven-roasted cauliflower in a hot sauce, honey and butter glaze, scallion, pickled cucumber. This is not 'Nam. This is bowling. There are rules. Walter."
+  },
+  "Drive-thru double-double, animal style": {
+   "veg": "Two griddled portobello mushrooms seared in mustard, American cheese, slow-cooked onion, pickles and spread on a toasted bun. Fries on the side. The drive-thru order, three in the car. Those are good burgers, Walter. Donny."
+  },
+  "Shomer shabbos coffee brisket on challah": {
+   "veg": "King brown and portobello mushrooms braised with onions, paprika and black Folgers coffee, piled on challah with horseradish cream and pickles. Cooked on Friday so Walter is done by sundown. He does not roll on Shabbos."
+  },
+  "White Russian": {
+   "af": "Cold milk blended with vanilla ice cream, malted milk powder and nutmeg, poured over ice. The little dudes' version of the Dude's drink. Careful, man, there's a beverage here!"
+  }
+ },
+ "text": {
+  "veg": [
+   [
+    "Corn tortillas rolled round chorizo, potato and cheddar, fried crisp, with purple pickled onion, lime crema and salsa verde.",
+    "Corn tortillas rolled round black beans, potato and cheddar, fried crisp, with purple pickled onion, lime crema and salsa verde."
+   ],
+   [
+    "Jesus Quintana's chorizo taquitos",
+    "Jesus Quintana's potato and black bean taquitos"
+   ],
+   [
+    "Crisp oven-roasted chicken wings in a hot sauce, honey and butter glaze, scallion, pickled cucumber.",
+    "Crisp oven-roasted cauliflower in a hot sauce, honey and butter glaze, spring onion, pickled cucumber."
+   ],
+   [
+    "Over the line buffalo wings",
+    "Over the line hot sauce cauliflower"
+   ],
+   [
+    "Two smashed beef patties seared in mustard, American cheese, slow-cooked onion, pickles and spread on a toasted bun. Fries on the side.",
+    "Two griddled portobello mushrooms seared in mustard, American cheese, slow-cooked onion, pickles and spread on a toasted bun. Fries on the side."
+   ],
+   [
+    "Drive-thru double-double, animal style",
+    "Drive-thru mushroom double, animal style"
+   ],
+   [
+    "Brisket braised low with onions, paprika and black Folgers coffee, piled on challah with horseradish cream and pickles.",
+    "King brown and portobello mushrooms braised with onions, paprika and black Folgers coffee, piled on challah with horseradish cream and pickles."
+   ],
+   [
+    "Shomer shabbos coffee brisket on challah",
+    "Shomer shabbos braised mushrooms on challah"
+   ]
+  ],
+  "af": [
+   [
+    "Serve a White Russian every time the Dude makes one.",
+    "Pour the Little Dude vanilla malts every time the Dude mixes himself a drink."
+   ],
+   [
+    "White Russians at the bar.",
+    "Vanilla malts at the bar."
+   ],
+   [
+    "Vodka and coffee liqueur over ice, topped with half-and-half and stirred lazily.",
+    "Cold milk blended with vanilla ice cream, malted milk powder and nutmeg, poured over ice."
+   ],
+   [
+    "The Dude calls it a Caucasian. “Careful, man, there's a beverage here!”",
+    "The little dudes' version of the Dude's drink. “Careful, man, there's a beverage here!”"
+   ],
+   [
+    "White Russians",
+    "Little Dude vanilla malts"
+   ],
+   [
+    "White Russian",
+    "Little Dude vanilla malt"
+   ]
+  ]
+ }
+}

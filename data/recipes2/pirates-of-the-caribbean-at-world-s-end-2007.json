@@ -1,0 +1,828 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Singapore bathhouse dumplings",
+   "course": "s",
+   "prep_min": 40,
+   "cook_min": 8,
+   "make_ahead": "Fill and pleat up to 1 day ahead, steam fresh",
+   "ingredients": [
+    {
+     "q": 250,
+     "u": "g",
+     "item": "pork mince",
+     "aisle": "Meat"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "green prawns, chopped",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "soy sauce, plus extra for dipping",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "salt",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 24,
+     "u": "",
+     "item": "dumpling wrappers",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "black vinegar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "chilli oil",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the pork, prawns, soy and salt.",
+     "min": 8
+    },
+    {
+     "text": "Fill the wrappers and pleat closed.",
+     "min": 32
+    },
+    {
+     "text": "Steam in a lined bamboo basket.",
+     "min": 8
+    },
+    {
+     "text": "Mix the black vinegar, chilli oil and a little extra soy sauce for dipping.",
+     "min": 2
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Singapore bathhouse dumplings (vegetarian)",
+     "prep_min": 40,
+     "cook_min": 8,
+     "make_ahead": "Fill and pleat up to 1 day ahead, steam fresh",
+     "ingredients": [
+      {
+       "q": 200,
+       "u": "g",
+       "item": "fresh shiitake mushrooms, finely chopped",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 200,
+       "u": "g",
+       "item": "firm tofu, crumbled",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "spring onions, finely sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "soy sauce, plus extra for dipping",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "salt",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 24,
+       "u": "",
+       "item": "dumpling wrappers",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "black vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "chilli oil",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Fry the mushrooms in the oil until dry and browned, then cool.",
+       "min": 8
+      },
+      {
+       "text": "Mix with the tofu, spring onions, soy and salt.",
+       "min": 5
+      },
+      {
+       "text": "Fill the wrappers and pleat closed.",
+       "min": 27
+      },
+      {
+       "text": "Steam in a lined bamboo basket and serve with extra soy, the black vinegar and chilli oil.",
+       "min": 8
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Jack's honey and smoked salt peanuts",
+   "course": "s",
+   "prep_min": 10,
+   "cook_min": 15,
+   "make_ahead": "Up to 1 week, airtight",
+   "ingredients": [
+    {
+     "q": 300,
+     "u": "g",
+     "item": "peanuts",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 30,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "honey",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "smoked salt",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Melt the butter with the honey and toss through the peanuts with the smoked salt.",
+     "min": 5
+    },
+    {
+     "text": "Spread on a lined tray and roast at 180C for 10 minutes, stirring once.",
+     "min": 10
+    },
+    {
+     "text": "Cool until crunchy, then break into clusters.",
+     "min": 10
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Empress tamarind fish curry",
+   "course": "m",
+   "prep_min": 15,
+   "cook_min": 30,
+   "make_ahead": "Make the broth up to 1 day ahead; add the okra and fish just before serving",
+   "ingredients": [
+    {
+     "q": 4,
+     "u": "",
+     "item": "red chillies",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "shallots",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "garlic cloves",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "stalks lemongrass",
+     "aisle": "Produce"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "tamarind puree",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "white sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "okra",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "tomatoes, in wedges",
+     "aisle": "Produce"
+    },
+    {
+     "q": 700,
+     "u": "g",
+     "item": "snapper fillets",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "jasmine rice",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cook the rice.",
+     "min": 15
+    },
+    {
+     "text": "Pound the chillies, shallots, garlic and lemongrass to a paste and fry in the oil until fragrant.",
+     "min": 8
+    },
+    {
+     "text": "Add the tamarind, 600ml water, the sugar and 1 tsp salt and simmer.",
+     "min": 5
+    },
+    {
+     "text": "Add the okra and tomatoes and simmer.",
+     "min": 5
+    },
+    {
+     "text": "Add the snapper in large pieces and simmer until just cooked, then serve with the rice.",
+     "min": 6
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Empress tamarind tofu curry",
+     "prep_min": 15,
+     "cook_min": 28,
+     "make_ahead": "Make the broth up to 1 day ahead; add the okra and tofu just before serving",
+     "ingredients": [
+      {
+       "q": 4,
+       "u": "",
+       "item": "red chillies",
+       "aisle": "Produce"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "shallots",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "garlic cloves",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "stalks lemongrass",
+       "aisle": "Produce"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "tamarind puree",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "white sugar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "okra",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "tomatoes, in wedges",
+       "aisle": "Produce"
+      },
+      {
+       "q": 500,
+       "u": "g",
+       "item": "firm tofu, in cubes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 300,
+       "u": "g",
+       "item": "jasmine rice",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Cook the rice.",
+       "min": 15
+      },
+      {
+       "text": "Pound the chillies, shallots, garlic and lemongrass to a paste and fry in the oil until fragrant.",
+       "min": 8
+      },
+      {
+       "text": "Add the tamarind, 600ml water, the sugar and 1 tsp salt and simmer.",
+       "min": 5
+      },
+      {
+       "text": "Add the okra, tomatoes and tofu and simmer, then serve with the rice.",
+       "min": 8
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Brethren Court Hainanese chicken rice",
+   "course": "m",
+   "prep_min": 20,
+   "cook_min": 50,
+   "make_ahead": "Make the sauces up to 2 days ahead, keep chilled",
+   "ingredients": [
+    {
+     "q": 1.2,
+     "u": "kg",
+     "item": "chicken thighs, bone in",
+     "aisle": "Meat"
+    },
+    {
+     "q": 40,
+     "u": "g",
+     "item": "ginger",
+     "aisle": "Produce"
+    },
+    {
+     "q": 5,
+     "u": "",
+     "item": "spring onions",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "garlic cloves",
+     "aisle": "Produce"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "jasmine rice",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "red chillies",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lime",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "soy sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "Lebanese cucumber, sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch coriander",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Poach the chicken in water with half the ginger, 2 spring onions and salt at a gentle simmer, then cool in ice water.",
+     "min": 35
+    },
+    {
+     "text": "Fry 2 crushed garlic cloves in the oil, add the rice and 600ml of the poaching stock and cook covered.",
+     "min": 20
+    },
+    {
+     "text": "Blitz the chillies with the rest of the garlic, a little ginger and lime juice. Pour hot oil over the rest of the ginger and spring onion, finely chopped.",
+     "min": 8
+    },
+    {
+     "text": "Slice the chicken and serve with the rice, cucumber, coriander, soy and both sauces.",
+     "min": 5
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Brethren Court Hainanese tofu rice",
+     "prep_min": 20,
+     "cook_min": 30,
+     "make_ahead": "Make the sauces up to 2 days ahead, keep chilled",
+     "ingredients": [
+      {
+       "q": 600,
+       "u": "g",
+       "item": "silken firm tofu",
+       "aisle": "Produce"
+      },
+      {
+       "q": 40,
+       "u": "g",
+       "item": "ginger",
+       "aisle": "Produce"
+      },
+      {
+       "q": 5,
+       "u": "",
+       "item": "spring onions",
+       "aisle": "Produce"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "garlic cloves",
+       "aisle": "Produce"
+      },
+      {
+       "q": 300,
+       "u": "g",
+       "item": "jasmine rice",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 750,
+       "u": "ml",
+       "item": "vegetable stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "red chillies",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "lime",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "Lebanese cucumber, sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bunch coriander",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Fry 2 crushed garlic cloves in the oil, add the rice and 600ml stock and cook covered.",
+       "min": 20
+      },
+      {
+       "text": "Warm the tofu gently in the rest of the stock with half the ginger.",
+       "min": 8
+      },
+      {
+       "text": "Blitz the chillies with the rest of the garlic, a little ginger and lime juice. Pour hot oil over the rest of the ginger and spring onion, finely chopped.",
+       "min": 8
+      },
+      {
+       "text": "Slice the tofu and serve with the rice, cucumber, coriander, soy and both sauces.",
+       "min": 5
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Green flash pandan pudding",
+   "course": "w",
+   "prep_min": 10,
+   "cook_min": 190,
+   "make_ahead": "Make a day ahead, keep chilled",
+   "ingredients": [
+    {
+     "q": 800,
+     "u": "ml",
+     "item": "coconut milk",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "pandan paste",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 5,
+     "u": "tbsp",
+     "item": "cornflour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 0.5,
+     "u": "cup",
+     "item": "shredded coconut, toasted",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "mango, diced",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Whisk the coconut milk, sugar, pandan paste and cornflour over low heat until thick and glossy.",
+     "min": 10
+    },
+    {
+     "text": "Pour into glasses and chill for 3 hours.",
+     "min": 180
+    },
+    {
+     "text": "Top with toasted coconut and diced mango.",
+     "min": 5
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Sao Feng's Singapore sling",
+   "course": "d",
+   "prep_min": 10,
+   "cook_min": 0,
+   "make_ahead": "Make fresh",
+   "ingredients": [
+    {
+     "q": 120,
+     "u": "ml",
+     "item": "gin",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 60,
+     "u": "ml",
+     "item": "cherry liqueur",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 360,
+     "u": "ml",
+     "item": "pineapple juice",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 60,
+     "u": "ml",
+     "item": "lime juice",
+     "aisle": "Produce"
+    },
+    {
+     "q": 40,
+     "u": "ml",
+     "item": "grenadine",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "dashes bitters",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 100,
+     "u": "ml",
+     "item": "soda water",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "pineapple wedges",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "maraschino cherries",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bag ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Shake the gin, cherry liqueur, pineapple juice, lime juice, grenadine and bitters hard with ice, in batches, until frothy.",
+     "min": 6
+    },
+    {
+     "text": "Strain into tall glasses filled with ice and top with a splash of soda water.",
+     "min": 2
+    },
+    {
+     "text": "Garnish with a pineapple wedge and a cherry.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Sao Feng's Singapore sling (alcohol-free)",
+     "prep_min": 10,
+     "cook_min": 0,
+     "make_ahead": "Make fresh",
+     "ingredients": [
+      {
+       "q": 120,
+       "u": "ml",
+       "item": "non-alcoholic gin",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 60,
+       "u": "ml",
+       "item": "tart cherry juice",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 360,
+       "u": "ml",
+       "item": "pineapple juice",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 60,
+       "u": "ml",
+       "item": "lime juice",
+       "aisle": "Produce"
+      },
+      {
+       "q": 40,
+       "u": "ml",
+       "item": "grenadine",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "orange, zest only",
+       "aisle": "Produce"
+      },
+      {
+       "q": 100,
+       "u": "ml",
+       "item": "soda water",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "pineapple wedges",
+       "aisle": "Produce"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "maraschino cherries",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bag ice",
+       "aisle": "Frozen"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Shake the non-alcoholic gin, cherry juice, pineapple juice, lime juice, grenadine and a strip of orange zest hard with ice, in batches, until frothy.",
+       "min": 6
+      },
+      {
+       "text": "Strain into tall glasses filled with ice and top with a splash of soda water.",
+       "min": 2
+      },
+      {
+       "text": "Garnish with a pineapple wedge and a cherry.",
+       "min": 2
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

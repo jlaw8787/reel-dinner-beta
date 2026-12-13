@@ -1,0 +1,641 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Susan Johnson engagement canapés",
+   "course": "s",
+   "prep_min": 25,
+   "cook_min": 0,
+   "make_ahead": "Up to 3 hours, keep chilled",
+   "ingredients": [
+    {
+     "q": 6,
+     "u": "",
+     "item": "slices rye bread",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 30,
+     "u": "g",
+     "item": "butter, softened",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "smoked salmon",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 100,
+     "u": "ml",
+     "item": "crème fraîche",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon, zested",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "small bunch dill",
+     "aisle": "Produce"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "cracked black pepper, to taste",
+     "aisle": "Spices"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Butter the rye slices and cut each into small squares.",
+     "min": 8
+    },
+    {
+     "text": "Whip the crème fraîche with the lemon zest until it holds a soft peak.",
+     "min": 4
+    },
+    {
+     "text": "Top each square with smoked salmon, a small dot of crème fraîche, a dill sprig and cracked pepper.",
+     "min": 13
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Susan Johnson engagement canapés (vegetarian)",
+     "prep_min": 30,
+     "cook_min": 0,
+     "make_ahead": "Up to 3 hours, keep chilled",
+     "ingredients": [
+      {
+       "q": 6,
+       "u": "",
+       "item": "slices rye bread",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 30,
+       "u": "g",
+       "item": "butter, softened",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "small cooked beetroot, peeled",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "pinch salt",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 100,
+       "u": "ml",
+       "item": "crème fraîche",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "lemon, zested and juiced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "small bunch dill",
+       "aisle": "Produce"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "cracked black pepper, to taste",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Butter the rye slices and cut each into small squares.",
+       "min": 8
+      },
+      {
+       "text": "Slice the beetroot paper thin and dress with the lemon juice and salt.",
+       "min": 5
+      },
+      {
+       "text": "Whip the crème fraîche with the lemon zest until it holds a soft peak.",
+       "min": 4
+      },
+      {
+       "text": "Top each square with a fold of beetroot, a small dot of crème fraîche, a dill sprig and cracked pepper.",
+       "min": 13
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Caviar blini",
+   "course": "s",
+   "prep_min": 10,
+   "cook_min": 5,
+   "make_ahead": "Snip the chives up to 4 hours ahead; warm the blini and top them just before serving",
+   "ingredients": [
+    {
+     "q": 16,
+     "u": "",
+     "item": "buckwheat blini",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 150,
+     "u": "ml",
+     "item": "crème fraîche",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "small jar salmon roe",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "small bunch chives",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Warm the blini on a tray in a 180C oven.",
+     "min": 5
+    },
+    {
+     "text": "Top each with a teaspoon of crème fraîche, a little roe and snipped chives.",
+     "min": 8
+    },
+    {
+     "text": "Serve straight away on a silver tray if you have one.",
+     "min": 2
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Caviar blini (vegetarian)",
+     "prep_min": 15,
+     "cook_min": 25,
+     "make_ahead": "Lentils up to 2 days, keep chilled",
+     "ingredients": [
+      {
+       "q": 60,
+       "u": "g",
+       "item": "black lentils",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "lemon juice",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 16,
+       "u": "",
+       "item": "buckwheat blini",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 150,
+       "u": "ml",
+       "item": "crème fraîche",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "small bunch chives",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Simmer the lentils in plenty of water until just tender, then drain.",
+       "min": 20
+      },
+      {
+       "text": "Dress with the soy, lemon juice and oil and leave to cool.",
+       "min": 5
+      },
+      {
+       "text": "Warm the blini on a tray in a 180C oven.",
+       "min": 5
+      },
+      {
+       "text": "Top each with a teaspoon of crème fraîche, a little of the lentils and snipped chives.",
+       "min": 8
+      },
+      {
+       "text": "Serve straight away on a silver tray if you have one.",
+       "min": 2
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Hobson's Sunday roast beef",
+   "course": "m",
+   "prep_min": 20,
+   "cook_min": 85,
+   "make_ahead": "Make the pudding batter up to 1 day ahead in the fridge; roast the beef and bake the puddings on the day",
+   "ingredients": [
+    {
+     "q": 1.5,
+     "u": "kg",
+     "item": "beef topside",
+     "aisle": "Meat"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "olive oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 300,
+     "u": "ml",
+     "item": "milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 400,
+     "u": "ml",
+     "item": "beef stock",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "vegetable oil, for the tins",
+     "aisle": "Pantry"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "salt and pepper, to taste",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 200C. Rub the beef with oil, salt and pepper.",
+     "min": 5
+    },
+    {
+     "text": "Whisk the eggs, flour and milk into a smooth batter and leave to rest.",
+     "min": 10
+    },
+    {
+     "text": "Roast the beef until the centre reads 52C on a probe.",
+     "min": 60
+    },
+    {
+     "text": "Rest the beef under foil. Raise the oven to 220C, heat the oiled tins until smoking, pour in the batter and bake the puddings until risen and golden.",
+     "min": 20
+    },
+    {
+     "text": "Make gravy by simmering the stock with the pan juices until slightly thickened. Carve and serve.",
+     "min": 10
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Hobson's alert-the-media nut roast",
+     "prep_min": 25,
+     "cook_min": 80,
+     "make_ahead": "Nut roast mix up to 1 day ahead, keep chilled",
+     "ingredients": [
+      {
+       "q": 300,
+       "u": "g",
+       "item": "mushrooms, finely chopped",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "onion, finely chopped",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "garlic cloves, crushed",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "mixed nuts, chopped",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 400,
+       "u": "g",
+       "item": "tin brown lentils, drained",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "breadcrumbs",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "cheddar, grated",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "dried thyme",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 5,
+       "u": "",
+       "item": "eggs",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 300,
+       "u": "ml",
+       "item": "milk",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 20,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 400,
+       "u": "ml",
+       "item": "vegetable stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "vegetable oil, for the tins",
+       "aisle": "Pantry"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "salt and pepper, to taste",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Heat the oven to 180C. Fry the onion, garlic and mushrooms in the olive oil until dry.",
+       "min": 12
+      },
+      {
+       "text": "Mix with the nuts, lentils, breadcrumbs, cheddar, thyme, 1 tbsp of the soy sauce, 2 of the eggs, salt and pepper, and press into a lined loaf tin.",
+       "min": 8
+      },
+      {
+       "text": "Whisk the remaining 3 eggs, 140g of the flour and the milk into a smooth batter and leave to rest.",
+       "min": 10
+      },
+      {
+       "text": "Bake the nut roast until firm and browned on top.",
+       "min": 45
+      },
+      {
+       "text": "Rest the roast under foil. Raise the oven to 220C, heat the oiled tins until smoking, pour in the batter and bake the puddings until risen and golden.",
+       "min": 20
+      },
+      {
+       "text": "Melt the butter, stir in the remaining flour, then whisk in the stock and remaining soy sauce and simmer until slightly thickened. Slice the roast and serve.",
+       "min": 10
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Crème brûlée",
+   "course": "w",
+   "prep_min": 23,
+   "cook_min": 400,
+   "make_ahead": "Up to 2 days, keep chilled before torching",
+   "ingredients": [
+    {
+     "q": 600,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "vanilla bean",
+     "aisle": "Spices"
+    },
+    {
+     "q": 6,
+     "u": "",
+     "item": "egg yolks",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "caster sugar, for the custard",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "tbsp",
+     "item": "caster sugar, for the top",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 150C. Warm the cream with the split vanilla bean until steaming.",
+     "min": 10
+    },
+    {
+     "text": "Whisk the yolks and sugar, then pour the cream over, whisking gently. Strain into ramekins.",
+     "min": 10
+    },
+    {
+     "text": "Stand the ramekins in a tray of hot water and bake until just set with a wobble.",
+     "min": 35
+    },
+    {
+     "text": "Cool, then chill overnight.",
+     "min": 480
+    },
+    {
+     "text": "Sprinkle with sugar and torch to amber.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Kir royale",
+   "course": "d",
+   "prep_min": 5,
+   "cook_min": 10,
+   "make_ahead": "Chill the champagne in the fridge up to 1 day ahead; freeze the flutes 10 minutes before pouring",
+   "ingredients": [
+    {
+     "q": 60,
+     "u": "ml",
+     "item": "creme de cassis",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 480,
+     "u": "ml",
+     "item": "brut champagne, chilled",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "raspberries",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Chill the flutes in the freezer.",
+     "min": 10
+    },
+    {
+     "text": "Pour the cassis into each glass, tilt and top slowly with champagne so it does not foam over.",
+     "min": 3
+    },
+    {
+     "text": "Drop a raspberry into each glass and serve straight away.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Arthur's Kir royale (alcohol-free)",
+     "prep_min": 5,
+     "cook_min": 10,
+     "make_ahead": "Chill the sparkling wine in the fridge up to 1 day ahead; pour the cordial and top up to serve",
+     "ingredients": [
+      {
+       "q": 60,
+       "u": "ml",
+       "item": "blackcurrant cordial",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 480,
+       "u": "ml",
+       "item": "alcohol-free sparkling wine, chilled",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "raspberries",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Chill the flutes in the freezer.",
+       "min": 10
+      },
+      {
+       "text": "Pour the cordial into each glass, tilt and top slowly with the alcohol-free sparkling wine so it does not foam over.",
+       "min": 3
+      },
+      {
+       "text": "Drop a raspberry into each glass and serve straight away.",
+       "min": 2
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

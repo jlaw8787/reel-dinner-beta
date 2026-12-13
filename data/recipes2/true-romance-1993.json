@@ -1,0 +1,503 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Triple feature popcorn",
+   "course": "s",
+   "prep_min": 5,
+   "cook_min": 15,
+   "make_ahead": "Best popped just before serving; mix the soy and sugar into the butter up to 2 days ahead and rewarm to toss",
+   "ingredients": [
+    {
+     "q": 150,
+     "u": "g",
+     "item": "popcorn kernels",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "coconut oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "fine salt",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "soy sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Pop the kernels in the coconut oil.",
+     "min": 8
+    },
+    {
+     "text": "Toss half with melted butter and fine salt.",
+     "min": 3
+    },
+    {
+     "text": "Toss the rest with butter melted with soy and sugar.",
+     "min": 4
+    },
+    {
+     "text": "Serve in big paper buckets for the triple feature.",
+     "min": 0
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Comic shop cheese puffs",
+   "course": "s",
+   "prep_min": 25,
+   "cook_min": 20,
+   "make_ahead": "Best fresh from the oven",
+   "ingredients": [
+    {
+     "q": 125,
+     "u": "ml",
+     "item": "water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 75,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "vintage cheddar",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "pinch cayenne pepper",
+     "aisle": "Spices"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Boil the water and butter, beat in the flour and cook a minute.",
+     "min": 5
+    },
+    {
+     "text": "Cool slightly, beat in the eggs, cheddar and cayenne.",
+     "min": 12
+    },
+    {
+     "text": "Pipe small rounds.",
+     "min": 8
+    },
+    {
+     "text": "Bake at 200C until puffed and hollow.",
+     "min": 20
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Ambassador Hotel club sandwich and fries",
+   "course": "m",
+   "prep_min": 30,
+   "cook_min": 30,
+   "make_ahead": "Cut and fry the shoestrings the first time up to 2 hours ahead; grill the bacon, build the sandwiches and finish the chips just before serving",
+   "ingredients": [
+    {
+     "q": 8,
+     "u": "",
+     "item": "rashers bacon",
+     "aisle": "Meat"
+    },
+    {
+     "q": 12,
+     "u": "",
+     "item": "slices white bread",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "roast chicken, shredded",
+     "aisle": "Meat"
+    },
+    {
+     "q": 0.5,
+     "u": "",
+     "item": "iceberg lettuce",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "tomatoes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "tbsp",
+     "item": "mayonnaise",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "potatoes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "l",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cut the potatoes into shoestrings and fry once in the oil.",
+     "min": 15
+    },
+    {
+     "text": "Grill the bacon and toast the bread.",
+     "min": 15
+    },
+    {
+     "text": "Layer chicken, bacon, lettuce, tomato and mayonnaise across three slices each and cut into triangles.",
+     "min": 15
+    },
+    {
+     "text": "Fry the chips a second time until crisp.",
+     "min": 15
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Hotel club sandwich and shoestring fries (vegetarian)",
+     "prep_min": 30,
+     "cook_min": 32,
+     "make_ahead": "Boil and slice the eggs up to 1 day ahead and keep chilled; fry the tofu, build the sandwiches and finish the chips just before serving",
+     "ingredients": [
+      {
+       "q": 200,
+       "u": "g",
+       "item": "smoked tofu, thinly sliced",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "eggs",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 12,
+       "u": "",
+       "item": "slices white bread",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 0.5,
+       "u": "",
+       "item": "iceberg lettuce",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "tomatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 4,
+       "u": "tbsp",
+       "item": "mayonnaise",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "potatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "l",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Cut the potatoes into shoestrings and fry once in the oil.",
+       "min": 15
+      },
+      {
+       "text": "Boil the eggs for 9 minutes, cool in cold water, peel and slice.",
+       "min": 12
+      },
+      {
+       "text": "Fry the smoked tofu in a little of the oil until crisp, then splash with the soy sauce. Toast the bread.",
+       "min": 12
+      },
+      {
+       "text": "Layer the tofu, egg, lettuce, sliced tomato and mayonnaise across three slices each and cut into triangles.",
+       "min": 15
+      },
+      {
+       "text": "Fry the chips a second time until crisp.",
+       "min": 8
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Diner cherry pie",
+   "course": "w",
+   "prep_min": 35,
+   "cook_min": 290,
+   "make_ahead": "Bake the day before",
+   "ingredients": [
+    {
+     "q": 800,
+     "u": "g",
+     "item": "frozen sour cherries",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "drop almond extract",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "cornflour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "sheets sweet shortcrust pastry",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 1,
+     "u": "l",
+     "item": "vanilla ice cream",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Toss the cherries with the sugar, lemon juice, almond extract and cornflour.",
+     "min": 5
+    },
+    {
+     "text": "Line a pie dish with two sheets of pastry and fill.",
+     "min": 10
+    },
+    {
+     "text": "Weave a lattice from the other two sheets.",
+     "min": 15
+    },
+    {
+     "text": "Bake at 190C.",
+     "min": 50
+    },
+    {
+     "text": "Cool.",
+     "min": 240
+    },
+    {
+     "text": "Serve with ice cream.",
+     "min": 0
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Cancún beach margarita",
+   "course": "d",
+   "prep_min": 10,
+   "cook_min": 0,
+   "make_ahead": "Juice the limes up to 1 day ahead and keep chilled; shake each drink with ice to order",
+   "ingredients": [
+    {
+     "q": 180,
+     "u": "ml",
+     "item": "tequila",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 80,
+     "u": "ml",
+     "item": "orange liqueur",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "limes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "box sea salt flakes",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bag ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Juice the limes and rim four glasses with salt.",
+     "min": 5
+    },
+    {
+     "text": "Shake the tequila, orange liqueur and lime juice hard with ice, one drink at a time.",
+     "min": 4
+    },
+    {
+     "text": "Strain into the glasses.",
+     "min": 1
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Cancún beach lime cooler",
+     "prep_min": 10,
+     "cook_min": 13,
+     "make_ahead": "Tea up to 1 day ahead, keep chilled",
+     "ingredients": [
+      {
+       "q": 2,
+       "u": "",
+       "item": "green tea bags",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 200,
+       "u": "ml",
+       "item": "boiling water",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "orange",
+       "aisle": "Produce"
+      },
+      {
+       "q": 40,
+       "u": "ml",
+       "item": "agave syrup",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "limes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "box sea salt flakes",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bag ice",
+       "aisle": "Frozen"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Steep the green tea in the boiling water for 3 minutes, discard the bags and chill.",
+       "min": 13
+      },
+      {
+       "text": "Juice the limes and orange and rim four glasses with salt.",
+       "min": 5
+      },
+      {
+       "text": "Shake 40ml green tea, the orange juice, agave and lime juice hard with ice, one drink at a time.",
+       "min": 4
+      },
+      {
+       "text": "Strain into the glasses.",
+       "min": 1
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

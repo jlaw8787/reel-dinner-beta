@@ -1,0 +1,535 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Teahouse dumplings",
+   "course": "s",
+   "prep_min": 40,
+   "cook_min": 0,
+   "make_ahead": "Fill and pleat up to 1 day ahead on a floured tray in the fridge, or freeze for up to 1 month; steam fresh",
+   "ingredients": [
+    {
+     "q": 400,
+     "u": "g",
+     "item": "pork mince",
+     "aisle": "Meat"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "cups shredded wombok",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "grated ginger",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "spring onions",
+     "aisle": "Produce"
+    },
+    {
+     "q": 30,
+     "u": "",
+     "item": "dumpling wrappers",
+     "aisle": "Deli"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "Chinkiang vinegar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "chilli oil",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the pork with wombok, ginger and spring onions.",
+     "min": 10
+    },
+    {
+     "text": "Fill the wrappers and pleat.",
+     "min": 20
+    },
+    {
+     "text": "Steam in bamboo baskets.",
+     "min": 8
+    },
+    {
+     "text": "Serve with black vinegar and chilli oil.",
+     "min": 2
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Teahouse mushroom and cabbage dumplings",
+     "prep_min": 30,
+     "cook_min": 13,
+     "make_ahead": "Make the mushroom filling up to 1 day ahead in the fridge; fill and steam on the day, or freeze the filled dumplings for up to 1 month",
+     "ingredients": [
+      {
+       "q": 300,
+       "u": "g",
+       "item": "mushrooms, finely chopped",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "cup",
+       "item": "shredded wombok",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "grated ginger",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "spring onions",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 30,
+       "u": "",
+       "item": "dumpling wrappers",
+       "aisle": "Deli"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "Chinkiang vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "chilli oil",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Fry the mushrooms in the oil until dry, then cool.",
+       "min": 8
+      },
+      {
+       "text": "Mix with the wombok, ginger, spring onions and soy.",
+       "min": 5
+      },
+      {
+       "text": "Fill the wrappers and pleat.",
+       "min": 20
+      },
+      {
+       "text": "Steam in bamboo baskets.",
+       "min": 8
+      },
+      {
+       "text": "Serve with black vinegar and chilli oil.",
+       "min": 2
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Desert lamb skewers",
+   "course": "s",
+   "prep_min": 20,
+   "cook_min": 1,
+   "make_ahead": "Toss the lamb with the spices and thread onto skewers up to 1 day ahead, covered in the fridge; grill on the night",
+   "ingredients": [
+    {
+     "q": 600,
+     "u": "g",
+     "item": "lamb shoulder, diced",
+     "aisle": "Meat"
+    },
+    {
+     "q": 2,
+     "u": "tsp",
+     "item": "cumin seeds, crushed, plus extra to serve",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "chilli flakes",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "sea salt flakes",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Toss the lamb with cumin, chilli flakes and salt.",
+     "min": 5
+    },
+    {
+     "text": "Thread onto skewers.",
+     "min": 5
+    },
+    {
+     "text": "Grill hot until charred at the edges.",
+     "min": 10
+    },
+    {
+     "text": "Sprinkle with more cumin to serve.",
+     "min": 1
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Desert cumin mushroom skewers",
+     "prep_min": 10,
+     "cook_min": 11,
+     "make_ahead": "Soak the skewers up to 1 day ahead; toss and thread the mushrooms up to 2 hours before grilling",
+     "ingredients": [
+      {
+       "q": 500,
+       "u": "g",
+       "item": "king oyster mushrooms, cut in chunks",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tsp",
+       "item": "cumin seeds, crushed, plus extra to serve",
+       "aisle": "Spices"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "chilli flakes",
+       "aisle": "Spices"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "sea salt flakes",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 12,
+       "u": "",
+       "item": "bamboo skewers, soaked",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Toss the mushrooms with the oil, cumin, chilli flakes and salt.",
+       "min": 5
+      },
+      {
+       "text": "Thread onto the skewers.",
+       "min": 5
+      },
+      {
+       "text": "Grill hot until charred at the edges.",
+       "min": 10
+      },
+      {
+       "text": "Sprinkle with more cumin to serve.",
+       "min": 1
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Yu Shu Lien's steamed whole fish",
+   "course": "m",
+   "prep_min": 15,
+   "cook_min": 12,
+   "make_ahead": "Slice the ginger and spring onions up to 1 day ahead in the fridge; steam the fish and pour over the hot oil on the night",
+   "ingredients": [
+    {
+     "q": 1.2,
+     "u": "kg",
+     "item": "whole snapper",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "knob ginger",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch spring onions",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch coriander",
+     "aisle": "Produce"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "soy sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "tbsp",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Score the snapper and slice the ginger and spring onions.",
+     "min": 6
+    },
+    {
+     "text": "Lay the fish on sliced ginger and spring onion.",
+     "min": 4
+    },
+    {
+     "text": "Steam until the flesh flakes.",
+     "min": 12
+    },
+    {
+     "text": "Pile shredded spring onion and coriander on top.",
+     "min": 3
+    },
+    {
+     "text": "Pour over soy, then smoking hot oil so it sizzles.",
+     "min": 2
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Yu Shu Lien's steamed silken tofu",
+     "prep_min": 15,
+     "cook_min": 10,
+     "make_ahead": "Prep the ginger and spring onions up to 1 day ahead in the fridge; steam the tofu and pour over the hot oil just before serving",
+     "ingredients": [
+      {
+       "q": 2,
+       "u": "",
+       "item": "blocks silken tofu (300 g each)",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "knob ginger",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bunch spring onions",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bunch coriander",
+       "aisle": "Produce"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Slice the ginger and spring onions, keeping some spring onion shredded for the top.",
+       "min": 6
+      },
+      {
+       "text": "Slide the tofu onto a heatproof plate on the sliced ginger and spring onion.",
+       "min": 4
+      },
+      {
+       "text": "Steam until hot through.",
+       "min": 10
+      },
+      {
+       "text": "Pile the shredded spring onion and coriander on top.",
+       "min": 3
+      },
+      {
+       "text": "Pour over soy, then smoking hot oil so it sizzles.",
+       "min": 2
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Green Destiny sesame balls",
+   "course": "w",
+   "prep_min": 39,
+   "cook_min": 0,
+   "make_ahead": "Wrap the dough around the bean paste and roll in sesame up to 1 day ahead on a tray in the fridge; fry fresh",
+   "ingredients": [
+    {
+     "q": 250,
+     "u": "g",
+     "item": "glutinous rice flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 200,
+     "u": "ml",
+     "item": "hot water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "red bean paste",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "sesame seeds",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1.5,
+     "u": "l",
+     "item": "vegetable oil, for frying",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the rice flour and sugar with hot water into a dough.",
+     "min": 8
+    },
+    {
+     "text": "Wrap the dough around small balls of red bean paste.",
+     "min": 15
+    },
+    {
+     "text": "Roll in sesame seeds.",
+     "min": 4
+    },
+    {
+     "text": "Heat the oil to 160C and fry in batches until puffed and golden.",
+     "min": 12
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Teahouse jasmine pearl green tea",
+   "course": "d",
+   "prep_min": 10,
+   "cook_min": 1,
+   "make_ahead": "Nothing worth doing ahead; brew fresh at the table so the tea stays sweet",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "l",
+     "item": "water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "tsp",
+     "item": "jasmine pearl green tea",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "packet dried longan",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the water to about 80C, or boil it and leave it to stand for 5 minutes.",
+     "min": 5
+    },
+    {
+     "text": "Warm a teapot with hot water and tip it out.",
+     "min": 1
+    },
+    {
+     "text": "Add the tea, pour over the water and steep.",
+     "min": 2
+    },
+    {
+     "text": "Pour into small cups and refill the pot for a second and third steep.",
+     "min": 2
+    },
+    {
+     "text": "Serve a bowl of dried longan on the side.",
+     "min": 1
+    }
+   ],
+   "veg": true,
+   "af": true
+  }
+ ]
+}

@@ -1,0 +1,362 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Oat and golden syrup biscuits",
+   "course": "w",
+   "prep_min": 20,
+   "cook_min": 15,
+   "make_ahead": "Up to 5 days in a tin",
+   "ingredients": [
+    {
+     "q": 90,
+     "u": "g",
+     "item": "rolled oats",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 85,
+     "u": "g",
+     "item": "desiccated coconut",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "brown sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 125,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "golden syrup",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "bicarb soda",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "boiling water",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the oats, flour, coconut and sugar in a bowl.",
+     "min": 5
+    },
+    {
+     "text": "Melt the butter with the golden syrup, then stir in the bicarb dissolved in the boiling water.",
+     "min": 5
+    },
+    {
+     "text": "Combine, roll into balls and flatten on lined trays.",
+     "min": 10
+    },
+    {
+     "text": "Bake at 160C until golden.",
+     "min": 15
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Cairo market hummus and baba ganoush",
+   "course": "s",
+   "prep_min": 25,
+   "cook_min": 20,
+   "make_ahead": "Dips up to 2 days, keep chilled",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "",
+     "item": "tin chickpeas",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "tahini",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "lemons",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "garlic cloves",
+     "aisle": "Produce"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "iced water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "eggplant",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "flatbreads",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "dukkah",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "olives",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "Lebanese cucumber",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "smoked paprika",
+     "aisle": "Spices"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "extra virgin olive oil",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Char the eggplant over a flame until collapsed and blackened inside.",
+     "min": 20
+    },
+    {
+     "text": "Blitz the drained chickpeas with the tahini, lemon juice, garlic and iced water until silky.",
+     "min": 8
+    },
+    {
+     "text": "Scoop out the eggplant flesh and mash with a little more tahini and lemon.",
+     "min": 7
+    },
+    {
+     "text": "Warm the flatbreads and serve everything on a platter with dukkah, olives, sliced cucumber, paprika and olive oil.",
+     "min": 10
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Mena Camp mutton and barley stew",
+   "course": "m",
+   "prep_min": 15,
+   "cook_min": 105,
+   "make_ahead": "Make up to 2 days ahead and chill; it is better reheated",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "diced lamb shoulder",
+     "aisle": "Meat"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "olive oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "onions, chopped",
+     "aisle": "Produce"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "carrots, sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "garlic cloves, crushed",
+     "aisle": "Produce"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "pearl barley",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1.25,
+     "u": "l",
+     "item": "beef stock",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "bay leaves",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch thyme",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "crusty loaf",
+     "aisle": "Bakery"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Brown the lamb in the oil in batches.",
+     "min": 10
+    },
+    {
+     "text": "Soften the onion, carrot and garlic in the same pot.",
+     "min": 8
+    },
+    {
+     "text": "Add the barley, stock, bay leaves and thyme, cover and simmer until the lamb is tender and the barley soft.",
+     "min": 90
+    },
+    {
+     "text": "Season well and serve with crusty bread.",
+     "min": 2
+    }
+   ],
+   "veg": false,
+   "af": true
+  },
+  {
+   "n": "Plum and apple jam tarts",
+   "course": "w",
+   "prep_min": 10,
+   "cook_min": 15,
+   "make_ahead": "Bake up to 2 days ahead and keep airtight",
+   "ingredients": [
+    {
+     "q": 2,
+     "u": "",
+     "item": "sheets shortcrust pastry",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "plum and apple jam",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "icing sugar",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 190C. Cut the pastry into 12 rounds and press into a patty tin.",
+     "min": 5
+    },
+    {
+     "text": "Fill each with a heaped teaspoon of jam.",
+     "min": 5
+    },
+    {
+     "text": "Bake until the pastry is golden.",
+     "min": 15
+    },
+    {
+     "text": "Cool in the tin and dust with icing sugar.",
+     "min": 10
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Sweet mint tea",
+   "course": "d",
+   "prep_min": 5,
+   "cook_min": 5,
+   "make_ahead": "Best made fresh",
+   "ingredients": [
+    {
+     "q": 4,
+     "u": "",
+     "item": "black tea bags",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch mint",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "tbsp",
+     "item": "sugar",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Boil a litre of water.",
+     "min": 5
+    },
+    {
+     "text": "Steep the tea bags and most of the mint for 4 minutes, then take out the tea bags.",
+     "min": 4
+    },
+    {
+     "text": "Stir in the sugar and pour into glasses with a mint sprig in each.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  }
+ ]
+}

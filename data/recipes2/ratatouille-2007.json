@@ -1,0 +1,673 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Gusteau's soup",
+   "course": "s",
+   "prep_min": 15,
+   "cook_min": 35,
+   "make_ahead": "Up to 3 days, keep chilled, reheat gently",
+   "ingredients": [
+    {
+     "q": 2,
+     "u": "",
+     "item": "leeks, sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 40,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "potatoes, diced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "l",
+     "item": "chicken stock",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "small bunch chives, snipped",
+     "aisle": "Produce"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "white pepper, to taste",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Sweat the leeks in the butter over low heat until soft.",
+     "min": 10
+    },
+    {
+     "text": "Add the potatoes and stock and simmer until the potato is very tender.",
+     "min": 20
+    },
+    {
+     "text": "Blend silky smooth with the cream and season.",
+     "min": 5
+    },
+    {
+     "text": "Serve topped with chives and white pepper. Anyone can cook.",
+     "min": 5
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Gusteau's soup (vegetarian)",
+     "prep_min": 5,
+     "cook_min": 35,
+     "make_ahead": "Up to 3 days, keep chilled, reheat gently",
+     "ingredients": [
+      {
+       "q": 2,
+       "u": "",
+       "item": "leeks, sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 40,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "potatoes, diced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "l",
+       "item": "vegetable stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 100,
+       "u": "ml",
+       "item": "thickened cream",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "small bunch chives, snipped",
+       "aisle": "Produce"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "white pepper, to taste",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Sweat the leeks in the butter over low heat until soft.",
+       "min": 10
+      },
+      {
+       "text": "Add the potatoes and vegetable stock and simmer until the potato is very tender.",
+       "min": 20
+      },
+      {
+       "text": "Blend silky smooth with the cream and season.",
+       "min": 5
+      },
+      {
+       "text": "Serve topped with chives and white pepper. Anyone can cook.",
+       "min": 5
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Remy's lightning mushroom and cheese",
+   "course": "s",
+   "prep_min": 15,
+   "cook_min": 12,
+   "make_ahead": "Fill up to 4 hours ahead, roast on the day",
+   "ingredients": [
+    {
+     "q": 8,
+     "u": "",
+     "item": "Swiss brown mushrooms",
+     "aisle": "Produce"
+    },
+    {
+     "q": 120,
+     "u": "g",
+     "item": "gruyère, grated",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "small bunch thyme, leaves picked",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "garlic clove, crushed",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "extra virgin olive oil",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Remove the mushroom stems.",
+     "min": 5
+    },
+    {
+     "text": "Mix the gruyère with the thyme and garlic and fill the caps.",
+     "min": 5
+    },
+    {
+     "text": "Drizzle with oil and roast at 220C until bubbling.",
+     "min": 5
+    },
+    {
+     "text": "Rest a few minutes before serving.",
+     "min": 7
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Paris market jambon-beurre and brie",
+   "course": "s",
+   "prep_min": 10,
+   "cook_min": 6,
+   "make_ahead": "Soften the butter up to 2 hours ahead; warm the baguettes and fill them on the night",
+   "ingredients": [
+    {
+     "q": 2,
+     "u": "",
+     "item": "baguettes",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "salted butter, at room temperature",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "sliced leg ham",
+     "aisle": "Deli"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "ripe brie",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Take the salted butter out of the fridge so it is soft at room temperature.",
+     "min": 2
+    },
+    {
+     "text": "Warm the baguettes in a 200C oven for 6 minutes until the crust crackles when you squeeze it.",
+     "min": 6
+    },
+    {
+     "text": "Split each baguette lengthways and spread thickly with the butter.",
+     "min": 3
+    },
+    {
+     "text": "Fill with folds of the ham and slices of brie, close and cut into short lengths to share.",
+     "min": 5
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Paris market baguette with brie and thyme mushrooms",
+     "prep_min": 10,
+     "cook_min": 14,
+     "make_ahead": "Cook the thyme mushrooms up to 1 day ahead and keep chilled; warm the baguettes and fill them on the night",
+     "ingredients": [
+      {
+       "q": 2,
+       "u": "",
+       "item": "baguettes",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "salted butter, at room temperature",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 300,
+       "u": "g",
+       "item": "Swiss brown mushrooms, sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "sprigs thyme",
+       "aisle": "Produce"
+      },
+      {
+       "q": 200,
+       "u": "g",
+       "item": "ripe brie",
+       "aisle": "Dairy"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Take the salted butter out of the fridge so it is soft at room temperature.",
+       "min": 2
+      },
+      {
+       "text": "Fry the mushrooms in the oil over high heat with the thyme leaves until golden, then season and cool a little.",
+       "min": 8
+      },
+      {
+       "text": "Warm the baguettes in a 200C oven for 6 minutes until the crust crackles when you squeeze it.",
+       "min": 6
+      },
+      {
+       "text": "Split each baguette lengthways and spread thickly with the butter.",
+       "min": 3
+      },
+      {
+       "text": "Fill with the mushrooms and slices of brie, close and cut into short lengths to share.",
+       "min": 5
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Ratatouille",
+   "course": "m",
+   "prep_min": 30,
+   "cook_min": 130,
+   "make_ahead": "Up to 2 days, reheat gently",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "",
+     "item": "red capsicum, diced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "brown onion, diced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "garlic cloves",
+     "aisle": "Produce"
+    },
+    {
+     "q": 5,
+     "u": "",
+     "item": "tomatoes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "zucchini",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "eggplant",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "yellow squash",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "small bunch thyme",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "tbsp",
+     "item": "extra virgin olive oil",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cook the capsicum, onion, garlic and 2 chopped tomatoes into a soft sauce and spread it in a baking dish.",
+     "min": 15
+    },
+    {
+     "text": "Slice the zucchini, eggplant, squash and remaining tomatoes thin and layer them in a spiral over the sauce.",
+     "min": 15
+    },
+    {
+     "text": "Drizzle with thyme infused oil and cover with baking paper.",
+     "min": 2
+    },
+    {
+     "text": "Bake covered at 140C until completely tender.",
+     "min": 120
+    },
+    {
+     "text": "Rest briefly before serving.",
+     "min": 5
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Sweetbreads à la Gusteau",
+   "course": "m",
+   "prep_min": 200,
+   "cook_min": 20,
+   "make_ahead": "Soak, blanch and press the sweetbreads up to 1 day ahead and keep chilled",
+   "ingredients": [
+    {
+     "q": 600,
+     "u": "g",
+     "item": "veal sweetbreads",
+     "aisle": "Meat"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "salt, to taste",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 180,
+     "u": "ml",
+     "item": "chicken stock",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "lemon juice",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Soak the veal sweetbreads in cold water in the fridge for 2 hours.",
+     "min": 120
+    },
+    {
+     "text": "Simmer the sweetbreads in salted water for 4 minutes, then plunge into iced water and peel off the membrane.",
+     "min": 15
+    },
+    {
+     "text": "Press the sweetbreads under a weighted tray in the fridge for an hour.",
+     "min": 60
+    },
+    {
+     "text": "Slice into 2cm pieces, season with salt, dust with the flour and pan-fry in 30g of the butter for 3 minutes a side until golden.",
+     "min": 10
+    },
+    {
+     "text": "Deglaze the pan with the chicken stock and lemon juice, reduce by half, then swirl in the remaining 20g cold butter and spoon the sauce over the sweetbreads.",
+     "min": 8
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "King oyster mushrooms à la Gusteau",
+     "prep_min": 20,
+     "cook_min": 10,
+     "make_ahead": "Slice and score the mushrooms up to 1 day ahead, covered in the fridge; fry and make the sauce on the night",
+     "ingredients": [
+      {
+       "q": 600,
+       "u": "g",
+       "item": "king oyster mushrooms",
+       "aisle": "Produce"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "salt, to taste",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 50,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 180,
+       "u": "ml",
+       "item": "vegetable stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "lemon juice",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Slice the mushrooms lengthways 2cm thick, score both sides in a crosshatch and season with salt.",
+       "min": 10
+      },
+      {
+       "text": "Dust with the flour and pan-fry in 30g of the butter for 4 minutes a side until deep golden.",
+       "min": 12
+      },
+      {
+       "text": "Deglaze the pan with the stock and lemon juice, reduce by half, then swirl in the remaining 20g cold butter and spoon the sauce over the mushrooms.",
+       "min": 8
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Colette's crème brûlée",
+   "course": "w",
+   "prep_min": 20,
+   "cook_min": 40,
+   "make_ahead": "Bake and chill up to 2 days ahead; torch the sugar just before serving",
+   "ingredients": [
+    {
+     "q": 500,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "vanilla bean",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 6,
+     "u": "",
+     "item": "egg yolks",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "caster sugar, plus extra for the tops",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 150C. Split the vanilla bean, scrape the seeds into the cream and warm it with the pod until it just steams.",
+     "min": 8
+    },
+    {
+     "text": "Whisk the yolks and 100g caster sugar until pale, then pour in the warm cream slowly, whisking, and strain into a jug.",
+     "min": 5
+    },
+    {
+     "text": "Pour into 4 ramekins in a baking dish, fill the dish with hot water halfway up the ramekins and bake until set with a slight wobble.",
+     "min": 35
+    },
+    {
+     "text": "Cool, then chill at least 3 hours.",
+     "min": 180
+    },
+    {
+     "text": "Sprinkle each top with a thin layer of caster sugar and torch, or grill close to the element, until it cracks like glass.",
+     "min": 5
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Anton Ego's grape spritz",
+   "course": "d",
+   "prep_min": 10,
+   "cook_min": 30,
+   "make_ahead": "Base up to 1 day ahead, add sparkling water to serve",
+   "ingredients": [
+    {
+     "q": 100,
+     "u": "g",
+     "item": "blackberries",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "thyme sprigs, plus extra to serve",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "honey",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 600,
+     "u": "ml",
+     "item": "red grape juice",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon, half juiced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 330,
+     "u": "ml",
+     "item": "sparkling water",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bag ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Lightly crush the blackberries with the thyme and honey in a jug.",
+     "min": 5
+    },
+    {
+     "text": "Add the grape juice and lemon juice and stir.",
+     "min": 2
+    },
+    {
+     "text": "Chill for 30 minutes, then strain.",
+     "min": 30
+    },
+    {
+     "text": "Pour into stemmed glasses over ice, top with sparkling water and garnish with thyme and a blackberry.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": true
+  }
+ ]
+}

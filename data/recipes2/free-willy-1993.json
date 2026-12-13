@@ -1,0 +1,620 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Willy's salmon bites",
+   "course": "s",
+   "prep_min": 15,
+   "cook_min": 10,
+   "make_ahead": "Up to 2 hours ahead, bake fresh",
+   "ingredients": [
+    {
+     "q": 600,
+     "u": "g",
+     "item": "salmon fillet, skin off",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "soy sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "honey",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "grated ginger",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "limes, cut into wedges",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cut the salmon into bite-sized cubes. Mix the soy sauce, honey and ginger and toss the salmon through.",
+     "min": 10
+    },
+    {
+     "text": "Spread on a lined tray and bake at 200C until just cooked and sticky.",
+     "min": 10
+    },
+    {
+     "text": "Spear on toothpicks and serve with lime wedges.",
+     "min": 5
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Willy's sticky tofu bites",
+     "prep_min": 15,
+     "cook_min": 20,
+     "make_ahead": "Up to 2 hours ahead, bake fresh",
+     "ingredients": [
+      {
+       "q": 600,
+       "u": "g",
+       "item": "firm tofu",
+       "aisle": "Produce"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "honey",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "grated ginger",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "limes, cut into wedges",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Pat the tofu dry and cut into bite-sized cubes. Mix the soy sauce, honey and ginger and toss the tofu through.",
+       "min": 10
+      },
+      {
+       "text": "Spread on a lined tray and bake at 200C until golden and sticky, turning once.",
+       "min": 20
+      },
+      {
+       "text": "Spear on toothpicks and serve with lime wedges.",
+       "min": 5
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Glen and Annie's grilled cheese soldiers",
+   "course": "s",
+   "prep_min": 5,
+   "cook_min": 10,
+   "make_ahead": "Make fresh",
+   "ingredients": [
+    {
+     "q": 8,
+     "u": "",
+     "item": "slices white bread",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 40,
+     "u": "g",
+     "item": "butter, soft",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 8,
+     "u": "",
+     "item": "slices cheddar",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "tomato sauce, for dipping",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Butter the bread on the outside and sandwich with the cheddar.",
+     "min": 5
+    },
+    {
+     "text": "Cook in a pan over medium heat until golden and melted on both sides.",
+     "min": 6
+    },
+    {
+     "text": "Cut each sandwich into 4 fingers and serve warm with tomato sauce.",
+     "min": 4
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Randolph's chilli crab linguine",
+   "course": "m",
+   "prep_min": 10,
+   "cook_min": 20,
+   "make_ahead": "Make fresh",
+   "ingredients": [
+    {
+     "q": 400,
+     "u": "g",
+     "item": "linguine",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 40,
+     "u": "g",
+     "item": "breadcrumbs",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 80,
+     "u": "ml",
+     "item": "extra virgin olive oil, plus a little extra",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "garlic cloves, sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 0.5,
+     "u": "",
+     "item": "red chilli, seeded and sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "crab meat",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon, zested and juiced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "chopped parsley",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cook the linguine in well salted water.",
+     "min": 10
+    },
+    {
+     "text": "Toast the breadcrumbs in a little oil until golden. Set aside.",
+     "min": 4
+    },
+    {
+     "text": "Gently fry the garlic and chilli in the oil for 2 minutes.",
+     "min": 2
+    },
+    {
+     "text": "Add the crab, lemon zest and juice and a ladle of pasta water and warm through.",
+     "min": 4
+    },
+    {
+     "text": "Toss with the drained pasta and parsley, then scatter with the crumbs.",
+     "min": 5
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Randolph's chilli mushroom linguine",
+     "prep_min": 10,
+     "cook_min": 20,
+     "make_ahead": "Make fresh",
+     "ingredients": [
+      {
+       "q": 400,
+       "u": "g",
+       "item": "linguine",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 40,
+       "u": "g",
+       "item": "breadcrumbs",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 80,
+       "u": "ml",
+       "item": "extra virgin olive oil, plus a little extra",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 300,
+       "u": "g",
+       "item": "king oyster mushrooms, shredded with a fork",
+       "aisle": "Produce"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "garlic cloves, sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 0.5,
+       "u": "",
+       "item": "red chilli, seeded and sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "nori sheet, finely crumbled",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "lemon, zested and juiced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 20,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "chopped parsley",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Cook the linguine in well salted water.",
+       "min": 10
+      },
+      {
+       "text": "Toast the breadcrumbs in a little oil until golden. Set aside.",
+       "min": 4
+      },
+      {
+       "text": "Fry the mushrooms in half the oil until golden, then add the rest of the oil, the garlic and chilli for 2 minutes.",
+       "min": 8
+      },
+      {
+       "text": "Add the nori, lemon zest and juice, butter and a ladle of pasta water and warm through.",
+       "min": 3
+      },
+      {
+       "text": "Toss with the drained pasta and parsley, then scatter with the crumbs.",
+       "min": 5
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Nobody steals a whale chilli cheese dogs",
+   "course": "m",
+   "prep_min": 15,
+   "cook_min": 35,
+   "make_ahead": "Make the chilli up to 2 days ahead and keep it chilled; reheat it and heat the franks just before serving",
+   "ingredients": [
+    {
+     "q": 8,
+     "u": "",
+     "item": "beef frankfurts",
+     "aisle": "Meat"
+    },
+    {
+     "q": 8,
+     "u": "",
+     "item": "hot dog rolls",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 500,
+     "u": "g",
+     "item": "beef mince",
+     "aisle": "Meat"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "brown onion, diced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "garlic cloves, crushed",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "tsp",
+     "item": "chilli powder",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "ground cumin",
+     "aisle": "Spices"
+    },
+    {
+     "q": 400,
+     "u": "g",
+     "item": "tinned crushed tomatoes",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 400,
+     "u": "g",
+     "item": "tinned kidney beans, drained",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "cheddar, grated",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch spring onions",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Fry the onion and garlic in the oil until soft.",
+     "min": 5
+    },
+    {
+     "text": "Add the mince, chilli powder and cumin and brown well.",
+     "min": 8
+    },
+    {
+     "text": "Add the tomatoes and kidney beans and simmer until thick.",
+     "min": 20
+    },
+    {
+     "text": "Simmer the franks in water for 5 minutes and toast the split rolls.",
+     "min": 6
+    },
+    {
+     "text": "Put a frank in each roll, spoon over the chilli, top with cheddar and grill a minute to melt. Scatter with sliced spring onion.",
+     "min": 4
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Escape night chilli cheese dogs (vegetarian)",
+     "prep_min": 15,
+     "cook_min": 35,
+     "make_ahead": "Make the chilli up to 2 days ahead and keep it chilled; reheat it and heat the franks just before serving",
+     "ingredients": [
+      {
+       "q": 8,
+       "u": "",
+       "item": "vegetarian frankfurts",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 8,
+       "u": "",
+       "item": "hot dog rolls",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 800,
+       "u": "g",
+       "item": "tinned kidney beans, drained",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "brown onion, diced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "garlic cloves, crushed",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tsp",
+       "item": "chilli powder",
+       "aisle": "Spices"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "ground cumin",
+       "aisle": "Spices"
+      },
+      {
+       "q": 400,
+       "u": "g",
+       "item": "tinned crushed tomatoes",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "cheddar, grated",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bunch spring onions",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Fry the onion and garlic in the oil until soft.",
+       "min": 5
+      },
+      {
+       "text": "Add the chilli powder and cumin, then the tomatoes and beans, and simmer until thick, mashing a few beans.",
+       "min": 20
+      },
+      {
+       "text": "Heat the vegetarian franks as the packet says and toast the split rolls.",
+       "min": 6
+      },
+      {
+       "text": "Put a frank in each roll, spoon over the chilli, top with cheddar and grill a minute to melt. Scatter with sliced spring onion.",
+       "min": 4
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Breakwater cookies and cream",
+   "course": "w",
+   "prep_min": 20,
+   "cook_min": 140,
+   "make_ahead": "Up to 3 days frozen",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "l",
+     "item": "vanilla ice cream",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "chocolate cream biscuits, crushed",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "white chocolate",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Soften the ice cream slightly and fold through the crushed biscuits. Freeze for 2 hours.",
+     "min": 125
+    },
+    {
+     "text": "Melt the white chocolate, pipe little fin shapes onto baking paper and set in the fridge.",
+     "min": 15
+    },
+    {
+     "text": "Scoop the ice cream into bowls and stand a fin on top.",
+     "min": 20
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Blue lemonade ice cream float",
+   "course": "d",
+   "prep_min": 5,
+   "cook_min": 0,
+   "make_ahead": "Make fresh",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "l",
+     "item": "cold lemonade",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "blue food colouring",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "scoops vanilla ice cream",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Pour the lemonade into tall glasses and add a drop or two of blue colouring to each, stirring until ocean blue.",
+     "min": 3
+    },
+    {
+     "text": "Gently add a scoop of ice cream so it floats and foams. Serve straight away with a long spoon and a straw.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  }
+ ]
+}

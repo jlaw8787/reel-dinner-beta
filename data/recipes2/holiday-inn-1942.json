@@ -1,0 +1,675 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Valentine's night gruyère heart toasts",
+   "course": "s",
+   "prep_min": 15,
+   "cook_min": 0,
+   "make_ahead": "Cut the hearts up to 1 day ahead, airtight; butter, top and grill on the night",
+   "ingredients": [
+    {
+     "q": 8,
+     "u": "",
+     "item": "slices sourdough",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 30,
+     "u": "g",
+     "item": "butter, melted",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 2,
+     "u": "tsp",
+     "item": "tomato chutney",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "gruyère, grated",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "small bunch thyme",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cut hearts from the sourdough with a heart cutter.",
+     "min": 5
+    },
+    {
+     "text": "Brush both sides with butter and toast under the grill.",
+     "min": 3
+    },
+    {
+     "text": "Spread with chutney, top with gruyère and thyme.",
+     "min": 3
+    },
+    {
+     "text": "Grill until the cheese is melted and bubbling with brown spots. Finish with cracked pepper and serve hot.",
+     "min": 4
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Firecracker smoked paprika corn",
+   "course": "s",
+   "prep_min": 10,
+   "cook_min": 10,
+   "make_ahead": "Mash the paprika butter up to 3 days ahead, keep chilled; grill the corn just before serving",
+   "ingredients": [
+    {
+     "q": 60,
+     "u": "g",
+     "item": "butter, soft",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "smoked paprika",
+     "aisle": "Spices"
+    },
+    {
+     "q": 0.5,
+     "u": "tsp",
+     "item": "chilli flakes",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "garlic clove, crushed",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "corn cobs, husked",
+     "aisle": "Produce"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "feta, finely crumbled",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "small bunch coriander",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lime",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mash the butter with the paprika, chilli, garlic and a pinch of salt.",
+     "min": 4
+    },
+    {
+     "text": "Grill the corn over high heat, turning, until charred in places.",
+     "min": 12
+    },
+    {
+     "text": "Brush the hot cobs with the butter and roll in the feta.",
+     "min": 3
+    },
+    {
+     "text": "Scatter with coriander and serve with lime wedges.",
+     "min": 1
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Calendar-hopping turkey dinner",
+   "course": "m",
+   "prep_min": 35,
+   "cook_min": 106,
+   "make_ahead": "Push the herb butter under the skin up to 1 day ahead, keep chilled; roast and make the gravy on the night",
+   "ingredients": [
+    {
+     "q": 1.5,
+     "u": "kg",
+     "item": "turkey breast",
+     "aisle": "Meat"
+    },
+    {
+     "q": 140,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "small bunch sage",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "small bunch thyme",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "garlic cloves, crushed",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "potatoes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 100,
+     "u": "ml",
+     "item": "full cream milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 400,
+     "u": "ml",
+     "item": "chicken stock",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "green beans",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "jar cranberry sauce",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mash some of the butter with chopped sage, thyme and one garlic clove and push it under the skin of the turkey.",
+     "min": 8
+    },
+    {
+     "text": "Roast at 180C.",
+     "min": 80
+    },
+    {
+     "text": "Rest the turkey.",
+     "min": 15
+    },
+    {
+     "text": "Boil the potatoes and mash with some of the butter and the milk.",
+     "min": 20
+    },
+    {
+     "text": "Whisk the flour into the pan juices, add the stock and simmer to a gravy.",
+     "min": 8
+    },
+    {
+     "text": "Blanch the beans and toss with garlic butter. Serve with cranberry sauce.",
+     "min": 10
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Calendar-hopping roast pumpkin dinner",
+     "prep_min": 35,
+     "cook_min": 63,
+     "make_ahead": "Spread the herb butter over the pumpkin up to 1 day ahead, keep chilled; roast on the night",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "",
+       "item": "large butternut pumpkin (about 2 kg)",
+       "aisle": "Produce"
+      },
+      {
+       "q": 140,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "small bunch sage",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "small bunch thyme",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "garlic cloves, crushed",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "potatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 100,
+       "u": "ml",
+       "item": "full cream milk",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 400,
+       "u": "ml",
+       "item": "vegetable stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 300,
+       "u": "g",
+       "item": "green beans",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "jar cranberry sauce",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Mash some of the butter with the chopped sage, thyme and one garlic clove. Halve and seed the pumpkin, score the flesh and spread the butter over.",
+       "min": 10
+      },
+      {
+       "text": "Roast at 200C until soft and browned.",
+       "min": 50
+      },
+      {
+       "text": "Boil the potatoes and mash with some of the butter and the milk.",
+       "min": 20
+      },
+      {
+       "text": "Melt a little butter, whisk in the flour, add the stock and soy sauce and simmer to a gravy.",
+       "min": 8
+      },
+      {
+       "text": "Blanch the beans and toss with the last of the butter and the other garlic clove. Serve with the cranberry sauce.",
+       "min": 10
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Easter Parade honey glazed ham with spring greens",
+   "course": "m",
+   "prep_min": 20,
+   "cook_min": 60,
+   "make_ahead": "Make the glaze up to 3 days ahead; the ham is also good cold the next day",
+   "ingredients": [
+    {
+     "q": 1.5,
+     "u": "kg",
+     "item": "half leg ham, on the bone",
+     "aisle": "Meat"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "honey",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "Dijon mustard",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "brown sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "whole cloves",
+     "aisle": "Spices"
+    },
+    {
+     "q": 800,
+     "u": "g",
+     "item": "new potatoes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "bunches asparagus",
+     "aisle": "Produce"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "frozen peas",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 40,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 180°C. Score the ham skin in diamonds, stud with cloves and brush with the honey, mustard and sugar.",
+     "min": 10
+    },
+    {
+     "text": "Bake, basting a few times, until glossy and hot through.",
+     "min": 50
+    },
+    {
+     "text": "Boil the potatoes until tender.",
+     "min": 20
+    },
+    {
+     "text": "Cook the asparagus and peas and toss everything with butter. Slice the ham to serve.",
+     "min": 6
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Easter Parade honey glazed pumpkin with spring greens",
+     "prep_min": 20,
+     "cook_min": 45,
+     "make_ahead": "Make the glaze up to 3 days ahead; the pumpkin is also good cold the next day",
+     "ingredients": [
+      {
+       "q": 1.2,
+       "u": "kg",
+       "item": "Kent pumpkin, in thick wedges",
+       "aisle": "Produce"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "honey",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "Dijon mustard",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 800,
+       "u": "g",
+       "item": "new potatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "bunches asparagus",
+       "aisle": "Produce"
+      },
+      {
+       "q": 200,
+       "u": "g",
+       "item": "frozen peas",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 40,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Heat the oven to 200°C. Toss the pumpkin with the oil and roast until nearly tender.",
+       "min": 30
+      },
+      {
+       "text": "Brush with the honey and mustard and roast until glossy.",
+       "min": 12
+      },
+      {
+       "text": "Boil the potatoes until tender.",
+       "min": 20
+      },
+      {
+       "text": "Cook the asparagus and peas and toss everything with butter.",
+       "min": 6
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Christmas plum pudding with orange custard",
+   "course": "w",
+   "prep_min": 20,
+   "cook_min": 60,
+   "make_ahead": "Steam the pudding up to 2 days ahead and reheat to serve; make the orange custard up to 1 day ahead, keep chilled and rewarm gently",
+   "ingredients": [
+    {
+     "q": 800,
+     "u": "g",
+     "item": "alcohol-free Christmas pudding",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 500,
+     "u": "ml",
+     "item": "full cream milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 200,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "egg yolks",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "cornflour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "orange, zested",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "vanilla extract",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Steam the pudding in its basin over simmering water, or follow the packet.",
+     "min": 60
+    },
+    {
+     "text": "Warm the milk and cream until steaming.",
+     "min": 5
+    },
+    {
+     "text": "Whisk the yolks with the sugar and cornflour, pour in the hot milk while whisking, then return to the pan.",
+     "min": 5
+    },
+    {
+     "text": "Stir over low heat until it thickens, then stir in the orange zest and vanilla.",
+     "min": 5
+    },
+    {
+     "text": "Turn out the pudding and pour over the custard.",
+     "min": 5
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "White Christmas hot buttered apple punch",
+   "course": "d",
+   "prep_min": 10,
+   "cook_min": 10,
+   "make_ahead": "Simmer and strain the spiced apple juice up to 2 days ahead and mash the spiced butter up to 3 days ahead; reheat to serve",
+   "ingredients": [
+    {
+     "q": 1.2,
+     "u": "l",
+     "item": "cloudy apple juice",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "cinnamon sticks",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 6,
+     "u": "",
+     "item": "cloves",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "orange (peel in strips)",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "knob ginger, sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 40,
+     "u": "g",
+     "item": "butter, soft",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "brown sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tsp",
+     "item": "molasses",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "vanilla extract",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "pinch ground nutmeg",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Simmer the apple juice with the cinnamon, cloves, orange peel and ginger without boiling.",
+     "min": 15
+    },
+    {
+     "text": "Mash the butter with the sugar, molasses, vanilla and nutmeg.",
+     "min": 3
+    },
+    {
+     "text": "Strain the punch into mugs and drop in a teaspoon of spiced butter to melt on top.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  }
+ ]
+}

@@ -1,0 +1,401 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Cheese pizza bites",
+   "course": "s",
+   "prep_min": 20,
+   "cook_min": 5,
+   "make_ahead": "Sauce up to 3 days ahead",
+   "ingredients": [
+    {
+     "q": 400,
+     "u": "g",
+     "item": "tin crushed tomatoes",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "garlic clove, crushed",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "dried oregano",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 500,
+     "u": "g",
+     "item": "pizza dough",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "mozzarella, grated",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Simmer the tomatoes with the garlic and oregano for 10 minutes and cool slightly.",
+     "min": 12
+    },
+    {
+     "text": "Stretch the dough thin on a tray and spread with the sauce, then cover with mozzarella.",
+     "min": 5
+    },
+    {
+     "text": "Bake on a hot tray at the oven's highest heat until bubbling.",
+     "min": 6
+    },
+    {
+     "text": "Cut into triangles.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Kevin's mac and cheese",
+   "course": "m",
+   "prep_min": 15,
+   "cook_min": 40,
+   "make_ahead": "Assemble up to 1 day ahead, bake on the day",
+   "ingredients": [
+    {
+     "q": 400,
+     "u": "g",
+     "item": "macaroni",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 750,
+     "u": "ml",
+     "item": "full cream milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "vintage cheddar, grated",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "Dijon mustard",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "breadcrumbs",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cook the macaroni in boiling salted water 2 minutes short of the packet time and drain.",
+     "min": 10
+    },
+    {
+     "text": "Melt the butter, stir in the flour, then whisk in the milk until thick.",
+     "min": 10
+    },
+    {
+     "text": "Stir in the cheddar and mustard, then fold through the macaroni.",
+     "min": 3
+    },
+    {
+     "text": "Tip into a baking dish and top with breadcrumbs.",
+     "min": 2
+    },
+    {
+     "text": "Bake at 200C until golden and bubbling.",
+     "min": 20
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Kevin's sundae bar",
+   "course": "w",
+   "prep_min": 20,
+   "cook_min": 10,
+   "make_ahead": "Make the hot fudge up to 3 days ahead, keep chilled and rewarm; whip the cream and set out the toppings on the night",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "l",
+     "item": "vanilla ice cream",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 1,
+     "u": "l",
+     "item": "chocolate ice cream",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "dark chocolate, chopped",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 300,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "mini marshmallows",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "roasted peanuts",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "tbsp",
+     "item": "sprinkles",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "maraschino cherries",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Stand the vanilla and chocolate ice cream on the bench for 10 minutes to soften.",
+     "min": 10
+    },
+    {
+     "text": "Melt the dark chocolate with 150ml of the thickened cream over low heat, stirring, for hot fudge.",
+     "min": 5
+    },
+    {
+     "text": "Whip the rest of the cream to soft peaks.",
+     "min": 5
+    },
+    {
+     "text": "Chop the roasted peanuts and put them, the mini marshmallows, sprinkles and maraschino cherries in small bowls.",
+     "min": 5
+    },
+    {
+     "text": "Set everything out with big bowls and let everyone build their own sundae.",
+     "min": 5
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Kevin's sundae bar (vegetarian)",
+     "prep_min": 20,
+     "cook_min": 10,
+     "make_ahead": "Make the hot fudge sauce up to 3 days ahead, keep chilled and rewarm; whip the cream and put the toppings in bowls on the night",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "l",
+       "item": "vanilla ice cream",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 1,
+       "u": "l",
+       "item": "chocolate ice cream",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "dark chocolate, chopped",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 300,
+       "u": "ml",
+       "item": "thickened cream",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "vegetarian mini marshmallows",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 80,
+       "u": "g",
+       "item": "roasted peanuts",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "tbsp",
+       "item": "sprinkles",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "maraschino cherries",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Stand the vanilla and chocolate ice cream on the bench for 10 minutes to soften.",
+       "min": 10
+      },
+      {
+       "text": "Melt the dark chocolate with 150ml of the thickened cream over low heat, stirring, for hot fudge.",
+       "min": 5
+      },
+      {
+       "text": "Whip the rest of the cream to soft peaks.",
+       "min": 5
+      },
+      {
+       "text": "Chop the roasted peanuts and put them, the mini marshmallows, sprinkles and maraschino cherries in small bowls.",
+       "min": 5
+      },
+      {
+       "text": "Set everything out with big bowls and let everyone build their own sundae.",
+       "min": 5
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Kevin's chocolate malted milkshake",
+   "course": "d",
+   "prep_min": 10,
+   "cook_min": 0,
+   "make_ahead": "Best blended just before serving; whip the cream up to 4 hours ahead and keep chilled",
+   "ingredients": [
+    {
+     "q": 600,
+     "u": "ml",
+     "item": "cold full cream milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "l",
+     "item": "chocolate ice cream",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 4,
+     "u": "tbsp",
+     "item": "malted milk powder",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 5,
+     "u": "tbsp",
+     "item": "chocolate syrup",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "ml",
+     "item": "thickened cream, whipped",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "cocktail cherries",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Blend the milk, six scoops of ice cream, malted milk powder and some of the chocolate syrup for 30 seconds until thick.",
+     "min": 5
+    },
+    {
+     "text": "Drizzle chocolate syrup inside tall glasses, pour in the shake and top with whipped cream and a cherry.",
+     "min": 5
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Fuller's cola",
+   "course": "d",
+   "prep_min": 5,
+   "cook_min": 0,
+   "make_ahead": "Keep the cola in the fridge until pouring",
+   "ingredients": [
+    {
+     "q": 1.25,
+     "u": "l",
+     "item": "cola",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bag ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Keep the cola cold in the fridge until pouring.",
+     "min": 0
+    },
+    {
+     "text": "Slice the lemon and fill four tall glasses with ice, dropping a lemon slice into each.",
+     "min": 3
+    },
+    {
+     "text": "Pour the cola and go easy on the refills.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  }
+ ]
+}

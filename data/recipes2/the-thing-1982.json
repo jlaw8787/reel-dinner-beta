@@ -1,0 +1,540 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Outpost 31 rec room nachos",
+   "course": "s",
+   "prep_min": 8,
+   "cook_min": 10,
+   "make_ahead": "Best baked just before serving; drain the beans and grate the cheddar up to 1 day ahead in the fridge",
+   "ingredients": [
+    {
+     "q": 300,
+     "u": "g",
+     "item": "corn chips",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 400,
+     "u": "g",
+     "item": "black beans, drained",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "cheddar, grated",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "jalapenos, sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "sour cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "salsa",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Spread the corn chips over a large oven tray.",
+     "min": 2
+    },
+    {
+     "text": "Scatter over the beans, cheddar and jalapenos.",
+     "min": 3
+    },
+    {
+     "text": "Bake at 200C until the cheese melts.",
+     "min": 8
+    },
+    {
+     "text": "Top with sour cream and salsa and serve straight from the tray.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Hot buttered toast",
+   "course": "s",
+   "prep_min": 5,
+   "cook_min": 5,
+   "make_ahead": "Best toasted and buttered just before serving; leave the butter out to soften an hour ahead",
+   "ingredients": [
+    {
+     "q": 8,
+     "u": "",
+     "item": "slices thick white bread",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "salted butter",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Toast the bread until deep golden.",
+     "min": 5
+    },
+    {
+     "text": "Spread each slice right away with butter to the crusts so it melts in.",
+     "min": 2
+    },
+    {
+     "text": "Cut into soldiers and pile on a warm plate.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Antarctic base chilli",
+   "course": "m",
+   "prep_min": 30,
+   "cook_min": 165,
+   "make_ahead": "Better the next day, keeps 3 days",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "beef chuck, in chunks",
+     "aisle": "Meat"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "brown onions, diced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "garlic cloves, chopped",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "chilli powder",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tsp",
+     "item": "ground cumin",
+     "aisle": "Spices"
+    },
+    {
+     "q": 800,
+     "u": "g",
+     "item": "crushed tomatoes",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 400,
+     "u": "g",
+     "item": "kidney beans, drained",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 350,
+     "u": "g",
+     "item": "cornbread mix",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cut the beef and brown in batches in oil.",
+     "min": 15
+    },
+    {
+     "text": "Soften the onions and garlic.",
+     "min": 8
+    },
+    {
+     "text": "Add the chilli powder, cumin, tomatoes, beans and beef.",
+     "min": 5
+    },
+    {
+     "text": "Cover and braise at 160C.",
+     "min": 150
+    },
+    {
+     "text": "Bake the cornbread as the packet says and serve alongside.",
+     "min": 25
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Antarctic base chilli (vegetarian)",
+     "prep_min": 30,
+     "cook_min": 80,
+     "make_ahead": "Better the next day, keeps 3 days",
+     "ingredients": [
+      {
+       "q": 800,
+       "u": "g",
+       "item": "sweet potato, in chunks",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "tin black beans (400g), drained",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "brown onions, diced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "garlic cloves, chopped",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "chilli powder",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tsp",
+       "item": "ground cumin",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 800,
+       "u": "g",
+       "item": "crushed tomatoes",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 400,
+       "u": "g",
+       "item": "kidney beans, drained",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 250,
+       "u": "ml",
+       "item": "vegetable stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 350,
+       "u": "g",
+       "item": "cornbread mix",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Brown the sweet potato in the oil.",
+       "min": 12
+      },
+      {
+       "text": "Soften the onions and garlic.",
+       "min": 8
+      },
+      {
+       "text": "Add the chilli powder, cumin, tomatoes, kidney beans, black beans, stock and sweet potato.",
+       "min": 5
+      },
+      {
+       "text": "Cover and braise at 160C for 1 hour.",
+       "min": 60
+      },
+      {
+       "text": "Bake the cornbread as the packet says and serve alongside.",
+       "min": 25
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Petri dish Jell-O",
+   "course": "w",
+   "prep_min": 20,
+   "cook_min": 255,
+   "make_ahead": "Make a day ahead",
+   "ingredients": [
+    {
+     "q": 5,
+     "u": "",
+     "item": "gelatine leaves",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 425,
+     "u": "g",
+     "item": "raspberries",
+     "aisle": "Produce"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 300,
+     "u": "ml",
+     "item": "water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 0.5,
+     "u": "",
+     "item": "lemon, juiced",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Soak the gelatine leaves in cold water.",
+     "min": 5
+    },
+    {
+     "text": "Blitz most of the raspberries with the sugar and water, warm until steaming and strain.",
+     "min": 10
+    },
+    {
+     "text": "Squeeze the gelatine dry and stir into the hot puree with the lemon juice.",
+     "min": 3
+    },
+    {
+     "text": "Pour into four shallow glass dishes and set in the fridge.",
+     "min": 240
+    },
+    {
+     "text": "Top with the remaining fresh raspberries.",
+     "min": 2
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Petri dish jelly (vegetarian)",
+     "prep_min": 18,
+     "cook_min": 60,
+     "make_ahead": "Make a day ahead",
+     "ingredients": [
+      {
+       "q": 0.75,
+       "u": "tsp",
+       "item": "agar powder",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 425,
+       "u": "g",
+       "item": "raspberries",
+       "aisle": "Produce"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "caster sugar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 300,
+       "u": "ml",
+       "item": "water",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 0.5,
+       "u": "",
+       "item": "lemon, juiced",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Blitz most of the raspberries with the sugar and water, then strain into a saucepan.",
+       "min": 10
+      },
+      {
+       "text": "Whisk in the agar and boil, stirring, for 2 minutes. Stir in the lemon juice.",
+       "min": 6
+      },
+      {
+       "text": "Pour into four shallow glass dishes, cool and set in the fridge.",
+       "min": 60
+      },
+      {
+       "text": "Top with the remaining fresh raspberries.",
+       "min": 2
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "MacReady's Rob Roy",
+   "course": "d",
+   "prep_min": 5,
+   "cook_min": 0,
+   "make_ahead": "Mix the Scotch, vermouth and bitters in a bottle up to 3 days ahead in the fridge; stir with ice and strain to serve",
+   "ingredients": [
+    {
+     "q": 240,
+     "u": "ml",
+     "item": "blended Scotch",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 100,
+     "u": "ml",
+     "item": "sweet red vermouth",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 8,
+     "u": "",
+     "item": "dashes aromatic bitters",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "cocktail cherries",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "cup",
+     "item": "ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Chill four coupe or rocks glasses.",
+     "min": 2
+    },
+    {
+     "text": "Stir the Scotch, vermouth and bitters with plenty of ice in a jug (do it in two rounds)",
+     "min": 3
+    },
+    {
+     "text": "Strain into the glasses and drop in a cherry. Serve over one big ice block for anyone who likes it on the rocks.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "MacReady's Rob Roy (alcohol-free)",
+     "prep_min": 7,
+     "cook_min": 12,
+     "make_ahead": "Steep and cool the smoked tea up to 2 days ahead in the fridge; stir with the other ingredients and ice to serve",
+     "ingredients": [
+      {
+       "q": 2,
+       "u": "",
+       "item": "smoked black tea bags",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 300,
+       "u": "ml",
+       "item": "boiling water",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 100,
+       "u": "ml",
+       "item": "red grape juice",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "balsamic vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 0.25,
+       "u": "tsp",
+       "item": "vanilla extract",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "cocktail cherries",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "cup",
+       "item": "ice",
+       "aisle": "Frozen"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Steep the tea bags in the boiling water for 5 minutes, remove and cool.",
+       "min": 12
+      },
+      {
+       "text": "Chill four coupe or rocks glasses.",
+       "min": 2
+      },
+      {
+       "text": "Stir 240ml of the smoked tea with the grape juice, balsamic vinegar and vanilla with plenty of ice in a jug.",
+       "min": 3
+      },
+      {
+       "text": "Strain into the glasses and drop in a cherry. Serve over one big ice block for anyone who likes it on the rocks.",
+       "min": 2
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

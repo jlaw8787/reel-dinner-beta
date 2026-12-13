@@ -1,0 +1,575 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Cabbie's smoky chilli beef jerky",
+   "course": "s",
+   "prep_min": 20,
+   "cook_min": 960,
+   "make_ahead": "Freeze the beef until firm, then marinate it overnight in the fridge, so start the day before; dried jerky keeps 1 week in an airtight jar",
+   "ingredients": [
+    {
+     "q": 600,
+     "u": "g",
+     "item": "beef topside",
+     "aisle": "Meat"
+    },
+    {
+     "q": 80,
+     "u": "ml",
+     "item": "soy sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "Worcestershire sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "brown sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tsp",
+     "item": "smoked paprika",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "chilli flakes",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "garlic powder",
+     "aisle": "Spices"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Freeze the beef until firm.",
+     "min": 60
+    },
+    {
+     "text": "Slice 3mm thick across the grain and mix the marinade from the soy sauce, Worcestershire sauce, brown sugar, smoked paprika, chilli flakes and garlic powder.",
+     "min": 15
+    },
+    {
+     "text": "Marinate the beef in the marinade overnight in the fridge.",
+     "min": 720
+    },
+    {
+     "text": "Pat dry, lay on racks over trays and dry at 75C with the oven door slightly open until leathery but still bendy.",
+     "min": 200
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Cabbie's smoky chilli mushroom jerky",
+     "prep_min": 20,
+     "cook_min": 300,
+     "make_ahead": "Keeps 5 days in an airtight jar in the fridge",
+     "ingredients": [
+      {
+       "q": 600,
+       "u": "g",
+       "item": "king oyster mushrooms",
+       "aisle": "Produce"
+      },
+      {
+       "q": 80,
+       "u": "ml",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "malt vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "brown sugar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tsp",
+       "item": "smoked paprika",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "chilli flakes",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "garlic powder",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Slice the mushrooms lengthways 5mm thick.",
+       "min": 15
+      },
+      {
+       "text": "Mix the soy, vinegar, sugar, paprika, chilli and garlic powder and toss through the mushrooms.",
+       "min": 5
+      },
+      {
+       "text": "Marinate in the fridge for at least 2 hours.",
+       "min": 120
+      },
+      {
+       "text": "Pat dry, lay on racks over trays and dry at 75C with the oven door slightly open for about 3 hours, until leathery but still bendy.",
+       "min": 180
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Survival tin sardines",
+   "course": "s",
+   "prep_min": 10,
+   "cook_min": 0,
+   "make_ahead": "Up to 2 hours ahead",
+   "ingredients": [
+    {
+     "q": 220,
+     "u": "g",
+     "item": "tinned sardines in oil",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 24,
+     "u": "",
+     "item": "saltine crackers",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "hot sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "small bunch parsley",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Drain the sardines and chop the parsley.",
+     "min": 3
+    },
+    {
+     "text": "Lay a sardine on each cracker, squeeze over lemon, add a drop of hot sauce and some parsley. Serve on the tin lids.",
+     "min": 7
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Survival tin smoky tofu",
+     "prep_min": 12,
+     "cook_min": 10,
+     "make_ahead": "Up to 2 hours ahead",
+     "ingredients": [
+      {
+       "q": 300,
+       "u": "g",
+       "item": "firm tofu",
+       "aisle": "Deli"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "smoked paprika",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "nori sheet, crumbled",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 24,
+       "u": "",
+       "item": "saltine crackers",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "lemon",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "hot sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "small bunch parsley",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Cut the tofu into 24 small fingers and fry in the oil until golden.",
+       "min": 10
+      },
+      {
+       "text": "Toss with the soy, smoked paprika and nori, then tip into a shallow tin with the oil.",
+       "min": 3
+      },
+      {
+       "text": "Chop the parsley.",
+       "min": 2
+      },
+      {
+       "text": "Lay a piece of tofu on each cracker, squeeze over lemon, add a drop of hot sauce and some parsley. Serve on the tin lids.",
+       "min": 7
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Scavenger's hobo stew",
+   "course": "m",
+   "prep_min": 12,
+   "cook_min": 38,
+   "make_ahead": "Up to 3 days, reheat well",
+   "ingredients": [
+    {
+     "q": 500,
+     "u": "g",
+     "item": "smoked sausage, sliced",
+     "aisle": "Meat"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "onion, diced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "carrots, diced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 600,
+     "u": "g",
+     "item": "potatoes, diced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "smoked paprika",
+     "aisle": "Spices"
+    },
+    {
+     "q": 400,
+     "u": "g",
+     "item": "tinned cannellini beans",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 400,
+     "u": "g",
+     "item": "crushed tomatoes",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 750,
+     "u": "ml",
+     "item": "chicken stock",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 0.25,
+     "u": "",
+     "item": "cabbage, shredded",
+     "aisle": "Produce"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "salt and pepper, to taste",
+     "aisle": "Spices"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Dice the vegetables and slice the sausage. Shred the cabbage.",
+     "min": 12
+    },
+    {
+     "text": "Brown the sausage in a big pot, then add the onion, carrots and potatoes and cook.",
+     "min": 8
+    },
+    {
+     "text": "Add the paprika, beans, tomatoes and stock and simmer, adding the cabbage for the last 10 minutes.",
+     "min": 30
+    },
+    {
+     "text": "Season and serve in mugs.",
+     "min": 0
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Scavenger's hobo stew (vegetarian)",
+     "prep_min": 12,
+     "cook_min": 40,
+     "make_ahead": "Up to 3 days, reheat well",
+     "ingredients": [
+      {
+       "q": 500,
+       "u": "g",
+       "item": "vegetarian smoked sausages, sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "onion, diced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "carrots, diced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 600,
+       "u": "g",
+       "item": "potatoes, diced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "smoked paprika",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 400,
+       "u": "g",
+       "item": "tinned cannellini beans",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 400,
+       "u": "g",
+       "item": "crushed tomatoes",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 750,
+       "u": "ml",
+       "item": "vegetable stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 0.25,
+       "u": "",
+       "item": "cabbage, shredded",
+       "aisle": "Produce"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "salt and pepper, to taste",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Dice the vegetables and slice the sausages. Shred the cabbage.",
+       "min": 12
+      },
+      {
+       "text": "Brown the sausages in the oil in a big pot, lift out, then add the onion, carrots and potatoes and cook.",
+       "min": 8
+      },
+      {
+       "text": "Add the paprika, beans, tomatoes and stock and simmer, adding the cabbage and sausages for the last 10 minutes.",
+       "min": 30
+      },
+      {
+       "text": "Season with salt and pepper and serve in mugs.",
+       "min": 2
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Ration-pack chocolate oat slice",
+   "course": "w",
+   "prep_min": 15,
+   "cook_min": 100,
+   "make_ahead": "Up to 5 days in an airtight tin",
+   "ingredients": [
+    {
+     "q": 150,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "golden syrup",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "brown sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "rolled oats",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "pinch salt",
+     "aisle": "Spices"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "dark chocolate",
+     "aisle": "Pantry"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "flaky sea salt, to taste",
+     "aisle": "Spices"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Melt the butter with the golden syrup and sugar, stir in the oats and salt, and press firmly into a lined 20cm square tin.",
+     "min": 8
+    },
+    {
+     "text": "Bake at 180C until golden.",
+     "min": 20
+    },
+    {
+     "text": "Melt the chocolate, spread over the warm slice and sprinkle with flaky salt.",
+     "min": 7
+    },
+    {
+     "text": "Cool, then chill until firm. Cut into 16 bars.",
+     "min": 60
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Brain's jam jar lemonade",
+   "course": "d",
+   "prep_min": 5,
+   "cook_min": 0,
+   "make_ahead": "Squeeze the lemons ahead; shake to serve",
+   "ingredients": [
+    {
+     "q": 4,
+     "u": "",
+     "item": "lemons",
+     "aisle": "Produce"
+    },
+    {
+     "q": 80,
+     "u": "ml",
+     "item": "sugar syrup",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 600,
+     "u": "ml",
+     "item": "soda water",
+     "aisle": "Drinks"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Shake the lemon juice and syrup with ice.",
+     "min": 2
+    },
+    {
+     "text": "Strain into 4 ice-filled jam jars and top with soda.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  }
+ ]
+}

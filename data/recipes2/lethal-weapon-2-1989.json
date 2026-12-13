@@ -1,0 +1,542 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Leo Getz's drive-thru fries",
+   "course": "s",
+   "prep_min": 20,
+   "cook_min": 45,
+   "make_ahead": "Cut and soak the potatoes up to 4 hours ahead in cold water; dry well and do both chips on the night",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "russet potatoes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1.5,
+     "u": "l",
+     "item": "vegetable oil, for frying",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "fine salt",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "paper bags",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cut the potatoes into thin chips.",
+     "min": 10
+    },
+    {
+     "text": "Soak in water, then dry well.",
+     "min": 35
+    },
+    {
+     "text": "Fry in the vegetable oil at 140C until cooked but pale, then drain and cool.",
+     "min": 15
+    },
+    {
+     "text": "Fry again at 190C until crisp.",
+     "min": 3
+    },
+    {
+     "text": "Toss with salt and serve in paper bags.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Consulate biltong",
+   "course": "s",
+   "prep_min": 12,
+   "cook_min": 8,
+   "make_ahead": "Roast and salt the macadamias up to 3 days ahead in an airtight jar; slice the biltong up to 1 day ahead, wrapped",
+   "ingredients": [
+    {
+     "q": 150,
+     "u": "g",
+     "item": "macadamias",
+     "aisle": "Pantry"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "salt, to taste",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "beef biltong",
+     "aisle": "Deli"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "dried peaches",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Roast the macadamias at 170C and toss with salt while warm.",
+     "min": 8
+    },
+    {
+     "text": "Slice the beef biltong thinly across the grain.",
+     "min": 8
+    },
+    {
+     "text": "Pile on a board with the dried peaches and macadamias in little bowls.",
+     "min": 4
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Consulate mushroom biltong",
+     "prep_min": 16,
+     "cook_min": 68,
+     "make_ahead": "Mushrooms up to 3 days, airtight in the fridge",
+     "ingredients": [
+      {
+       "q": 400,
+       "u": "g",
+       "item": "king oyster mushrooms",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "malt vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "neutral oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "coriander seeds, crushed",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "cracked black pepper",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "macadamias",
+       "aisle": "Pantry"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "salt, to taste",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "dried peaches",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Slice the mushrooms lengthwise into thin strips.",
+       "min": 8
+      },
+      {
+       "text": "Toss with the vinegar, soy, oil, coriander and pepper.",
+       "min": 4
+      },
+      {
+       "text": "Lay on a rack over a tray and bake at 120C, turning once, until dark and chewy.",
+       "min": 60
+      },
+      {
+       "text": "Roast the macadamias at 170C and toss with salt while warm.",
+       "min": 8
+      },
+      {
+       "text": "Pile on a board with the dried peaches and macadamias in little bowls.",
+       "min": 4
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Boerewors rolls",
+   "course": "m",
+   "prep_min": 13,
+   "cook_min": 35,
+   "make_ahead": "Make the relish up to 3 days ahead and keep chilled; grill the boerewors just before serving",
+   "ingredients": [
+    {
+     "q": 2,
+     "u": "",
+     "item": "onions",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "tomatoes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "chilli",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "boerewors, in a coil",
+     "aisle": "Meat"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "long bread rolls",
+     "aisle": "Bakery"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Slice the onions, chop the tomatoes and chilli.",
+     "min": 10
+    },
+    {
+     "text": "Simmer with the sugar into a relish.",
+     "min": 20
+    },
+    {
+     "text": "Grill the boerewors over coals or a hot grill, turning once.",
+     "min": 15
+    },
+    {
+     "text": "Cut the boerewors and serve in rolls with relish.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Boerewors rolls (vegetarian)",
+     "prep_min": 13,
+     "cook_min": 35,
+     "make_ahead": "Simmer the relish up to 3 days ahead and keep chilled; brush and grill the sausages on the night",
+     "ingredients": [
+      {
+       "q": 2,
+       "u": "",
+       "item": "onions",
+       "aisle": "Produce"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "tomatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "chilli",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "caster sugar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 8,
+       "u": "",
+       "item": "vegetarian sausages",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "ground coriander",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 0.25,
+       "u": "tsp",
+       "item": "ground nutmeg",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "long bread rolls",
+       "aisle": "Bakery"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Slice the onions, chop the tomatoes and chilli.",
+       "min": 10
+      },
+      {
+       "text": "Simmer with the sugar into a relish.",
+       "min": 20
+      },
+      {
+       "text": "Brush the vegetarian sausages with the oil mixed with the coriander and nutmeg, then grill over coals or a hot grill, turning, until browned.",
+       "min": 12
+      },
+      {
+       "text": "Serve two sausages in each roll with relish.",
+       "min": 3
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "TV ad cupcakes",
+   "course": "w",
+   "prep_min": 30,
+   "cook_min": 38,
+   "make_ahead": "Up to 2 days, airtight",
+   "ingredients": [
+    {
+     "q": 125,
+     "u": "g",
+     "item": "butter, softened, for the cakes",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "self-raising flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 125,
+     "u": "ml",
+     "item": "milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "butter, softened, for icing",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "icing sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "food colouring, in pastel shades",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "jar sprinkles",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 180C and line a 12-hole tin. Beat the butter for the cakes with the sugar, add the eggs, then fold in the flour and milk.",
+     "min": 12
+    },
+    {
+     "text": "Bake the cupcakes.",
+     "min": 18
+    },
+    {
+     "text": "Cool on a rack.",
+     "min": 20
+    },
+    {
+     "text": "Beat the butter for the icing with the icing sugar and tint in pastel colours with the food colouring.",
+     "min": 8
+    },
+    {
+     "text": "Swirl on the icing and add sprinkles.",
+     "min": 10
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Roger's ginger and lime lager shandy",
+   "course": "d",
+   "prep_min": 6,
+   "cook_min": 0,
+   "make_ahead": "Squeeze the limes and chill the lager and ginger beer up to 1 day ahead; build over ice to order",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "",
+     "item": "tray ice",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "limes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 800,
+     "u": "ml",
+     "item": "cold lager",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 600,
+     "u": "ml",
+     "item": "ginger beer",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "sprigs mint",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Fill tall glasses with ice and squeeze lime into each.",
+     "min": 2
+    },
+    {
+     "text": "Pour in the lager, top with ginger beer and stir gently once.",
+     "min": 2
+    },
+    {
+     "text": "Garnish with a lime wheel and mint and serve straight away.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Roger's ginger and lime shandy",
+     "prep_min": 6,
+     "cook_min": 0,
+     "make_ahead": "Squeeze the limes and chill the alcohol-free lager and ginger beer up to 1 day ahead; build over ice to order",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "",
+       "item": "tray ice",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "limes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 800,
+       "u": "ml",
+       "item": "cold alcohol-free lager",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 600,
+       "u": "ml",
+       "item": "ginger beer",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "sprigs mint",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Fill tall glasses with ice and squeeze lime into each.",
+       "min": 2
+      },
+      {
+       "text": "Pour in the alcohol-free lager, top with ginger beer and stir gently once.",
+       "min": 2
+      },
+      {
+       "text": "Garnish with a lime wheel and mint and serve straight away.",
+       "min": 2
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

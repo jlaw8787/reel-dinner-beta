@@ -1,0 +1,567 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Dorey's New York Waldorf salad",
+   "course": "s",
+   "prep_min": 15,
+   "cook_min": 4,
+   "make_ahead": "Toast the walnuts and mix the dressing up to 2 days ahead; dice the apple and dress the salad up to 2 hours ahead",
+   "ingredients": [
+    {
+     "q": 3,
+     "u": "",
+     "item": "crisp red apples",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "celery stalks",
+     "aisle": "Produce"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "red grapes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "walnuts",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "whole egg mayonnaise",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "Greek yoghurt",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "baby cos lettuce",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch chives",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Toast the walnuts in a dry pan and chop roughly.",
+     "min": 4
+    },
+    {
+     "text": "Mix the mayonnaise, yoghurt, juice of half the lemon, salt and pepper.",
+     "min": 2
+    },
+    {
+     "text": "Dice the apples and toss in the rest of the lemon juice. Slice the celery and halve the grapes.",
+     "min": 8
+    },
+    {
+     "text": "Fold everything through the dressing with most of the walnuts.",
+     "min": 2
+    },
+    {
+     "text": "Pile onto cos leaves and finish with the last walnuts and snipped chives.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Kris Kringle's Thanksgiving turkey",
+   "course": "m",
+   "prep_min": 40,
+   "cook_min": 100,
+   "make_ahead": "Make the herb butter and the cranberry sauce up to 2 days ahead and keep them chilled; roast the turkey and make the gravy on the day",
+   "ingredients": [
+    {
+     "q": 1.5,
+     "u": "kg",
+     "item": "turkey breast",
+     "aisle": "Meat"
+    },
+    {
+     "q": 120,
+     "u": "g",
+     "item": "butter, soft (60g mixed with herbs)",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "small bunch sage, chopped",
+     "aisle": "Produce"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "cornbread",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "onion, diced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "celery sticks, diced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "egg",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 450,
+     "u": "ml",
+     "item": "chicken stock",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "potatoes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 100,
+     "u": "ml",
+     "item": "full cream milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "cranberry sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "orange, zested",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mash some butter with sage and push it under the skin of the turkey.",
+     "min": 8
+    },
+    {
+     "text": "Roast at 180C.",
+     "min": 80
+    },
+    {
+     "text": "Fry the onion and celery, crumble in the cornbread and mix with sage, egg and some stock. Bake in a dish for the last part of the roasting.",
+     "min": 15
+    },
+    {
+     "text": "Boil the potatoes and mash with butter and milk.",
+     "min": 20
+    },
+    {
+     "text": "Simmer the cranberry sauce with the orange zest.",
+     "min": 5
+    },
+    {
+     "text": "Rest the turkey and make gravy from the juices with the flour and remaining stock.",
+     "min": 12
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Kris Kringle's Thanksgiving roast pumpkin",
+     "prep_min": 35,
+     "cook_min": 93,
+     "make_ahead": "Make the sage butter up to 2 days ahead",
+     "ingredients": [
+      {
+       "q": 1.5,
+       "u": "kg",
+       "item": "butternut pumpkin, halved lengthways and seeded",
+       "aisle": "Produce"
+      },
+      {
+       "q": 120,
+       "u": "g",
+       "item": "butter, soft (60g mixed with herbs)",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "small bunch sage, chopped",
+       "aisle": "Produce"
+      },
+      {
+       "q": 300,
+       "u": "g",
+       "item": "cornbread",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "onion, diced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "celery sticks, diced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "egg",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 450,
+       "u": "ml",
+       "item": "vegetable stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "potatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 100,
+       "u": "ml",
+       "item": "full cream milk",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "cranberry sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "orange, zested",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Mash 60 g of the butter with half the sage and rub it over the cut side of the pumpkin.",
+       "min": 8
+      },
+      {
+       "text": "Roast cut side up at 180C until tender and golden.",
+       "min": 70
+      },
+      {
+       "text": "Fry the onion and celery in a little butter, crumble in the cornbread and mix with the rest of the sage, the egg and 150 ml of the stock. Bake in a dish for the last 30 minutes of roasting.",
+       "min": 15
+      },
+      {
+       "text": "Boil the potatoes and mash with butter and milk.",
+       "min": 20
+      },
+      {
+       "text": "Simmer the cranberry sauce with the orange zest.",
+       "min": 5
+      },
+      {
+       "text": "Melt the last of the butter, stir in the flour, whisk in the remaining stock and the pumpkin tray juices and simmer into gravy.",
+       "min": 10
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "In God We Trust gingerbread cookies",
+   "course": "w",
+   "prep_min": 40,
+   "cook_min": 40,
+   "make_ahead": "Up to 5 days, keep in an airtight container",
+   "ingredients": [
+    {
+     "q": 100,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "golden syrup",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "brown sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "self-raising flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tsp",
+     "item": "ground ginger",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "ground cinnamon",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "egg",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "icing sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bottle red food colouring",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Melt the butter with the golden syrup and sugar. Mix in the flour, ground ginger, ground cinnamon and egg to a dough.",
+     "min": 8
+    },
+    {
+     "text": "Chill the dough.",
+     "min": 30
+    },
+    {
+     "text": "Roll out thin and cut shapes.",
+     "min": 7
+    },
+    {
+     "text": "Bake at 180C, then cool.",
+     "min": 20
+    },
+    {
+     "text": "Mix the icing sugar with water, tint a third red and pipe on outlines and details.",
+     "min": 15
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "New York pumpkin pie with maple cream",
+   "course": "w",
+   "prep_min": 40,
+   "cook_min": 90,
+   "make_ahead": "Up to 1 day, keep chilled",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "",
+     "item": "sheet shortcrust pastry",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 600,
+     "u": "g",
+     "item": "butternut pumpkin, peeled",
+     "aisle": "Produce"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "brown sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 400,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 2,
+     "u": "tsp",
+     "item": "ground cinnamon",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "ground ginger",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "pinch ground nutmeg",
+     "aisle": "Spices"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "maple syrup",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "pecans, toasted",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Line a 23cm pie dish with the pastry and bake blind at 190C.",
+     "min": 15
+    },
+    {
+     "text": "Steam the pumpkin until soft, drain well and mash smooth.",
+     "min": 20
+    },
+    {
+     "text": "Beat the pumpkin with the sugar, eggs, some of the cream, the cinnamon, ginger and nutmeg. Pour into the case.",
+     "min": 8
+    },
+    {
+     "text": "Bake at 170C until just set.",
+     "min": 45
+    },
+    {
+     "text": "Cool the pie.",
+     "min": 30
+    },
+    {
+     "text": "Whip the remaining cream with the maple syrup and serve with toasted pecans.",
+     "min": 12
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Hot spiced cider",
+   "course": "d",
+   "prep_min": 5,
+   "cook_min": 15,
+   "make_ahead": "Steep the spices in the juice up to 1 day ahead and keep chilled, then reheat gently; strain and serve hot",
+   "ingredients": [
+    {
+     "q": 1.2,
+     "u": "l",
+     "item": "cloudy apple juice",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "maple syrup",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 8,
+     "u": "",
+     "item": "cinnamon sticks (4 to simmer, 4 to serve)",
+     "aisle": "Spices"
+    },
+    {
+     "q": 6,
+     "u": "",
+     "item": "cloves",
+     "aisle": "Spices"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "star anise",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "orange, sliced",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Pour the apple juice into a saucepan with the maple syrup, half the cinnamon, cloves, star anise and orange.",
+     "min": 3
+    },
+    {
+     "text": "Heat gently without boiling so the spices infuse.",
+     "min": 15
+    },
+    {
+     "text": "Strain into mugs and add a cinnamon stick and an orange slice to each.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  }
+ ]
+}

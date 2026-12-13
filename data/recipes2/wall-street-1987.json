@@ -1,0 +1,851 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Steak tartare",
+   "course": "s",
+   "prep_min": 25,
+   "cook_min": 0,
+   "make_ahead": "Up to 4 hours, keep well chilled",
+   "ingredients": [
+    {
+     "q": 300,
+     "u": "g",
+     "item": "eye fillet, well chilled",
+     "aisle": "Meat"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "shallot",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "capers",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "cornichons",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "Dijon mustard",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "dash Worcestershire sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "egg yolk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "slices brioche",
+     "aisle": "Bakery"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "salt and pepper, to taste",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Chop the chilled eye fillet very finely by hand with a sharp knife.",
+     "min": 12
+    },
+    {
+     "text": "Mix with the diced shallot, capers, chopped cornichons, Dijon, Worcestershire and egg yolk. Season well.",
+     "min": 6
+    },
+    {
+     "text": "Toast the brioche slices and serve alongside.",
+     "min": 7
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Beetroot tartare (vegetarian)",
+     "prep_min": 25,
+     "cook_min": 0,
+     "make_ahead": "Up to 4 hours, keep well chilled",
+     "ingredients": [
+      {
+       "q": 400,
+       "u": "g",
+       "item": "cooked beetroot, peeled",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "shallot",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "capers",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "cornichons",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "Dijon mustard",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "egg yolk",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "slices brioche",
+       "aisle": "Bakery"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "salt and pepper, to taste",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Dice the beetroot very finely by hand and pat dry on paper towel.",
+       "min": 12
+      },
+      {
+       "text": "Mix with the diced shallot, capers, chopped cornichons, Dijon, soy and egg yolk. Season well.",
+       "min": 6
+      },
+      {
+       "text": "Toast the brioche slices and serve alongside.",
+       "min": 7
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Oysters on ice",
+   "course": "s",
+   "prep_min": 20,
+   "cook_min": 0,
+   "make_ahead": "Mix the shallot dressing up to 1 day ahead in the fridge; shuck the oysters just before serving",
+   "ingredients": [
+    {
+     "q": 24,
+     "u": "",
+     "item": "oysters, freshly shucked",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bag crushed ice",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 80,
+     "u": "ml",
+     "item": "red wine vinegar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "shallot",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon",
+     "aisle": "Produce"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "cracked black pepper, to taste",
+     "aisle": "Spices"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Shuck the oysters (or ask the fishmonger to) and lay them on crushed ice.",
+     "min": 15
+    },
+    {
+     "text": "Mix the vinegar with the finely diced shallot and cracked pepper.",
+     "min": 3
+    },
+    {
+     "text": "Cut the lemon into wedges and serve with the dressing on the side.",
+     "min": 2
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Gekko's oyster mushrooms on ice",
+     "prep_min": 17,
+     "cook_min": 5,
+     "make_ahead": "Poach and chill the mushrooms up to 1 day ahead in the fridge; lay them on ice and mix the dressing on the night",
+     "ingredients": [
+      {
+       "q": 300,
+       "u": "g",
+       "item": "oyster mushrooms, torn into 24 pieces",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "strip kombu",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "salt",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bag crushed ice",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 80,
+       "u": "ml",
+       "item": "red wine vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "shallot",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "lemon",
+       "aisle": "Produce"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "cracked black pepper, to taste",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Simmer a pot of water with the kombu, salt and the juice of half the lemon. Poach the mushrooms for 1 minute, drain and chill in iced water.",
+       "min": 12
+      },
+      {
+       "text": "Pat dry and lay the mushrooms on the rest of the crushed ice.",
+       "min": 5
+      },
+      {
+       "text": "Mix the vinegar with the finely diced shallot and cracked pepper.",
+       "min": 3
+      },
+      {
+       "text": "Cut the rest of the lemon into wedges and serve with the dressing on the side.",
+       "min": 2
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Raider's rib eye",
+   "course": "m",
+   "prep_min": 10,
+   "cook_min": 25,
+   "make_ahead": "Dry-brine the steaks the night before",
+   "ingredients": [
+    {
+     "q": 4,
+     "u": "",
+     "item": "rib eye steaks",
+     "aisle": "Meat"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "flaky salt, for dry-brining",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "sprigs rosemary",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "black peppercorns",
+     "aisle": "Spices"
+    },
+    {
+     "q": 60,
+     "u": "ml",
+     "item": "brandy",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 125,
+     "u": "ml",
+     "item": "beef stock",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 200,
+     "u": "ml",
+     "item": "cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "neutral oil",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "The night before, salt the rib eyes and leave uncovered in the fridge to dry-brine. Bring to room temperature 30 minutes before cooking.",
+     "min": 5
+    },
+    {
+     "text": "Sear the steaks hard in the neutral oil in a very hot pan on both sides.",
+     "min": 8
+    },
+    {
+     "text": "Add the butter and rosemary and baste the steaks. Rest on a plate for 8 minutes.",
+     "min": 8
+    },
+    {
+     "text": "In the same pan, crush in the peppercorns, add the brandy and flame it carefully.",
+     "min": 3
+    },
+    {
+     "text": "Add the stock and cream and reduce until the sauce coats a spoon.",
+     "min": 8
+    },
+    {
+     "text": "Pour the sauce over the rested steaks.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Raider's rib eye",
+     "prep_min": 10,
+     "cook_min": 25,
+     "make_ahead": "Dry-brine the steaks the night before",
+     "ingredients": [
+      {
+       "q": 4,
+       "u": "",
+       "item": "rib eye steaks",
+       "aisle": "Meat"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "flaky salt, for dry-brining",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 60,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "sprigs rosemary",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "black peppercorns",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 185,
+       "u": "ml",
+       "item": "beef stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 200,
+       "u": "ml",
+       "item": "cream",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "neutral oil",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "The night before, salt the rib eyes and leave uncovered in the fridge to dry-brine. Bring to room temperature 30 minutes before cooking.",
+       "min": 5
+      },
+      {
+       "text": "Sear the steaks hard in the neutral oil in a very hot pan on both sides.",
+       "min": 8
+      },
+      {
+       "text": "Add the butter and rosemary and baste the steaks. Rest on a plate for 8 minutes.",
+       "min": 8
+      },
+      {
+       "text": "In the same pan, crush in the peppercorns, add a splash of the stock and scrape up the browned bits.",
+       "min": 3
+      },
+      {
+       "text": "Add the rest of the stock and the cream and reduce until the sauce coats a spoon.",
+       "min": 8
+      },
+      {
+       "text": "Pour the sauce over the rested steaks.",
+       "min": 3
+      }
+     ]
+    },
+    "veg": {
+     "n": "Raider's portobello steak",
+     "prep_min": 10,
+     "cook_min": 24,
+     "make_ahead": "Trim and season the mushrooms up to 4 hours ahead in the fridge; sear and make the sauce on the night",
+     "ingredients": [
+      {
+       "q": 8,
+       "u": "",
+       "item": "large portobello mushrooms",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "flaky salt",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 60,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "sprigs rosemary",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "black peppercorns",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 60,
+       "u": "ml",
+       "item": "brandy",
+       "aisle": "Bottle shop"
+      },
+      {
+       "q": 125,
+       "u": "ml",
+       "item": "mushroom stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 200,
+       "u": "ml",
+       "item": "cream",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "neutral oil",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Wipe the mushrooms, trim the stalks flush and season with the salt.",
+       "min": 5
+      },
+      {
+       "text": "Sear the mushrooms hard in the neutral oil in a very hot pan, gill side up first, then turn and cook until tender.",
+       "min": 10
+      },
+      {
+       "text": "Add the butter and rosemary and baste the mushrooms. Lift onto a warm plate.",
+       "min": 5
+      },
+      {
+       "text": "In the same pan, crush in the peppercorns, add the brandy and flame it carefully.",
+       "min": 3
+      },
+      {
+       "text": "Add the stock and cream and reduce until the sauce coats a spoon.",
+       "min": 8
+      },
+      {
+       "text": "Pour the sauce over the mushrooms.",
+       "min": 3
+      }
+     ],
+     "af": false
+    },
+    "veg_af": {
+     "n": "Raider's portobello steak",
+     "prep_min": 10,
+     "cook_min": 24,
+     "make_ahead": "Trim and season the mushrooms up to 4 hours ahead in the fridge; sear and make the sauce on the night",
+     "ingredients": [
+      {
+       "q": 8,
+       "u": "",
+       "item": "large portobello mushrooms",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "flaky salt",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 60,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "sprigs rosemary",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "black peppercorns",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "apple cider vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 185,
+       "u": "ml",
+       "item": "mushroom stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 200,
+       "u": "ml",
+       "item": "cream",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "neutral oil",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Wipe the mushrooms, trim the stalks flush and season with the salt.",
+       "min": 5
+      },
+      {
+       "text": "Sear the mushrooms hard in the neutral oil in a very hot pan, gill side up first, then turn and cook until tender.",
+       "min": 10
+      },
+      {
+       "text": "Add the butter and rosemary and baste the mushrooms. Lift onto a warm plate.",
+       "min": 5
+      },
+      {
+       "text": "In the same pan, crush in the peppercorns, add the vinegar and let it bubble away for a few seconds.",
+       "min": 3
+      },
+      {
+       "text": "Add the stock and cream and reduce until the sauce coats a spoon.",
+       "min": 8
+      },
+      {
+       "text": "Pour the sauce over the mushrooms.",
+       "min": 3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "n": "Birthday cheesecake",
+   "course": "w",
+   "prep_min": 25,
+   "cook_min": 440,
+   "make_ahead": "Make the day before, chill overnight",
+   "ingredients": [
+    {
+     "q": 250,
+     "u": "g",
+     "item": "plain sweet biscuits, crushed",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "butter, melted",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 750,
+     "u": "g",
+     "item": "cream cheese, softened",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon, zested",
+     "aisle": "Produce"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "sour cream",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 150C. Mix the crushed biscuits with the melted butter and press into a lined springform tin.",
+     "min": 10
+    },
+    {
+     "text": "Beat the cream cheese with the sugar, eggs and lemon zest until smooth, then pour over the base.",
+     "min": 10
+    },
+    {
+     "text": "Bake in a water bath until just set with a slight wobble.",
+     "min": 60
+    },
+    {
+     "text": "Spread the sour cream on top and bake a little longer.",
+     "min": 10
+    },
+    {
+     "text": "Cool, then chill overnight before slicing.",
+     "min": 480
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Teldar speech old fashioned",
+   "course": "d",
+   "prep_min": 5,
+   "cook_min": 1,
+   "make_ahead": "Make the sugar syrup up to 2 weeks ahead in the fridge; stir each drink over ice to order",
+   "ingredients": [
+    {
+     "q": 240,
+     "u": "ml",
+     "item": "bourbon",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 40,
+     "u": "ml",
+     "item": "sugar syrup",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 8,
+     "u": "",
+     "item": "dashes aromatic bitters",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "large ice cubes",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "orange",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "tray ice, for stirring",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Stir the bourbon, sugar syrup and bitters over ice, in batches of one drink at a time, for about 30 seconds each.",
+     "min": 4
+    },
+    {
+     "text": "Strain over one big ice cube in a short glass and twist a strip of orange peel over the top.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Old fashioned (alcohol-free)",
+     "prep_min": 6,
+     "cook_min": 15,
+     "make_ahead": "Steep and chill the smoky tea up to 2 days ahead in the fridge; stir each drink over ice to order",
+     "ingredients": [
+      {
+       "q": 4,
+       "u": "",
+       "item": "smoky black tea bags (lapsang souchong)",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 300,
+       "u": "ml",
+       "item": "boiling water",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 40,
+       "u": "ml",
+       "item": "demerara syrup",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 0.5,
+       "u": "tsp",
+       "item": "vanilla extract",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "large ice cubes",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "orange",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "tray ice, for stirring",
+       "aisle": "Frozen"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Steep the tea bags in the boiling water for 4 minutes, squeeze them out and cool the tea completely.",
+       "min": 15
+      },
+      {
+       "text": "For each drink, stir 60ml of the cold tea, 10ml demerara syrup, a drop of vanilla and a strip of orange zest over ice for about 30 seconds.",
+       "min": 4
+      },
+      {
+       "text": "Strain over one big ice cube in a short glass and twist a fresh strip of orange peel over the top.",
+       "min": 2
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

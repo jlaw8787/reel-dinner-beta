@@ -1,0 +1,651 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Minted pea and Wensleydale toasts",
+   "course": "s",
+   "prep_min": 13,
+   "cook_min": 11,
+   "make_ahead": "Crush the peas up to 1 day ahead, covered in the fridge; toast the baguette and spread just before serving",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "",
+     "item": "baguette",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "olive oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "frozen peas",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 0.25,
+     "u": "cup",
+     "item": "mint leaves, chopped",
+     "aisle": "Produce"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "Wensleydale",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon",
+     "aisle": "Produce"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "salt and pepper, to taste",
+     "aisle": "Spices"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Slice the baguette and brush with oil.",
+     "min": 3
+    },
+    {
+     "text": "Toast the slices under the grill or in a hot oven until golden.",
+     "min": 8
+    },
+    {
+     "text": "Cook the peas in boiling water until tender, then drain.",
+     "min": 3
+    },
+    {
+     "text": "Crush the peas with the mint, crumbled Wensleydale, a squeeze of lemon and salt and pepper to taste.",
+     "min": 5
+    },
+    {
+     "text": "Spread thickly on the toasts and run a fork along the top for crocodile ridges.",
+     "min": 5
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Mermaid lagoon prawns",
+   "course": "s",
+   "prep_min": 15,
+   "cook_min": 15,
+   "make_ahead": "Up to 1 day, keep chilled",
+   "ingredients": [
+    {
+     "q": 500,
+     "u": "g",
+     "item": "green prawns",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "lemons",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "salt",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "ice",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 0.5,
+     "u": "cup",
+     "item": "mayonnaise",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "tomato sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "hot sauce",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Bring a pot of water to the boil with the salt and the lemon slices.",
+     "min": 8
+    },
+    {
+     "text": "Poach the prawns until pink.",
+     "min": 2
+    },
+    {
+     "text": "Plunge into iced water to stop the cooking.",
+     "min": 5
+    },
+    {
+     "text": "Peel the prawns, leaving the tails on.",
+     "min": 10
+    },
+    {
+     "text": "Mix the mayonnaise, tomato sauce, a squeeze of lemon and the hot sauce.",
+     "min": 3
+    },
+    {
+     "text": "Serve the prawns on ice with the sauce.",
+     "min": 2
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Mermaid lagoon asparagus and hearts of palm",
+     "prep_min": 15,
+     "cook_min": 10,
+     "make_ahead": "Up to 1 day, keep chilled",
+     "ingredients": [
+      {
+       "q": 2,
+       "u": "",
+       "item": "bunches asparagus, trimmed",
+       "aisle": "Produce"
+      },
+      {
+       "q": 400,
+       "u": "g",
+       "item": "can hearts of palm, drained",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "lemons",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "salt",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "ice",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 0.5,
+       "u": "cup",
+       "item": "mayonnaise",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "tomato sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "hot sauce",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Bring a pot of water to the boil with the salt and slices of one lemon.",
+       "min": 8
+      },
+      {
+       "text": "Poach the asparagus for 2 minutes until bright green.",
+       "min": 2
+      },
+      {
+       "text": "Plunge into a bowl of water with half the ice to stop the cooking.",
+       "min": 5
+      },
+      {
+       "text": "Drain the asparagus and halve the hearts of palm lengthways.",
+       "min": 5
+      },
+      {
+       "text": "Mix the mayonnaise, tomato sauce, a squeeze of the second lemon and the hot sauce.",
+       "min": 3
+      },
+      {
+       "text": "Serve the asparagus and hearts of palm on the rest of the ice with the sauce.",
+       "min": 2
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Captain Hook's beef and allspice stew",
+   "course": "m",
+   "prep_min": 20,
+   "cook_min": 205,
+   "make_ahead": "Up to 2 days, reheats well",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "beef chuck, diced",
+     "aisle": "Meat"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "olive oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "brown onions, sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "carrots, chopped",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "ground allspice",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "molasses or brown sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "tomato paste",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 750,
+     "u": "ml",
+     "item": "beef stock",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "crusty loaf",
+     "aisle": "Bakery"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "salt and pepper, to taste",
+     "aisle": "Spices"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Toss the beef in the flour. Slice the onions and chop the carrots.",
+     "min": 15
+    },
+    {
+     "text": "Brown the beef in batches in the olive oil in a heavy pot.",
+     "min": 15
+    },
+    {
+     "text": "Soften the onions and carrots.",
+     "min": 8
+    },
+    {
+     "text": "Return the beef and add the allspice, molasses, tomato paste and stock.",
+     "min": 2
+    },
+    {
+     "text": "Cover and simmer gently until thick and tender.",
+     "min": 180
+    },
+    {
+     "text": "Season well with salt and pepper and serve in big bowls with crusty bread.",
+     "min": 5
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Captain Hook's mushroom and allspice stew",
+     "prep_min": 20,
+     "cook_min": 60,
+     "make_ahead": "Up to 2 days, reheats well",
+     "ingredients": [
+      {
+       "q": 500,
+       "u": "g",
+       "item": "mushrooms, halved",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "brown onions, sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "carrots, chopped",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "sweet potato, cubed",
+       "aisle": "Produce"
+      },
+      {
+       "q": 400,
+       "u": "g",
+       "item": "tinned kidney beans, drained",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "ground allspice",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "molasses or brown sugar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "tomato paste",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 750,
+       "u": "ml",
+       "item": "vegetable stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "crusty loaf",
+       "aisle": "Bakery"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "salt and pepper, to taste",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Toss the mushrooms in the flour. Slice the onions, chop the carrots and cube the sweet potato.",
+       "min": 15
+      },
+      {
+       "text": "Brown the mushrooms in batches in the oil in a heavy pot.",
+       "min": 10
+      },
+      {
+       "text": "Soften the onions and carrots.",
+       "min": 8
+      },
+      {
+       "text": "Return the mushrooms and add the sweet potato, kidney beans, allspice, molasses, tomato paste and stock.",
+       "min": 2
+      },
+      {
+       "text": "Cover and simmer gently until thick and the sweet potato is tender.",
+       "min": 40
+      },
+      {
+       "text": "Season well with salt and pepper and serve in big bowls with crusty bread.",
+       "min": 5
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Tinker Bell sprinkle toast",
+   "course": "w",
+   "prep_min": 15,
+   "cook_min": 0,
+   "make_ahead": "Make up to 3 hours ahead and cover with a damp tea towel; dust with the glitter at the last minute",
+   "ingredients": [
+    {
+     "q": 12,
+     "u": "",
+     "item": "slices soft white bread",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "butter, softened",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "hundreds and thousands",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "edible glitter",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Butter the bread right to the edges.",
+     "min": 5
+    },
+    {
+     "text": "Press each buttered side into a plate of hundreds and thousands until well covered.",
+     "min": 5
+    },
+    {
+     "text": "Cut into triangles.",
+     "min": 3
+    },
+    {
+     "text": "Dust with the edible glitter and pile on a plate.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Nana's bedtime malted vanilla milk",
+   "course": "d",
+   "prep_min": 9,
+   "cook_min": 8,
+   "make_ahead": "Whip the cream up to 4 hours ahead, covered in the fridge; heat the milk just before serving",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "l",
+     "item": "milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 4,
+     "u": "tbsp",
+     "item": "malted milk powder",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "honey",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "vanilla extract",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "ml",
+     "item": "cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "whole nutmeg",
+     "aisle": "Spices"
+    },
+    {
+     "q": 8,
+     "u": "",
+     "item": "plain biscuits",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the milk in a saucepan until steaming but not boiling.",
+     "min": 8
+    },
+    {
+     "text": "Off the heat, whisk in the malted milk powder, honey and vanilla until frothy.",
+     "min": 2
+    },
+    {
+     "text": "Whip the cream to soft peaks.",
+     "min": 4
+    },
+    {
+     "text": "Pour into mugs, spoon a little cream on each and grate over nutmeg. Serve with a plain biscuit.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Skull Rock cheese scones",
+   "course": "s",
+   "prep_min": 15,
+   "cook_min": 14,
+   "make_ahead": "Best baked on the night; rub in the butter up to 1 day ahead",
+   "ingredients": [
+    {
+     "q": 300,
+     "u": "g",
+     "item": "self-raising flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "mustard powder",
+     "aisle": "Spices"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "cold butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 130,
+     "u": "g",
+     "item": "cheddar, grated",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 220,
+     "u": "ml",
+     "item": "milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 40,
+     "u": "g",
+     "item": "butter, to serve",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 220C and rub the butter into the flour, mustard and salt.",
+     "min": 6
+    },
+    {
+     "text": "Stir in most of the cheese and mix to a soft dough with the milk.",
+     "min": 4
+    },
+    {
+     "text": "Pat out, cut rounds, brush with milk and top with the rest of the cheese.",
+     "min": 5
+    },
+    {
+     "text": "Bake until risen and golden, then split warm and butter.",
+     "min": 14
+    }
+   ],
+   "veg": true,
+   "af": true
+  }
+ ]
+}

@@ -1,0 +1,475 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Not-bad dates",
+   "course": "s",
+   "prep_min": 15,
+   "cook_min": 12,
+   "make_ahead": "Stuff and wrap the dates up to 1 day ahead, covered in the fridge; bake and drizzle with honey on the night",
+   "ingredients": [
+    {
+     "q": 12,
+     "u": "",
+     "item": "medjool dates",
+     "aisle": "Produce"
+    },
+    {
+     "q": 12,
+     "u": "",
+     "item": "almonds, toasted",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 6,
+     "u": "",
+     "item": "rashers streaky bacon, halved",
+     "aisle": "Meat"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "honey",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Split the dates and press an almond into each.",
+     "min": 6
+    },
+    {
+     "text": "Wrap each in half a rasher of streaky bacon.",
+     "min": 7
+    },
+    {
+     "text": "Bake at 200C for 12 minutes until the bacon crisps, then drizzle with honey.",
+     "min": 12
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Not-bad dates (vegetarian)",
+     "prep_min": 15,
+     "cook_min": 8,
+     "make_ahead": "Stuff the dates and wrap in eggplant up to 1 day ahead, covered in the fridge; bake and drizzle with honey on the night",
+     "ingredients": [
+      {
+       "q": 12,
+       "u": "",
+       "item": "medjool dates",
+       "aisle": "Produce"
+      },
+      {
+       "q": 12,
+       "u": "",
+       "item": "almonds, toasted",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "chargrilled eggplant",
+       "aisle": "Deli"
+      },
+      {
+       "q": 0.5,
+       "u": "tsp",
+       "item": "smoked paprika",
+       "aisle": "Spices"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "honey",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Split the dates and press an almond into each.",
+       "min": 8
+      },
+      {
+       "text": "Cut the eggplant into strips, wrap one around each date and dust with smoked paprika.",
+       "min": 7
+      },
+      {
+       "text": "Bake at 200C for 8 minutes and drizzle with honey.",
+       "min": 8
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Chickpea fritters with lemon tahini",
+   "course": "s",
+   "prep_min": 25,
+   "cook_min": 490,
+   "make_ahead": "Mix up to 1 day ahead, soak chickpeas overnight",
+   "ingredients": [
+    {
+     "q": 250,
+     "u": "g",
+     "item": "dried chickpeas",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "brown onion",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "garlic cloves",
+     "aisle": "Produce"
+    },
+    {
+     "q": 0.5,
+     "u": "",
+     "item": "bunch parsley",
+     "aisle": "Produce"
+    },
+    {
+     "q": 0.5,
+     "u": "",
+     "item": "bunch coriander",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "ground cumin",
+     "aisle": "Spices"
+    },
+    {
+     "q": 2,
+     "u": "l",
+     "item": "vegetable oil, for frying",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "tbsp",
+     "item": "tahini",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon, juiced",
+     "aisle": "Produce"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "salt, to taste",
+     "aisle": "Spices"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Soak the chickpeas in cold water overnight, then drain well.",
+     "min": 480
+    },
+    {
+     "text": "Blitz the raw chickpeas with the onion, garlic, parsley, coriander, cumin and salt.",
+     "min": 10
+    },
+    {
+     "text": "Shape into balls and flatten slightly.",
+     "min": 10
+    },
+    {
+     "text": "Fry in the vegetable oil at 175C until deep brown.",
+     "min": 10
+    },
+    {
+     "text": "Thin the tahini with lemon juice and water for the sauce.",
+     "min": 5
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Dal bhat with tomato achar",
+   "course": "m",
+   "prep_min": 20,
+   "cook_min": 35,
+   "make_ahead": "Make the dal and achar a day ahead and keep chilled; cook the rice on the night",
+   "ingredients": [
+    {
+     "q": 300,
+     "u": "g",
+     "item": "red lentils",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "ground turmeric",
+     "aisle": "Spices"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "basmati rice",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "cumin seeds",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "brown onion, sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "garlic cloves, crushed",
+     "aisle": "Produce"
+    },
+    {
+     "q": 3,
+     "u": "cm",
+     "item": "piece ginger, grated",
+     "aisle": "Produce"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 500,
+     "u": "g",
+     "item": "potatoes, cubed",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "garam masala",
+     "aisle": "Spices"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "tomatoes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "green chilli",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon, juiced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "bunch",
+     "item": "coriander",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rinse the lentils and simmer with the turmeric and 1 L water until soft and thick, then season.",
+     "min": 25
+    },
+    {
+     "text": "Cook the rice.",
+     "min": 15
+    },
+    {
+     "text": "Fry the cumin seeds, onion, garlic and ginger in the oil, add the potatoes, garam masala and a splash of water and cook until tender.",
+     "min": 20
+    },
+    {
+     "text": "Char the tomatoes and chilli in a dry pan, then pound with salt, the lemon juice and coriander for the achar.",
+     "min": 10
+    },
+    {
+     "text": "Spoon the dal over the rice with the potatoes and achar on the side.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Semolina coconut cake",
+   "course": "w",
+   "prep_min": 20,
+   "cook_min": 40,
+   "make_ahead": "Keeps 3 days, covered",
+   "ingredients": [
+    {
+     "q": 200,
+     "u": "g",
+     "item": "fine semolina",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "desiccated coconut",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "Greek yoghurt",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "baking powder",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 16,
+     "u": "",
+     "item": "almonds",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "ml",
+     "item": "water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon, juiced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "rosewater",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the semolina, coconut, yoghurt, half the sugar and baking powder.",
+     "min": 8
+    },
+    {
+     "text": "Spread in a tin, score into squares and press an almond into each.",
+     "min": 7
+    },
+    {
+     "text": "Bake at 180C for 30 minutes.",
+     "min": 30
+    },
+    {
+     "text": "Simmer the remaining sugar with the water and lemon juice for 5 minutes, add the rosewater and pour the hot syrup over.",
+     "min": 10
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "The Raven bar masala chai",
+   "course": "d",
+   "prep_min": 5,
+   "cook_min": 10,
+   "make_ahead": "Simmer the spiced water up to 2 days ahead and keep chilled; reheat, then add the tea bags and milk on the night",
+   "ingredients": [
+    {
+     "q": 500,
+     "u": "ml",
+     "item": "water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "piece ginger, 4cm, sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 6,
+     "u": "",
+     "item": "cardamom pods, crushed",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "cinnamon stick",
+     "aisle": "Spices"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "whole cloves",
+     "aisle": "Spices"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "black tea bags",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 500,
+     "u": "ml",
+     "item": "milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "brown sugar",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Simmer the water with the ginger, cardamom, cinnamon and cloves for 5 minutes.",
+     "min": 5
+    },
+    {
+     "text": "Add the tea bags and milk and simmer 3 minutes more.",
+     "min": 3
+    },
+    {
+     "text": "Stir in the sugar and strain into four mugs.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  }
+ ]
+}

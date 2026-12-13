@@ -1,0 +1,456 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Kelp forest seaweed crackers",
+   "course": "s",
+   "prep_min": 10,
+   "cook_min": 6,
+   "make_ahead": "Up to 1 day in an airtight container",
+   "ingredients": [
+    {
+     "q": 6,
+     "u": "",
+     "item": "nori sheets",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "sesame oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "sesame seeds",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 0.25,
+     "u": "tsp",
+     "item": "sea salt flakes",
+     "aisle": "Spices"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Brush the nori lightly with sesame oil and sprinkle with sesame seeds and salt.",
+     "min": 6
+    },
+    {
+     "text": "Toast one at a time in a dry pan until crisp.",
+     "min": 6
+    },
+    {
+     "text": "Cut into strips with scissors.",
+     "min": 4
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Hank's camouflage fruit platter",
+   "course": "s",
+   "prep_min": 25,
+   "cook_min": 0,
+   "make_ahead": "Cut and arrange the fruit up to 3 hours ahead, covered in the fridge; serve with the yoghurt",
+   "ingredients": [
+    {
+     "q": 2,
+     "u": "cup",
+     "item": "watermelon cubes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "strawberries, hulled",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "kiwi fruit, sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 125,
+     "u": "g",
+     "item": "blueberries",
+     "aisle": "Produce"
+    },
+    {
+     "q": 500,
+     "u": "g",
+     "item": "green grapes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "vanilla yoghurt",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cut the watermelon, hull the strawberries and slice the kiwi fruit.",
+     "min": 15
+    },
+    {
+     "text": "Arrange the blueberries, green grapes and the cut fruit in colour blocks on a big platter so the fruit hides in patches.",
+     "min": 8
+    },
+    {
+     "text": "Serve with the yoghurt in a bowl for dipping.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "California chicken bowls",
+   "course": "m",
+   "prep_min": 19,
+   "cook_min": 60,
+   "make_ahead": "Marinate the chicken up to 1 day ahead in the fridge; grill it and cook the rice on the night",
+   "ingredients": [
+    {
+     "q": 800,
+     "u": "g",
+     "item": "chicken thighs",
+     "aisle": "Meat"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "limes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "red chilli, chopped",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "salt",
+     "aisle": "Spices"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "long grain rice",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "avocados",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "can corn kernels",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "can black beans, drained",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 0.5,
+     "u": "cup",
+     "item": "salsa",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the chicken with lime juice, chilli and salt.",
+     "min": 5
+    },
+    {
+     "text": "Marinate the chicken.",
+     "min": 30
+    },
+    {
+     "text": "Grill the chicken until cooked through.",
+     "min": 15
+    },
+    {
+     "text": "Slice the chicken.",
+     "min": 8
+    },
+    {
+     "text": "Cook the rice.",
+     "min": 15
+    },
+    {
+     "text": "Build bowls of rice with chicken, sliced avocado, corn, black beans and a spoon of salsa.",
+     "min": 6
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "California halloumi bowls",
+     "prep_min": 15,
+     "cook_min": 28,
+     "make_ahead": "Marinate the haloumi up to 4 hours ahead in the fridge; grill and build the bowls just before serving",
+     "ingredients": [
+      {
+       "q": 500,
+       "u": "g",
+       "item": "haloumi, sliced",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "limes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "red chilli, chopped",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 300,
+       "u": "g",
+       "item": "long grain rice",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "avocados",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "can corn kernels",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "can black beans, drained",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 0.5,
+       "u": "cup",
+       "item": "salsa",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Mix the haloumi with the juice of two limes, the chilli and oil.",
+       "min": 5
+      },
+      {
+       "text": "Leave to marinate.",
+       "min": 10
+      },
+      {
+       "text": "Grill the haloumi until golden on both sides.",
+       "min": 8
+      },
+      {
+       "text": "Cook the rice.",
+       "min": 15
+      },
+      {
+       "text": "Build bowls of rice with haloumi, sliced avocado, corn, black beans, salsa and wedges of the last lime.",
+       "min": 6
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Dory blue Jell-O",
+   "course": "w",
+   "prep_min": 16,
+   "cook_min": 180,
+   "make_ahead": "Make the day before",
+   "ingredients": [
+    {
+     "q": 2,
+     "u": "",
+     "item": "packets blue jelly crystals",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "l",
+     "item": "boiling and cold water, as the packet says",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 300,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "oranges",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Make up the jelly following the packet, using the boiling and cold water as it says.",
+     "min": 6
+    },
+    {
+     "text": "Pour into glasses.",
+     "min": 3
+    },
+    {
+     "text": "Chill until set.",
+     "min": 180
+    },
+    {
+     "text": "Whip the cream.",
+     "min": 4
+    },
+    {
+     "text": "Top with cream and tuck a slice of orange on each for a little orange fish.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Dory blue jelly (vegetarian)",
+     "prep_min": 10,
+     "cook_min": 128,
+     "make_ahead": "Make the day before",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "l",
+       "item": "clear apple juice",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 2,
+       "u": "tsp",
+       "item": "agar agar powder",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "drops blue food colouring",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 300,
+       "u": "ml",
+       "item": "thickened cream",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "oranges",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Whisk the agar into the apple juice in a saucepan, bring to the boil and simmer for 2 minutes, stirring.",
+       "min": 8
+      },
+      {
+       "text": "Stir in the food colouring and pour into glasses.",
+       "min": 3
+      },
+      {
+       "text": "Chill until set.",
+       "min": 120
+      },
+      {
+       "text": "Whip the cream.",
+       "min": 4
+      },
+      {
+       "text": "Top with cream and tuck a slice of orange on each for a little orange fish.",
+       "min": 3
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Blue lemonade ice cream float",
+   "course": "d",
+   "prep_min": 8,
+   "cook_min": 0,
+   "make_ahead": "Best built just before serving; chill the lemonade and glasses up to 1 day ahead",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "l",
+     "item": "cold lemonade",
+     "aisle": "Drinks"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "blue food colouring, a few drops",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 500,
+     "u": "ml",
+     "item": "vanilla ice cream",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Pour the lemonade into tall glasses and add a drop of blue colouring, stirring until ocean blue.",
+     "min": 3
+    },
+    {
+     "text": "Gently add a scoop of ice cream so it floats and foams.",
+     "min": 3
+    },
+    {
+     "text": "Serve straight away with a long spoon.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  }
+ ]
+}

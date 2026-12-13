@@ -1,0 +1,565 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Chez Bippy provolone-stuffed fried olives",
+   "course": "s",
+   "prep_min": 30,
+   "cook_min": 2,
+   "make_ahead": "Crumb up to 4 hours ahead, keep chilled; fry just before serving",
+   "ingredients": [
+    {
+     "q": 24,
+     "u": "",
+     "item": "large pitted green olives",
+     "aisle": "Deli"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "sharp provolone",
+     "aisle": "Deli"
+    },
+    {
+     "q": 40,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "egg",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "fine breadcrumbs",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 500,
+     "u": "ml",
+     "item": "neutral oil, for frying",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 0.5,
+     "u": "",
+     "item": "lemon, zested and juiced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "garlic clove, crushed",
+     "aisle": "Produce"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "mayonnaise",
+     "aisle": "Pantry"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "chilli flakes, to dust",
+     "aisle": "Spices"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Drain the olives and pat dry. Cut the provolone into small sticks and push one into each olive.",
+     "min": 10
+    },
+    {
+     "text": "Roll in flour, dip in beaten egg, then coat in breadcrumbs.",
+     "min": 10
+    },
+    {
+     "text": "Stir the lemon zest, juice and garlic into the mayonnaise to make the aioli.",
+     "min": 3
+    },
+    {
+     "text": "Heat the oil to 180C and fry in two batches until deep golden, then drain.",
+     "min": 7
+    },
+    {
+     "text": "Dust with chilli flakes and serve with the garlic mayonnaise.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Doo-wop garlic knots",
+   "course": "s",
+   "prep_min": 20,
+   "cook_min": 42,
+   "make_ahead": "Best fresh; reheat at 180C for 5 minutes if needed",
+   "ingredients": [
+    {
+     "q": 400,
+     "u": "g",
+     "item": "pizza dough",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "garlic cloves, minced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "chopped parsley",
+     "aisle": "Produce"
+    },
+    {
+     "q": 30,
+     "u": "g",
+     "item": "parmesan, finely grated",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cut the dough into 12 strips and tie each in a loose knot.",
+     "min": 10
+    },
+    {
+     "text": "Place on a lined tray, cover and prove in a warm place for 30 minutes.",
+     "min": 30
+    },
+    {
+     "text": "Bake at 230C for 12 minutes until golden.",
+     "min": 12
+    },
+    {
+     "text": "Melt the butter with the garlic over low heat for 2 minutes.",
+     "min": 2
+    },
+    {
+     "text": "Toss the hot knots with the garlic butter, parsley and parmesan.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Sonny's Sunday rigatoni",
+   "course": "m",
+   "prep_min": 30,
+   "cook_min": 130,
+   "make_ahead": "Sauce up to 1 day ahead, better the next day",
+   "ingredients": [
+    {
+     "q": 400,
+     "u": "g",
+     "item": "pork and beef mince",
+     "aisle": "Meat"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "egg",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 40,
+     "u": "g",
+     "item": "breadcrumbs",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "salt",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 0.25,
+     "u": "tsp",
+     "item": "black pepper",
+     "aisle": "Spices"
+    },
+    {
+     "q": 400,
+     "u": "g",
+     "item": "pork ribs",
+     "aisle": "Meat"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "olive oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "onion, diced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "garlic cloves, sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 800,
+     "u": "g",
+     "item": "tinned tomatoes",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 200,
+     "u": "ml",
+     "item": "water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 10,
+     "u": "",
+     "item": "basil leaves",
+     "aisle": "Produce"
+    },
+    {
+     "q": 400,
+     "u": "g",
+     "item": "rigatoni",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the mince with egg, breadcrumbs, salt and pepper and shape into 12 meatballs.",
+     "min": 10
+    },
+    {
+     "text": "Brown the meatballs and ribs in olive oil in a heavy pot, turning, then set aside.",
+     "min": 8
+    },
+    {
+     "text": "Soften the onion, add the garlic, then the tomatoes, water and basil.",
+     "min": 8
+    },
+    {
+     "text": "Return the meat, cover partly and simmer gently, stirring and adding water if needed. Check the ribs are tender and the meatballs cooked through.",
+     "min": 120
+    },
+    {
+     "text": "Boil the rigatoni, drain and toss with the sauce. Serve the meat on a platter.",
+     "min": 14
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Sonny's Sunday rigatoni with mushroom meatballs",
+     "prep_min": 30,
+     "cook_min": 84,
+     "make_ahead": "Sauce up to 1 day ahead, better the next day",
+     "ingredients": [
+      {
+       "q": 250,
+       "u": "g",
+       "item": "mushrooms, finely chopped",
+       "aisle": "Produce"
+      },
+      {
+       "q": 250,
+       "u": "g",
+       "item": "ricotta",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "egg",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 80,
+       "u": "g",
+       "item": "breadcrumbs",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 40,
+       "u": "g",
+       "item": "vegetarian parmesan-style cheese, grated",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "salt",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 0.25,
+       "u": "tsp",
+       "item": "black pepper",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "eggplant, cut into chunks",
+       "aisle": "Produce"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "onion, diced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "garlic cloves, sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 800,
+       "u": "g",
+       "item": "tinned tomatoes",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 100,
+       "u": "ml",
+       "item": "water",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 10,
+       "u": "",
+       "item": "basil leaves",
+       "aisle": "Produce"
+      },
+      {
+       "q": 400,
+       "u": "g",
+       "item": "rigatoni",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Fry the mushrooms in 1 tbsp of the olive oil until dry, then cool.",
+       "min": 15
+      },
+      {
+       "text": "Mix the mushrooms with the ricotta, egg, breadcrumbs, parmesan, salt and pepper and shape into 12 meatballs.",
+       "min": 10
+      },
+      {
+       "text": "Brown the meatballs and eggplant in the rest of the olive oil in a heavy pot, turning gently, then set aside.",
+       "min": 10
+      },
+      {
+       "text": "Soften the onion, add the garlic, then the tomatoes, water and basil and simmer until rich.",
+       "min": 45
+      },
+      {
+       "text": "Return the meatballs and eggplant and simmer gently until heated through.",
+       "min": 20
+      },
+      {
+       "text": "Boil the rigatoni, drain and toss with the sauce. Serve the meatballs on a platter.",
+       "min": 14
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Arthur Avenue cannoli",
+   "course": "w",
+   "prep_min": 20,
+   "cook_min": 120,
+   "make_ahead": "Filling up to 1 day ahead; fill just before serving",
+   "ingredients": [
+    {
+     "q": 250,
+     "u": "g",
+     "item": "fresh ricotta",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 40,
+     "u": "g",
+     "item": "icing sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 0.5,
+     "u": "tsp",
+     "item": "vanilla extract",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 30,
+     "u": "g",
+     "item": "mini chocolate chips",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 8,
+     "u": "",
+     "item": "small cannoli shells",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 30,
+     "u": "g",
+     "item": "pistachios, finely crushed",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Drain the ricotta in a lined sieve in the fridge for at least 2 hours.",
+     "min": 120
+    },
+    {
+     "text": "Beat with icing sugar and vanilla until smooth, then fold in the chocolate chips.",
+     "min": 8
+    },
+    {
+     "text": "Pipe into the shells just before serving.",
+     "min": 8
+    },
+    {
+     "text": "Dip the ends in crushed pistachios. Serve two per person.",
+     "min": 4
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Espresso with anisette",
+   "course": "d",
+   "prep_min": 5,
+   "cook_min": 5,
+   "make_ahead": "Best brewed just before serving; cut the lemon curls up to 2 hours ahead",
+   "ingredients": [
+    {
+     "q": 36,
+     "u": "g",
+     "item": "espresso beans",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 60,
+     "u": "ml",
+     "item": "anisette or sambuca",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Brew four short espressos into warmed demitasse cups.",
+     "min": 5
+    },
+    {
+     "text": "Cut four small curls of lemon peel, avoiding the white pith.",
+     "min": 3
+    },
+    {
+     "text": "Serve the anisette beside each cup for pouring in, with a lemon curl.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Espresso with anisette (alcohol-free)",
+     "prep_min": 8,
+     "cook_min": 10,
+     "make_ahead": "Make the anise syrup up to 1 week ahead and keep it chilled; brew the espresso fresh",
+     "ingredients": [
+      {
+       "q": 36,
+       "u": "g",
+       "item": "espresso beans",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "star anise",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "caster sugar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 80,
+       "u": "ml",
+       "item": "water",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "lemon",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Simmer the star anise, sugar and water for 5 minutes for an anise syrup, then strain and cool.",
+       "min": 8
+      },
+      {
+       "text": "Brew four short espressos into warmed demitasse cups.",
+       "min": 5
+      },
+      {
+       "text": "Cut four small curls of lemon peel, avoiding the white pith.",
+       "min": 3
+      },
+      {
+       "text": "Serve the anise syrup beside each cup for pouring in, with a lemon curl.",
+       "min": 2
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

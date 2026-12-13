@@ -1,0 +1,830 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Oysters natural",
+   "course": "s",
+   "prep_min": 30,
+   "cook_min": 20,
+   "make_ahead": "Mignonette up to 1 day, shuck just before serving",
+   "ingredients": [
+    {
+     "q": 2,
+     "u": "",
+     "item": "shallots, finely diced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 80,
+     "u": "ml",
+     "item": "red wine vinegar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "cracked black pepper",
+     "aisle": "Spices"
+    },
+    {
+     "q": 24,
+     "u": "",
+     "item": "freshly shucked oysters",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "crushed ice",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "lemons, cut into wedges",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the shallots, vinegar and plenty of cracked pepper. Rest to let the flavours settle.",
+     "min": 20
+    },
+    {
+     "text": "Shuck the oysters, keeping the liquor in the shell.",
+     "min": 15
+    },
+    {
+     "text": "Lay the oysters on crushed ice with lemon wedges and the mignonette in a small bowl with a spoon.",
+     "min": 15
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Oyster mushrooms with mignonette",
+     "prep_min": 30,
+     "cook_min": 10,
+     "make_ahead": "Mignonette up to 1 day; sear the mushrooms up to 2 hours ahead",
+     "ingredients": [
+      {
+       "q": 2,
+       "u": "",
+       "item": "shallots, finely diced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 80,
+       "u": "ml",
+       "item": "red wine vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "cracked black pepper",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 400,
+       "u": "g",
+       "item": "oyster mushrooms, torn into pieces",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "pinch salt",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "nori sheet, crumbled",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "crushed ice",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "lemons, cut into wedges",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Mix the shallots, vinegar and plenty of cracked pepper. Rest to let the flavours settle.",
+       "min": 20
+      },
+      {
+       "text": "Sear the mushrooms in the oil over high heat for 2 minutes, season with the salt and nori, then chill.",
+       "min": 10
+      },
+      {
+       "text": "Lay the mushrooms on crushed ice with lemon wedges and the mignonette in a small bowl with a spoon.",
+       "min": 10
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Fish and chip cones",
+   "course": "m",
+   "prep_min": 28,
+   "cook_min": 30,
+   "make_ahead": "Cut the chips and keep them in cold water up to 1 day ahead; cut the cod into strips up to 4 hours ahead, chilled; batter and fry on the night",
+   "ingredients": [
+    {
+     "q": 150,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "cornflour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 300,
+     "u": "ml",
+     "item": "cold lager",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 600,
+     "u": "g",
+     "item": "potatoes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 500,
+     "u": "g",
+     "item": "cod fillets, cut in strips",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 2,
+     "u": "l",
+     "item": "vegetable oil for frying",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "tartare sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon, cut into wedges",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Whisk the flour, cornflour and lager to a batter.",
+     "min": 5
+    },
+    {
+     "text": "Cut the potatoes into chips, rinse and dry them.",
+     "min": 10
+    },
+    {
+     "text": "Fry the chips in the oil twice, first at a lower heat, then hot to crisp.",
+     "min": 18
+    },
+    {
+     "text": "Dip the cod strips in batter and fry in the oil at 180C until golden.",
+     "min": 12
+    },
+    {
+     "text": "Serve in paper cones with tartare and lemon.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Fish and chip cones",
+     "prep_min": 28,
+     "cook_min": 20,
+     "make_ahead": "Cut the chips up to 1 day ahead, kept in cold water in the fridge; batter and fry the fish fresh",
+     "ingredients": [
+      {
+       "q": 150,
+       "u": "g",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 50,
+       "u": "g",
+       "item": "cornflour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 300,
+       "u": "ml",
+       "item": "cold alcohol-free lager",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 600,
+       "u": "g",
+       "item": "potatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 500,
+       "u": "g",
+       "item": "cod fillets, cut in strips",
+       "aisle": "Seafood"
+      },
+      {
+       "q": 2,
+       "u": "l",
+       "item": "vegetable oil for frying",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "tartare sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "lemon, cut into wedges",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Whisk the flour, cornflour and alcohol-free lager to a batter.",
+       "min": 5
+      },
+      {
+       "text": "Cut the potatoes into chips, rinse and dry them.",
+       "min": 10
+      },
+      {
+       "text": "Fry the chips in the oil twice, first at a lower heat, then hot to crisp.",
+       "min": 18
+      },
+      {
+       "text": "Dip the cod strips in batter and fry in the oil at 180C until golden.",
+       "min": 12
+      },
+      {
+       "text": "Serve in paper cones with tartare and lemon.",
+       "min": 3
+      }
+     ]
+    },
+    "veg": {
+     "n": "Halloumi and chip cones",
+     "prep_min": 28,
+     "cook_min": 18,
+     "make_ahead": "Cut the chips up to 1 day ahead in cold water in the fridge and the haloumi into fingers up to 1 day ahead, chilled; batter and fry on the night",
+     "ingredients": [
+      {
+       "q": 150,
+       "u": "g",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 50,
+       "u": "g",
+       "item": "cornflour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 300,
+       "u": "ml",
+       "item": "cold lager",
+       "aisle": "Bottle shop"
+      },
+      {
+       "q": 600,
+       "u": "g",
+       "item": "potatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 500,
+       "u": "g",
+       "item": "haloumi, cut into thick fingers",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 2,
+       "u": "l",
+       "item": "vegetable oil for frying",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "tartare sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "lemon, cut into wedges",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Whisk the flour, cornflour and lager to a batter.",
+       "min": 5
+      },
+      {
+       "text": "Cut the potatoes into chips, rinse and dry them.",
+       "min": 10
+      },
+      {
+       "text": "Fry the chips in the oil twice, first at a lower heat, then hot to crisp.",
+       "min": 18
+      },
+      {
+       "text": "Pat the haloumi fingers dry, dip in the batter and fry at 180C until golden.",
+       "min": 10
+      },
+      {
+       "text": "Serve in paper cones with tartare and lemon.",
+       "min": 3
+      }
+     ],
+     "af": false
+    },
+    "veg_af": {
+     "n": "Halloumi and chip cones",
+     "prep_min": 28,
+     "cook_min": 18,
+     "make_ahead": "Cut the chips and haloumi fingers up to 1 day ahead and chill; whisk the soda water batter fresh so it stays fizzy",
+     "ingredients": [
+      {
+       "q": 150,
+       "u": "g",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 50,
+       "u": "g",
+       "item": "cornflour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 300,
+       "u": "ml",
+       "item": "cold soda water",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 600,
+       "u": "g",
+       "item": "potatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 500,
+       "u": "g",
+       "item": "haloumi, cut into thick fingers",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 2,
+       "u": "l",
+       "item": "vegetable oil for frying",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "tartare sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "lemon, cut into wedges",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Whisk the flour, cornflour and soda water to a batter.",
+       "min": 5
+      },
+      {
+       "text": "Cut the potatoes into chips, rinse and dry them.",
+       "min": 10
+      },
+      {
+       "text": "Fry the chips in the oil twice, first at a lower heat, then hot to crisp.",
+       "min": 18
+      },
+      {
+       "text": "Pat the haloumi fingers dry, dip in the batter and fry at 180C until golden.",
+       "min": 10
+      },
+      {
+       "text": "Serve in paper cones with tartare and lemon.",
+       "min": 3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "n": "Whole lobster",
+   "course": "m",
+   "prep_min": 15,
+   "cook_min": 25,
+   "make_ahead": "Mix the garlic butter up to 2 days ahead and chill; boil, split and grill the lobsters on the night",
+   "ingredients": [
+    {
+     "q": 2,
+     "u": "",
+     "item": "raw lobsters, about 800g each",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "garlic cloves, crushed",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "lemons, cut into wedges",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Boil the lobsters in salted water, allowing about 8 minutes per 500g of weight.",
+     "min": 15
+    },
+    {
+     "text": "Melt half the butter with the garlic. Keep the rest for drawn butter.",
+     "min": 5
+    },
+    {
+     "text": "Split the lobsters lengthways and crack the claws. Brush the flesh with the garlic butter.",
+     "min": 10
+    },
+    {
+     "text": "Grill flesh-side up until hot and lightly golden.",
+     "min": 2
+    },
+    {
+     "text": "Serve with drawn butter and lemon.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Madison's whole roast cauliflower with drawn butter",
+     "prep_min": 15,
+     "cook_min": 25,
+     "make_ahead": "Boil the cauliflowers up to 1 day ahead, drained and chilled; split, brush and grill on the night",
+     "ingredients": [
+      {
+       "q": 2,
+       "u": "",
+       "item": "small cauliflowers, leaves trimmed",
+       "aisle": "Produce"
+      },
+      {
+       "q": 200,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "garlic cloves, crushed",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "lemons, cut into wedges",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "salt",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Boil the whole cauliflowers in water with the salt until a knife slides in.",
+       "min": 12
+      },
+      {
+       "text": "Melt half the butter with the garlic. Melt the rest for drawn butter.",
+       "min": 5
+      },
+      {
+       "text": "Split the cauliflowers in half lengthways and brush the cut sides with the garlic butter.",
+       "min": 8
+      },
+      {
+       "text": "Grill cut side up until golden at the edges.",
+       "min": 12
+      },
+      {
+       "text": "Serve with the drawn butter and lemon.",
+       "min": 3
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Ocean blue Jell-O cups",
+   "course": "w",
+   "prep_min": 25,
+   "cook_min": 245,
+   "make_ahead": "Make the day before",
+   "ingredients": [
+    {
+     "q": 6,
+     "u": "",
+     "item": "gelatine leaves",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 400,
+     "u": "ml",
+     "item": "coconut milk, warm",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 120,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 10,
+     "u": "",
+     "item": "dried butterfly pea flowers",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 400,
+     "u": "ml",
+     "item": "hot water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bag gummy fish",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Bloom 3 gelatine leaves in cold water and stir into the warm coconut milk with half the sugar.",
+     "min": 8
+    },
+    {
+     "text": "Pour into four glasses and chill until set.",
+     "min": 120
+    },
+    {
+     "text": "Steep the pea flowers in the hot water with the remaining sugar, strain, and stir in 3 bloomed gelatine leaves.",
+     "min": 10
+    },
+    {
+     "text": "Cool to room temperature, then pour over the set coconut layer.",
+     "min": 7
+    },
+    {
+     "text": "Chill until firm, then top with gummy fish.",
+     "min": 120
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Ocean blue jelly cups (vegetarian)",
+     "prep_min": 25,
+     "cook_min": 130,
+     "make_ahead": "Make the day before",
+     "ingredients": [
+      {
+       "q": 2,
+       "u": "tsp",
+       "item": "agar powder",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 400,
+       "u": "ml",
+       "item": "coconut milk",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 120,
+       "u": "g",
+       "item": "caster sugar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 10,
+       "u": "",
+       "item": "dried butterfly pea flowers",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 400,
+       "u": "ml",
+       "item": "hot water",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bag vegetarian gummy lollies",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Whisk 1 tsp of the agar and half the sugar into the coconut milk in a saucepan, bring to the boil and simmer for 2 minutes.",
+       "min": 8
+      },
+      {
+       "text": "Pour into four glasses and chill until set, about 1 hour.",
+       "min": 60
+      },
+      {
+       "text": "Steep the pea flowers in the hot water for 10 minutes and strain. Whisk in the rest of the agar and sugar, bring to the boil and simmer for 2 minutes.",
+       "min": 15
+      },
+      {
+       "text": "Cool for 10 minutes, then pour gently over the set coconut layer.",
+       "min": 12
+      },
+      {
+       "text": "Chill until firm, about 1 hour, then top with the gummy lollies.",
+       "min": 60
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Blue lagoon",
+   "course": "d",
+   "prep_min": 10,
+   "cook_min": 0,
+   "make_ahead": "Best built to order; cut the lemon wheels up to 1 day ahead and keep the lemonade cold",
+   "ingredients": [
+    {
+     "q": 120,
+     "u": "ml",
+     "item": "vodka",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 80,
+     "u": "ml",
+     "item": "blue curaçao",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 600,
+     "u": "ml",
+     "item": "lemonade",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon, cut into wheels",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bag ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Fill four tall glasses with ice.",
+     "min": 2
+    },
+    {
+     "text": "Add vodka and blue curaçao to each.",
+     "min": 3
+    },
+    {
+     "text": "Top with lemonade, stir gently and garnish with a lemon wheel.",
+     "min": 5
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Blue lagoon (alcohol-free)",
+     "prep_min": 10,
+     "cook_min": 0,
+     "make_ahead": "Mix the blue syrup and lemon juice up to 2 days ahead in the fridge; top with lemonade to serve",
+     "ingredients": [
+      {
+       "q": 80,
+       "u": "ml",
+       "item": "alcohol-free blue curaçao syrup",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 40,
+       "u": "ml",
+       "item": "lemon juice",
+       "aisle": "Produce"
+      },
+      {
+       "q": 600,
+       "u": "ml",
+       "item": "lemonade",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "lemon, cut into wheels",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bag ice",
+       "aisle": "Frozen"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Fill four tall glasses with ice.",
+       "min": 2
+      },
+      {
+       "text": "Add the blue syrup and lemon juice to each.",
+       "min": 3
+      },
+      {
+       "text": "Top with lemonade, stir gently and garnish with a lemon wheel.",
+       "min": 5
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

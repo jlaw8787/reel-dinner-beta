@@ -1,0 +1,748 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Blockbuster brown butter parmesan popcorn",
+   "course": "s",
+   "prep_min": 5,
+   "cook_min": 10,
+   "make_ahead": "Brown the butter up to 3 days ahead and keep it chilled to rewarm; pop the corn just before serving",
+   "ingredients": [
+    {
+     "q": 120,
+     "u": "g",
+     "item": "popcorn kernels",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 40,
+     "u": "g",
+     "item": "parmesan, finely grated",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "sea salt flakes",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "rosemary leaves",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oil and kernels in a big lidded pot over medium-high heat, shaking until the popping slows.",
+     "min": 8
+    },
+    {
+     "text": "Cook the butter in a small pan until golden brown and nutty.",
+     "min": 5
+    },
+    {
+     "text": "Blitz the salt with the rosemary.",
+     "min": 2
+    },
+    {
+     "text": "Toss the popcorn with the brown butter, parmesan and rosemary salt and serve in big tubs.",
+     "min": 0
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Goose's fish bites",
+   "course": "s",
+   "prep_min": 1,
+   "cook_min": 20,
+   "make_ahead": "Up to 1 day before baking, keep chilled",
+   "ingredients": [
+    {
+     "q": 600,
+     "u": "g",
+     "item": "salmon fillet, skin off",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "eggs, beaten",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "panko breadcrumbs",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "oil spray or oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 120,
+     "u": "g",
+     "item": "tartare sauce",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cut the salmon into bite-sized pieces.",
+     "min": 5
+    },
+    {
+     "text": "Dust in flour, dip in egg and press into the panko.",
+     "min": 3
+    },
+    {
+     "text": "Spread on a lined tray, spray with a little oil and bake at 220C until golden.",
+     "min": 12
+    },
+    {
+     "text": "Serve with tartare sauce. Keep them away from the cat.",
+     "min": 0
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Goose's crumbed tofu bites",
+     "prep_min": 10,
+     "cook_min": 20,
+     "make_ahead": "Up to 1 day before baking, keep chilled",
+     "ingredients": [
+      {
+       "q": 500,
+       "u": "g",
+       "item": "firm tofu",
+       "aisle": "Produce"
+      },
+      {
+       "q": 50,
+       "u": "g",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "nori sheet, crumbled",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "eggs, beaten",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "panko breadcrumbs",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "oil spray or oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 120,
+       "u": "g",
+       "item": "tartare sauce",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Pat the tofu dry and cut into bite-sized pieces.",
+       "min": 5
+      },
+      {
+       "text": "Dust in the flour mixed with the nori, dip in egg and press into the panko.",
+       "min": 10
+      },
+      {
+       "text": "Spread on a lined tray, spray with a little oil and bake at 220C until golden.",
+       "min": 15
+      },
+      {
+       "text": "Serve with tartare sauce. Keep them away from the cat.",
+       "min": 0
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Maria's Louisiana gumbo",
+   "course": "m",
+   "prep_min": 12,
+   "cook_min": 90,
+   "make_ahead": "Up to 2 days, reheats well",
+   "ingredients": [
+    {
+     "q": 60,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 60,
+     "u": "ml",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "brown onion, diced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "green capsicum, diced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "celery sticks, diced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 600,
+     "u": "g",
+     "item": "chicken thigh fillets, chopped",
+     "aisle": "Meat"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "smoked sausage, sliced",
+     "aisle": "Meat"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "okra, sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1.5,
+     "u": "l",
+     "item": "water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "long grain rice",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Stir the flour into the oil over medium heat until it turns dark brown.",
+     "min": 25
+    },
+    {
+     "text": "Add the onion, capsicum and celery and soften.",
+     "min": 5
+    },
+    {
+     "text": "Add the chicken, sausage, okra and water and simmer until rich and thick.",
+     "min": 60
+    },
+    {
+     "text": "Cook the rice and serve the gumbo over it.",
+     "min": 18
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Maria's Louisiana gumbo (vegetarian)",
+     "prep_min": 12,
+     "cook_min": 75,
+     "make_ahead": "Up to 2 days, reheats well",
+     "ingredients": [
+      {
+       "q": 60,
+       "u": "g",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 60,
+       "u": "ml",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "brown onion, diced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "green capsicum, diced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "celery sticks, diced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 300,
+       "u": "g",
+       "item": "vegetarian sausages, sliced",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "tin red kidney beans (400g), drained",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 200,
+       "u": "g",
+       "item": "okra, sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1.5,
+       "u": "l",
+       "item": "vegetable stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 300,
+       "u": "g",
+       "item": "long grain rice",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Stir the flour into the oil over medium heat until it turns dark brown.",
+       "min": 25
+      },
+      {
+       "text": "Add the onion, capsicum and celery and soften.",
+       "min": 5
+      },
+      {
+       "text": "Add the sausages, kidney beans, okra and stock and simmer until rich and thick.",
+       "min": 45
+      },
+      {
+       "text": "Cook the rice and serve the gumbo over it.",
+       "min": 18
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Rambeau family honey butter fried chicken",
+   "course": "m",
+   "prep_min": 25,
+   "cook_min": 25,
+   "make_ahead": "Soak the chicken in buttermilk up to 1 day ahead in the fridge; dredge and fry on the night",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "chicken thigh fillets",
+     "aisle": "Meat"
+    },
+    {
+     "q": 300,
+     "u": "ml",
+     "item": "buttermilk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tsp",
+     "item": "sweet paprika",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "garlic powder",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "cayenne pepper",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "l",
+     "item": "vegetable oil, for frying",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "honey",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "hot sauce",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Soak the chicken in the buttermilk with a big pinch of salt for at least 1 hour.",
+     "min": 60
+    },
+    {
+     "text": "Mix the flour with the paprika, garlic powder, half the cayenne and salt. Dredge the chicken, dip back in buttermilk and dredge again.",
+     "min": 12
+    },
+    {
+     "text": "Fry in oil at 170C, a few pieces at a time, until deep golden and cooked through.",
+     "min": 20
+    },
+    {
+     "text": "Melt the butter with the honey, hot sauce and the rest of the cayenne and brush over the hot chicken.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Rambeau family honey butter fried cauliflower",
+     "prep_min": 20,
+     "cook_min": 20,
+     "make_ahead": "Make the batter just before frying",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "",
+       "item": "cauliflower, in large florets",
+       "aisle": "Produce"
+      },
+      {
+       "q": 300,
+       "u": "ml",
+       "item": "buttermilk",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 200,
+       "u": "g",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tsp",
+       "item": "sweet paprika",
+       "aisle": "Spices"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "garlic powder",
+       "aisle": "Spices"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "cayenne pepper",
+       "aisle": "Spices"
+      },
+      {
+       "q": 1,
+       "u": "l",
+       "item": "vegetable oil, for frying",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 60,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "honey",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "hot sauce",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Mix the flour with the paprika, garlic powder, half the cayenne and salt. Dip the cauliflower in buttermilk and dredge twice.",
+       "min": 12
+      },
+      {
+       "text": "Fry in oil at 170C until deep golden and tender.",
+       "min": 15
+      },
+      {
+       "text": "Melt the butter with the honey, hot sauce and the rest of the cayenne and brush over.",
+       "min": 3
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Photon blast pie",
+   "course": "w",
+   "prep_min": 25,
+   "cook_min": 36,
+   "make_ahead": "Up to 1 day, keep chilled",
+   "ingredients": [
+    {
+     "q": 2,
+     "u": "",
+     "item": "sheets sweet shortcrust pastry",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "lemons",
+     "aisle": "Produce"
+    },
+    {
+     "q": 350,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "tbsp",
+     "item": "cornflour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "eggs, separated",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Blind bake a pastry case at 180C.",
+     "min": 25
+    },
+    {
+     "text": "Separate the eggs. Whisk the lemon juice and zest, a portion of the sugar, cornflour, egg yolks and butter over heat until thick, and pour into the case.",
+     "min": 20
+    },
+    {
+     "text": "Whisk the egg whites with the remaining sugar to glossy peaks and pile on top.",
+     "min": 10
+    },
+    {
+     "text": "Bake at 200C until the meringue is golden.",
+     "min": 6
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "1995 fuzzy navel slushies",
+   "course": "d",
+   "prep_min": 5,
+   "cook_min": 0,
+   "make_ahead": "Best blended to order so it stays thick; chill the glasses and orange juice up to 1 day ahead",
+   "ingredients": [
+    {
+     "q": 300,
+     "u": "g",
+     "item": "frozen peach slices",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 500,
+     "u": "ml",
+     "item": "orange juice",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 160,
+     "u": "ml",
+     "item": "peach schnapps",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lime",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "cup",
+     "item": "ice",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "maraschino cherries",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "orange wheels",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Blend the peaches, orange juice, schnapps, lime juice and ice until thick and slushy.",
+     "min": 5
+    },
+    {
+     "text": "Pour into chilled glasses and top each with a cherry and an orange wheel.",
+     "min": 0
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "1995 fuzzy navel slushies (alcohol-free)",
+     "prep_min": 5,
+     "cook_min": 0,
+     "make_ahead": "Blend to order so it stays thick; chill the glasses, orange juice and peach nectar up to 1 day ahead",
+     "ingredients": [
+      {
+       "q": 300,
+       "u": "g",
+       "item": "frozen peach slices",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 500,
+       "u": "ml",
+       "item": "orange juice",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 160,
+       "u": "ml",
+       "item": "peach nectar",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "lime",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "cup",
+       "item": "ice",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "maraschino cherries",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "orange wheels",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Blend the peaches, orange juice, peach nectar, lime juice and ice until thick and slushy.",
+       "min": 5
+      },
+      {
+       "text": "Pour into chilled glasses and top each with a cherry and an orange wheel.",
+       "min": 0
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,1275 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "MC State crab cakes",
+   "course": "s",
+   "prep_min": 25,
+   "cook_min": 20,
+   "make_ahead": "Mix, shape and chill the cakes up to 1 day ahead, covered; crumb and fry on the night and mix the chipotle mayo up to 2 days ahead",
+   "ingredients": [
+    {
+     "q": 400,
+     "u": "g",
+     "item": "crab meat",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 7,
+     "u": "tbsp",
+     "item": "mayonnaise",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "egg",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "spring onions, sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "Dijon mustard",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 120,
+     "u": "g",
+     "item": "panko breadcrumbs",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "chipotle in adobo, chopped",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lime",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the crab with some of the mayonnaise, egg, spring onions, lemon zest, mustard and half the panko.",
+     "min": 5
+    },
+    {
+     "text": "Shape into small cakes and chill.",
+     "min": 30
+    },
+    {
+     "text": "Roll the cakes in the remaining panko.",
+     "min": 3
+    },
+    {
+     "text": "Fry in oil over medium heat until golden on both sides.",
+     "min": 6
+    },
+    {
+     "text": "Mix the remaining mayonnaise with the chipotle and a squeeze of lime. Serve with lime wedges.",
+     "min": 1
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "My name is Jeff hearts of palm cakes",
+     "prep_min": 42,
+     "cook_min": 6,
+     "make_ahead": "Mix and chill the hearts of palm cakes up to 1 day ahead, covered; finish with the panko and fry on the night",
+     "ingredients": [
+      {
+       "q": 400,
+       "u": "g",
+       "item": "tin hearts of palm",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 7,
+       "u": "tbsp",
+       "item": "mayonnaise",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "egg",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "spring onions, sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "lemon",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "Dijon mustard",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "sheet nori",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 120,
+       "u": "g",
+       "item": "panko breadcrumbs",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "chipotle in adobo, chopped",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "lime",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Drain the hearts of palm, pat dry and shred with a fork. Mix with 3 tablespoons of the mayonnaise, the egg, spring onions, lemon zest, mustard, the crumbled nori and half the panko.",
+       "min": 7
+      },
+      {
+       "text": "Shape into small cakes and chill.",
+       "min": 30
+      },
+      {
+       "text": "Roll the cakes in the remaining panko.",
+       "min": 3
+      },
+      {
+       "text": "Fry in the oil over medium heat until golden on both sides.",
+       "min": 6
+      },
+      {
+       "text": "Mix the remaining mayonnaise with the chipotle and a squeeze of lime. Serve with lime wedges.",
+       "min": 2
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Frat house sticky barbecue wings",
+   "course": "s",
+   "prep_min": 15,
+   "cook_min": 40,
+   "make_ahead": "Toss the wings in the baking powder mix up to 1 day ahead and leave uncovered in the fridge to dry; bake and glaze on the night",
+   "ingredients": [
+    {
+     "q": 1.2,
+     "u": "kg",
+     "item": "chicken wings",
+     "aisle": "Meat"
+    },
+    {
+     "q": 2,
+     "u": "tsp",
+     "item": "baking powder",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "smoked paprika",
+     "aisle": "Spices"
+    },
+    {
+     "q": 200,
+     "u": "ml",
+     "item": "barbecue sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "honey",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "soy sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "cider vinegar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "sesame seeds, toasted",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "spring onions, sliced",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Toss the wings with the baking powder, paprika and salt.",
+     "min": 4
+    },
+    {
+     "text": "Bake on a rack at 220C, turning once.",
+     "min": 40
+    },
+    {
+     "text": "Simmer the barbecue sauce with the honey, soy and vinegar until sticky.",
+     "min": 4
+    },
+    {
+     "text": "Toss the hot wings in the glaze and return to the oven.",
+     "min": 5
+    },
+    {
+     "text": "Scatter with sesame seeds and spring onion.",
+     "min": 2
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Frat house sticky barbecue tofu wings",
+     "prep_min": 20,
+     "cook_min": 40,
+     "make_ahead": "Press and tear the tofu up to 1 day ahead and keep it covered in the fridge; make the glaze up to 3 days ahead. Bake and glaze on the night.",
+     "ingredients": [
+      {
+       "q": 800,
+       "u": "g",
+       "item": "extra-firm tofu",
+       "aisle": "Produce"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "cornflour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "smoked paprika",
+       "aisle": "Spices"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "salt",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 200,
+       "u": "ml",
+       "item": "barbecue sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "honey",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "cider vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "sesame seeds, toasted",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "spring onions, sliced",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Wrap the tofu in a clean tea towel and press it under a heavy pan for 15 minutes, then tear it into 4 cm chunks.",
+       "min": 15
+      },
+      {
+       "text": "Toss the tofu with the cornflour, paprika, olive oil and salt until every piece is coated.",
+       "min": 5
+      },
+      {
+       "text": "Spread the tofu on two lined trays and bake at 220C for 30 minutes, turning once, until crisp.",
+       "min": 30
+      },
+      {
+       "text": "Simmer the barbecue sauce with the honey, soy and cider vinegar for 5 minutes until sticky.",
+       "min": 5
+      },
+      {
+       "text": "Toss the hot tofu in the glaze and return to the oven for 5 minutes to caramelise.",
+       "min": 5
+      },
+      {
+       "text": "Scatter with the sesame seeds and spring onions.",
+       "min": 2
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Captain Dickson's fish tacos",
+   "course": "m",
+   "prep_min": 35,
+   "cook_min": 10,
+   "make_ahead": "Soak the onion in the lime juice up to 1 day ahead in the fridge; shred the cabbage and mix the crema up to 1 day ahead, batter and fry the fish on the night",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "",
+     "item": "red onion, sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "limes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "baking powder",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 250,
+     "u": "ml",
+     "item": "cold lager",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 600,
+     "u": "g",
+     "item": "cod fillets, cut into strips",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 1,
+     "u": "l",
+     "item": "vegetable oil, for frying",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 0.5,
+     "u": "",
+     "item": "cabbage, shredded",
+     "aisle": "Produce"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "sour cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "chipotle sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 12,
+     "u": "",
+     "item": "small flour tortillas",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "small bunch coriander",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Soak the onion in the juice of two limes with a pinch of salt.",
+     "min": 20
+    },
+    {
+     "text": "Whisk the flour, baking powder and lager to a batter.",
+     "min": 3
+    },
+    {
+     "text": "Dip the cod strips in the batter and fry in the oil at 180C until golden, working in batches.",
+     "min": 12
+    },
+    {
+     "text": "Toss the cabbage with lime juice and salt. Mix the sour cream with the chipotle sauce.",
+     "min": 5
+    },
+    {
+     "text": "Warm the tortillas and fill with slaw, fish, crema, onion and coriander.",
+     "min": 5
+    }
+   ],
+   "veg": false,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Captain Dickson's fish tacos",
+     "prep_min": 35,
+     "cook_min": 10,
+     "make_ahead": "Soak the onion in the lime juice up to 1 day ahead in the fridge; make the batter and fry the fish just before serving so the soda water stays fizzy",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "",
+       "item": "red onion, sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "limes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "baking powder",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 250,
+       "u": "ml",
+       "item": "ice-cold soda water",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 600,
+       "u": "g",
+       "item": "cod fillets, cut into strips",
+       "aisle": "Seafood"
+      },
+      {
+       "q": 1,
+       "u": "l",
+       "item": "vegetable oil, for frying",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 0.5,
+       "u": "",
+       "item": "cabbage, shredded",
+       "aisle": "Produce"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "sour cream",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "chipotle sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 12,
+       "u": "",
+       "item": "small flour tortillas",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "small bunch coriander",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Soak the onion in the juice of two limes with a pinch of salt.",
+       "min": 20
+      },
+      {
+       "text": "Whisk the flour, baking powder and ice-cold soda water to a batter.",
+       "min": 3
+      },
+      {
+       "text": "Dip the cod strips in the batter and fry in the oil at 180C until golden, working in batches.",
+       "min": 12
+      },
+      {
+       "text": "Toss the cabbage with lime juice and salt. Mix the sour cream with the chipotle sauce.",
+       "min": 5
+      },
+      {
+       "text": "Warm the tortillas and fill with slaw, fish, crema, onion and coriander.",
+       "min": 5
+      }
+     ]
+    },
+    "veg": {
+     "n": "Captain Dickson's banana blossom tacos",
+     "prep_min": 35,
+     "cook_min": 15,
+     "make_ahead": "Soak the onion in the lime juice up to 1 day ahead in the fridge; make the slaw and crema up to 1 day ahead, fry the banana blossom on the night",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "",
+       "item": "red onion, sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "limes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "baking powder",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 250,
+       "u": "ml",
+       "item": "cold lager",
+       "aisle": "Bottle shop"
+      },
+      {
+       "q": 500,
+       "u": "g",
+       "item": "banana blossom in brine (2 tins), drained",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "nori sheet",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "l",
+       "item": "vegetable oil, for frying",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 0.5,
+       "u": "",
+       "item": "cabbage, shredded",
+       "aisle": "Produce"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "sour cream",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "chipotle sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 12,
+       "u": "",
+       "item": "small flour tortillas",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "small bunch coriander",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Soak the onion in the juice of two limes with a pinch of salt.",
+       "min": 20
+      },
+      {
+       "text": "Pat the banana blossom dry and pull into bite-sized pieces. Crumble the nori.",
+       "min": 5
+      },
+      {
+       "text": "Whisk most of the flour, the nori, baking powder and lager to a batter.",
+       "min": 3
+      },
+      {
+       "text": "Dust the banana blossom in the rest of the flour, dip in batter and fry in the oil at 180C until golden, working in batches.",
+       "min": 12
+      },
+      {
+       "text": "Toss the cabbage with lime juice and salt. Mix the sour cream with the chipotle sauce.",
+       "min": 5
+      },
+      {
+       "text": "Warm the tortillas and fill with slaw, banana blossom, crema, onion and coriander.",
+       "min": 5
+      }
+     ],
+     "af": false
+    },
+    "veg_af": {
+     "n": "Captain Dickson's banana blossom tacos",
+     "prep_min": 35,
+     "cook_min": 15,
+     "make_ahead": "Soak the onion and mix the crema up to 1 day ahead; whisk the batter and fry the banana blossom just before serving so the sparkling water stays lively",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "",
+       "item": "red onion, sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "limes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "baking powder",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 250,
+       "u": "ml",
+       "item": "cold sparkling water",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 500,
+       "u": "g",
+       "item": "banana blossom in brine (2 tins), drained",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "nori sheet",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "l",
+       "item": "vegetable oil, for frying",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 0.5,
+       "u": "",
+       "item": "cabbage, shredded",
+       "aisle": "Produce"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "sour cream",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "chipotle sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 12,
+       "u": "",
+       "item": "small flour tortillas",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "small bunch coriander",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Soak the onion in the juice of two limes with a pinch of salt.",
+       "min": 20
+      },
+      {
+       "text": "Pat the banana blossom dry and pull into bite-sized pieces. Crumble the nori.",
+       "min": 5
+      },
+      {
+       "text": "Whisk most of the flour, the nori, baking powder and sparkling water to a batter.",
+       "min": 3
+      },
+      {
+       "text": "Dust the banana blossom in the rest of the flour, dip in batter and fry in the oil at 180C until golden, working in batches.",
+       "min": 12
+      },
+      {
+       "text": "Toss the cabbage with lime juice and salt. Mix the sour cream with the chipotle sauce.",
+       "min": 5
+      },
+      {
+       "text": "Warm the tortillas and fill with slaw, banana blossom, crema, onion and coriander.",
+       "min": 5
+      }
+     ]
+    }
+   }
+  },
+  {
+   "n": "Spring break carne asada burritos",
+   "course": "m",
+   "prep_min": 30,
+   "cook_min": 25,
+   "make_ahead": "Marinate the steak up to 1 day ahead; make the pico de gallo up to 4 hours ahead",
+   "ingredients": [
+    {
+     "q": 800,
+     "u": "g",
+     "item": "skirt steak",
+     "aisle": "Meat"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "limes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "garlic cloves",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "ground cumin",
+     "aisle": "Spices"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "olive oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "long grain rice",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 400,
+     "u": "g",
+     "item": "tinned black beans, drained",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "tomatoes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "red onion",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "bunch",
+     "item": "coriander",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "jalapeño",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "large flour tortillas",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "sour cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "cheddar, grated",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rub the steak with the juice of 2 limes, crushed garlic, cumin, oil and salt and leave for 30 minutes.",
+     "min": 30
+    },
+    {
+     "text": "Simmer the rice with 400ml water, covered, for 12 minutes, rest for 5, then stir through the beans.",
+     "min": 17
+    },
+    {
+     "text": "Dice the tomatoes, onion and jalapeño and mix with chopped coriander and the last lime for the pico de gallo.",
+     "min": 6
+    },
+    {
+     "text": "Grill the steak very hot for 3 minutes a side, rest for 5 minutes and slice thin across the grain.",
+     "min": 8
+    },
+    {
+     "text": "Warm the tortillas, fill with rice and beans, steak, cheddar, pico de gallo and sour cream, and roll up tight.",
+     "min": 8
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Spring break charred mushroom burritos",
+     "prep_min": 30,
+     "cook_min": 25,
+     "make_ahead": "Marinate the mushrooms up to 1 day ahead; make the pico de gallo up to 4 hours ahead",
+     "ingredients": [
+      {
+       "q": 600,
+       "u": "g",
+       "item": "portobello mushrooms",
+       "aisle": "Produce"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "limes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "garlic cloves",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "ground cumin",
+       "aisle": "Spices"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 200,
+       "u": "g",
+       "item": "long grain rice",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 400,
+       "u": "g",
+       "item": "tinned black beans, drained",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "tomatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "red onion",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "bunch",
+       "item": "coriander",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "jalapeño",
+       "aisle": "Produce"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "large flour tortillas",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "sour cream",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "cheddar, grated",
+       "aisle": "Dairy"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Toss the sliced mushrooms with the juice of 2 limes, crushed garlic, cumin, oil and salt.",
+       "min": 10
+      },
+      {
+       "text": "Simmer the rice with 400ml water, covered, for 12 minutes, rest for 5, then stir through the beans.",
+       "min": 17
+      },
+      {
+       "text": "Dice the tomatoes, onion and jalapeño and mix with chopped coriander and the last lime for the pico de gallo.",
+       "min": 6
+      },
+      {
+       "text": "Cook the mushrooms in a very hot grill pan for 6 minutes until charred.",
+       "min": 8
+      },
+      {
+       "text": "Warm the tortillas, fill with rice and beans, mushrooms, cheddar, pico de gallo and sour cream, and roll up tight.",
+       "min": 8
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Dining hall pan chocolate chip cookie",
+   "course": "w",
+   "prep_min": 15,
+   "cook_min": 20,
+   "make_ahead": "Mix the dough and press it into the pan up to 1 day ahead, keep chilled; bake just before serving so it is warm and soft",
+   "ingredients": [
+    {
+     "q": 125,
+     "u": "g",
+     "item": "butter, melted",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "brown sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "egg",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "vanilla extract",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 0.5,
+     "u": "tsp",
+     "item": "bicarbonate of soda",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "chocolate chips",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "scoops vanilla ice cream",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bottle chocolate sauce",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Beat the butter with both sugars, the egg and vanilla. Stir in the flour, bicarbonate of soda, a pinch of salt and chocolate chips.",
+     "min": 8
+    },
+    {
+     "text": "Press into a greased 25cm ovenproof frying pan.",
+     "min": 2
+    },
+    {
+     "text": "Bake at 180C until golden at the edges but still soft in the centre.",
+     "min": 20
+    },
+    {
+     "text": "Rest, then top with ice cream and drizzle with chocolate sauce. Serve with spoons.",
+     "min": 5
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Spring break frozen mango margarita",
+   "course": "d",
+   "prep_min": 8,
+   "cook_min": 0,
+   "make_ahead": "Juice the limes up to 1 day ahead and keep them in the fridge; rim the glasses and blend with the ice to order",
+   "ingredients": [
+    {
+     "q": 5,
+     "u": "",
+     "item": "limes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "sea salt flakes",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 400,
+     "u": "g",
+     "item": "frozen mango",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 160,
+     "u": "ml",
+     "item": "tequila",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 60,
+     "u": "ml",
+     "item": "orange liqueur",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "sugar syrup",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bag ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rub a lime wedge around the rims of the glasses and dip in sea salt flakes.",
+     "min": 3
+    },
+    {
+     "text": "Blend the mango, tequila, orange liqueur, lime juice, sugar syrup and ice until thick and smooth.",
+     "min": 3
+    },
+    {
+     "text": "Pour into the glasses and garnish with lime wheels.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Spring break frozen mango and lime slush",
+     "prep_min": 11,
+     "cook_min": 0,
+     "make_ahead": "Juice the oranges and limes up to 1 day ahead and keep them in the fridge; blend with the frozen mango and ice just before serving",
+     "ingredients": [
+      {
+       "q": 5,
+       "u": "",
+       "item": "limes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "sea salt flakes",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 400,
+       "u": "g",
+       "item": "frozen mango",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "oranges",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "sugar syrup",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bag ice",
+       "aisle": "Frozen"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Rub a lime wedge around the rims of the glasses and dip in sea salt flakes.",
+       "min": 3
+      },
+      {
+       "text": "Finely zest one orange, then juice both oranges and four of the limes.",
+       "min": 3
+      },
+      {
+       "text": "Blend the mango, orange juice and zest, lime juice, sugar syrup and ice until thick and smooth.",
+       "min": 3
+      },
+      {
+       "text": "Pour into the glasses and garnish with wheels cut from the last lime.",
+       "min": 2
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

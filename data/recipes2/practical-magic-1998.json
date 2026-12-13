@@ -1,0 +1,513 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Garden herb cheese",
+   "course": "s",
+   "prep_min": 15,
+   "cook_min": 0,
+   "make_ahead": "Roll the cheese in the herbs up to 2 days ahead, wrapped in the fridge; drizzle with honey on the day",
+   "ingredients": [
+    {
+     "q": 250,
+     "u": "g",
+     "item": "goat's cheese log",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "rosemary, finely chopped",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "thyme, finely chopped",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "pinch dried lavender",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon, zested",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "honey",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "packet crackers",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Chop the rosemary and thyme finely.",
+     "min": 6
+    },
+    {
+     "text": "Roll the cheese log in the herbs, lavender and lemon zest.",
+     "min": 5
+    },
+    {
+     "text": "Drizzle with honey and serve with crackers.",
+     "min": 3
+    },
+    {
+     "text": "Keep a sprig of rosemary on the board for luck.",
+     "min": 1
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Lavender shortbread",
+   "course": "w",
+   "prep_min": 20,
+   "cook_min": 60,
+   "make_ahead": "Up to 5 days in a tin",
+   "ingredients": [
+    {
+     "q": 250,
+     "u": "g",
+     "item": "butter, soft",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 120,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 350,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "dried lavender",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Beat the butter with most of the sugar.",
+     "min": 8
+    },
+    {
+     "text": "Mix in the flour and the lavender rubbed between your fingers.",
+     "min": 8
+    },
+    {
+     "text": "Press into a tray and prick.",
+     "min": 4
+    },
+    {
+     "text": "Bake at 160C.",
+     "min": 25
+    },
+    {
+     "text": "Dust with sugar and cut while warm.",
+     "min": 5
+    },
+    {
+     "text": "Cool in the tray.",
+     "min": 10
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Aunts' roast chicken",
+   "course": "m",
+   "prep_min": 20,
+   "cook_min": 95,
+   "make_ahead": "Stuff the chicken and cut the vegetables up to 1 day ahead, keep chilled; roast on the night",
+   "ingredients": [
+    {
+     "q": 1.8,
+     "u": "kg",
+     "item": "whole chicken",
+     "aisle": "Meat"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "lemons",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "garlic cloves",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "rosemary sprigs",
+     "aisle": "Produce"
+    },
+    {
+     "q": 800,
+     "u": "g",
+     "item": "potatoes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "carrots",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Stuff the chicken with half a lemon, garlic and rosemary.",
+     "min": 8
+    },
+    {
+     "text": "Cut the potatoes and carrots and put them in the tray.",
+     "min": 10
+    },
+    {
+     "text": "Roast at 200C.",
+     "min": 75
+    },
+    {
+     "text": "Rest the chicken.",
+     "min": 10
+    },
+    {
+     "text": "Make a quick gravy from the juices with flour and lemon.",
+     "min": 10
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Aunts' roast cauliflower",
+     "prep_min": 20,
+     "cook_min": 75,
+     "make_ahead": "Rub the cauliflower and cut the vegetables up to 1 day ahead, keep chilled; roast and make the gravy on the night",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "",
+       "item": "large whole cauliflower",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "lemons",
+       "aisle": "Produce"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "garlic cloves",
+       "aisle": "Produce"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "rosemary sprigs",
+       "aisle": "Produce"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 800,
+       "u": "g",
+       "item": "potatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "carrots",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 300,
+       "u": "ml",
+       "item": "vegetable stock",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Rub the cauliflower with 2 tbsp of the oil, lemon zest, crushed garlic and chopped rosemary.",
+       "min": 8
+      },
+      {
+       "text": "Cut the potatoes and carrots, toss with the remaining oil and put them in the tray around the cauliflower.",
+       "min": 10
+      },
+      {
+       "text": "Roast at 200C until the cauliflower is golden and tender to the centre.",
+       "min": 65
+      },
+      {
+       "text": "Rest the cauliflower.",
+       "min": 5
+      },
+      {
+       "text": "Make a quick gravy from the tray juices with flour, the stock and a squeeze of lemon.",
+       "min": 10
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Chocolate cake for breakfast",
+   "course": "w",
+   "prep_min": 25,
+   "cook_min": 90,
+   "make_ahead": "Up to 2 days",
+   "ingredients": [
+    {
+     "q": 200,
+     "u": "g",
+     "item": "dark chocolate",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 230,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 200,
+     "u": "ml",
+     "item": "buttermilk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "bicarb soda",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "icing sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 40,
+     "u": "g",
+     "item": "cocoa",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Melt the chocolate with most of the butter.",
+     "min": 8
+    },
+    {
+     "text": "Whisk in the eggs, sugar and buttermilk.",
+     "min": 5
+    },
+    {
+     "text": "Fold in the flour and bicarb.",
+     "min": 5
+    },
+    {
+     "text": "Bake at 170C.",
+     "min": 35
+    },
+    {
+     "text": "Cool.",
+     "min": 30
+    },
+    {
+     "text": "Beat the icing sugar with the cocoa and remaining butter and frost.",
+     "min": 7
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Midnight margaritas",
+   "course": "d",
+   "prep_min": 7,
+   "cook_min": 0,
+   "make_ahead": "Juice the limes up to 1 day ahead in the fridge; rim the glasses and shake each drink to order",
+   "ingredients": [
+    {
+     "q": 180,
+     "u": "ml",
+     "item": "tequila",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 80,
+     "u": "ml",
+     "item": "orange liqueur",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "limes, juiced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "sea salt flakes",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "cup",
+     "item": "ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Juice the limes and rim four glasses with flaky salt.",
+     "min": 3
+    },
+    {
+     "text": "For each drink, measure 45ml tequila, 20ml orange liqueur and the juice of 1 lime into a shaker.",
+     "min": 2
+    },
+    {
+     "text": "Shake each drink hard with ice.",
+     "min": 3
+    },
+    {
+     "text": "Strain into the glasses. Best after midnight in the kitchen.",
+     "min": 1
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Midnight margaritas (alcohol-free)",
+     "prep_min": 7,
+     "cook_min": 1,
+     "make_ahead": "Juice the limes up to 1 day ahead in the fridge; shake with the orange juice, agave and ice and top with soda to order",
+     "ingredients": [
+      {
+       "q": 4,
+       "u": "",
+       "item": "limes, juiced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 120,
+       "u": "ml",
+       "item": "orange juice",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "agave syrup",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 200,
+       "u": "ml",
+       "item": "soda water, chilled",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "sea salt flakes",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "cup",
+       "item": "ice",
+       "aisle": "Frozen"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Juice the limes and rim four glasses with flaky salt.",
+       "min": 3
+      },
+      {
+       "text": "For each drink, measure the juice of 1 lime, 30ml orange juice and 2 tsp agave syrup into a shaker.",
+       "min": 2
+      },
+      {
+       "text": "Shake each drink hard with ice.",
+       "min": 2
+      },
+      {
+       "text": "Strain into the glasses and top with soda water. Best after midnight in the kitchen.",
+       "min": 1
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

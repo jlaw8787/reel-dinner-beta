@@ -1,0 +1,520 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Italian Stallion tomato garlic toast",
+   "course": "s",
+   "prep_min": 25,
+   "cook_min": 2,
+   "make_ahead": "Make the tomato mix up to 3 hours ahead, covered at room temperature; grill the bread and assemble just before serving",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "",
+     "item": "Italian loaf",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "clove garlic",
+     "aisle": "Produce"
+    },
+    {
+     "q": 500,
+     "u": "g",
+     "item": "ripe tomatoes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "small bunch basil",
+     "aisle": "Produce"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "extra virgin olive oil, plus extra for brushing",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "balsamic vinegar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "parmesan, shaved",
+     "aisle": "Dairy"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "sea salt, to taste",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Slice the loaf into 12 pieces and brush with olive oil.",
+     "min": 4
+    },
+    {
+     "text": "Grill until charred and rub each piece with the cut garlic.",
+     "min": 6
+    },
+    {
+     "text": "Dice the tomatoes and mix with torn basil, olive oil, balsamic and salt.",
+     "min": 5
+    },
+    {
+     "text": "Rest the tomato mix.",
+     "min": 10
+    },
+    {
+     "text": "Pile on the bread just before serving and top with shaved parmesan.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Venice beach fried clams",
+   "course": "s",
+   "prep_min": 18,
+   "cook_min": 15,
+   "make_ahead": "Cut the clams or calamari into strips up to 1 day ahead and keep chilled; soak, dredge and fry just before serving",
+   "ingredients": [
+    {
+     "q": 500,
+     "u": "g",
+     "item": "clam meat or calamari, cut into strips",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 200,
+     "u": "ml",
+     "item": "buttermilk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "fine cornmeal",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "l",
+     "item": "vegetable oil, for frying",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "tbsp",
+     "item": "tartare sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon, cut into wedges",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Soak the clam strips in buttermilk for 15 minutes.",
+     "min": 15
+    },
+    {
+     "text": "Mix the cornmeal and flour and dredge the strips.",
+     "min": 5
+    },
+    {
+     "text": "Heat the vegetable oil to 185C and fry for 90 seconds, in batches.",
+     "min": 10
+    },
+    {
+     "text": "Serve with tartare and lemon wedges.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Venice beach fried king oyster mushrooms",
+     "prep_min": 18,
+     "cook_min": 15,
+     "make_ahead": "Slice the mushrooms up to 1 day ahead and keep chilled; soak, dredge and fry just before serving",
+     "ingredients": [
+      {
+       "q": 500,
+       "u": "g",
+       "item": "king oyster mushrooms, stems sliced into rings",
+       "aisle": "Produce"
+      },
+      {
+       "q": 200,
+       "u": "ml",
+       "item": "buttermilk",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "fine cornmeal",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 50,
+       "u": "g",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "l",
+       "item": "vegetable oil, for frying",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "tbsp",
+       "item": "tartare sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "lemon, cut into wedges",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Soak the mushroom rings in buttermilk for 15 minutes.",
+       "min": 15
+      },
+      {
+       "text": "Mix the cornmeal and flour and dredge the mushrooms.",
+       "min": 5
+      },
+      {
+       "text": "Heat the vegetable oil to 185C and fry for 2 minutes, in batches.",
+       "min": 10
+      },
+      {
+       "text": "Serve with tartare and lemon wedges.",
+       "min": 3
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "I pity the fool rematch chicken",
+   "course": "m",
+   "prep_min": 20,
+   "cook_min": 101,
+   "make_ahead": "Marinate up to 1 day ahead",
+   "ingredients": [
+    {
+     "q": 800,
+     "u": "g",
+     "item": "chicken thighs",
+     "aisle": "Meat"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "lemons",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "cloves garlic",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "tsp",
+     "item": "dried oregano",
+     "aisle": "Spices"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "olive oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "brown rice",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "heads broccoli",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix lemon juice, crushed garlic, oregano and olive oil and coat the chicken.",
+     "min": 8
+    },
+    {
+     "text": "Marinate for an hour.",
+     "min": 60
+    },
+    {
+     "text": "Cook the brown rice.",
+     "min": 30
+    },
+    {
+     "text": "Grill the chicken over high heat until charred and cooked through.",
+     "min": 15
+    },
+    {
+     "text": "Steam the broccoli florets.",
+     "min": 6
+    },
+    {
+     "text": "Serve with an extra squeeze of lemon.",
+     "min": 2
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Clubber Lang rematch halloumi",
+     "prep_min": 20,
+     "cook_min": 66,
+     "make_ahead": "Marinate up to 1 day ahead",
+     "ingredients": [
+      {
+       "q": 500,
+       "u": "g",
+       "item": "haloumi, cut into thick slices",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "zucchini, sliced lengthwise",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "lemons",
+       "aisle": "Produce"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "cloves garlic",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tsp",
+       "item": "dried oregano",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 300,
+       "u": "g",
+       "item": "brown rice",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "heads broccoli",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Mix the juice of one lemon, crushed garlic, oregano and olive oil and coat the haloumi and zucchini.",
+       "min": 8
+      },
+      {
+       "text": "Marinate for 30 minutes.",
+       "min": 30
+      },
+      {
+       "text": "Cook the brown rice.",
+       "min": 30
+      },
+      {
+       "text": "Grill the zucchini and haloumi over high heat until charred.",
+       "min": 10
+      },
+      {
+       "text": "Steam the broccoli florets.",
+       "min": 6
+      },
+      {
+       "text": "Serve with an extra squeeze of lemon.",
+       "min": 2
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Thunderlips charity cannoli",
+   "course": "w",
+   "prep_min": 20,
+   "cook_min": 120,
+   "make_ahead": "Make the filling up to 1 day ahead and chill; fill the shells just before serving",
+   "ingredients": [
+    {
+     "q": 500,
+     "u": "g",
+     "item": "fresh ricotta",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "icing sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "orange, zested",
+     "aisle": "Produce"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "dark chocolate",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 8,
+     "u": "",
+     "item": "cannoli shells",
+     "aisle": "Bakery"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Drain the ricotta in a sieve for 2 hours.",
+     "min": 120
+    },
+    {
+     "text": "Beat the ricotta with the icing sugar and orange zest until smooth.",
+     "min": 5
+    },
+    {
+     "text": "Melt the chocolate, dip the ends of the shells and let them set.",
+     "min": 10
+    },
+    {
+     "text": "Pipe the filling into the shells just before serving.",
+     "min": 5
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Eye of the Tiger lemonade",
+   "course": "d",
+   "prep_min": 14,
+   "cook_min": 0,
+   "make_ahead": "Make and cool the sugar syrup and squeeze the lemons up to 2 days ahead, chilled; add the cold water, mint and ice on the day",
+   "ingredients": [
+    {
+     "q": 150,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "ml",
+     "item": "hot water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 6,
+     "u": "",
+     "item": "lemons",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1.5,
+     "u": "l",
+     "item": "cold water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "small bunch mint",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bag ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Dissolve the sugar in hot water and cool.",
+     "min": 4
+    },
+    {
+     "text": "Squeeze the lemons into a big jug.",
+     "min": 5
+    },
+    {
+     "text": "Add the syrup and cold water.",
+     "min": 2
+    },
+    {
+     "text": "Bruise the mint and drop it in with plenty of ice.",
+     "min": 2
+    },
+    {
+     "text": "Stir well and pour into tall glasses.",
+     "min": 1
+    }
+   ],
+   "veg": true,
+   "af": true
+  }
+ ]
+}

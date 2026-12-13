@@ -1,0 +1,837 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Beef crocchette",
+   "course": "s",
+   "prep_min": 45,
+   "cook_min": 970,
+   "make_ahead": "Fill the day before, chill overnight",
+   "ingredients": [
+    {
+     "q": 500,
+     "u": "g",
+     "item": "beef chuck",
+     "aisle": "Meat"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "brown onion",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch thyme",
+     "aisle": "Produce"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 300,
+     "u": "ml",
+     "item": "beef stock",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "egg",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "panko breadcrumbs",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "jar wholegrain mustard",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "l",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Braise the beef with the onion and thyme until it falls apart, then shred.",
+     "min": 180
+    },
+    {
+     "text": "Cook the butter with the flour, add the stock and the beef.",
+     "min": 15
+    },
+    {
+     "text": "Chill overnight.",
+     "min": 720
+    },
+    {
+     "text": "Roll into balls and crumb in egg and panko.",
+     "min": 30
+    },
+    {
+     "text": "Fry in the vegetable oil at 180C.",
+     "min": 15
+    },
+    {
+     "text": "Serve with grainy mustard.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Amsterdam mushroom bitterballen",
+     "prep_min": 48,
+     "cook_min": 755,
+     "make_ahead": "Fill the day before, chill overnight",
+     "ingredients": [
+      {
+       "q": 500,
+       "u": "g",
+       "item": "mushrooms",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "brown onion",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bunch thyme",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 80,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 50,
+       "u": "g",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 300,
+       "u": "ml",
+       "item": "vegetable stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "salt and pepper, to taste",
+       "aisle": "Spices"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "egg",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "panko breadcrumbs",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "jar wholegrain mustard",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "l",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Finely chop the mushrooms and onion and fry in a third of the butter with the thyme leaves until dark and dry. Stir in the soy.",
+       "min": 20
+      },
+      {
+       "text": "Cook the rest of the butter with the flour, whisk in the stock until thick, then stir in the mushrooms and season with salt and pepper.",
+       "min": 15
+      },
+      {
+       "text": "Chill overnight.",
+       "min": 720
+      },
+      {
+       "text": "Roll into balls and crumb in beaten egg and panko.",
+       "min": 30
+      },
+      {
+       "text": "Fry in the vegetable oil at 180C until deep golden.",
+       "min": 15
+      },
+      {
+       "text": "Serve with grainy mustard.",
+       "min": 3
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Lake Como antipasto",
+   "course": "s",
+   "prep_min": 15,
+   "cook_min": 8,
+   "make_ahead": "Up to 2 hours ahead",
+   "ingredients": [
+    {
+     "q": 100,
+     "u": "g",
+     "item": "bresaola",
+     "aisle": "Deli"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "burrata",
+     "aisle": "Deli"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "figs",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "zucchini, sliced lengthways",
+     "aisle": "Produce"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "rocket",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "packet breadsticks",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "jar olives",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "extra virgin olive oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Brush the zucchini with a little of the oil, salt it and chargrill until striped and tender.",
+     "min": 8
+    },
+    {
+     "text": "Lay the bresaola on a board with the burrata, halved figs, breadsticks and olives.",
+     "min": 10
+    },
+    {
+     "text": "Drizzle with good olive oil and a squeeze of lemon.",
+     "min": 5
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Lake Como antipasto with marinated artichokes",
+     "prep_min": 15,
+     "cook_min": 8,
+     "make_ahead": "Up to 2 hours ahead",
+     "ingredients": [
+      {
+       "q": 200,
+       "u": "g",
+       "item": "marinated artichoke hearts",
+       "aisle": "Deli"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "chargrilled eggplant",
+       "aisle": "Deli"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "burrata",
+       "aisle": "Deli"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "zucchini, sliced lengthways",
+       "aisle": "Produce"
+      },
+      {
+       "q": 60,
+       "u": "g",
+       "item": "rocket",
+       "aisle": "Produce"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "figs",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "packet breadsticks",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "jar olives",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "extra virgin olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "lemon",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Brush the zucchini with a little of the oil, salt it and chargrill until striped and tender.",
+       "min": 8
+      },
+      {
+       "text": "Lay the artichokes and eggplant on a board with the burrata, halved figs, breadsticks and olives.",
+       "min": 10
+      },
+      {
+       "text": "Drizzle with good olive oil and a squeeze of lemon.",
+       "min": 5
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Risotto alla milanese",
+   "course": "m",
+   "prep_min": 10,
+   "cook_min": 20,
+   "make_ahead": "Dice the onion and grate the parmesan up to 1 day ahead in the fridge; the risotto itself is best made and served straight away",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "",
+     "item": "brown onion",
+     "aisle": "Produce"
+    },
+    {
+     "q": 70,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 350,
+     "u": "g",
+     "item": "carnaroli rice",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 125,
+     "u": "ml",
+     "item": "white wine",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 1.2,
+     "u": "l",
+     "item": "chicken stock",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "pinch saffron",
+     "aisle": "Spices"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "parmesan",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Soften the diced onion in some of the butter.",
+     "min": 6
+    },
+    {
+     "text": "Add the rice and toast, then add the wine.",
+     "min": 4
+    },
+    {
+     "text": "Add the hot stock ladle by ladle, with the saffron steeped in, stirring.",
+     "min": 18
+    },
+    {
+     "text": "Finish with the rest of the butter and the parmesan.",
+     "min": 2
+    }
+   ],
+   "veg": false,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Risotto alla milanese",
+     "prep_min": 10,
+     "cook_min": 20,
+     "make_ahead": "Dice the onion and grate the parmesan up to 1 day ahead, and steep the saffron in a little hot stock up to 2 hours ahead; cook the risotto just before serving",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "",
+       "item": "brown onion",
+       "aisle": "Produce"
+      },
+      {
+       "q": 70,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 350,
+       "u": "g",
+       "item": "carnaroli rice",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 60,
+       "u": "ml",
+       "item": "verjuice",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1.2,
+       "u": "l",
+       "item": "chicken stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "pinch saffron",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 60,
+       "u": "g",
+       "item": "parmesan",
+       "aisle": "Dairy"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Soften the diced onion in some of the butter.",
+       "min": 6
+      },
+      {
+       "text": "Add the rice and toast, then add the verjuice.",
+       "min": 4
+      },
+      {
+       "text": "Add the hot stock ladle by ladle, with the saffron steeped in, stirring.",
+       "min": 18
+      },
+      {
+       "text": "Finish with the rest of the butter and the parmesan.",
+       "min": 2
+      }
+     ]
+    },
+    "veg": {
+     "n": "Risotto alla milanese (vegetarian)",
+     "prep_min": 10,
+     "cook_min": 20,
+     "make_ahead": "Dice the onion and grate the cheese up to 1 day ahead in the fridge; cook the risotto just before serving as it does not hold",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "",
+       "item": "brown onion",
+       "aisle": "Produce"
+      },
+      {
+       "q": 70,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 350,
+       "u": "g",
+       "item": "carnaroli rice",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 125,
+       "u": "ml",
+       "item": "white wine",
+       "aisle": "Bottle shop"
+      },
+      {
+       "q": 1.2,
+       "u": "l",
+       "item": "vegetable stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "pinch saffron",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 60,
+       "u": "g",
+       "item": "vegetarian parmesan-style cheese",
+       "aisle": "Dairy"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Soften the diced onion in some of the butter.",
+       "min": 6
+      },
+      {
+       "text": "Add the rice and toast, then add the wine.",
+       "min": 4
+      },
+      {
+       "text": "Add the hot stock ladle by ladle, with the saffron steeped in, stirring.",
+       "min": 18
+      },
+      {
+       "text": "Finish with the rest of the butter and the parmesan.",
+       "min": 2
+      }
+     ],
+     "af": false
+    },
+    "veg_af": {
+     "n": "Risotto alla milanese (vegetarian, alcohol-free)",
+     "prep_min": 10,
+     "cook_min": 20,
+     "make_ahead": "Chop the onion and grate the cheese up to 1 day ahead; keep the stock hot and cook and serve the risotto straight away",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "",
+       "item": "brown onion",
+       "aisle": "Produce"
+      },
+      {
+       "q": 70,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 350,
+       "u": "g",
+       "item": "carnaroli rice",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tsp",
+       "item": "white wine vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1.3,
+       "u": "l",
+       "item": "vegetable stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "pinch saffron",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 60,
+       "u": "g",
+       "item": "vegetarian parmesan-style cheese",
+       "aisle": "Dairy"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Soften the diced onion in some of the butter.",
+       "min": 6
+      },
+      {
+       "text": "Add the rice and toast, then add the vinegar and a ladle of the stock.",
+       "min": 4
+      },
+      {
+       "text": "Add the hot stock ladle by ladle, with the saffron steeped in, stirring.",
+       "min": 18
+      },
+      {
+       "text": "Finish with the rest of the butter and the parmesan.",
+       "min": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "n": "Espresso tiramisu",
+   "course": "w",
+   "prep_min": 30,
+   "cook_min": 480,
+   "make_ahead": "Make the day before",
+   "ingredients": [
+    {
+     "q": 3,
+     "u": "",
+     "item": "egg yolks",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 500,
+     "u": "g",
+     "item": "mascarpone",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 200,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 24,
+     "u": "",
+     "item": "sponge finger biscuits",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 300,
+     "u": "ml",
+     "item": "strong brewed espresso coffee",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "cocoa powder",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Brew the coffee and cool.",
+     "min": 8
+    },
+    {
+     "text": "Whisk the yolks with the sugar until pale, fold in the mascarpone and whipped cream.",
+     "min": 12
+    },
+    {
+     "text": "Dip the sponge fingers and layer with the cream in a dish.",
+     "min": 10
+    },
+    {
+     "text": "Chill overnight.",
+     "min": 480
+    },
+    {
+     "text": "Dust with cocoa.",
+     "min": 0
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Orange spritz",
+   "course": "d",
+   "prep_min": 5,
+   "cook_min": 0,
+   "make_ahead": "Slice the orange and chill the aperitivo and prosecco up to 1 day ahead; build in glasses over ice to serve",
+   "ingredients": [
+    {
+     "q": 240,
+     "u": "ml",
+     "item": "orange aperitivo",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 750,
+     "u": "ml",
+     "item": "prosecco",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 200,
+     "u": "ml",
+     "item": "soda water",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "orange",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bag ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Fill four big wine glasses with ice.",
+     "min": 1
+    },
+    {
+     "text": "Add the aperitivo, prosecco and a splash of soda water.",
+     "min": 3
+    },
+    {
+     "text": "Add an orange slice.",
+     "min": 1
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Orange fizz",
+     "prep_min": 5,
+     "cook_min": 0,
+     "make_ahead": "Chill the orange aperitif and alcohol-free sparkling wine up to 1 day ahead; slice the orange and build in glasses over ice to serve",
+     "ingredients": [
+      {
+       "q": 240,
+       "u": "ml",
+       "item": "non-alcoholic orange aperitif",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 750,
+       "u": "ml",
+       "item": "alcohol-free sparkling wine",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 200,
+       "u": "ml",
+       "item": "soda water",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "orange",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bag ice",
+       "aisle": "Frozen"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Fill four big wine glasses with ice.",
+       "min": 1
+      },
+      {
+       "text": "Add the orange aperitif, sparkling wine and a splash of soda water.",
+       "min": 3
+      },
+      {
+       "text": "Add an orange slice.",
+       "min": 1
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

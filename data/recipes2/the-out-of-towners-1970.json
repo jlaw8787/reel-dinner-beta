@@ -1,0 +1,548 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Handbag shortbread fingers with jam",
+   "course": "s",
+   "prep_min": 25,
+   "cook_min": 70,
+   "make_ahead": "Up to 4 days, airtight",
+   "ingredients": [
+    {
+     "q": 200,
+     "u": "g",
+     "item": "soft butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 120,
+     "u": "g",
+     "item": "icing sugar, plus extra to dust",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "cornflour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 120,
+     "u": "g",
+     "item": "raspberry jam",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Beat the butter and icing sugar until pale. Mix in the flour and cornflour to a soft dough.",
+     "min": 12
+    },
+    {
+     "text": "Press into a lined 20 x 30cm tin and prick all over.",
+     "min": 8
+    },
+    {
+     "text": "Bake at 160C until pale golden.",
+     "min": 28
+    },
+    {
+     "text": "Cut into 24 fingers while warm and cool in the tin.",
+     "min": 20
+    },
+    {
+     "text": "Sandwich pairs with jam and dust with icing sugar.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Diverted flight cocktail franks",
+   "course": "s",
+   "prep_min": 5,
+   "cook_min": 12,
+   "make_ahead": "Up to 1 day, reheat gently",
+   "ingredients": [
+    {
+     "q": 500,
+     "u": "g",
+     "item": "cocktail franks",
+     "aisle": "Deli"
+    },
+    {
+     "q": 20,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "honey",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "Dijon mustard",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "brown sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "Worcestershire sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "jar cocktail onions",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Simmer the franks in water, then drain.",
+     "min": 4
+    },
+    {
+     "text": "Melt the butter with the honey, Dijon, sugar and Worcestershire in a frying pan.",
+     "min": 2
+    },
+    {
+     "text": "Add the franks and toss over medium heat until sticky and glazed.",
+     "min": 5
+    },
+    {
+     "text": "Serve on toothpicks with cocktail onions.",
+     "min": 1
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Diverted flight cocktail franks (vegetarian)",
+     "prep_min": 5,
+     "cook_min": 7,
+     "make_ahead": "Up to 1 day, reheat gently",
+     "ingredients": [
+      {
+       "q": 500,
+       "u": "g",
+       "item": "vegetarian cocktail sausages",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 20,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "honey",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "Dijon mustard",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "brown sugar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "jar cocktail onions",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Warm the vegetarian cocktail sausages in simmering water for 3 minutes, then drain.",
+       "min": 4
+      },
+      {
+       "text": "Melt the butter with the honey, Dijon, sugar and soy in a frying pan.",
+       "min": 2
+      },
+      {
+       "text": "Add them and toss over medium heat until sticky and glazed.",
+       "min": 5
+      },
+      {
+       "text": "Serve on toothpicks with cocktail onions.",
+       "min": 1
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Hotel rib eye breakfast",
+   "course": "m",
+   "prep_min": 30,
+   "cook_min": 30,
+   "make_ahead": "Squeeze and shape the hash browns up to 2 hours ahead, chilled; cook the steaks and eggs on the morning",
+   "ingredients": [
+    {
+     "q": 600,
+     "u": "g",
+     "item": "potatoes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 0.5,
+     "u": "tsp",
+     "item": "fine salt",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 800,
+     "u": "g",
+     "item": "rib eye steak, in four pieces",
+     "aisle": "Meat"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 8,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "slices sourdough",
+     "aisle": "Bakery"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Grate the potatoes and squeeze dry in a tea towel. Season and shape into 4 hash browns.",
+     "min": 10
+    },
+    {
+     "text": "Fry the hash browns in some of the butter over medium heat, turning once.",
+     "min": 12
+    },
+    {
+     "text": "Sear the steaks in a very hot pan with the oil to about 54C, then rest.",
+     "min": 12
+    },
+    {
+     "text": "Fry the eggs in butter.",
+     "min": 3
+    },
+    {
+     "text": "Toast the sourdough and butter it. Serve a steak, two eggs, a hash brown and a toast each.",
+     "min": 5
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Hotel portobello breakfast",
+     "prep_min": 20,
+     "cook_min": 20,
+     "make_ahead": "Squeeze and shape the hash browns up to 2 hours ahead, chilled; fry the mushrooms and eggs on the morning",
+     "ingredients": [
+      {
+       "q": 600,
+       "u": "g",
+       "item": "potatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 0.5,
+       "u": "tsp",
+       "item": "fine salt",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 80,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 8,
+       "u": "",
+       "item": "large portobello mushrooms",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "garlic clove, crushed",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 8,
+       "u": "",
+       "item": "eggs",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "slices sourdough",
+       "aisle": "Bakery"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Grate the potatoes and squeeze dry in a tea towel. Season with some of the salt and shape into 4 hash browns.",
+       "min": 10
+      },
+      {
+       "text": "Fry the hash browns in some of the butter over medium heat, turning once.",
+       "min": 12
+      },
+      {
+       "text": "Fry the mushrooms in the oil with a knob of the butter, the garlic and the remaining salt until tender and browned.",
+       "min": 10
+      },
+      {
+       "text": "Fry the eggs in butter.",
+       "min": 3
+      },
+      {
+       "text": "Toast the sourdough and butter it. Serve two mushrooms, two eggs, a hash brown and a toast each.",
+       "min": 5
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Checked-in cheesecake",
+   "course": "w",
+   "prep_min": 4,
+   "cook_min": 1500,
+   "make_ahead": "Make the day before, keep chilled",
+   "ingredients": [
+    {
+     "q": 120,
+     "u": "g",
+     "item": "digestive biscuits",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "butter, melted",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 400,
+     "u": "g",
+     "item": "cream cheese",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "sour cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "vanilla extract",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "strawberries, sliced",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Crush the biscuits, mix with the butter and press into a lined 18cm springform tin.",
+     "min": 10
+    },
+    {
+     "text": "Beat the cream cheese and sugar, then mix in the sour cream, eggs and vanilla. Pour over the base.",
+     "min": 10
+    },
+    {
+     "text": "Wrap the tin in two layers of foil and stand in a roasting dish with hot water halfway up its sides.",
+     "min": 5
+    },
+    {
+     "text": "Bake at 150C until the centre gently wobbles.",
+     "min": 70
+    },
+    {
+     "text": "Cool, then refrigerate overnight.",
+     "min": 1380
+    },
+    {
+     "text": "Top with strawberries and cut into portions.",
+     "min": 4
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Hotel bar martini",
+   "course": "d",
+   "prep_min": 5,
+   "cook_min": 5,
+   "make_ahead": "Freeze the glasses up to 1 day ahead and mix the gin and vermouth in a jug in the fridge; stir over ice just before serving",
+   "ingredients": [
+    {
+     "q": 240,
+     "u": "ml",
+     "item": "gin",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 40,
+     "u": "ml",
+     "item": "dry vermouth",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 500,
+     "u": "g",
+     "item": "ice",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "green olives",
+     "aisle": "Deli"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Freeze the martini glasses.",
+     "min": 5
+    },
+    {
+     "text": "Stir the gin and vermouth over ice in batches, then strain into the glasses.",
+     "min": 4
+    },
+    {
+     "text": "Garnish each with an olive.",
+     "min": 1
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Hotel bar olive stirrer",
+     "prep_min": 5,
+     "cook_min": 5,
+     "make_ahead": "Freeze the glasses up to 1 day ahead and mix the non-alcoholic gin and verjuice in a jug in the fridge; stir over ice to serve",
+     "ingredients": [
+      {
+       "q": 240,
+       "u": "ml",
+       "item": "non-alcoholic gin",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 40,
+       "u": "ml",
+       "item": "verjuice",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 500,
+       "u": "g",
+       "item": "ice",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "green olives",
+       "aisle": "Deli"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Freeze the martini glasses.",
+       "min": 5
+      },
+      {
+       "text": "Stir the non-alcoholic gin and verjuice over ice in batches, then strain into the glasses.",
+       "min": 4
+      },
+      {
+       "text": "Garnish each with an olive.",
+       "min": 1
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

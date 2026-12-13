@@ -1,0 +1,701 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Wolfhouse giant pretzels with mustard butter",
+   "course": "s",
+   "prep_min": 33,
+   "cook_min": 25,
+   "make_ahead": "Beat the mustard butter up to 3 days ahead and keep it chilled; boil and bake the pretzels on the day, as they are best warm",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "pizza dough",
+     "aisle": "Deli"
+    },
+    {
+     "q": 90,
+     "u": "g",
+     "item": "bicarb soda",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "egg",
+     "aisle": "Dairy"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "rock salt, to taste",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 125,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "wholegrain mustard",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "honey",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch radishes",
+     "aisle": "Produce"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "white vinegar, to taste",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "l",
+     "item": "water",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 220C.",
+     "min": 5
+    },
+    {
+     "text": "Divide the pizza dough into equal pieces and roll into 80cm ropes.",
+     "min": 5
+    },
+    {
+     "text": "Twist into pretzel shapes.",
+     "min": 5
+    },
+    {
+     "text": "Simmer the water with the bicarb soda and dip each pretzel for 30 seconds.",
+     "min": 6
+    },
+    {
+     "text": "Lay on lined trays, brush with egg, scatter with rock salt and bake 15 to 18 minutes until deep brown.",
+     "min": 27
+    },
+    {
+     "text": "Beat the soft butter with the wholegrain mustard and the honey.",
+     "min": 5
+    },
+    {
+     "text": "Serve with sliced radishes tossed in vinegar and salt.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Landfill's beer garden Obatzda",
+   "course": "s",
+   "prep_min": 15,
+   "cook_min": 30,
+   "make_ahead": "Up to 1 day, keep chilled",
+   "ingredients": [
+    {
+     "q": 250,
+     "u": "g",
+     "item": "camembert",
+     "aisle": "Deli"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "cream cheese",
+     "aisle": "Dairy"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "sweet paprika, to taste",
+     "aisle": "Spices"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "caraway seeds, to taste",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "red onion",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "can lager",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "loaf dark rye bread",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch chives",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mash the ripe camembert with a fork until mostly smooth.",
+     "min": 4
+    },
+    {
+     "text": "Beat in the soft butter, the cream cheese, the sweet paprika, a little caraway seeds, half a very finely diced red onion and the lager.",
+     "min": 4
+    },
+    {
+     "text": "Season with salt and pepper and chill 30 minutes.",
+     "min": 34
+    },
+    {
+     "text": "Spread on the slices of dark rye and top with thin red onion rings, chives and a dusting of paprika.",
+     "min": 4
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Landfill's Bavarian Obatzda",
+     "prep_min": 15,
+     "cook_min": 30,
+     "make_ahead": "Up to 1 day, keep chilled",
+     "ingredients": [
+      {
+       "q": 250,
+       "u": "g",
+       "item": "camembert",
+       "aisle": "Deli"
+      },
+      {
+       "q": 60,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "cream cheese",
+       "aisle": "Dairy"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "sweet paprika, to taste",
+       "aisle": "Pantry"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "caraway seeds, to taste",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "red onion",
+       "aisle": "Produce"
+      },
+      {
+       "q": 60,
+       "u": "ml",
+       "item": "alcohol-free beer",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "loaf dark rye bread",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bunch chives",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Mash the ripe camembert with a fork until mostly smooth.",
+       "min": 4
+      },
+      {
+       "text": "Beat in the soft butter, the cream cheese, the sweet paprika, a little caraway seeds, half a very finely diced red onion and the alcohol-free beer.",
+       "min": 4
+      },
+      {
+       "text": "Season with salt and pepper and chill 30 minutes.",
+       "min": 34
+      },
+      {
+       "text": "Spread on the slices of dark rye and top with thin red onion rings, chives and a dusting of paprika.",
+       "min": 4
+      }
+     ]
+    }
+   }
+  },
+  {
+   "n": "Schnitzengiggle Tavern pork schnitzel",
+   "course": "m",
+   "prep_min": 30,
+   "cook_min": 25,
+   "make_ahead": "Cook and dress the potato salad up to 1 day ahead and keep it chilled; pound and crumb the pork up to 4 hours ahead and fry just before serving",
+   "ingredients": [
+    {
+     "q": 4,
+     "u": "",
+     "item": "pork loin steaks",
+     "aisle": "Meat"
+    },
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "waxy potatoes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "diced bacon",
+     "aisle": "Meat"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "white wine vinegar, to taste",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "mustard",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "ml",
+     "item": "chicken stock",
+     "aisle": "Pantry"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "vegetable oil, to taste",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch chives",
+     "aisle": "Produce"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "plain flour, to taste",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "breadcrumbs",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "jar cranberry or lingonberry jam",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Boil the waxy potatoes 20 minutes and slice.",
+     "min": 19
+    },
+    {
+     "text": "Fry the diced bacon, add the white wine vinegar, the mustard, the stock and the oil and toss through the warm potatoes with chives.",
+     "min": 8
+    },
+    {
+     "text": "Pound the pork steaks to 5mm.",
+     "min": 8
+    },
+    {
+     "text": "Coat in flour, the beaten eggs and the breadcrumbs.",
+     "min": 8
+    },
+    {
+     "text": "Fry in the butter and the oil for 3 minutes a side, shaking the pan so the crumb puffs.",
+     "min": 8
+    },
+    {
+     "text": "Serve with lemon and cranberry jam.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Great Gam Gam's celeriac schnitzel",
+     "prep_min": 35,
+     "cook_min": 26,
+     "make_ahead": "Simmer and crumb the celeriac up to 4 hours ahead, covered in the fridge, and make the potato salad up to 1 day ahead; fry the schnitzel just before serving",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "",
+       "item": "large celeriac, peeled and cut into 8 slices 1cm thick",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "waxy potatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "mushrooms, finely diced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "smoked paprika",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "white wine vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "mustard",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 100,
+       "u": "ml",
+       "item": "vegetable stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 100,
+       "u": "ml",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bunch chives",
+       "aisle": "Produce"
+      },
+      {
+       "q": 75,
+       "u": "g",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "eggs",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "breadcrumbs",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 50,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "lemon",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "jar cranberry or lingonberry jam",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Boil the potatoes for 20 minutes and slice.",
+       "min": 20
+      },
+      {
+       "text": "Simmer the celeriac slices in salted water for 6 minutes until just tender, drain and pat dry.",
+       "min": 10
+      },
+      {
+       "text": "Fry the mushrooms with the paprika in 2 tbsp of the oil until crisp, add the vinegar, mustard and stock and toss through the warm potatoes with chives.",
+       "min": 8
+      },
+      {
+       "text": "Coat the celeriac in the flour, the beaten eggs and the breadcrumbs.",
+       "min": 8
+      },
+      {
+       "text": "Fry in the butter and the rest of the oil for 3 minutes a side, shaking the pan so the crumb puffs.",
+       "min": 12
+      },
+      {
+       "text": "Serve with lemon and cranberry jam.",
+       "min": 3
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Apple strudel",
+   "course": "w",
+   "prep_min": 20,
+   "cook_min": 30,
+   "make_ahead": "Roll the strudel up to 4 hours ahead and keep it chilled; brush with egg and bake just before serving so the pastry stays crisp",
+   "ingredients": [
+    {
+     "q": 4,
+     "u": "",
+     "item": "green apples",
+     "aisle": "Produce"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "ground cinnamon",
+     "aisle": "Spices"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "sultanas",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "sheets puff pastry",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "egg",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 300,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Toss the sliced apples with the sugar, the cinnamon and the sultanas.",
+     "min": 8
+    },
+    {
+     "text": "Roll in the puff pastry, brush with egg and bake at 200C for 30 minutes.",
+     "min": 38
+    },
+    {
+     "text": "Dust with icing sugar and serve with cream.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Das Boot lemon radler",
+   "course": "d",
+   "prep_min": 3,
+   "cook_min": 0,
+   "make_ahead": "Make the lemon syrup up to 3 days ahead and keep it chilled; mix with soda water and pour over the lager just before serving",
+   "ingredients": [
+    {
+     "q": 4,
+     "u": "",
+     "item": "500ml cans German lager",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "lemons",
+     "aisle": "Produce"
+    },
+    {
+     "q": 600,
+     "u": "ml",
+     "item": "soda water",
+     "aisle": "Drinks"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Make lemon syrup by simmering the sugar, the water and the zest of the lemons for 3 minutes, then add the juice of the lemons and chill.",
+     "min": 1
+    },
+    {
+     "text": "Mix the syrup with the cold soda water.",
+     "min": 1
+    },
+    {
+     "text": "Pour the cold German lager into each of the steins and top with the lemon soda.",
+     "min": 1
+    },
+    {
+     "text": "Add a lemon wheel.",
+     "min": 1
+    },
+    {
+     "text": "For non-drinkers, serve the lemon soda on its own over ice.",
+     "min": 1
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Das Boot lemon radler (alcohol-free)",
+     "prep_min": 5,
+     "cook_min": 30,
+     "make_ahead": "Lemon syrup up to 3 days ahead, keep chilled",
+     "ingredients": [
+      {
+       "q": 4,
+       "u": "",
+       "item": "500ml cans alcohol-free beer",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "sugar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 100,
+       "u": "ml",
+       "item": "water",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "lemons",
+       "aisle": "Produce"
+      },
+      {
+       "q": 600,
+       "u": "ml",
+       "item": "soda water",
+       "aisle": "Drinks"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Simmer the sugar, water and the zest of three lemons for 3 minutes, then add their juice and chill.",
+       "min": 30
+      },
+      {
+       "text": "Mix the syrup with the cold soda water.",
+       "min": 1
+      },
+      {
+       "text": "Pour the cold alcohol-free beer into each of the steins and top with the lemon soda.",
+       "min": 2
+      },
+      {
+       "text": "Add a wheel cut from the last lemon.",
+       "min": 1
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

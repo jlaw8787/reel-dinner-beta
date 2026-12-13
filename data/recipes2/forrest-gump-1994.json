@@ -1,0 +1,503 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Forrest's chocolates",
+   "course": "w",
+   "prep_min": 20,
+   "cook_min": 50,
+   "make_ahead": "Up to 1 week, keep chilled",
+   "ingredients": [
+    {
+     "q": 250,
+     "u": "g",
+     "item": "dark chocolate",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "caramels",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "raspberries",
+     "aisle": "Produce"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "peanut butter",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Melt the chocolate and paint it into chocolate moulds. Set.",
+     "min": 20
+    },
+    {
+     "text": "Fill some moulds with caramel melted with a little cream, some with raspberry ganache and some with peanut butter.",
+     "min": 15
+    },
+    {
+     "text": "Seal with more chocolate and set.",
+     "min": 30
+    },
+    {
+     "text": "Pack them in a box and mix them up.",
+     "min": 5
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Barbecue shrimp",
+   "course": "s",
+   "prep_min": 19,
+   "cook_min": 4,
+   "make_ahead": "Skewer up to 3 hours ahead",
+   "ingredients": [
+    {
+     "q": 600,
+     "u": "g",
+     "item": "green prawns",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "garlic cloves",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "smoked paprika",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "pinch cayenne pepper",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Peel the prawns and thread onto skewers.",
+     "min": 15
+    },
+    {
+     "text": "Melt the butter with crushed garlic, paprika and cayenne and brush over.",
+     "min": 4
+    },
+    {
+     "text": "Grill, turning once, and squeeze lemon over.",
+     "min": 4
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Bubba's barbecue halloumi skewers",
+     "prep_min": 16,
+     "cook_min": 6,
+     "make_ahead": "Skewer up to 3 hours ahead",
+     "ingredients": [
+      {
+       "q": 360,
+       "u": "g",
+       "item": "haloumi",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 250,
+       "u": "g",
+       "item": "cherry tomatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 60,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "garlic cloves",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "smoked paprika",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "pinch cayenne pepper",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "lemon",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Cut the haloumi into large cubes and thread onto skewers with the tomatoes.",
+       "min": 12
+      },
+      {
+       "text": "Melt the butter with crushed garlic, paprika and cayenne and brush over.",
+       "min": 4
+      },
+      {
+       "text": "Grill, turning once, until the haloumi is golden, and squeeze lemon over.",
+       "min": 6
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Bubba's shrimp gumbo",
+   "course": "m",
+   "prep_min": 20,
+   "cook_min": 108,
+   "make_ahead": "Make the roux and gumbo base up to 2 days ahead and keep chilled; reheat, then add the prawns and cook the rice fresh",
+   "ingredients": [
+    {
+     "q": 80,
+     "u": "ml",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "brown onion",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "celery sticks",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "green capsicum",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "garlic cloves",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "l",
+     "item": "chicken stock",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "smoked sausage",
+     "aisle": "Deli"
+    },
+    {
+     "q": 500,
+     "u": "g",
+     "item": "green prawns",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "long grain rice",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Stir the oil and flour over medium heat into a dark roux.",
+     "min": 30
+    },
+    {
+     "text": "Dice the onion, celery and capsicum and slice the sausage. Peel the prawns.",
+     "min": 20
+    },
+    {
+     "text": "Add the vegetables and garlic to the roux, then the stock and sausage. Simmer.",
+     "min": 60
+    },
+    {
+     "text": "Cook the rice.",
+     "min": 15
+    },
+    {
+     "text": "Add the prawns to the gumbo for the last few minutes and serve over the rice.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Bubba's gumbo (vegetarian)",
+     "prep_min": 20,
+     "cook_min": 100,
+     "make_ahead": "Make the roux and gumbo base up to 2 days ahead and keep chilled; reheat, then fry the sausages and cook the rice fresh",
+     "ingredients": [
+      {
+       "q": 80,
+       "u": "ml",
+       "item": "vegetable oil, for the roux",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 80,
+       "u": "g",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "brown onion",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "celery sticks",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "green capsicum",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "garlic cloves",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "l",
+       "item": "vegetable stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "smoked paprika",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 250,
+       "u": "g",
+       "item": "vegetarian sausages",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 300,
+       "u": "g",
+       "item": "button mushrooms",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "vegetable oil, for frying",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 300,
+       "u": "g",
+       "item": "long grain rice",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Stir the 80ml of oil and the flour over medium heat into a dark roux.",
+       "min": 30
+      },
+      {
+       "text": "Dice the onion, celery and capsicum, slice the sausages and halve the mushrooms.",
+       "min": 20
+      },
+      {
+       "text": "Add the vegetables and garlic to the roux, then the stock and smoked paprika. Simmer.",
+       "min": 45
+      },
+      {
+       "text": "Fry the sausages and mushrooms in the tablespoon of oil until browned and stir into the gumbo for the last 10 minutes.",
+       "min": 10
+      },
+      {
+       "text": "Cook the rice and serve the gumbo over it.",
+       "min": 15
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Peach cobbler",
+   "course": "w",
+   "prep_min": 20,
+   "cook_min": 40,
+   "make_ahead": "Best the day it is baked",
+   "ingredients": [
+    {
+     "q": 6,
+     "u": "",
+     "item": "peaches",
+     "aisle": "Produce"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "cinnamon",
+     "aisle": "Spices"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "self-raising flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "ml",
+     "item": "full cream milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "l",
+     "item": "vanilla ice cream",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Slice the peaches and toss with the sugar and cinnamon in a dish.",
+     "min": 10
+    },
+    {
+     "text": "Rub the butter into the flour, add the milk and drop spoonfuls over the fruit.",
+     "min": 8
+    },
+    {
+     "text": "Bake at 190C.",
+     "min": 40
+    },
+    {
+     "text": "Serve with vanilla ice cream.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Fifteen Dr Peppers",
+   "course": "d",
+   "prep_min": 5,
+   "cook_min": 0,
+   "ingredients": [
+    {
+     "q": 1500,
+     "u": "ml",
+     "item": "Dr Pepper (4 x 375ml cans), chilled",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 500,
+     "u": "ml",
+     "item": "vanilla ice cream",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "maraschino cherries",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Put two scoops of vanilla ice cream in each of four tall glasses.",
+     "min": 2
+    },
+    {
+     "text": "Pour a can of cold Dr Pepper slowly down the side of each glass so it foams up without spilling.",
+     "min": 2
+    },
+    {
+     "text": "Top with a maraschino cherry and serve with a straw and a long spoon.",
+     "min": 1
+    }
+   ],
+   "veg": true,
+   "af": true
+  }
+ ]
+}

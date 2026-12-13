@@ -1,0 +1,66 @@
+{
+ "text": {
+  "veg": [
+   [
+    "Pâté maison",
+    "Pâté végétal"
+   ],
+   [
+    "Chicken livers seared pink and flamed with cognac, blended with butter, shallot and thyme. Cornichons, warm baguette.",
+    "Mushrooms seared and flamed with cognac, blended with butter, shallot, walnuts and thyme. Cornichons, warm baguette."
+   ],
+   [
+    "Steak frites béarnaise",
+    "Portobello béarnaise"
+   ],
+   [
+    "Sirloin seared hard and rested, warm tarragon and shallot butter sauce, hand-cut potatoes fried twice.",
+    "Portobello seared hard and rested, warm tarragon and shallot butter sauce, hand-cut potatoes fried twice."
+   ],
+   [
+    "Grenouilles No. 1",
+    "Artichauts No. 1"
+   ],
+   [
+    "Frog legs sautéed in butter, garlic and parsley, lemon.",
+    "Artichokes sautéed in butter, garlic and parsley, lemon."
+   ],
+   [
+    "beef broth",
+    "vegetable broth"
+   ],
+   [
+    "Tuna, anchovy, green beans",
+    "Radish, bell pepper, green beans"
+   ],
+   [
+    "Coq au vin",
+    "Cassoulet"
+   ],
+   [
+    "Chicken braised slowly in Burgundy with lardons",
+    "White beans braised slowly in Burgundy with carrots"
+   ],
+   [
+    "Rockfish, red mullet and mussels in saffron",
+    "Potatoes, leeks and a poached egg in saffron"
+   ]
+  ],
+  "af": [
+   [
+    "Chicken livers seared pink and flamed with cognac, blended with butter, shallot and thyme. Cornichons, warm baguette.",
+    "Chicken livers seared pink and deglazed with apple juice, blended with butter, shallot and thyme. Cornichons, warm baguette."
+   ],
+   [
+    "Pastis and orgeat over ice, clouded with water.",
+    "Star anise and orgeat over ice, clouded with water."
+   ]
+  ],
+  "veg_af": [
+   [
+    "Chicken livers seared pink and flamed with cognac, blended with butter, shallot and thyme. Cornichons, warm baguette.",
+    "Mushrooms seared and deglazed with verjuice, blended with butter, shallot, walnuts and thyme. Cornichons, warm baguette."
+   ]
+  ]
+ }
+}

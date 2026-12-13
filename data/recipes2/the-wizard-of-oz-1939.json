@@ -1,0 +1,644 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Emerald City pea and mint soup",
+   "course": "s",
+   "prep_min": 8,
+   "cook_min": 16,
+   "make_ahead": "Make up to a day ahead and cool quickly to keep the colour; reheat gently",
+   "ingredients": [
+    {
+     "q": 30,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "onion, diced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "garlic clove, crushed",
+     "aisle": "Produce"
+    },
+    {
+     "q": 750,
+     "u": "g",
+     "item": "frozen peas",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 1,
+     "u": "l",
+     "item": "vegetable stock",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "bunch",
+     "item": "mint",
+     "aisle": "Produce"
+    },
+    {
+     "q": 100,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Soften the onion and garlic in the butter for 6 minutes.",
+     "min": 8
+    },
+    {
+     "text": "Add the stock and bring to the boil, then the peas, and simmer 4 minutes.",
+     "min": 8
+    },
+    {
+     "text": "Add most of the mint leaves and blend until smooth and very green. Season.",
+     "min": 4
+    },
+    {
+     "text": "Serve with a swirl of cream and the rest of the mint.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Munchkinland cheese straws",
+   "course": "s",
+   "prep_min": 15,
+   "cook_min": 14,
+   "make_ahead": "Bake up to 2 days ahead and keep in a tin",
+   "ingredients": [
+    {
+     "q": 2,
+     "u": "",
+     "item": "sheets frozen puff pastry, thawed",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "egg, beaten",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "vintage cheddar, finely grated",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 40,
+     "u": "g",
+     "item": "parmesan, finely grated",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "sweet paprika",
+     "aisle": "Spices"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 200C and line two trays.",
+     "min": 3
+    },
+    {
+     "text": "Brush one pastry sheet with egg, scatter with the cheeses and paprika, and lay the second sheet on top. Press down.",
+     "min": 4
+    },
+    {
+     "text": "Cut into 1.5cm strips and twist each one.",
+     "min": 8
+    },
+    {
+     "text": "Bake 12 to 14 minutes until puffed and golden. Cool on the trays.",
+     "min": 14
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Fried choux crullers",
+   "course": "w",
+   "prep_min": 30,
+   "cook_min": 12,
+   "make_ahead": "Same day",
+   "ingredients": [
+    {
+     "q": 250,
+     "u": "ml",
+     "item": "water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "l",
+     "item": "vegetable oil, for frying",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "icing sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "honey",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "full cream milk",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cut squares of baking paper and bring the water and butter to the boil.",
+     "min": 8
+    },
+    {
+     "text": "Beat in the flour until a smooth ball forms, cool slightly, then beat in the eggs one at a time.",
+     "min": 10
+    },
+    {
+     "text": "Pipe twisted rings onto the paper squares.",
+     "min": 7
+    },
+    {
+     "text": "Fry in oil at 180C, paper and all, until golden, peeling the paper off once they float.",
+     "min": 12
+    },
+    {
+     "text": "Mix the icing sugar, honey and milk into a glaze and dip the warm crullers.",
+     "min": 5
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Lollipop Guild toffee apples",
+   "course": "w",
+   "prep_min": 10,
+   "cook_min": 20,
+   "make_ahead": "Make up to 6 hours ahead and keep somewhere cool and dry",
+   "ingredients": [
+    {
+     "q": 4,
+     "u": "",
+     "item": "small red apples",
+     "aisle": "Produce"
+    },
+    {
+     "q": 400,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "white vinegar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "red food colouring",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "wooden sticks",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Push a stick into each apple and line a tray with baking paper.",
+     "min": 4
+    },
+    {
+     "text": "Boil the sugar, 125ml water, vinegar and colouring to 150C without stirring.",
+     "min": 15
+    },
+    {
+     "text": "Dip and twirl each apple to coat, then stand on the paper to set hard.",
+     "min": 6
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Kansas farm fried chicken",
+   "course": "m",
+   "prep_min": 20,
+   "cook_min": 514,
+   "make_ahead": "Soak the drumsticks in the buttermilk overnight in the fridge, up to 1 day ahead; dredge and fry on the night",
+   "ingredients": [
+    {
+     "q": 8,
+     "u": "",
+     "item": "chicken drumsticks",
+     "aisle": "Meat"
+    },
+    {
+     "q": 500,
+     "u": "ml",
+     "item": "buttermilk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tsp",
+     "item": "smoked paprika",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "potatoes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 500,
+     "u": "ml",
+     "item": "chicken stock",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "l",
+     "item": "vegetable oil, for frying",
+     "aisle": "Pantry"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "salt, to taste",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Soak the drumsticks in buttermilk in the fridge overnight.",
+     "min": 480
+    },
+    {
+     "text": "Rest the chicken in the buttermilk.",
+     "min": 480
+    },
+    {
+     "text": "Peel and boil the potatoes, then mash with butter.",
+     "min": 5
+    },
+    {
+     "text": "Dredge the chicken in flour seasoned with paprika and salt.",
+     "min": 10
+    },
+    {
+     "text": "Fry in the vegetable oil at 170C in batches until crisp and cooked through.",
+     "min": 24
+    },
+    {
+     "text": "Simmer the stock with a little flour to make a gravy and serve with the mash.",
+     "min": 10
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Kansas farm fried mushrooms",
+     "prep_min": 20,
+     "cook_min": 70,
+     "make_ahead": "Soak the mushrooms in the buttermilk and salt up to 2 hours ahead in the fridge; dredge and fry on the night",
+     "ingredients": [
+      {
+       "q": 600,
+       "u": "g",
+       "item": "oyster mushrooms, in large clusters",
+       "aisle": "Produce"
+      },
+      {
+       "q": 500,
+       "u": "ml",
+       "item": "buttermilk",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 200,
+       "u": "g",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tsp",
+       "item": "smoked paprika",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "potatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 50,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 500,
+       "u": "ml",
+       "item": "vegetable stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "l",
+       "item": "vegetable oil, for frying",
+       "aisle": "Pantry"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "salt, to taste",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Soak the mushrooms in the buttermilk with a pinch of salt for 30 minutes.",
+       "min": 30
+      },
+      {
+       "text": "Peel and boil the potatoes, then mash with butter.",
+       "min": 25
+      },
+      {
+       "text": "Dredge the mushrooms in the flour seasoned with paprika and salt, pressing it into the folds.",
+       "min": 10
+      },
+      {
+       "text": "Fry in the oil at 170C in batches until deep golden and crisp.",
+       "min": 15
+      },
+      {
+       "text": "Simmer the stock with a spoonful of the leftover flour to make a gravy and serve with the mash.",
+       "min": 10
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Ruby slipper jelly",
+   "course": "w",
+   "prep_min": 13,
+   "cook_min": 180,
+   "make_ahead": "Make and chill the jellies up to 2 days ahead; whip the cream and add the glitter to serve",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "",
+     "item": "packet raspberry jelly crystals",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 125,
+     "u": "g",
+     "item": "raspberries",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "edible glitter",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Make up the jelly as the packet says.",
+     "min": 5
+    },
+    {
+     "text": "Divide the raspberries between four glasses and pour the jelly over.",
+     "min": 3
+    },
+    {
+     "text": "Chill until set.",
+     "min": 180
+    },
+    {
+     "text": "Whip the cream, dust the jellies with glitter and top with cream.",
+     "min": 5
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Ruby slipper jelly (vegetarian)",
+     "prep_min": 6,
+     "cook_min": 128,
+     "make_ahead": "Set the jellies up to 2 days ahead, chilled; whip the cream and add the glitter to serve",
+     "ingredients": [
+      {
+       "q": 500,
+       "u": "ml",
+       "item": "cranberry and raspberry juice",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "agar agar powder",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "caster sugar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 125,
+       "u": "g",
+       "item": "raspberries",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "edible glitter",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 150,
+       "u": "ml",
+       "item": "thickened cream",
+       "aisle": "Dairy"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Whisk the agar and sugar into the juice in a saucepan, bring to the boil and simmer for 2 minutes, stirring.",
+       "min": 6
+      },
+      {
+       "text": "Divide the raspberries between four glasses and pour the jelly over.",
+       "min": 3
+      },
+      {
+       "text": "Chill until set.",
+       "min": 120
+      },
+      {
+       "text": "Whip the cream, dust the jellies with glitter and top with cream.",
+       "min": 5
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Yellow brick road pineapple lemonade",
+   "course": "d",
+   "prep_min": 10,
+   "cook_min": 12,
+   "make_ahead": "Simmer, cool and strain the ginger syrup up to 3 days ahead in the fridge; juice the lemons and mix with soda water to serve",
+   "ingredients": [
+    {
+     "q": 80,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 80,
+     "u": "ml",
+     "item": "water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "grated ginger",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "lemons",
+     "aisle": "Produce"
+    },
+    {
+     "q": 400,
+     "u": "ml",
+     "item": "pineapple juice",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 400,
+     "u": "ml",
+     "item": "soda water",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 0.25,
+     "u": "",
+     "item": "pineapple",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bag ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Simmer the sugar, water and ginger for 2 minutes, then cool and strain.",
+     "min": 12
+    },
+    {
+     "text": "Juice the lemons and mix with the syrup and pineapple juice.",
+     "min": 5
+    },
+    {
+     "text": "Fill four tall glasses with ice, share the mix between them and top with soda water.",
+     "min": 3
+    },
+    {
+     "text": "Finish each with a pineapple wedge on the rim.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  }
+ ]
+}

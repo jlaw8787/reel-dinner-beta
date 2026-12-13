@@ -1,0 +1,932 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Strangé's cocktail meatballs",
+   "course": "s",
+   "prep_min": 30,
+   "cook_min": 13,
+   "make_ahead": "Roll the meatballs up to 1 day ahead and keep chilled, or bake and freeze up to 1 month; glaze and serve hot",
+   "ingredients": [
+    {
+     "q": 500,
+     "u": "g",
+     "item": "pork and beef mince",
+     "aisle": "Meat"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "egg",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 40,
+     "u": "g",
+     "item": "breadcrumbs",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "clove garlic, grated",
+     "aisle": "Produce"
+    },
+    {
+     "q": 250,
+     "u": "ml",
+     "item": "sweet chilli sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "grape jelly",
+     "aisle": "Pantry"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "salt, to taste",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the mince with the egg, breadcrumbs, garlic and salt.",
+     "min": 10
+    },
+    {
+     "text": "Roll into 30 small balls.",
+     "min": 10
+    },
+    {
+     "text": "Bake on a lined tray at 200C until browned.",
+     "min": 15
+    },
+    {
+     "text": "Simmer the sweet chilli sauce with the grape jelly in a wide pan until glossy.",
+     "min": 5
+    },
+    {
+     "text": "Add the meatballs and turn until coated, then serve hot on toothpicks.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Strangé's cocktail meatballs (vegetarian)",
+     "prep_min": 30,
+     "cook_min": 13,
+     "make_ahead": "Roll the balls up to 1 day ahead and keep chilled, or bake and freeze up to 1 month; glaze and serve hot",
+     "ingredients": [
+      {
+       "q": 500,
+       "u": "g",
+       "item": "plant-based mince",
+       "aisle": "Deli"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "egg",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 40,
+       "u": "g",
+       "item": "breadcrumbs",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "clove garlic, grated",
+       "aisle": "Produce"
+      },
+      {
+       "q": 250,
+       "u": "ml",
+       "item": "sweet chilli sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "grape jelly",
+       "aisle": "Pantry"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "salt, to taste",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 30,
+       "u": "",
+       "item": "toothpicks",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Mix the plant-based mince with the egg, breadcrumbs, garlic and salt.",
+       "min": 10
+      },
+      {
+       "text": "Roll into 30 small balls.",
+       "min": 10
+      },
+      {
+       "text": "Bake on a lined tray at 200C until browned.",
+       "min": 15
+      },
+      {
+       "text": "Simmer the sweet chilli sauce with the grape jelly in a wide pan until glossy.",
+       "min": 5
+      },
+      {
+       "text": "Add the balls and turn until coated, then serve hot on toothpicks.",
+       "min": 3
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Marcus's smoked salmon pinwheels",
+   "course": "s",
+   "prep_min": 20,
+   "cook_min": 58,
+   "make_ahead": "Up to 1 day chilled",
+   "ingredients": [
+    {
+     "q": 250,
+     "u": "g",
+     "item": "cream cheese",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "small bunch dill",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "large flour tortillas",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "smoked salmon",
+     "aisle": "Seafood"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the cream cheese with chopped dill and lemon zest and spread over the tortillas.",
+     "min": 8
+    },
+    {
+     "text": "Lay the smoked salmon over and roll up tightly.",
+     "min": 5
+    },
+    {
+     "text": "Wrap and chill for 1 hour.",
+     "min": 60
+    },
+    {
+     "text": "Slice into 2cm pinwheels.",
+     "min": 5
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Marcus's roast capsicum and dill pinwheels",
+     "prep_min": 20,
+     "cook_min": 58,
+     "make_ahead": "Up to 1 day chilled",
+     "ingredients": [
+      {
+       "q": 250,
+       "u": "g",
+       "item": "cream cheese",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "small bunch dill",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "lemon",
+       "aisle": "Produce"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "large flour tortillas",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 200,
+       "u": "g",
+       "item": "roasted red capsicum, drained and patted dry",
+       "aisle": "Deli"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "handful of baby spinach",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Mix the cream cheese with chopped dill and lemon zest and spread over the tortillas.",
+       "min": 8
+      },
+      {
+       "text": "Lay the capsicum and spinach over and roll up tightly.",
+       "min": 5
+      },
+      {
+       "text": "Wrap and chill for 1 hour.",
+       "min": 60
+      },
+      {
+       "text": "Slice into 2cm pinwheels.",
+       "min": 5
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Tyler and Gerard's black bean nachos",
+   "course": "s",
+   "prep_min": 15,
+   "cook_min": 15,
+   "make_ahead": "Cook the beans and make the salsa up to 2 days ahead in the fridge; bake just before serving",
+   "ingredients": [
+    {
+     "q": 400,
+     "u": "g",
+     "item": "can black beans, drained",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "ground cumin",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "smoked paprika",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "olive oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 230,
+     "u": "g",
+     "item": "corn chips",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "cheddar, grated",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "pickled jalapeños",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "tomatoes, diced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 0.5,
+     "u": "",
+     "item": "red onion, diced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lime",
+     "aisle": "Produce"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "sour cream",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Warm the beans in the oil with the cumin and paprika, mashing a few.",
+     "min": 6
+    },
+    {
+     "text": "Mix the tomato, onion, lime juice and salt for the salsa.",
+     "min": 5
+    },
+    {
+     "text": "Layer the corn chips, beans and cheddar in a baking dish and bake at 200C until melted.",
+     "min": 8
+    },
+    {
+     "text": "Top with jalapeños, salsa and sour cream.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Date night steak",
+   "course": "m",
+   "prep_min": 30,
+   "cook_min": 74,
+   "make_ahead": "Bake the potato layers up to 1 day ahead, keep chilled and reheat; sear and roast the steaks and make the sauce on the night",
+   "ingredients": [
+    {
+     "q": 4,
+     "u": "",
+     "item": "eye fillet steaks",
+     "aisle": "Meat"
+    },
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "potatoes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 300,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 40,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 150,
+     "u": "ml",
+     "item": "red wine",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 250,
+     "u": "ml",
+     "item": "beef stock",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "bunches asparagus",
+     "aisle": "Produce"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "salt and pepper, to taste",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Slice the potatoes thinly.",
+     "min": 15
+    },
+    {
+     "text": "Layer with cream in a dish, season with salt and pepper and bake at 180C until tender.",
+     "min": 60
+    },
+    {
+     "text": "Season the steaks and sear hard in butter.",
+     "min": 6
+    },
+    {
+     "text": "Roast at 200C until the centre reaches 54C, then rest.",
+     "min": 10
+    },
+    {
+     "text": "Deglaze the pan with red wine and stock and reduce until glossy.",
+     "min": 8
+    },
+    {
+     "text": "Char the asparagus and serve with the steak and sauce.",
+     "min": 5
+    }
+   ],
+   "veg": false,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Date night steak",
+     "prep_min": 30,
+     "cook_min": 74,
+     "make_ahead": "Bake the potato layers up to 1 day ahead, keep chilled and reheat; sear and roast the steaks and make the sauce on the night",
+     "ingredients": [
+      {
+       "q": 4,
+       "u": "",
+       "item": "eye fillet steaks",
+       "aisle": "Meat"
+      },
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "potatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 300,
+       "u": "ml",
+       "item": "thickened cream",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 40,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 400,
+       "u": "ml",
+       "item": "beef stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "red wine vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "bunches asparagus",
+       "aisle": "Produce"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "salt and pepper, to taste",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Slice the potatoes thinly.",
+       "min": 15
+      },
+      {
+       "text": "Layer with cream in a dish, season with salt and pepper and bake at 180C until tender.",
+       "min": 60
+      },
+      {
+       "text": "Season the steaks and sear hard in butter.",
+       "min": 6
+      },
+      {
+       "text": "Roast at 200C until the centre reaches 54C, then rest.",
+       "min": 10
+      },
+      {
+       "text": "Deglaze the pan with the stock and vinegar and reduce until glossy.",
+       "min": 8
+      },
+      {
+       "text": "Char the asparagus and serve with the steak and sauce.",
+       "min": 5
+      }
+     ]
+    },
+    "veg": {
+     "n": "Date night portobello steak",
+     "prep_min": 30,
+     "cook_min": 74,
+     "make_ahead": "Bake the potato layers up to 1 day ahead, keep chilled and reheat; sear and roast the portobellos and make the sauce on the night",
+     "ingredients": [
+      {
+       "q": 8,
+       "u": "",
+       "item": "large portobello mushrooms",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "potatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 300,
+       "u": "ml",
+       "item": "thickened cream",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 60,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 150,
+       "u": "ml",
+       "item": "red wine",
+       "aisle": "Bottle shop"
+      },
+      {
+       "q": 250,
+       "u": "ml",
+       "item": "mushroom stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "bunches asparagus",
+       "aisle": "Produce"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "salt and pepper, to taste",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Slice the potatoes thinly.",
+       "min": 15
+      },
+      {
+       "text": "Layer with cream, salt and pepper in a dish and bake at 180C until tender.",
+       "min": 60
+      },
+      {
+       "text": "Season the portobellos and sear hard in the oil and 40 g of the butter.",
+       "min": 8
+      },
+      {
+       "text": "Roast at 200C for 8 minutes until tender.",
+       "min": 8
+      },
+      {
+       "text": "Deglaze the pan with red wine and stock, reduce until glossy and whisk in the rest of the butter.",
+       "min": 8
+      },
+      {
+       "text": "Char the asparagus and serve with the portobellos and sauce.",
+       "min": 5
+      }
+     ],
+     "af": false
+    },
+    "veg_af": {
+     "n": "Date night portobello steak (alcohol-free)",
+     "prep_min": 30,
+     "cook_min": 74,
+     "make_ahead": "Bake the potato layers up to 1 day ahead, keep chilled and reheat; sear and roast the portobellos and make the sauce on the night",
+     "ingredients": [
+      {
+       "q": 8,
+       "u": "",
+       "item": "large portobello mushrooms",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "potatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 300,
+       "u": "ml",
+       "item": "thickened cream",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 60,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 150,
+       "u": "ml",
+       "item": "water",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "red wine vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 250,
+       "u": "ml",
+       "item": "mushroom stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "bunches asparagus",
+       "aisle": "Produce"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "salt and pepper, to taste",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Slice the potatoes thinly.",
+       "min": 15
+      },
+      {
+       "text": "Layer with cream, salt and pepper in a dish and bake at 180C until tender.",
+       "min": 60
+      },
+      {
+       "text": "Season the portobellos and sear hard in the oil and 40 g of the butter.",
+       "min": 8
+      },
+      {
+       "text": "Roast at 200C for 8 minutes until tender.",
+       "min": 8
+      },
+      {
+       "text": "Deglaze the pan with the water, red wine vinegar and stock, reduce until glossy and whisk in the rest of the butter.",
+       "min": 8
+      },
+      {
+       "text": "Char the asparagus and serve with the portobellos and sauce.",
+       "min": 5
+      }
+     ]
+    }
+   }
+  },
+  {
+   "n": "Sweet potato pie",
+   "course": "w",
+   "prep_min": 30,
+   "cook_min": 133,
+   "make_ahead": "Up to 2 days chilled",
+   "ingredients": [
+    {
+     "q": 800,
+     "u": "g",
+     "item": "sweet potatoes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "brown sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 200,
+     "u": "ml",
+     "item": "evaporated milk",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 0.5,
+     "u": "tsp",
+     "item": "ground nutmeg",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "vanilla extract",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "sheets sweet shortcrust pastry",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 150,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Roast the sweet potatoes until soft.",
+     "min": 45
+    },
+    {
+     "text": "Line a tin with the pastry and blind bake until pale golden.",
+     "min": 10
+    },
+    {
+     "text": "Mash the sweet potato with butter, sugar, eggs, evaporated milk, nutmeg and vanilla.",
+     "min": 8
+    },
+    {
+     "text": "Pour into the case and bake at 170C.",
+     "min": 50
+    },
+    {
+     "text": "Cool.",
+     "min": 45
+    },
+    {
+     "text": "Whip the cream and spoon on top.",
+     "min": 5
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Strangé's French 75",
+   "course": "d",
+   "prep_min": 5,
+   "cook_min": 4,
+   "make_ahead": "Make the sugar syrup up to 1 week ahead and squeeze the lemons up to 1 day ahead, keep chilled; shake and top with sparkling wine to order",
+   "ingredients": [
+    {
+     "q": 120,
+     "u": "ml",
+     "item": "gin",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "lemons",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 360,
+     "u": "ml",
+     "item": "cold sparkling wine",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bag ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Dissolve the sugar in a little warm water for a quick sugar syrup and cool, and juice the lemons.",
+     "min": 4
+    },
+    {
+     "text": "Shake the gin, lemon juice and sugar syrup with ice and strain into four flutes.",
+     "min": 3
+    },
+    {
+     "text": "Top each with cold sparkling wine and add a lemon twist.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Strangé's French 75 (alcohol-free)",
+     "prep_min": 5,
+     "cook_min": 4,
+     "make_ahead": "Make the sugar syrup up to 1 week ahead and squeeze the lemons up to 1 day ahead, keep chilled; shake and top with alcohol-free sparkling wine to order",
+     "ingredients": [
+      {
+       "q": 120,
+       "u": "ml",
+       "item": "non-alcoholic gin",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "lemons",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "caster sugar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 360,
+       "u": "ml",
+       "item": "cold alcohol-free sparkling wine",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bag ice",
+       "aisle": "Frozen"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Dissolve the sugar in a little warm water for a quick sugar syrup and cool, and juice the lemons.",
+       "min": 4
+      },
+      {
+       "text": "Shake the non-alcoholic gin, lemon juice and sugar syrup with ice and strain into four flutes.",
+       "min": 3
+      },
+      {
+       "text": "Top each with cold alcohol-free sparkling wine and add a lemon twist.",
+       "min": 2
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

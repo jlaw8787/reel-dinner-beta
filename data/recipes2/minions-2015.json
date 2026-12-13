@@ -1,0 +1,459 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Minion banana fritters with honey",
+   "course": "s",
+   "prep_min": 14,
+   "cook_min": 18,
+   "make_ahead": "Crush the peanuts up to 3 days ahead; whisk the batter, cut the bananas and fry just before serving",
+   "ingredients": [
+    {
+     "q": 100,
+     "u": "g",
+     "item": "self-raising flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "cornflour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "pinch salt",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 170,
+     "u": "ml",
+     "item": "soda water",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "bananas",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "l",
+     "item": "vegetable oil, for frying",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "honey",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "roasted peanuts",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Whisk the flour, cornflour, sugar, salt and soda water into a smooth batter.",
+     "min": 5
+    },
+    {
+     "text": "Cut the bananas into chunks and crush the peanuts.",
+     "min": 6
+    },
+    {
+     "text": "Heat the oil to 180C.",
+     "min": 8
+    },
+    {
+     "text": "Dip the banana in batter and fry in batches.",
+     "min": 10
+    },
+    {
+     "text": "Drain, drizzle with honey and scatter with peanuts.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Kevin's cheddar and pecan cheese ball",
+   "course": "s",
+   "prep_min": 12,
+   "cook_min": 4,
+   "make_ahead": "Up to 2 days, wrapped and chilled; roll in the pecans to serve",
+   "ingredients": [
+    {
+     "q": 250,
+     "u": "g",
+     "item": "cream cheese, softened",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "sharp cheddar, finely grated",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "Dijon mustard",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 0.5,
+     "u": "tsp",
+     "item": "smoked paprika",
+     "aisle": "Spices"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "pecans, chopped",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "boxes Ritz crackers",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Beat the cream cheese, cheddar, mustard and paprika until smooth.",
+     "min": 6
+    },
+    {
+     "text": "Shape into a ball, wrap and chill 1 hour.",
+     "min": 60
+    },
+    {
+     "text": "Toast the pecans in a dry pan until fragrant, then cool.",
+     "min": 4
+    },
+    {
+     "text": "Roll the ball in the pecans and serve with the crackers.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Orlando buttermilk fried chicken dinner",
+   "course": "m",
+   "prep_min": 24,
+   "cook_min": 28,
+   "make_ahead": "Soak the chicken up to a day ahead in the fridge; bake the biscuits and fry the chicken on the day",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "chicken thigh pieces",
+     "aisle": "Meat"
+    },
+    {
+     "q": 720,
+     "u": "ml",
+     "item": "buttermilk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "self-raising flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tsp",
+     "item": "sweet paprika",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "garlic powder",
+     "aisle": "Spices"
+    },
+    {
+     "q": 140,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "honey",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "l",
+     "item": "vegetable oil, for frying",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Soak the chicken in 500ml of the buttermilk with 1 tsp salt for 2 hours in the fridge.",
+     "min": 120
+    },
+    {
+     "text": "Rub 80g of the cold butter into the self-raising flour, stir in the rest of the buttermilk, pat out 3cm thick and cut 8 rounds.",
+     "min": 10
+    },
+    {
+     "text": "Bake the biscuits at 220°C until risen and golden.",
+     "min": 14
+    },
+    {
+     "text": "Mix the plain flour with the paprika, garlic powder, 1 tsp salt and 1 tsp pepper, and heat the oil to 170°C.",
+     "min": 8
+    },
+    {
+     "text": "Dredge the chicken and fry in batches until golden and cooked through.",
+     "min": 12
+    },
+    {
+     "text": "Beat the rest of the butter with the honey and serve with the chicken and biscuits.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Orlando buttermilk fried cauliflower dinner",
+     "prep_min": 24,
+     "cook_min": 24,
+     "make_ahead": "Soak the cauliflower up to a day ahead in the fridge; bake the biscuits and fry on the day",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "",
+       "item": "large cauliflower, in big florets",
+       "aisle": "Produce"
+      },
+      {
+       "q": 720,
+       "u": "ml",
+       "item": "buttermilk",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 250,
+       "u": "g",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 300,
+       "u": "g",
+       "item": "self-raising flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tsp",
+       "item": "sweet paprika",
+       "aisle": "Spices"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "garlic powder",
+       "aisle": "Spices"
+      },
+      {
+       "q": 140,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "honey",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "l",
+       "item": "vegetable oil, for frying",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Soak the cauliflower in 500ml of the buttermilk with 1 tsp salt for 1 hour in the fridge.",
+       "min": 60
+      },
+      {
+       "text": "Rub 80g of the cold butter into the self-raising flour, stir in the rest of the buttermilk, pat out 3cm thick and cut 8 rounds.",
+       "min": 10
+      },
+      {
+       "text": "Bake the biscuits at 220°C until risen and golden.",
+       "min": 14
+      },
+      {
+       "text": "Mix the plain flour with the paprika, garlic powder, 1 tsp salt and 1 tsp pepper, and heat the oil to 170°C.",
+       "min": 8
+      },
+      {
+       "text": "Dredge the cauliflower and fry in batches until golden and tender.",
+       "min": 8
+      },
+      {
+       "text": "Beat the rest of the butter with the honey and serve with the cauliflower and biscuits.",
+       "min": 3
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Minion hot fudge banana split",
+   "course": "w",
+   "prep_min": 12,
+   "cook_min": 3,
+   "make_ahead": "Make the fudge sauce up to 5 days ahead, keep chilled and reheat gently; whip the cream and assemble on the night",
+   "ingredients": [
+    {
+     "q": 150,
+     "u": "ml",
+     "item": "thickened cream, for the fudge",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "dark chocolate",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "bananas",
+     "aisle": "Produce"
+    },
+    {
+     "q": 12,
+     "u": "",
+     "item": "scoops vanilla ice cream",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 150,
+     "u": "ml",
+     "item": "thickened cream, whipped, for the topping",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "maraschino cherries",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Chop the chocolate. Heat the cream for the fudge and pour over the chocolate, stirring into a hot fudge.",
+     "min": 3
+    },
+    {
+     "text": "Heat.",
+     "min": 3
+    },
+    {
+     "text": "Whip the cream for the topping. Split the bananas lengthways into long dishes.",
+     "min": 5
+    },
+    {
+     "text": "Add three scoops of ice cream to each, pour over the fudge and top with cream and a cherry.",
+     "min": 4
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "King Bob's banana caramel milkshake",
+   "course": "d",
+   "prep_min": 10,
+   "cook_min": 0,
+   "make_ahead": "Best blended just before serving; chill the tall glasses in the freezer up to 2 hours ahead",
+   "ingredients": [
+    {
+     "q": 3,
+     "u": "",
+     "item": "ripe bananas",
+     "aisle": "Produce"
+    },
+    {
+     "q": 6,
+     "u": "",
+     "item": "scoops vanilla ice cream",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 400,
+     "u": "ml",
+     "item": "full cream milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 5,
+     "u": "tbsp",
+     "item": "caramel sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "can whipped cream",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Blend the bananas, ice cream, milk and some of the caramel until thick and smooth.",
+     "min": 4
+    },
+    {
+     "text": "Drizzle caramel inside four tall glasses and pour in the shake.",
+     "min": 3
+    },
+    {
+     "text": "Top with whipped cream, a banana slice and a final drizzle of caramel.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": true
+  }
+ ]
+}

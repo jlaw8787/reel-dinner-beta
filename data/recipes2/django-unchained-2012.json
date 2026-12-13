@@ -1,0 +1,803 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Schultz's saloon pretzels",
+   "course": "s",
+   "prep_min": 30,
+   "cook_min": 75,
+   "make_ahead": "Best served warm",
+   "ingredients": [
+    {
+     "q": 400,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 7,
+     "u": "g",
+     "item": "dried yeast",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 250,
+     "u": "ml",
+     "item": "warm water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "bicarbonate of soda",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "rock salt",
+     "aisle": "Pantry"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "grainy mustard, to serve",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "butter, to serve",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the flour, yeast and water and prove until doubled.",
+     "min": 60
+    },
+    {
+     "text": "Shape into 8 pretzels.",
+     "min": 10
+    },
+    {
+     "text": "Dip in simmering water with the bicarbonate of soda.",
+     "min": 5
+    },
+    {
+     "text": "Sprinkle with rock salt and bake at 220C.",
+     "min": 12
+    },
+    {
+     "text": "Serve with mustard and butter.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Dead or alive bounty hunter's jerky",
+   "course": "s",
+   "prep_min": 25,
+   "cook_min": 840,
+   "make_ahead": "Marinate overnight, keeps 2 weeks",
+   "ingredients": [
+    {
+     "q": 500,
+     "u": "g",
+     "item": "beef topside, partly frozen",
+     "aisle": "Meat"
+    },
+    {
+     "q": 60,
+     "u": "ml",
+     "item": "soy sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "Worcestershire sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "cracked black pepper",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "smoked paprika",
+     "aisle": "Spices"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Slice the partly frozen beef very thin.",
+     "min": 15
+    },
+    {
+     "text": "Mix the soy, Worcestershire, pepper and paprika and add the beef.",
+     "min": 10
+    },
+    {
+     "text": "Marinate overnight in the fridge.",
+     "min": 600
+    },
+    {
+     "text": "Lay on racks and dry at 70C.",
+     "min": 240
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Bounty hunter's mushroom jerky",
+     "prep_min": 145,
+     "cook_min": 180,
+     "make_ahead": "Keeps 1 week airtight in the fridge",
+     "ingredients": [
+      {
+       "q": 600,
+       "u": "g",
+       "item": "king oyster mushrooms",
+       "aisle": "Produce"
+      },
+      {
+       "q": 80,
+       "u": "ml",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "brown sugar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "cracked black pepper",
+       "aisle": "Spices"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "smoked paprika",
+       "aisle": "Spices"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Slice the mushrooms lengthways about 3mm thick.",
+       "min": 15
+      },
+      {
+       "text": "Mix the soy, sugar, pepper and paprika and add the mushrooms.",
+       "min": 10
+      },
+      {
+       "text": "Marinate for 2 hours in the fridge.",
+       "min": 120
+      },
+      {
+       "text": "Lay on racks and dry at 70C until leathery.",
+       "min": 180
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Schultz's winter camp pumpkin and lentil soup",
+   "course": "s",
+   "prep_min": 15,
+   "cook_min": 35,
+   "make_ahead": "Soup keeps 3 days chilled",
+   "ingredients": [
+    {
+     "q": 800,
+     "u": "g",
+     "item": "pumpkin, diced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "onion, diced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "garlic cloves, crushed",
+     "aisle": "Produce"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "red lentils",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "ground cumin",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1.2,
+     "u": "l",
+     "item": "vegetable stock",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "olive oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "loaf dark rye bread",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 40,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Soften the onion and garlic in the oil with the cumin.",
+     "min": 6
+    },
+    {
+     "text": "Add the pumpkin, lentils and stock and simmer until soft.",
+     "min": 25
+    },
+    {
+     "text": "Blitz until smooth and season.",
+     "min": 3
+    },
+    {
+     "text": "Serve with buttered rye bread.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "German sausages and kraut",
+   "course": "m",
+   "prep_min": 10,
+   "cook_min": 45,
+   "make_ahead": "Best served hot",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "",
+     "item": "jar of sauerkraut",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 125,
+     "u": "ml",
+     "item": "white wine",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "apple, grated",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "caraway seeds",
+     "aisle": "Spices"
+    },
+    {
+     "q": 8,
+     "u": "",
+     "item": "bratwurst",
+     "aisle": "Meat"
+    },
+    {
+     "q": 800,
+     "u": "g",
+     "item": "potatoes, chopped",
+     "aisle": "Produce"
+    },
+    {
+     "q": 40,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Simmer the sauerkraut with the wine, apple and caraway.",
+     "min": 20
+    },
+    {
+     "text": "Grill the bratwurst slowly until browned.",
+     "min": 25
+    },
+    {
+     "text": "Boil the potatoes until tender and toss in butter.",
+     "min": 20
+    },
+    {
+     "text": "Serve together.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "German sausages and kraut",
+     "prep_min": 10,
+     "cook_min": 58,
+     "make_ahead": "Best served hot",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "",
+       "item": "jar of sauerkraut",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 100,
+       "u": "ml",
+       "item": "apple juice",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "white vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "apple, grated",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "caraway seeds",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 8,
+       "u": "",
+       "item": "bratwurst",
+       "aisle": "Meat"
+      },
+      {
+       "q": 800,
+       "u": "g",
+       "item": "potatoes, chopped",
+       "aisle": "Produce"
+      },
+      {
+       "q": 40,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Simmer the sauerkraut with the apple juice, vinegar, grated apple and caraway.",
+       "min": 20
+      },
+      {
+       "text": "Grill the bratwurst slowly until browned.",
+       "min": 25
+      },
+      {
+       "text": "Boil the potatoes until tender and toss in butter.",
+       "min": 20
+      },
+      {
+       "text": "Serve together.",
+       "min": 3
+      }
+     ]
+    },
+    "veg": {
+     "n": "German sausages and kraut (vegetarian)",
+     "prep_min": 10,
+     "cook_min": 45,
+     "make_ahead": "Best served hot",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "",
+       "item": "jar of sauerkraut",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 125,
+       "u": "ml",
+       "item": "white wine",
+       "aisle": "Bottle shop"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "apple, grated",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "caraway seeds",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 8,
+       "u": "",
+       "item": "vegetarian sausages, bratwurst style",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 800,
+       "u": "g",
+       "item": "potatoes, chopped",
+       "aisle": "Produce"
+      },
+      {
+       "q": 40,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Simmer the sauerkraut with the wine, apple and caraway.",
+       "min": 20
+      },
+      {
+       "text": "Brush the vegetarian sausages with the oil and grill, turning, until browned.",
+       "min": 15
+      },
+      {
+       "text": "Boil the potatoes until tender and toss in the butter.",
+       "min": 20
+      },
+      {
+       "text": "Serve together.",
+       "min": 3
+      }
+     ],
+     "af": false
+    },
+    "veg_af": {
+     "n": "German sausages and kraut (vegetarian, alcohol free)",
+     "prep_min": 10,
+     "cook_min": 45,
+     "make_ahead": "Best served hot",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "",
+       "item": "jar of sauerkraut",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 125,
+       "u": "ml",
+       "item": "apple juice",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "cider vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "apple, grated",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "caraway seeds",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 8,
+       "u": "",
+       "item": "vegetarian sausages, bratwurst style",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 800,
+       "u": "g",
+       "item": "potatoes, chopped",
+       "aisle": "Produce"
+      },
+      {
+       "q": 40,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Simmer the sauerkraut with the apple juice, cider vinegar, apple and caraway.",
+       "min": 20
+      },
+      {
+       "text": "Brush the vegetarian sausages with the oil and grill, turning, until browned.",
+       "min": 15
+      },
+      {
+       "text": "Boil the potatoes until tender and toss in the butter.",
+       "min": 20
+      },
+      {
+       "text": "Serve together.",
+       "min": 3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "n": "Candyland white cake",
+   "course": "w",
+   "prep_min": 40,
+   "cook_min": 58,
+   "make_ahead": "Up to 2 days",
+   "ingredients": [
+    {
+     "q": 170,
+     "u": "g",
+     "item": "butter, softened, for the cake",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "egg whites",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "vanilla extract",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "tsp",
+     "item": "baking powder",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 250,
+     "u": "ml",
+     "item": "milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "butter, softened, for the icing",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 400,
+     "u": "g",
+     "item": "icing sugar",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 175C and line two 20cm tins.",
+     "min": 5
+    },
+    {
+     "text": "Beat the butter and sugar, add the egg whites and vanilla.",
+     "min": 8
+    },
+    {
+     "text": "Fold in the flour, baking powder and milk.",
+     "min": 7
+    },
+    {
+     "text": "Bake.",
+     "min": 28
+    },
+    {
+     "text": "Cool, then beat the icing butter and icing sugar.",
+     "min": 15
+    },
+    {
+     "text": "Fill and cover the cake.",
+     "min": 15
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Lemon wheat beer",
+   "course": "d",
+   "prep_min": 10,
+   "cook_min": 5,
+   "make_ahead": "Syrup up to 1 week, chilled",
+   "ingredients": [
+    {
+     "q": 60,
+     "u": "g",
+     "item": "honey",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 60,
+     "u": "ml",
+     "item": "water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon, peeled zest, for the syrup",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon, juiced, for the glasses",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "bottles German wheat beer, 500ml each",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "lemon wheels",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Simmer the honey, water and lemon zest, then cool and strain.",
+     "min": 8
+    },
+    {
+     "text": "Add a spoon of syrup and a squeeze of lemon to each of 4 chilled tall mugs.",
+     "min": 3
+    },
+    {
+     "text": "Pour in the beer slowly, tilting the mug, then straighten to build a thick head.",
+     "min": 3
+    },
+    {
+     "text": "Hang a lemon wheel on each rim.",
+     "min": 1
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Dr Schultz's lemon wheat brew",
+     "prep_min": 10,
+     "cook_min": 5,
+     "make_ahead": "Syrup up to 1 week, chilled",
+     "ingredients": [
+      {
+       "q": 60,
+       "u": "g",
+       "item": "honey",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 60,
+       "u": "ml",
+       "item": "water",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "lemon, peeled zest, for the syrup",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "lemon, juiced, for the glasses",
+       "aisle": "Produce"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "bottles alcohol-free wheat beer, 500ml each",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "lemon wheels",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Simmer the honey, water and lemon zest, then cool and strain.",
+       "min": 8
+      },
+      {
+       "text": "Add a spoon of syrup and a squeeze of lemon to each of 4 chilled tall mugs.",
+       "min": 3
+      },
+      {
+       "text": "Pour in the alcohol-free wheat beer slowly, tilting the mug, then straighten to build a thick head.",
+       "min": 3
+      },
+      {
+       "text": "Hang a lemon wheel on each rim.",
+       "min": 1
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

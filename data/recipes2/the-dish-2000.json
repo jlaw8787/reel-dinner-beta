@@ -1,0 +1,511 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Country scones",
+   "course": "s",
+   "prep_min": 18,
+   "cook_min": 12,
+   "make_ahead": "Best the day they are baked",
+   "ingredients": [
+    {
+     "q": 60,
+     "u": "g",
+     "item": "cold butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 350,
+     "u": "g",
+     "item": "self-raising flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 200,
+     "u": "ml",
+     "item": "full cream milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 50,
+     "u": "ml",
+     "item": "thickened cream, for the dough",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 250,
+     "u": "ml",
+     "item": "thickened cream, whipped",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "jar strawberry jam",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rub the butter into the flour.",
+     "min": 5
+    },
+    {
+     "text": "Mix in the milk and the cream for the dough lightly with a knife, pat out and cut rounds.",
+     "min": 8
+    },
+    {
+     "text": "Pack close on a tray and bake at 220C until risen and golden.",
+     "min": 12
+    },
+    {
+     "text": "Whip the cream and serve the scones with jam and cream.",
+     "min": 5
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Cheese and Vegemite pinwheel scones",
+   "course": "s",
+   "prep_min": 15,
+   "cook_min": 15,
+   "make_ahead": "Up to 1 day, reheat to serve",
+   "ingredients": [
+    {
+     "q": 60,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "self-raising flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 200,
+     "u": "ml",
+     "item": "full cream milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "yeast spread",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "tasty cheese",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rub the butter into the flour and mix in the milk to a soft dough.",
+     "min": 8
+    },
+    {
+     "text": "Roll into a rectangle, spread thinly with yeast spread and cover with grated cheese.",
+     "min": 7
+    },
+    {
+     "text": "Roll up, slice into 12 and bake at 200C until golden.",
+     "min": 15
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Mayor's roast lamb cutlets and mint sauce",
+   "course": "m",
+   "prep_min": 20,
+   "cook_min": 55,
+   "make_ahead": "Mix the mint sauce up to 2 days ahead in the fridge; roast the lamb and vegetables on the night",
+   "ingredients": [
+    {
+     "q": 800,
+     "u": "g",
+     "item": "potatoes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 600,
+     "u": "g",
+     "item": "pumpkin",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "lamb racks",
+     "aisle": "Meat"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "frozen peas",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch mint",
+     "aisle": "Produce"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "white wine vinegar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "hot water, for mint sauce",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cut the potatoes and pumpkin and roast at 200C.",
+     "min": 15
+    },
+    {
+     "text": "Roast the lamb racks alongside at 200C until 56C inside.",
+     "min": 25
+    },
+    {
+     "text": "Roast the vegetables until golden.",
+     "min": 20
+    },
+    {
+     "text": "Rest the lamb, then carve into cutlets. Cook the peas.",
+     "min": 10
+    },
+    {
+     "text": "Mix chopped mint with the vinegar, sugar and hot water for the mint sauce.",
+     "min": 5
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Mayor's roast cauliflower and mint sauce",
+     "prep_min": 20,
+     "cook_min": 46,
+     "make_ahead": "Cut the potatoes and pumpkin up to 1 day ahead, covered in the fridge, and make the mint sauce up to 2 days ahead; roast on the night",
+     "ingredients": [
+      {
+       "q": 800,
+       "u": "g",
+       "item": "potatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 600,
+       "u": "g",
+       "item": "pumpkin",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "large cauliflower",
+       "aisle": "Produce"
+      },
+      {
+       "q": 4,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "rosemary sprigs",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "salt",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "feta",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 300,
+       "u": "g",
+       "item": "frozen peas",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bunch mint",
+       "aisle": "Produce"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "white wine vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "caster sugar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "hot water, for mint sauce",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Cut the potatoes and pumpkin, toss with half the oil and roast at 200C.",
+       "min": 15
+      },
+      {
+       "text": "Cut the cauliflower into 8 wedges and toss with the remaining oil, rosemary leaves and salt.",
+       "min": 5
+      },
+      {
+       "text": "Roast the cauliflower alongside the vegetables until everything is golden and charred at the edges.",
+       "min": 35
+      },
+      {
+       "text": "Cook the peas.",
+       "min": 5
+      },
+      {
+       "text": "Mix chopped mint with the vinegar, sugar and hot water for the mint sauce. Serve the cauliflower with the feta crumbled over.",
+       "min": 6
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Show day hot jam doughnuts",
+   "course": "w",
+   "prep_min": 20,
+   "cook_min": 20,
+   "make_ahead": "Make the dough the night before and prove it in the fridge; fry to order",
+   "ingredients": [
+    {
+     "q": 500,
+     "u": "g",
+     "item": "bread flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 7,
+     "u": "g",
+     "item": "sachet dried yeast",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 250,
+     "u": "ml",
+     "item": "milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "egg",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "butter, softened",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "l",
+     "item": "vegetable oil, for frying",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tsp",
+     "item": "ground cinnamon",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "jar strawberry jam",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the flour, yeast, 50g of the sugar, warm milk, egg and butter into a soft dough and knead for 8 minutes.",
+     "min": 12
+    },
+    {
+     "text": "Cover and leave to prove until doubled.",
+     "min": 60
+    },
+    {
+     "text": "Shape 16 balls on a floured tray and leave to prove again.",
+     "min": 30
+    },
+    {
+     "text": "Fry in 170C oil for 2 minutes a side, in batches, then drain.",
+     "min": 16
+    },
+    {
+     "text": "Roll in the rest of the sugar mixed with the cinnamon, poke a hole in each and pipe in the jam.",
+     "min": 8
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Pub lemon lime shandy",
+   "course": "d",
+   "prep_min": 15,
+   "cook_min": 15,
+   "make_ahead": "Syrup up to 1 day",
+   "ingredients": [
+    {
+     "q": 2,
+     "u": "",
+     "item": "lemons",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "limes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 80,
+     "u": "ml",
+     "item": "sugar syrup",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 500,
+     "u": "ml",
+     "item": "soda water",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "x 375ml Australian lager",
+     "aisle": "Bottle shop"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Juice the lemons and limes and mix with the sugar syrup.",
+     "min": 8
+    },
+    {
+     "text": "Chill four pot glasses in the freezer.",
+     "min": 15
+    },
+    {
+     "text": "Pour a measure of the citrus syrup into each glass, add soda water, then top slowly with cold lager. Stir once and add a lemon wedge.",
+     "min": 5
+    },
+    {
+     "text": "Make extra with just soda for the drivers.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Parkes pub lemon lime shandy (alcohol-free)",
+     "prep_min": 13,
+     "cook_min": 15,
+     "make_ahead": "Syrup up to 1 day",
+     "ingredients": [
+      {
+       "q": 2,
+       "u": "",
+       "item": "lemons",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "limes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 80,
+       "u": "ml",
+       "item": "sugar syrup",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 500,
+       "u": "ml",
+       "item": "soda water",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "x 375ml alcohol-free lager",
+       "aisle": "Drinks"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Juice the lemons and limes and mix with the sugar syrup.",
+       "min": 8
+      },
+      {
+       "text": "Chill four pot glasses in the freezer.",
+       "min": 15
+      },
+      {
+       "text": "Pour a measure of the citrus syrup into each glass, add soda water, then top slowly with cold alcohol-free lager. Stir once and add a lemon wedge.",
+       "min": 5
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

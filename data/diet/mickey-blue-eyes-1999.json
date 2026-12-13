@@ -1,0 +1,74 @@
+{
+ "text": {
+  "veg": [
+   [
+    "Cucumber, egg and cress, smoked salmon.",
+    "Cucumber, egg and cress, roast bell pepper."
+   ],
+   [
+    "Fried calamari",
+    "Fried mushrooms"
+   ],
+   [
+    "Linguine, white clam sauce",
+    "Linguine, white mushrooms"
+   ],
+   [
+    "Clams in white wine, garlic, parsley.",
+    "Mushrooms in white wine, garlic, parsley."
+   ],
+   [
+    "Ribs and meatballs, braised all day.",
+    "Mushroom meatballs, braised all day."
+   ],
+   [
+    "Veal parmigiana",
+    "Eggplant parm"
+   ],
+   [
+    "Chicken scarpariello",
+    "Mushroom scarpariello"
+   ],
+   [
+    "Sausage, vinegar peppers, rosemary.",
+    "Portobello, vinegar peppers, rosemary."
+   ],
+   [
+    "Cucumber, egg and cress, smoked salmon with cream cheese.",
+    "Cucumber, egg and cress, roast bell pepper with cream cheese."
+   ],
+   [
+    "Clams steamed open in white wine, garlic, a pinch of chilli, parsley, olive oil.",
+    "Oyster mushrooms in white wine, garlic, a pinch of chilli, parsley, olive oil."
+   ]
+  ],
+  "af": [
+   [
+    "Clams in white wine, garlic, parsley.",
+    "Clams in verjuice, garlic, parsley."
+   ],
+   [
+    "Espresso and marsala soaked biscuits, mascarpone cream, cocoa.",
+    "Espresso and vanilla soaked biscuits, mascarpone cream, cocoa."
+   ],
+   [
+    "Lemon, sugar, soda, a curl of cucumber, mint.",
+    "Alcohol-free gin, lemon, sugar, soda."
+   ],
+   [
+    "House Chianti. Mind the wedding speech.",
+    "Grape juice. Pour for the table first."
+   ],
+   [
+    "Gin collins",
+    "Lemon cooler"
+   ]
+  ],
+  "veg_af": [
+   [
+    "Clams in white wine, garlic, parsley.",
+    "Mushrooms in stock, garlic, parsley."
+   ]
+  ]
+ }
+}

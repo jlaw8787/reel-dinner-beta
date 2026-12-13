@@ -1,0 +1,918 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Queensboro Bridge bagels and lox",
+   "course": "s",
+   "prep_min": 15,
+   "cook_min": 5,
+   "make_ahead": "Up to 1 hour, keep chilled",
+   "ingredients": [
+    {
+     "q": 250,
+     "u": "g",
+     "item": "cream cheese",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "bagels",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "smoked salmon",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "capers",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "small red onion, paper-thin slices",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "handful dill sprigs",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Whip the cream cheese with the milk until light.",
+     "min": 4
+    },
+    {
+     "text": "Split and toast the bagels.",
+     "min": 5
+    },
+    {
+     "text": "Spread thickly, then layer with salmon, capers, onion and dill.",
+     "min": 8
+    },
+    {
+     "text": "Cut in half and serve on a board.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Queensboro Bridge bagels and carrot lox",
+     "prep_min": 50,
+     "cook_min": 8,
+     "make_ahead": "Carrot up to 2 days, keep chilled",
+     "ingredients": [
+      {
+       "q": 3,
+       "u": "",
+       "item": "large carrots",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "lemon juice",
+       "aisle": "Produce"
+      },
+      {
+       "q": 0.5,
+       "u": "tsp",
+       "item": "smoked paprika",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 250,
+       "u": "g",
+       "item": "cream cheese",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "milk",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "bagels",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "capers",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "small red onion, paper-thin slices",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "handful dill sprigs",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Peel the carrots, then shave into long ribbons with the peeler. Blanch for 1 minute and drain.",
+       "min": 8
+      },
+      {
+       "text": "Toss the ribbons with the oil, soy, lemon juice and smoked paprika and chill to marinate.",
+       "min": 30
+      },
+      {
+       "text": "Whip the cream cheese with the milk until light.",
+       "min": 4
+      },
+      {
+       "text": "Split and toast the bagels.",
+       "min": 5
+      },
+      {
+       "text": "Spread thickly, then layer with the carrot, capers, onion and dill.",
+       "min": 8
+      },
+      {
+       "text": "Cut in half and serve on a board.",
+       "min": 3
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Isaac's crostini",
+   "course": "s",
+   "prep_min": 15,
+   "cook_min": 15,
+   "make_ahead": "Up to 2 hours",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "",
+     "item": "baguette",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "olive oil, plus extra to brush",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "ricotta",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon, zested",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "honey",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "button mushrooms, sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "thyme sprigs",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "garlic cloves, sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 40,
+     "u": "g",
+     "item": "parmesan, shaved",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Slice the baguette into 20 rounds, brush with oil and toast at 200C.",
+     "min": 8
+    },
+    {
+     "text": "Whip the ricotta with the lemon zest.",
+     "min": 3
+    },
+    {
+     "text": "Fry the mushrooms with thyme and garlic until golden.",
+     "min": 10
+    },
+    {
+     "text": "Top 10 toasts with ricotta and a drizzle of honey.",
+     "min": 5
+    },
+    {
+     "text": "Pile the mushrooms on the other 10 with parmesan.",
+     "min": 4
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Chinese takeout in bed",
+   "course": "m",
+   "prep_min": 20,
+   "cook_min": 20,
+   "make_ahead": "Marinate the chicken in the soy and cornflour up to 1 day ahead in the fridge; slice the spring onions up to 1 day ahead. Cook the rice and stir-fry on the night",
+   "ingredients": [
+    {
+     "q": 700,
+     "u": "g",
+     "item": "chicken thigh, diced",
+     "aisle": "Meat"
+    },
+    {
+     "q": 4,
+     "u": "tbsp",
+     "item": "soy sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "cornflour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 10,
+     "u": "",
+     "item": "dried chillies",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "Sichuan pepper",
+     "aisle": "Spices"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "black vinegar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "Shaoxing wine",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "roasted peanuts",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "spring onions, sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "jasmine rice",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "oil",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Marinate the chicken in some of the soy and the cornflour.",
+     "min": 10
+    },
+    {
+     "text": "Cook the rice.",
+     "min": 15
+    },
+    {
+     "text": "Fry the chillies and Sichuan pepper in hot oil, then add the chicken and stir-fry.",
+     "min": 8
+    },
+    {
+     "text": "Add the vinegar, remaining soy, sugar and Shaoxing and toss until glossy.",
+     "min": 3
+    },
+    {
+     "text": "Add the peanuts and spring onions and serve with rice.",
+     "min": 4
+    }
+   ],
+   "veg": false,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Chinese takeout in bed",
+     "prep_min": 20,
+     "cook_min": 20,
+     "make_ahead": "Marinate the chicken in the soy and cornflour up to 1 day ahead in the fridge; slice the spring onions up to 1 day ahead. Cook the rice and stir-fry on the night",
+     "ingredients": [
+      {
+       "q": 700,
+       "u": "g",
+       "item": "chicken thigh, diced",
+       "aisle": "Meat"
+      },
+      {
+       "q": 4,
+       "u": "tbsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "cornflour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 10,
+       "u": "",
+       "item": "dried chillies",
+       "aisle": "Spices"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "Sichuan pepper",
+       "aisle": "Spices"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "black vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "sugar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "chicken stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 80,
+       "u": "g",
+       "item": "roasted peanuts",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "spring onions, sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 300,
+       "u": "g",
+       "item": "jasmine rice",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "oil",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Marinate the chicken in some of the soy and the cornflour.",
+       "min": 10
+      },
+      {
+       "text": "Cook the rice.",
+       "min": 15
+      },
+      {
+       "text": "Fry the chillies and Sichuan pepper in hot oil, then add the chicken and stir-fry.",
+       "min": 8
+      },
+      {
+       "text": "Add the vinegar, remaining soy, sugar and chicken stock and toss until glossy.",
+       "min": 3
+      },
+      {
+       "text": "Add the peanuts and spring onions and serve with rice.",
+       "min": 4
+      }
+     ]
+    },
+    "veg": {
+     "n": "Chinese takeaway in bed (vegetarian)",
+     "prep_min": 20,
+     "cook_min": 22,
+     "make_ahead": "Press and cube the tofu up to 1 day ahead and keep chilled; slice the spring onions up to 1 day ahead. Fry the tofu, cook the rice and finish the dish on the night",
+     "ingredients": [
+      {
+       "q": 600,
+       "u": "g",
+       "item": "firm tofu, pressed and cubed",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 4,
+       "u": "tbsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "cornflour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 10,
+       "u": "",
+       "item": "dried chillies",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "Sichuan pepper",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "black vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "sugar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "Shaoxing wine",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 80,
+       "u": "g",
+       "item": "roasted peanuts",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "spring onions, sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 300,
+       "u": "g",
+       "item": "jasmine rice",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "tbsp",
+       "item": "oil",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Toss the tofu in 1 tbsp of the soy sauce, then the cornflour.",
+       "min": 8
+      },
+      {
+       "text": "Cook the rice.",
+       "min": 15
+      },
+      {
+       "text": "Fry the tofu in 3 tbsp of the oil until crisp and set aside.",
+       "min": 10
+      },
+      {
+       "text": "Fry the chillies and Sichuan pepper in the remaining oil, then return the tofu and toss.",
+       "min": 3
+      },
+      {
+       "text": "Add the vinegar, remaining soy, sugar and Shaoxing and toss until glossy.",
+       "min": 3
+      },
+      {
+       "text": "Add the peanuts and spring onions and serve with the rice.",
+       "min": 3
+      }
+     ],
+     "af": false
+    },
+    "veg_af": {
+     "n": "Chinese takeaway in bed (vegetarian)",
+     "prep_min": 20,
+     "cook_min": 22,
+     "make_ahead": "Press and cube the tofu up to 1 day ahead and keep chilled; slice the spring onions up to 1 day ahead. Fry the tofu, cook the rice and finish the dish on the night",
+     "ingredients": [
+      {
+       "q": 600,
+       "u": "g",
+       "item": "firm tofu, pressed and cubed",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 4,
+       "u": "tbsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "cornflour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 10,
+       "u": "",
+       "item": "dried chillies",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "Sichuan pepper",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "black vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "sugar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "vegetable stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "rice vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 80,
+       "u": "g",
+       "item": "roasted peanuts",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "spring onions, sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 300,
+       "u": "g",
+       "item": "jasmine rice",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "tbsp",
+       "item": "oil",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Toss the tofu in 1 tbsp of the soy sauce, then the cornflour.",
+       "min": 8
+      },
+      {
+       "text": "Cook the rice.",
+       "min": 15
+      },
+      {
+       "text": "Fry the tofu in 3 tbsp of the oil until crisp and set aside.",
+       "min": 10
+      },
+      {
+       "text": "Fry the chillies and Sichuan pepper in the remaining oil, then return the tofu and toss.",
+       "min": 3
+      },
+      {
+       "text": "Add the vinegar, remaining soy, sugar, stock and rice vinegar and toss until glossy.",
+       "min": 3
+      },
+      {
+       "text": "Add the peanuts and spring onions and serve with the rice.",
+       "min": 3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "n": "Isaac's list cheesecake",
+   "course": "w",
+   "prep_min": 25,
+   "cook_min": 1425,
+   "make_ahead": "Make the day before",
+   "ingredients": [
+    {
+     "q": 200,
+     "u": "g",
+     "item": "plain biscuits",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "butter, melted",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 750,
+     "u": "g",
+     "item": "cream cheese",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "sour cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "vanilla extract",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon, zested",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Crush the biscuits, mix with the butter and press into a 20cm tin. Bake at 160C.",
+     "min": 20
+    },
+    {
+     "text": "Beat the cream cheese with sugar, eggs, sour cream, vanilla and lemon zest.",
+     "min": 10
+    },
+    {
+     "text": "Pour in and bake at 150C.",
+     "min": 60
+    },
+    {
+     "text": "Cool in the oven with the door ajar.",
+     "min": 60
+    },
+    {
+     "text": "Chill overnight.",
+     "min": 1300
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Manhattan cocktail",
+   "course": "d",
+   "prep_min": 5,
+   "cook_min": 5,
+   "make_ahead": "Mix the rye, vermouth and bitters up to 1 week ahead and keep in the fridge. Stir over ice and strain to order",
+   "ingredients": [
+    {
+     "q": 240,
+     "u": "ml",
+     "item": "rye whiskey",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 120,
+     "u": "ml",
+     "item": "sweet vermouth",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 8,
+     "u": "",
+     "item": "dashes aromatic bitters",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "cocktail cherries",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Chill four coupes.",
+     "min": 5
+    },
+    {
+     "text": "Stir the rye, vermouth and bitters over plenty of ice, one or two at a time.",
+     "min": 3
+    },
+    {
+     "text": "Strain into the coupes and drop in a cherry.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Manhattan cocktail (alcohol-free)",
+     "prep_min": 10,
+     "cook_min": 15,
+     "make_ahead": "Steep and chill the tea with the cloves, maple syrup and vanilla up to 3 days ahead in a covered jar in the fridge. Stir with the grape juice and balsamic over ice to order",
+     "ingredients": [
+      {
+       "q": 3,
+       "u": "",
+       "item": "black tea bags",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 300,
+       "u": "ml",
+       "item": "boiling water",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "whole cloves",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "maple syrup",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 0.5,
+       "u": "tsp",
+       "item": "vanilla extract",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 120,
+       "u": "ml",
+       "item": "red grape juice",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "balsamic vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "orange",
+       "aisle": "Produce"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "cocktail cherries",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "ice",
+       "aisle": "Frozen"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Steep the tea bags and cloves in the boiling water for 5 minutes, lift them out and stir in the maple syrup and vanilla.",
+       "min": 5
+      },
+      {
+       "text": "Chill the tea and four coupes for 15 minutes.",
+       "min": 15
+      },
+      {
+       "text": "Stir 240ml of the tea with the grape juice and balsamic over plenty of ice, one or two at a time.",
+       "min": 3
+      },
+      {
+       "text": "Strain into the coupes, squeeze a strip of orange peel over each and discard it, and drop in a cherry.",
+       "min": 2
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,826 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Sports bar barbecue wings",
+   "course": "s",
+   "prep_min": 15,
+   "cook_min": 42,
+   "make_ahead": "Toss the wings in the baking powder mix and keep uncovered in the fridge up to 1 day ahead; mix the ranch up to 2 days ahead; bake and sauce on the night",
+   "ingredients": [
+    {
+     "q": 1.2,
+     "u": "kg",
+     "item": "chicken wings",
+     "aisle": "Meat"
+    },
+    {
+     "q": 2,
+     "u": "tsp",
+     "item": "baking powder",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "smoked paprika",
+     "aisle": "Spices"
+    },
+    {
+     "q": 200,
+     "u": "ml",
+     "item": "barbecue sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "honey",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "hot sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "sour cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "mayonnaise",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "small bunch chives, chopped",
+     "aisle": "Produce"
+    },
+    {
+     "q": 0.5,
+     "u": "tsp",
+     "item": "garlic powder",
+     "aisle": "Spices"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "spring onions, sliced",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Toss the wings with the baking powder, paprika and salt.",
+     "min": 4
+    },
+    {
+     "text": "Bake on a rack at 220C, turning once.",
+     "min": 40
+    },
+    {
+     "text": "Simmer the barbecue sauce with the honey and hot sauce, toss the wings through and bake again.",
+     "min": 8
+    },
+    {
+     "text": "Mix the sour cream, mayonnaise, chives and garlic powder for the ranch.",
+     "min": 3
+    },
+    {
+     "text": "Scatter the wings with spring onion and serve with the ranch.",
+     "min": 2
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Sonny's sports bar barbecue cauliflower bites",
+     "prep_min": 11,
+     "cook_min": 40,
+     "make_ahead": "Mix the ranch up to 2 days ahead and keep chilled; the batter does not hold, so batter, bake and sauce the cauliflower on the night",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "",
+       "item": "large cauliflower, cut into florets",
+       "aisle": "Produce"
+      },
+      {
+       "q": 75,
+       "u": "g",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 125,
+       "u": "ml",
+       "item": "water",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "baking powder",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "smoked paprika",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 200,
+       "u": "ml",
+       "item": "barbecue sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "honey",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "hot sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "sour cream",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "mayonnaise",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "small bunch chives, chopped",
+       "aisle": "Produce"
+      },
+      {
+       "q": 0.5,
+       "u": "tsp",
+       "item": "garlic powder",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "spring onions, sliced",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Whisk the flour, water, baking powder, paprika and salt into a batter and toss the cauliflower through it.",
+       "min": 6
+      },
+      {
+       "text": "Spread on a lined tray and bake at 220C, turning once, until golden.",
+       "min": 30
+      },
+      {
+       "text": "Simmer the barbecue sauce with the honey and hot sauce, toss the cauliflower through and bake again.",
+       "min": 10
+      },
+      {
+       "text": "Mix the sour cream, mayonnaise, chives and garlic powder for the ranch.",
+       "min": 3
+      },
+      {
+       "text": "Scatter the cauliflower with spring onion and serve with the ranch.",
+       "min": 2
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Central Park everything bagel bites",
+   "course": "s",
+   "prep_min": 20,
+   "cook_min": 0,
+   "make_ahead": "Mix the seasoning up to 1 week ahead; beat the cream cheese and crisp the bacon up to 1 day ahead, keep chilled; toast the bagels and assemble just before serving",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "sesame seeds",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "poppy seeds",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "dried onion flakes",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 0.5,
+     "u": "tsp",
+     "item": "garlic flakes",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 0.5,
+     "u": "tsp",
+     "item": "sea salt",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "cream cheese",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "spring onions, sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "rashers bacon",
+     "aisle": "Meat"
+    },
+    {
+     "q": 12,
+     "u": "",
+     "item": "mini bagels",
+     "aisle": "Bakery"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the seeds, onion flakes, garlic flakes and salt for the seasoning.",
+     "min": 2
+    },
+    {
+     "text": "Beat the cream cheese with the spring onions until fluffy.",
+     "min": 3
+    },
+    {
+     "text": "Grill the bacon until crisp and crumble.",
+     "min": 8
+    },
+    {
+     "text": "Split and toast the bagels.",
+     "min": 4
+    },
+    {
+     "text": "Spread with the cream cheese, top with bacon and sprinkle with the seasoning.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Central Park everything bagel bites (vegetarian)",
+     "prep_min": 8,
+     "cook_min": 12,
+     "make_ahead": "Mix the seasoning up to 1 week ahead; beat the cream cheese and crisp the tofu up to 1 day ahead, keep chilled; toast the bagels and assemble just before serving",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "sesame seeds",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "poppy seeds",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "dried onion flakes",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 0.5,
+       "u": "tsp",
+       "item": "garlic flakes",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 0.5,
+       "u": "tsp",
+       "item": "sea salt",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 200,
+       "u": "g",
+       "item": "cream cheese",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "spring onions, sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "smoked tofu",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 12,
+       "u": "",
+       "item": "mini bagels",
+       "aisle": "Bakery"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Mix the seeds, onion flakes, garlic flakes and salt for the seasoning.",
+       "min": 2
+      },
+      {
+       "text": "Beat the cream cheese with the spring onions until fluffy.",
+       "min": 3
+      },
+      {
+       "text": "Crumble the smoked tofu and fry in the oil until crisp.",
+       "min": 8
+      },
+      {
+       "text": "Split and toast the bagels.",
+       "min": 4
+      },
+      {
+       "text": "Spread with the cream cheese, top with the crisp tofu and sprinkle with the seasoning.",
+       "min": 3
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Tollbooth shift cheeseburgers",
+   "course": "m",
+   "prep_min": 25,
+   "cook_min": 23,
+   "make_ahead": "Roll the mince into balls up to 1 day ahead and prep the toppings up to 4 hours ahead, keep chilled; bake the chips and cook the burgers on the night",
+   "ingredients": [
+    {
+     "q": 800,
+     "u": "g",
+     "item": "frozen crinkle-cut chips",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "frozen onion rings",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 6,
+     "u": "",
+     "item": "rashers bacon",
+     "aisle": "Meat"
+    },
+    {
+     "q": 800,
+     "u": "g",
+     "item": "beef mince",
+     "aisle": "Meat"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 8,
+     "u": "",
+     "item": "slices cheddar",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "burger buns",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "small iceberg lettuce",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "tomatoes, sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "jar dill pickles",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bottle tomato sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bottle American mustard",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "tbsp",
+     "item": "mayonnaise",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Bake the chips and onion rings at 220C until crisp.",
+     "min": 25
+    },
+    {
+     "text": "Grill the bacon.",
+     "min": 8
+    },
+    {
+     "text": "Roll the mince into balls, smash flat in a very hot pan with the vegetable oil, season and cook, then flip and top with the cheddar.",
+     "min": 8
+    },
+    {
+     "text": "Toast the buns.",
+     "min": 3
+    },
+    {
+     "text": "Set out the lettuce, tomatoes, pickles, tomato sauce, mustard and mayonnaise and let everyone build their own.",
+     "min": 4
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Tollbooth shift smashed mushroom and halloumi burgers",
+     "prep_min": 20,
+     "cook_min": 27,
+     "make_ahead": "Prep the lettuce, tomatoes and pickles up to 4 hours ahead and brush the mushrooms and haloumi with oil and paprika up to 4 hours ahead, keep chilled; cook everything on the night",
+     "ingredients": [
+      {
+       "q": 800,
+       "u": "g",
+       "item": "frozen crinkle-cut chips",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 300,
+       "u": "g",
+       "item": "frozen onion rings",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "large portobello mushrooms",
+       "aisle": "Produce"
+      },
+      {
+       "q": 250,
+       "u": "g",
+       "item": "haloumi, cut into 8 slices",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "smoked paprika",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "slices cheddar",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "burger buns",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "small iceberg lettuce",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "tomatoes, sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "jar dill pickles",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bottle tomato sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bottle American mustard",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "tbsp",
+       "item": "mayonnaise",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Bake the chips and onion rings at 220C until crisp.",
+       "min": 25
+      },
+      {
+       "text": "Brush the mushrooms and haloumi with the oil and smoked paprika.",
+       "min": 3
+      },
+      {
+       "text": "Cook the mushrooms in a very hot pan, smashing them flat with a spatula, then flip and top with the cheddar.",
+       "min": 8
+      },
+      {
+       "text": "Fry the haloumi until golden on both sides and toast the buns.",
+       "min": 7
+      },
+      {
+       "text": "Set out the lettuce, tomatoes, pickles, tomato sauce, mustard and mayonnaise and let everyone build their own.",
+       "min": 4
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Blue Jell-O ice cream sundaes",
+   "course": "w",
+   "prep_min": 25,
+   "cook_min": 180,
+   "make_ahead": "Make and set the jelly up to 1 day ahead in the fridge; cube it, whip the cream and build the sundaes on the night",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "",
+     "item": "packet blue jelly crystals",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 6,
+     "u": "",
+     "item": "plain sweet biscuits, crushed",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "l",
+     "item": "vanilla ice cream",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 150,
+     "u": "ml",
+     "item": "thickened cream, whipped",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bag gummy fish",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bottle chocolate sauce",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Make up the jelly with boiling water and pour into a shallow dish.",
+     "min": 8
+    },
+    {
+     "text": "Set the jelly in the fridge, then cut into cubes.",
+     "min": 180
+    },
+    {
+     "text": "Crush the biscuits into sand.",
+     "min": 3
+    },
+    {
+     "text": "In tall glasses layer jelly cubes, ice cream and more jelly.",
+     "min": 8
+    },
+    {
+     "text": "Top with whipped cream, biscuit sand, gummy fish and a drizzle of chocolate sauce.",
+     "min": 6
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Blue jelly ice cream sundaes (vegetarian)",
+     "prep_min": 197,
+     "cook_min": 8,
+     "make_ahead": "Make and set the agar jelly up to 1 day ahead in the fridge; cube it, whip the cream and build the sundaes on the night",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "",
+       "item": "packet vegetarian blue jelly crystals (agar set)",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 6,
+       "u": "",
+       "item": "plain sweet biscuits, crushed",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "l",
+       "item": "vanilla ice cream",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 150,
+       "u": "ml",
+       "item": "thickened cream, whipped",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bag vegetarian sour gummy lollies",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bottle chocolate sauce",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Make up the vegetarian jelly as the packet directs, bringing it to the boil, and pour into a shallow dish.",
+       "min": 8
+      },
+      {
+       "text": "Set the jelly in the fridge, then cut into cubes.",
+       "min": 180
+      },
+      {
+       "text": "Crush the biscuits into sand.",
+       "min": 3
+      },
+      {
+       "text": "In tall glasses layer jelly cubes, ice cream and more jelly.",
+       "min": 8
+      },
+      {
+       "text": "Top with whipped cream, biscuit sand, gummy lollies and a drizzle of chocolate sauce.",
+       "min": 6
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Frankenstein's chocolate malt milkshake",
+   "course": "d",
+   "prep_min": 10,
+   "cook_min": 12,
+   "make_ahead": "Chill the glasses in the freezer and whip the cream up to 2 hours ahead; blend just before serving as the shake melts fast",
+   "ingredients": [
+    {
+     "q": 600,
+     "u": "ml",
+     "item": "cold full cream milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 6,
+     "u": "",
+     "item": "scoops vanilla ice cream",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 5,
+     "u": "tbsp",
+     "item": "chocolate malt powder, plus extra to sprinkle",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "cocoa powder",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bottle chocolate sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "ml",
+     "item": "thickened cream, whipped",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Chill tall glasses in the freezer.",
+     "min": 15
+    },
+    {
+     "text": "Drizzle chocolate sauce down the inside of each glass.",
+     "min": 2
+    },
+    {
+     "text": "Blend the milk, ice cream, malt powder and cocoa until thick, then pour into the glasses.",
+     "min": 3
+    },
+    {
+     "text": "Top with whipped cream and a sprinkle of malt powder.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  }
+ ]
+}

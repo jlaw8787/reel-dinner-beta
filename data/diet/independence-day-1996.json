@@ -1,0 +1,21 @@
+{
+ "notes": {
+  "Smoky pork ribs, corn and potato salad": {
+   "veg": "Paprika rubbed mushroom ribs baked then glazed, charred corn, Dijon potato salad."
+  },
+  "Fourth of July bourbon lemonade": {
+   "af": "Fresh lemonade over crushed strawberries and blueberries, a splash of cold smoky tea."
+  },
+  "Captain Hiller's cookout cheeseburgers": {
+   "veg": "Double grilled flat mushrooms, American cheese, pickles and burger sauce on toasted brioche."
+  }
+ },
+ "text": {
+  "veg": [
+   [
+    "Captain Hiller's cookout cheeseburgers",
+    "Captain Hiller's cookout mushroom burgers"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,574 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Corn dodgers",
+   "course": "s",
+   "prep_min": 10,
+   "cook_min": 20,
+   "make_ahead": "Best served warm",
+   "ingredients": [
+    {
+     "q": 100,
+     "u": "g",
+     "item": "bacon, chopped",
+     "aisle": "Meat"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "cornmeal",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "salt",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 250,
+     "u": "ml",
+     "item": "boiling water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 40,
+     "u": "g",
+     "item": "butter, to serve",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Fry the bacon for its fat and keep the fat.",
+     "min": 8
+    },
+    {
+     "text": "Mix the cornmeal and salt with some of the fat and the boiling water.",
+     "min": 4
+    },
+    {
+     "text": "Shape into small ovals.",
+     "min": 5
+    },
+    {
+     "text": "Fry in a cast iron pan until crisp and eat warm with butter.",
+     "min": 8
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Corn dodgers (vegetarian)",
+     "prep_min": 10,
+     "cook_min": 12,
+     "make_ahead": "Best served warm",
+     "ingredients": [
+      {
+       "q": 200,
+       "u": "g",
+       "item": "cornmeal",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "salt",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 0.5,
+       "u": "tsp",
+       "item": "smoked paprika",
+       "aisle": "Spices"
+      },
+      {
+       "q": 40,
+       "u": "g",
+       "item": "butter, melted, for the dough",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 250,
+       "u": "ml",
+       "item": "boiling water",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "vegetable oil, for frying",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 40,
+       "u": "g",
+       "item": "butter, to serve",
+       "aisle": "Dairy"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Mix the cornmeal, salt and smoked paprika with the melted butter and the boiling water.",
+       "min": 5
+      },
+      {
+       "text": "Shape into small ovals.",
+       "min": 5
+      },
+      {
+       "text": "Fry in the oil in a cast iron pan until crisp.",
+       "min": 10
+      },
+      {
+       "text": "Eat warm with butter.",
+       "min": 2
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Fort Smith boarding house biscuits",
+   "course": "s",
+   "prep_min": 15,
+   "cook_min": 12,
+   "make_ahead": "Best served warm",
+   "ingredients": [
+    {
+     "q": 100,
+     "u": "g",
+     "item": "cold butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "tsp",
+     "item": "baking powder",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "salt",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 250,
+     "u": "ml",
+     "item": "buttermilk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 4,
+     "u": "tbsp",
+     "item": "golden syrup",
+     "aisle": "Pantry"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "extra butter, to serve",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 220C. Rub the butter into the flour, baking powder and salt.",
+     "min": 6
+    },
+    {
+     "text": "Stir in the buttermilk and fold a few times.",
+     "min": 4
+    },
+    {
+     "text": "Cut into rounds and bake.",
+     "min": 12
+    },
+    {
+     "text": "Serve with butter and golden syrup.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Dugout supper stew",
+   "course": "m",
+   "prep_min": 25,
+   "cook_min": 180,
+   "make_ahead": "Up to 2 days, reheat to serve",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "beef chuck, diced",
+     "aisle": "Meat"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "onions, sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "carrots, chopped",
+     "aisle": "Produce"
+    },
+    {
+     "q": 600,
+     "u": "g",
+     "item": "potatoes, chopped",
+     "aisle": "Produce"
+    },
+    {
+     "q": 750,
+     "u": "ml",
+     "item": "beef stock",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "dried thyme",
+     "aisle": "Spices"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Brown the beef in the oil in a heavy pot.",
+     "min": 15
+    },
+    {
+     "text": "Add the onions, carrots, potatoes, stock and thyme.",
+     "min": 10
+    },
+    {
+     "text": "Put the lid on and cook over low coals or at 160C until thick.",
+     "min": 180
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Campfire bean stew",
+     "prep_min": 25,
+     "cook_min": 75,
+     "make_ahead": "Up to 2 days, reheat to serve",
+     "ingredients": [
+      {
+       "q": 800,
+       "u": "g",
+       "item": "cans borlotti beans, drained",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 300,
+       "u": "g",
+       "item": "mushrooms, halved",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "onions, sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "carrots, chopped",
+       "aisle": "Produce"
+      },
+      {
+       "q": 600,
+       "u": "g",
+       "item": "potatoes, chopped",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "tomato paste",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 750,
+       "u": "ml",
+       "item": "vegetable stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "dried thyme",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "smoked paprika",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Brown the mushrooms in the oil in a heavy pot.",
+       "min": 10
+      },
+      {
+       "text": "Add the onions and cook until soft, then stir in the tomato paste and smoked paprika.",
+       "min": 8
+      },
+      {
+       "text": "Add the carrots, potatoes, beans, stock and thyme.",
+       "min": 7
+      },
+      {
+       "text": "Put the lid on and cook over low coals or at 160C until thick.",
+       "min": 75
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Mattie's hard-bargain molasses cookies",
+   "course": "w",
+   "prep_min": 25,
+   "cook_min": 10,
+   "make_ahead": "Up to 3 days, airtight",
+   "ingredients": [
+    {
+     "q": 170,
+     "u": "g",
+     "item": "butter, softened",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "brown sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "egg",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 80,
+     "u": "ml",
+     "item": "molasses",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tsp",
+     "item": "bicarbonate of soda",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tsp",
+     "item": "ground ginger",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "ground cinnamon",
+     "aisle": "Spices"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "caster sugar, for rolling",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 180C and line trays.",
+     "min": 3
+    },
+    {
+     "text": "Beat the butter and brown sugar, add the egg and molasses.",
+     "min": 7
+    },
+    {
+     "text": "Mix in the flour, bicarb, ginger and cinnamon.",
+     "min": 5
+    },
+    {
+     "text": "Roll into 24 balls and coat in caster sugar.",
+     "min": 10
+    },
+    {
+     "text": "Bake until cracked on top.",
+     "min": 10
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Rooster's bourbon hot toddy",
+   "course": "d",
+   "prep_min": 5,
+   "cook_min": 0,
+   "make_ahead": "Nothing to cook ahead; cut the lemon wheels and stud them with cloves up to 1 day ahead, then build each mug to order",
+   "ingredients": [
+    {
+     "q": 4,
+     "u": "tbsp",
+     "item": "honey",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon",
+     "aisle": "Produce"
+    },
+    {
+     "q": 180,
+     "u": "ml",
+     "item": "bourbon",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 600,
+     "u": "ml",
+     "item": "just boiled water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "cinnamon sticks",
+     "aisle": "Spices"
+    },
+    {
+     "q": 12,
+     "u": "",
+     "item": "whole cloves",
+     "aisle": "Spices"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Put honey and lemon juice in each of 4 mugs.",
+     "min": 2
+    },
+    {
+     "text": "Add bourbon to each and top with just boiled water.",
+     "min": 2
+    },
+    {
+     "text": "Drop in a cinnamon stick and a lemon wheel studded with cloves. For Mattie use hot apple juice in place of the bourbon and water.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Rooster's smoky honey tea",
+     "prep_min": 5,
+     "cook_min": 5,
+     "make_ahead": "Brew the smoky tea up to 1 day ahead and keep chilled, then reheat to steaming; build each mug to order",
+     "ingredients": [
+      {
+       "q": 4,
+       "u": "tbsp",
+       "item": "honey",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "lemon",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "smoked black tea bags",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 600,
+       "u": "ml",
+       "item": "just boiled water",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "cinnamon sticks",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 12,
+       "u": "",
+       "item": "whole cloves",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Steep the tea bags in the just boiled water for 4 minutes and lift out.",
+       "min": 4
+      },
+      {
+       "text": "Put honey and lemon juice in each of 4 mugs.",
+       "min": 2
+      },
+      {
+       "text": "Top with the hot smoky tea and stir.",
+       "min": 1
+      },
+      {
+       "text": "Drop in a cinnamon stick and a lemon wheel studded with cloves.",
+       "min": 3
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

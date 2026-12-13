@@ -1,0 +1,716 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Iceberg Lounge salmon rye and spiced olives",
+   "course": "s",
+   "prep_min": 8,
+   "cook_min": 5,
+   "make_ahead": "Warm the olives with the peel and chilli up to 3 days ahead, kept chilled; top the rye just before serving so it stays firm",
+   "ingredients": [
+    {
+     "q": 4,
+     "u": "",
+     "item": "slices rye bread",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 100,
+     "u": "ml",
+     "item": "crème fraîche",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "smoked salmon",
+     "aisle": "Deli"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "green olives",
+     "aisle": "Deli"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "orange, peel only",
+     "aisle": "Produce"
+    },
+    {
+     "q": 0.25,
+     "u": "tsp",
+     "item": "chilli flakes",
+     "aisle": "Spices"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cut the rye into small squares, spread with crème fraîche and top each with a fold of smoked salmon.",
+     "min": 8
+    },
+    {
+     "text": "Warm the olives in a pan with strips of orange peel and chilli flakes.",
+     "min": 3
+    },
+    {
+     "text": "Serve both on a dark board.",
+     "min": 2
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Iceberg Lounge beetroot rye and spiced olives",
+     "prep_min": 8,
+     "cook_min": 5,
+     "make_ahead": "Spiced olives up to 3 days ahead and the beetroot sliced up to 1 day ahead, both chilled; top the rye on the night",
+     "ingredients": [
+      {
+       "q": 4,
+       "u": "",
+       "item": "slices rye bread",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 100,
+       "u": "ml",
+       "item": "crème fraîche",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "large cooked beetroot, very thinly sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 300,
+       "u": "g",
+       "item": "green olives",
+       "aisle": "Deli"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "orange, peel only",
+       "aisle": "Produce"
+      },
+      {
+       "q": 0.25,
+       "u": "tsp",
+       "item": "chilli flakes",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Cut the rye into small squares, spread with crème fraîche and top each with a fold of beetroot.",
+       "min": 8
+      },
+      {
+       "text": "Warm the olives in a pan with strips of orange peel and chilli flakes.",
+       "min": 3
+      },
+      {
+       "text": "Serve both on a dark board.",
+       "min": 2
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Riddler's question mark pretzels",
+   "course": "s",
+   "prep_min": 72,
+   "cook_min": 15,
+   "make_ahead": "Best fresh, up to 1 day",
+   "ingredients": [
+    {
+     "q": 500,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 7,
+     "u": "g",
+     "item": "dried yeast",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 0.25,
+     "u": "tsp",
+     "item": "sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 300,
+     "u": "ml",
+     "item": "warm water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "bicarb soda",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "rock salt",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "tbsp",
+     "item": "yellow mustard",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the flour, yeast, sugar and warm water into a dough.",
+     "min": 10
+    },
+    {
+     "text": "Rest until doubled.",
+     "min": 60
+    },
+    {
+     "text": "Roll into ropes and shape into question marks.",
+     "min": 5
+    },
+    {
+     "text": "Dip in boiling water with bicarb soda, sprinkle with rock salt and bake at 220C. Serve warm with the yellow mustard for dipping.",
+     "min": 12
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Rainy Gotham beef stew",
+   "course": "m",
+   "prep_min": 15,
+   "cook_min": 195,
+   "make_ahead": "Up to 2 days, reheats well",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "beef chuck, diced",
+     "aisle": "Meat"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "brown onions, sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 375,
+     "u": "ml",
+     "item": "stout",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "thyme sprigs",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "potatoes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Brown the beef in batches.",
+     "min": 15
+    },
+    {
+     "text": "Add the onions and soften, then pour in the stout and enough water to cover.",
+     "min": 5
+    },
+    {
+     "text": "Add the thyme, cover and simmer gently until tender.",
+     "min": 160
+    },
+    {
+     "text": "Boil the potatoes, mash with plenty of butter and serve the stew on top.",
+     "min": 30
+    }
+   ],
+   "veg": false,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Rainy Gotham beef stew",
+     "prep_min": 15,
+     "cook_min": 195,
+     "make_ahead": "Up to 2 days, reheats well",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "beef chuck, diced",
+       "aisle": "Meat"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "brown onions, sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 375,
+       "u": "ml",
+       "item": "beef stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "instant coffee",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "thyme sprigs",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "potatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Brown the beef in batches.",
+       "min": 15
+      },
+      {
+       "text": "Add the onions and soften, then pour in the stock, stir in the coffee and add enough water to cover.",
+       "min": 5
+      },
+      {
+       "text": "Add the thyme, cover and simmer gently until tender.",
+       "min": 160
+      },
+      {
+       "text": "Boil the potatoes, mash with plenty of butter and serve the stew on top.",
+       "min": 30
+      }
+     ]
+    },
+    "veg": {
+     "n": "Rainy Gotham mushroom stew",
+     "prep_min": 15,
+     "cook_min": 73,
+     "make_ahead": "Up to 2 days, reheats well",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "mixed mushrooms, thickly sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "brown onions, sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 375,
+       "u": "ml",
+       "item": "stout",
+       "aisle": "Bottle shop"
+      },
+      {
+       "q": 500,
+       "u": "ml",
+       "item": "mushroom stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 400,
+       "u": "g",
+       "item": "can butter beans, drained",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "thyme sprigs",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "potatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Brown the mushrooms in the oil in batches.",
+       "min": 15
+      },
+      {
+       "text": "Add the onions and soften, stir in the flour, then pour in the stout and stock.",
+       "min": 8
+      },
+      {
+       "text": "Add the soy sauce, butter beans and thyme and simmer gently until thick and glossy.",
+       "min": 35
+      },
+      {
+       "text": "Boil the potatoes, mash with plenty of butter and serve the stew on top.",
+       "min": 30
+      }
+     ],
+     "af": false
+    },
+    "veg_af": {
+     "n": "Rainy Gotham mushroom stew",
+     "prep_min": 15,
+     "cook_min": 73,
+     "make_ahead": "Up to 2 days, reheats well",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "mixed mushrooms, thickly sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "brown onions, sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "malt vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "brown sugar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 875,
+       "u": "ml",
+       "item": "mushroom stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 400,
+       "u": "g",
+       "item": "can butter beans, drained",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "thyme sprigs",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "potatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Brown the mushrooms in the oil in batches.",
+       "min": 15
+      },
+      {
+       "text": "Add the onions and soften, stir in the flour, then pour in the stock, vinegar and brown sugar.",
+       "min": 8
+      },
+      {
+       "text": "Add the soy sauce, butter beans and thyme and simmer gently until thick and glossy.",
+       "min": 35
+      },
+      {
+       "text": "Boil the potatoes, mash with plenty of butter and serve the stew on top.",
+       "min": 30
+      }
+     ]
+    }
+   }
+  },
+  {
+   "n": "Flood night chocolate pots",
+   "course": "w",
+   "prep_min": 16,
+   "cook_min": 245,
+   "make_ahead": "Up to 1 day, keep chilled",
+   "ingredients": [
+    {
+     "q": 300,
+     "u": "ml",
+     "item": "cream, for the pots",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "dark chocolate, chopped",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "egg yolks",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 300,
+     "u": "ml",
+     "item": "cream, whipped, to serve",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "honeycomb, crushed",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the cream for the pots until steaming and pour over the chocolate.",
+     "min": 10
+    },
+    {
+     "text": "Whisk the yolks with the sugar and stir through until glossy.",
+     "min": 5
+    },
+    {
+     "text": "Pour into small glasses.",
+     "min": 3
+    },
+    {
+     "text": "Chill for 4 hours.",
+     "min": 240
+    },
+    {
+     "text": "Top with whipped cream and crushed honeycomb just before serving.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Batmobile chase espresso martini",
+   "course": "d",
+   "prep_min": 7,
+   "cook_min": 15,
+   "make_ahead": "Brew and chill the coffee up to 1 day ahead in the fridge; shake each drink to order with ice",
+   "ingredients": [
+    {
+     "q": 160,
+     "u": "ml",
+     "item": "vodka",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 80,
+     "u": "ml",
+     "item": "coffee liqueur",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 160,
+     "u": "ml",
+     "item": "strong coffee (4 espresso shots)",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 40,
+     "u": "ml",
+     "item": "sugar syrup",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 12,
+     "u": "",
+     "item": "coffee beans",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bag ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Brew the coffee and cool, and chill the martini glasses.",
+     "min": 10
+    },
+    {
+     "text": "For each drink, measure 40ml vodka, 20ml coffee liqueur, 40ml strong coffee and 10ml sugar syrup into a shaker.",
+     "min": 2
+    },
+    {
+     "text": "Shake each drink very hard with ice for 15 seconds.",
+     "min": 10
+    },
+    {
+     "text": "Strain into a glass and float three coffee beans on top.",
+     "min": 0
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Iceberg Lounge espresso shaker",
+     "prep_min": 7,
+     "cook_min": 15,
+     "make_ahead": "Brew the coffee up to 1 day ahead and keep it chilled; shake to order so the foam is thick",
+     "ingredients": [
+      {
+       "q": 240,
+       "u": "ml",
+       "item": "strong coffee (6 espresso shots)",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 60,
+       "u": "ml",
+       "item": "sugar syrup",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "vanilla extract",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 12,
+       "u": "",
+       "item": "coffee beans",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bag ice",
+       "aisle": "Frozen"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Brew the coffee and cool, and chill the martini glasses.",
+       "min": 10
+      },
+      {
+       "text": "For each drink, measure 60ml strong coffee, 15ml sugar syrup and a few drops of vanilla into a shaker.",
+       "min": 2
+      },
+      {
+       "text": "Shake each drink very hard with ice for 15 seconds to build a thick foam.",
+       "min": 10
+      },
+      {
+       "text": "Strain into a glass and float three coffee beans on top.",
+       "min": 0
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,603 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Sushi rolls",
+   "course": "s",
+   "prep_min": 35,
+   "cook_min": 35,
+   "make_ahead": "Up to 3 hours, keep chilled",
+   "ingredients": [
+    {
+     "q": 300,
+     "u": "g",
+     "item": "sushi rice",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "rice vinegar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "nori sheets",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "sashimi salmon",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "avocado",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "Lebanese cucumber",
+     "aisle": "Produce"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "soy sauce, to serve",
+     "aisle": "Pantry"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "pickled ginger, to serve",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rinse and cook the rice, then season with the vinegar and sugar and cool.",
+     "min": 35
+    },
+    {
+     "text": "Slice the salmon, avocado and cucumber into strips.",
+     "min": 12
+    },
+    {
+     "text": "Spread rice over the nori, lay the fillings along each and roll tight.",
+     "min": 15
+    },
+    {
+     "text": "Slice with a wet knife and serve with soy and pickled ginger.",
+     "min": 8
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Harryhausen's tofu sushi rolls",
+     "prep_min": 29,
+     "cook_min": 45,
+     "make_ahead": "Up to 3 hours, keep chilled",
+     "ingredients": [
+      {
+       "q": 300,
+       "u": "g",
+       "item": "sushi rice",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "rice vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "caster sugar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "nori sheets",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 200,
+       "u": "g",
+       "item": "firm tofu",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "avocado",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "Lebanese cucumber",
+       "aisle": "Produce"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "soy sauce, plus extra to serve",
+       "aisle": "Pantry"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "pickled ginger, to serve",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Rinse and cook the rice, then season with the vinegar and sugar and cool.",
+       "min": 35
+      },
+      {
+       "text": "Cut the tofu into long strips, fry in the oil until golden, then splash with a little soy and cool.",
+       "min": 10
+      },
+      {
+       "text": "Slice the avocado and cucumber into strips.",
+       "min": 6
+      },
+      {
+       "text": "Spread rice over the nori, lay the fillings along each and roll tight.",
+       "min": 15
+      },
+      {
+       "text": "Slice with a wet knife and serve with soy and pickled ginger.",
+       "min": 8
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Harryhausen's vegetable gyoza",
+   "course": "s",
+   "prep_min": 36,
+   "cook_min": 12,
+   "make_ahead": "Fold up to 4 hours ahead and keep on a floured tray in the fridge, or freeze; cook from cold",
+   "ingredients": [
+    {
+     "q": 250,
+     "u": "g",
+     "item": "Chinese cabbage, finely shredded",
+     "aisle": "Produce"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "shiitake mushrooms, finely chopped",
+     "aisle": "Produce"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "spring onions, sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "ginger, grated",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "garlic cloves, crushed",
+     "aisle": "Produce"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "soy sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tsp",
+     "item": "sesame oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 24,
+     "u": "",
+     "item": "round gyoza wrappers",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "rice vinegar",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Salt the cabbage, leave 10 minutes, then squeeze out the water.",
+     "min": 12
+    },
+    {
+     "text": "Mix the cabbage, mushrooms, spring onions, ginger, garlic, 1 tbsp soy sauce and the sesame oil.",
+     "min": 4
+    },
+    {
+     "text": "Put a teaspoon of filling on each wrapper, wet the edge and pleat it closed.",
+     "min": 20
+    },
+    {
+     "text": "Fry the gyoza flat side down in the oil for 2 minutes, add 80ml water, cover and steam 4 minutes, then uncover until crisp again.",
+     "min": 10
+    },
+    {
+     "text": "Mix the rest of the soy sauce with the rice vinegar for dipping.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Yeti's lemon snow cones",
+   "course": "w",
+   "prep_min": 10,
+   "cook_min": 35,
+   "make_ahead": "Syrup up to 3 days",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "ice",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "lemons",
+     "aisle": "Produce"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "ml",
+     "item": "water",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Simmer the sugar, water, lemon juice and zest.",
+     "min": 5
+    },
+    {
+     "text": "Chill the syrup.",
+     "min": 30
+    },
+    {
+     "text": "Crush or shave the ice, pack into four cups and pour the syrup over. Eat fast before it melts.",
+     "min": 10
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Teriyaki chicken",
+   "course": "m",
+   "prep_min": 10,
+   "cook_min": 93,
+   "make_ahead": "Marinate the chicken in the fridge up to 1 day ahead; grill and glaze on the night",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "chicken thighs",
+     "aisle": "Meat"
+    },
+    {
+     "q": 60,
+     "u": "ml",
+     "item": "soy sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 60,
+     "u": "ml",
+     "item": "honey",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 60,
+     "u": "ml",
+     "item": "chicken stock",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "jasmine rice",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch bok choy",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the soy, honey, chicken stock and sugar and marinate the chicken.",
+     "min": 10
+    },
+    {
+     "text": "Marinate in the fridge.",
+     "min": 60
+    },
+    {
+     "text": "Grill the chicken until charred and cooked through.",
+     "min": 18
+    },
+    {
+     "text": "Reduce the marinade to a glaze and brush over. Cook the rice and steam the bok choy.",
+     "min": 15
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Teriyaki tofu",
+     "prep_min": 10,
+     "cook_min": 57,
+     "make_ahead": "Marinate the tofu in the fridge up to 1 day ahead; grill or pan fry on the night",
+     "ingredients": [
+      {
+       "q": 600,
+       "u": "g",
+       "item": "firm tofu (2 blocks)",
+       "aisle": "Produce"
+      },
+      {
+       "q": 60,
+       "u": "ml",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 60,
+       "u": "ml",
+       "item": "honey",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 60,
+       "u": "ml",
+       "item": "vegetable stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "caster sugar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "cornflour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 300,
+       "u": "g",
+       "item": "jasmine rice",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bunch bok choy",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Press the tofu between paper towel and cut into thick slabs. Mix the soy, honey, vegetable stock and sugar and pour over the tofu.",
+       "min": 10
+      },
+      {
+       "text": "Marinate in the fridge.",
+       "min": 30
+      },
+      {
+       "text": "Lift out the tofu, dust with cornflour and grill or pan fry in the oil until charred and crisp.",
+       "min": 12
+      },
+      {
+       "text": "Reduce the marinade to a glaze and brush over. Cook the rice and steam the bok choy.",
+       "min": 15
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Boo's raspberry jam thumbprint cookies",
+   "course": "w",
+   "prep_min": 22,
+   "cook_min": 29,
+   "make_ahead": "Up to 3 days in a tin",
+   "ingredients": [
+    {
+     "q": 125,
+     "u": "g",
+     "item": "soft butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "egg yolk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 0.5,
+     "u": "tsp",
+     "item": "vanilla extract",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 180,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "raspberry jam",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "icing sugar",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Beat the butter and sugar until pale, add the yolk and vanilla, then mix in the flour.",
+     "min": 12
+    },
+    {
+     "text": "Roll into 20 balls, place on a lined tray and press a deep hole in each. Fill with jam.",
+     "min": 10
+    },
+    {
+     "text": "Bake at 180C.",
+     "min": 14
+    },
+    {
+     "text": "Cool on the tray and dust with icing sugar.",
+     "min": 15
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Scream canister pineapple slushie",
+   "course": "d",
+   "prep_min": 8,
+   "cook_min": 2,
+   "make_ahead": "Chop the mango and juice the lemons up to 1 day ahead and keep chilled; blend with the ice and add the sherbet just before serving",
+   "ingredients": [
+    {
+     "q": 600,
+     "u": "ml",
+     "item": "pineapple juice",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "mango",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "lemons",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "cup",
+     "item": "ice",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "lemon sherbet",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Chop the mango and juice the lemons.",
+     "min": 6
+    },
+    {
+     "text": "Blend the pineapple juice, mango, lemon juice and ice until thick and slushy.",
+     "min": 2
+    },
+    {
+     "text": "Pour into four clear glasses and sprinkle sherbet over each so it fizzes. Serve straight away with spoon straws.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  }
+ ]
+}

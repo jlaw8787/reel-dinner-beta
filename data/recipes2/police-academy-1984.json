@@ -1,0 +1,733 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Mess hall cornbread",
+   "course": "s",
+   "prep_min": 15,
+   "cook_min": 25,
+   "make_ahead": "Bake up to 1 day ahead and wrap once cool; warm in the oven for 10 minutes before serving",
+   "ingredients": [
+    {
+     "q": 150,
+     "u": "g",
+     "item": "cornmeal",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tsp",
+     "item": "baking powder",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 250,
+     "u": "ml",
+     "item": "buttermilk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "butter, melted, for the batter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 20,
+     "u": "g",
+     "item": "butter, to grease the pan",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 40,
+     "u": "g",
+     "item": "butter, to serve",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Grease a cast iron pan with the butter and heat it in a 200C oven.",
+     "min": 10
+    },
+    {
+     "text": "Whisk the cornmeal, plain flour, caster sugar and baking powder with the buttermilk, eggs and melted butter.",
+     "min": 5
+    },
+    {
+     "text": "Pour into the hot pan and bake.",
+     "min": 20
+    },
+    {
+     "text": "Serve warm with butter.",
+     "min": 0
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Mess hall chicken noodle soup",
+   "course": "s",
+   "prep_min": 10,
+   "cook_min": 33,
+   "make_ahead": "Make the broth a day ahead; add the noodles on the day",
+   "ingredients": [
+    {
+     "q": 400,
+     "u": "g",
+     "item": "chicken thighs",
+     "aisle": "Meat"
+    },
+    {
+     "q": 1.5,
+     "u": "l",
+     "item": "chicken stock",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "carrots, sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "celery sticks, sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "brown onion, diced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "dried egg noodles",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch parsley",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Soften the onion, carrot and celery in a little oil.",
+     "min": 8
+    },
+    {
+     "text": "Add the stock and chicken and simmer until the chicken is cooked. Lift it out and shred.",
+     "min": 25
+    },
+    {
+     "text": "Add the noodles and simmer until tender.",
+     "min": 8
+    },
+    {
+     "text": "Return the chicken, season and scatter with parsley.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": true
+  },
+  {
+   "n": "Mess hall meatloaf",
+   "course": "m",
+   "prep_min": 20,
+   "cook_min": 72,
+   "make_ahead": "Mix and shape the meatloaf up to 1 day ahead in the tin, covered in the fridge; bake and make the mash on the night",
+   "ingredients": [
+    {
+     "q": 500,
+     "u": "g",
+     "item": "beef mince",
+     "aisle": "Meat"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "pork mince",
+     "aisle": "Meat"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "breadcrumbs",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "egg",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "onion",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "Worcestershire sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 80,
+     "u": "ml",
+     "item": "tomato sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "brown sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "potatoes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 100,
+     "u": "ml",
+     "item": "milk",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the mince, breadcrumbs, egg, grated onion and Worcestershire.",
+     "min": 12
+    },
+    {
+     "text": "Press into a loaf tin and glaze with tomato sauce mixed with brown sugar.",
+     "min": 5
+    },
+    {
+     "text": "Bake at 180C.",
+     "min": 60
+    },
+    {
+     "text": "Boil the potatoes while the meatloaf bakes.",
+     "min": 0
+    },
+    {
+     "text": "Rest the meatloaf, mash the potatoes with butter and milk and serve thick slices.",
+     "min": 15
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Mess hall lentil and mushroom loaf",
+     "prep_min": 25,
+     "cook_min": 60,
+     "make_ahead": "Bake the loaf up to 1 day ahead until firm, then cool and keep chilled; reheat slices and make the mash on the night",
+     "ingredients": [
+      {
+       "q": 800,
+       "u": "g",
+       "item": "cans brown lentils, drained",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 300,
+       "u": "g",
+       "item": "mushrooms, finely chopped",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 80,
+       "u": "g",
+       "item": "breadcrumbs",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "eggs",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "onion",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 80,
+       "u": "ml",
+       "item": "tomato sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "brown sugar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "potatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 50,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 100,
+       "u": "ml",
+       "item": "milk",
+       "aisle": "Dairy"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Grate the onion and fry with the mushrooms in the oil until dry.",
+       "min": 12
+      },
+      {
+       "text": "Roughly mash the lentils and mix with the mushrooms, breadcrumbs, eggs and soy sauce.",
+       "min": 8
+      },
+      {
+       "text": "Press into a lined loaf tin and glaze with the tomato sauce mixed with brown sugar.",
+       "min": 5
+      },
+      {
+       "text": "Bake at 180C until firm. Boil the potatoes while it bakes.",
+       "min": 50
+      },
+      {
+       "text": "Rest the loaf, mash the potatoes with butter and milk and serve thick slices.",
+       "min": 10
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Hightower's chicken parmigiana",
+   "course": "m",
+   "prep_min": 30,
+   "cook_min": 40,
+   "make_ahead": "Crumb the chicken and make the napoli up to 1 day ahead in the fridge",
+   "ingredients": [
+    {
+     "q": 2,
+     "u": "",
+     "item": "large chicken breasts",
+     "aisle": "Meat"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "panko breadcrumbs",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 200,
+     "u": "ml",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 400,
+     "u": "g",
+     "item": "tinned crushed tomatoes",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "garlic cloves",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "dried oregano",
+     "aisle": "Spices"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "mozzarella, grated",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "frozen chips",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "rocket",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "olive oil",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Simmer the tomatoes with the crushed garlic, oregano and a pinch of salt for 10 minutes until thick.",
+     "min": 10
+    },
+    {
+     "text": "Slice each breast in half through the middle and flatten. Dip in flour, then beaten egg, then panko.",
+     "min": 12
+    },
+    {
+     "text": "Bake the chips at 220C for 25 minutes.",
+     "min": 30
+    },
+    {
+     "text": "Shallow fry the chicken in the vegetable oil for 3 minutes a side until golden.",
+     "min": 10
+    },
+    {
+     "text": "Spoon the napoli over the chicken, cover with mozzarella and grill for 5 minutes until bubbling.",
+     "min": 8
+    },
+    {
+     "text": "Dress the rocket with the olive oil and lemon and serve with the parmigiana and chips.",
+     "min": 2
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Hightower's eggplant parmigiana",
+     "prep_min": 30,
+     "cook_min": 40,
+     "make_ahead": "Crumb the eggplant and make the napoli up to 1 day ahead in the fridge",
+     "ingredients": [
+      {
+       "q": 2,
+       "u": "",
+       "item": "large eggplants",
+       "aisle": "Produce"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "eggs",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "panko breadcrumbs",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 200,
+       "u": "ml",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 400,
+       "u": "g",
+       "item": "tinned crushed tomatoes",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "garlic cloves",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "dried oregano",
+       "aisle": "Spices"
+      },
+      {
+       "q": 200,
+       "u": "g",
+       "item": "mozzarella, grated",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "frozen chips",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "rocket",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "lemon",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Simmer the tomatoes with the crushed garlic, oregano and a pinch of salt for 10 minutes until thick.",
+       "min": 10
+      },
+      {
+       "text": "Slice the eggplants into thick rounds, salt them, then dip in flour, beaten egg and panko.",
+       "min": 12
+      },
+      {
+       "text": "Bake the chips at 220C for 25 minutes.",
+       "min": 30
+      },
+      {
+       "text": "Shallow fry the eggplant in the vegetable oil for 3 minutes a side until golden and soft.",
+       "min": 12
+      },
+      {
+       "text": "Spoon the napoli over, cover with mozzarella and grill for 5 minutes until bubbling.",
+       "min": 8
+      },
+      {
+       "text": "Dress the rocket with the olive oil and lemon and serve with the parmigiana and chips.",
+       "min": 2
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Graduation cake",
+   "course": "w",
+   "prep_min": 45,
+   "cook_min": 70,
+   "make_ahead": "Up to 2 days, airtight",
+   "ingredients": [
+    {
+     "q": 200,
+     "u": "g",
+     "item": "butter, softened, for the cake",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "self-raising flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 125,
+     "u": "ml",
+     "item": "milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "butter, softened, for the icing",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 350,
+     "u": "g",
+     "item": "icing sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "drops blue food colouring",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 175C and line a slab tin. Beat the butter and sugar, add the eggs, then fold in the flour and milk.",
+     "min": 15
+    },
+    {
+     "text": "Bake.",
+     "min": 30
+    },
+    {
+     "text": "Cool the cake completely.",
+     "min": 40
+    },
+    {
+     "text": "Beat the butter with the icing sugar and tint blue.",
+     "min": 10
+    },
+    {
+     "text": "Spread on the cake.",
+     "min": 8
+    },
+    {
+     "text": "Pipe a badge and the word Graduates in blue.",
+     "min": 12
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Mess hall blue lemonade",
+   "course": "d",
+   "prep_min": 10,
+   "cook_min": 0,
+   "make_ahead": "Make up to 1 day ahead and keep chilled",
+   "ingredients": [
+    {
+     "q": 6,
+     "u": "",
+     "item": "lemons",
+     "aisle": "Produce"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "l",
+     "item": "cold water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "drops blue food colouring",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "maraschino cherries",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Juice 5 lemons and stir with the sugar until it dissolves.",
+     "min": 5
+    },
+    {
+     "text": "Add the cold water and colouring.",
+     "min": 2
+    },
+    {
+     "text": "Pour over ice with a wheel of the last lemon and a cherry.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": true
+  }
+ ]
+}

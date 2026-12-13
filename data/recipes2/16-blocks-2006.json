@@ -1,0 +1,597 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Salt and vinegar pork crackling",
+   "course": "s",
+   "prep_min": 20,
+   "cook_min": 745,
+   "make_ahead": "Up to 1 day, re-crisp in a hot oven",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "boneless pork belly, skin on",
+     "aisle": "Meat"
+    },
+    {
+     "q": 4,
+     "u": "tsp",
+     "item": "malt vinegar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "salt",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "flaky sea salt",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "jar pickled onions",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "hot English mustard",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Score the skin of the pork belly, pat dry and refrigerate uncovered overnight to dry it out.",
+     "min": 600
+    },
+    {
+     "text": "Rub the skin with 1 tbsp of the malt vinegar, then the salt.",
+     "min": 5
+    },
+    {
+     "text": "Roast skin up at 160C.",
+     "min": 90
+    },
+    {
+     "text": "Raise to 240C and roast until puffed and crackling.",
+     "min": 25
+    },
+    {
+     "text": "Rest, then cut into bite-sized pieces.",
+     "min": 10
+    },
+    {
+     "text": "Sprinkle with the flaky salt mixed with the last 1 tsp of malt vinegar. Serve with pickled onions and hot mustard.",
+     "min": 15
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Salt and vinegar rice paper crackling",
+     "prep_min": 10,
+     "cook_min": 18,
+     "make_ahead": "Up to 4 hours in an airtight container",
+     "ingredients": [
+      {
+       "q": 12,
+       "u": "",
+       "item": "rice paper sheets",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "l",
+       "item": "neutral oil, for frying",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "tsp",
+       "item": "malt vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "salt",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "flaky sea salt",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "jar pickled onions",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "hot English mustard",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Break the rice paper into palm-sized pieces.",
+       "min": 5
+      },
+      {
+       "text": "Heat the oil to 190C and fry a few pieces at a time for a few seconds until puffed and white, then drain on paper towel.",
+       "min": 15
+      },
+      {
+       "text": "While still hot, flick over 1 tbsp of the malt vinegar with your fingertips and dust with the salt.",
+       "min": 3
+      },
+      {
+       "text": "Sprinkle with the flaky salt mixed with the last 1 tsp of malt vinegar. Serve with pickled onions and hot mustard.",
+       "min": 5
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Chinatown dumplings",
+   "course": "s",
+   "prep_min": 8,
+   "cook_min": 15,
+   "make_ahead": "Mix the dipping sauce up to 2 days ahead and keep it chilled; fry the dumplings straight from frozen just before serving",
+   "ingredients": [
+    {
+     "q": 24,
+     "u": "",
+     "item": "frozen pork dumplings",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 120,
+     "u": "ml",
+     "item": "water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "soy sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "black vinegar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "ginger, cut into fine matchsticks",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the soy, black vinegar and ginger for dipping.",
+     "min": 5
+    },
+    {
+     "text": "Fry the dumplings flat side down in oil.",
+     "min": 2
+    },
+    {
+     "text": "Add the water, cover and steam.",
+     "min": 4
+    },
+    {
+     "text": "Uncover and fry again until crisp underneath.",
+     "min": 4
+    },
+    {
+     "text": "Serve straight from the pan with the dip.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Chinatown dumplings (vegetarian)",
+     "prep_min": 8,
+     "cook_min": 10,
+     "make_ahead": "Make the dip up to 3 days ahead in a jar in the fridge; cook the dumplings from frozen on the night, they are best hot and crisp",
+     "ingredients": [
+      {
+       "q": 24,
+       "u": "",
+       "item": "frozen vegetable dumplings",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 120,
+       "u": "ml",
+       "item": "water",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "black vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "ginger, cut into fine matchsticks",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Mix the soy, black vinegar and ginger for dipping.",
+       "min": 5
+      },
+      {
+       "text": "Fry the dumplings flat side down in oil.",
+       "min": 2
+      },
+      {
+       "text": "Add the water, cover and steam.",
+       "min": 4
+      },
+      {
+       "text": "Uncover and fry again until crisp underneath.",
+       "min": 4
+      },
+      {
+       "text": "Serve straight from the pan with the dip.",
+       "min": 3
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Chopped cheese",
+   "course": "m",
+   "prep_min": 15,
+   "cook_min": 5,
+   "make_ahead": "Dice the onion and slice the tomato and lettuce up to 1 day ahead, keep chilled; cook the mince just before serving",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "",
+     "item": "brown onion, diced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 600,
+     "u": "g",
+     "item": "beef mince",
+     "aisle": "Meat"
+    },
+    {
+     "q": 6,
+     "u": "",
+     "item": "slices American cheese",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "hero rolls",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 0.5,
+     "u": "",
+     "item": "iceberg lettuce, shredded",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "tomatoes, sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "mayonnaise",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "salt and pepper, to taste",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Fry the onion in the oil on a hot griddle until soft.",
+     "min": 5
+    },
+    {
+     "text": "Add the mince and chop it up with a spatula as it browns, seasoning well with salt and pepper.",
+     "min": 8
+    },
+    {
+     "text": "Lay the cheese on top and chop through until melted.",
+     "min": 2
+    },
+    {
+     "text": "Toast the rolls. Pile in the meat with lettuce, tomato and mayonnaise.",
+     "min": 5
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Chopped cheese (vegetarian)",
+     "prep_min": 15,
+     "cook_min": 5,
+     "make_ahead": "Chop the onion and prep the salad up to 1 day ahead, keep chilled; brown the mince and melt the cheese on the night",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "",
+       "item": "brown onion, diced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 600,
+       "u": "g",
+       "item": "plant-based mince",
+       "aisle": "Produce"
+      },
+      {
+       "q": 6,
+       "u": "",
+       "item": "slices American cheese",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "hero rolls",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 0.5,
+       "u": "",
+       "item": "iceberg lettuce, shredded",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "tomatoes, sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 80,
+       "u": "g",
+       "item": "mayonnaise",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "salt and pepper, to taste",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Fry the onion in the oil on a hot griddle until soft.",
+       "min": 5
+      },
+      {
+       "text": "Add the plant-based mince and chop it up with a spatula as it browns, seasoning well with salt and pepper.",
+       "min": 8
+      },
+      {
+       "text": "Lay the cheese on top and chop through until melted.",
+       "min": 2
+      },
+      {
+       "text": "Toast the rolls. Pile in the filling with the lettuce, tomato and mayonnaise.",
+       "min": 5
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Eddie's birthday cake",
+   "course": "w",
+   "prep_min": 40,
+   "cook_min": 65,
+   "make_ahead": "Up to 1 day, keep covered",
+   "ingredients": [
+    {
+     "q": 350,
+     "u": "g",
+     "item": "butter, softened",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 220,
+     "u": "g",
+     "item": "self-raising flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "cocoa",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 120,
+     "u": "ml",
+     "item": "milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "icing sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "pack birthday candles",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 180C and line two 20cm tins.",
+     "min": 5
+    },
+    {
+     "text": "Beat the first batch of butter with the caster sugar, add the eggs, then fold in the flour, half the cocoa and the milk.",
+     "min": 15
+    },
+    {
+     "text": "Bake in the two tins.",
+     "min": 25
+    },
+    {
+     "text": "Cool the cakes completely.",
+     "min": 20
+    },
+    {
+     "text": "Beat the remaining butter with the icing sugar and remaining cocoa.",
+     "min": 10
+    },
+    {
+     "text": "Sandwich and cover the cakes with the buttercream and add candles.",
+     "min": 15
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Bodega iced coffee with condensed milk",
+   "course": "d",
+   "prep_min": 10,
+   "cook_min": 10,
+   "make_ahead": "Coffee up to 1 day, keep chilled",
+   "ingredients": [
+    {
+     "q": 60,
+     "u": "g",
+     "item": "ground coffee",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 600,
+     "u": "ml",
+     "item": "water, boiling",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 8,
+     "u": "tbsp",
+     "item": "sweetened condensed milk",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bag ice",
+     "aisle": "Frozen"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "ground cinnamon, to dust",
+     "aisle": "Spices"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Brew the coffee strong with the boiling water and let it cool.",
+     "min": 10
+    },
+    {
+     "text": "Spoon condensed milk into each of 4 glasses.",
+     "min": 2
+    },
+    {
+     "text": "Fill with ice and pour the coffee over.",
+     "min": 2
+    },
+    {
+     "text": "Stir well until creamy and dust with cinnamon.",
+     "min": 1
+    }
+   ],
+   "veg": true,
+   "af": true
+  }
+ ]
+}

@@ -1,0 +1,573 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Sherwood ploughman's picnic board",
+   "course": "s",
+   "prep_min": 18,
+   "cook_min": 0,
+   "make_ahead": "Cut the cheddar up to 1 day ahead, covered in the fridge; slice the apples, tear the loaf and lay out on the day",
+   "ingredients": [
+    {
+     "q": 4,
+     "u": "",
+     "item": "small pork pies",
+     "aisle": "Deli"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "crusty loaf",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "aged cheddar",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "pickled onions",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "green apples",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Spread a cloth on the floor or table.",
+     "min": 2
+    },
+    {
+     "text": "Cut the cheddar into wedges and slice the apples.",
+     "min": 8
+    },
+    {
+     "text": "Tear the crusty loaf.",
+     "min": 3
+    },
+    {
+     "text": "Lay everything out with the pork pies and pickled onions for everyone to help themselves.",
+     "min": 5
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Sherwood ploughman's picnic board (vegetarian)",
+     "prep_min": 18,
+     "cook_min": 0,
+     "make_ahead": "Cut the cheddar up to 1 day ahead, covered in the fridge; slice the apples, tear the loaf and lay out on the day",
+     "ingredients": [
+      {
+       "q": 4,
+       "u": "",
+       "item": "small cheese and onion pasties",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "crusty loaf",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 200,
+       "u": "g",
+       "item": "aged cheddar",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 200,
+       "u": "g",
+       "item": "pickled onions",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "green apples",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Spread a cloth on the floor or table.",
+       "min": 2
+      },
+      {
+       "text": "Cut the cheddar into wedges and slice the apples.",
+       "min": 8
+      },
+      {
+       "text": "Tear the crusty loaf.",
+       "min": 3
+      },
+      {
+       "text": "Lay everything out with the pasties and pickled onions for everyone to help themselves.",
+       "min": 5
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Golden Arrow skewers",
+   "course": "s",
+   "prep_min": 23,
+   "cook_min": 72,
+   "make_ahead": "Marinate up to 1 day, keep chilled",
+   "ingredients": [
+    {
+     "q": 600,
+     "u": "g",
+     "item": "chicken thighs",
+     "aisle": "Meat"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "red capsicums",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "honey",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "wholegrain mustard",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "garlic cloves, crushed",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cut the chicken and capsicums into chunks.",
+     "min": 12
+    },
+    {
+     "text": "Mix the honey, mustard and garlic and toss through the chicken and capsicum.",
+     "min": 3
+    },
+    {
+     "text": "Marinate in the fridge.",
+     "min": 60
+    },
+    {
+     "text": "Thread onto long skewers.",
+     "min": 8
+    },
+    {
+     "text": "Grill until charred and cooked through.",
+     "min": 12
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Archery tournament skewers (vegetarian)",
+     "prep_min": 53,
+     "cook_min": 8,
+     "make_ahead": "Marinate up to 4 hours, keep chilled",
+     "ingredients": [
+      {
+       "q": 360,
+       "u": "g",
+       "item": "haloumi",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 250,
+       "u": "g",
+       "item": "button mushrooms",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "red capsicums",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "honey",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "wholegrain mustard",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "garlic cloves, crushed",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Cut the haloumi and capsicums into chunks and halve the mushrooms.",
+       "min": 12
+      },
+      {
+       "text": "Mix the honey, mustard, garlic and olive oil and toss through the haloumi, mushrooms and capsicum.",
+       "min": 3
+      },
+      {
+       "text": "Marinate in the fridge.",
+       "min": 30
+      },
+      {
+       "text": "Thread onto long skewers.",
+       "min": 8
+      },
+      {
+       "text": "Grill, turning, until charred and the haloumi is golden.",
+       "min": 8
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Outlaws' camp stew",
+   "course": "m",
+   "prep_min": 15,
+   "cook_min": 133,
+   "make_ahead": "Up to 2 days, reheats well",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "lamb neck pieces",
+     "aisle": "Meat"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "olive oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "pearl barley",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "carrots, sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "leeks, sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "sprigs rosemary",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1.5,
+     "u": "l",
+     "item": "water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "crusty loaf",
+     "aisle": "Bakery"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "salt and pepper, to taste",
+     "aisle": "Spices"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Slice the carrots and leeks.",
+     "min": 10
+    },
+    {
+     "text": "Brown the lamb in batches in the olive oil in a heavy pot.",
+     "min": 12
+    },
+    {
+     "text": "Add the barley, carrots, leeks, rosemary and water.",
+     "min": 3
+    },
+    {
+     "text": "Simmer until the lamb falls from the bone.",
+     "min": 120
+    },
+    {
+     "text": "Season and serve in deep bowls with crusty bread.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Outlaws' camp stew (vegetarian)",
+     "prep_min": 15,
+     "cook_min": 60,
+     "make_ahead": "Up to 2 days, reheats well",
+     "ingredients": [
+      {
+       "q": 2,
+       "u": "",
+       "item": "tins brown lentils (400 g each), drained",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 500,
+       "u": "g",
+       "item": "potatoes, in chunks",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "pearl barley",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "carrots, sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "leeks, sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "sprigs rosemary",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1.5,
+       "u": "l",
+       "item": "vegetable stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "crusty loaf",
+       "aisle": "Bakery"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "salt and pepper, to taste",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Slice the carrots and leeks and cut the potatoes into chunks.",
+       "min": 10
+      },
+      {
+       "text": "Soften the leeks and carrots in the oil in a heavy pot.",
+       "min": 10
+      },
+      {
+       "text": "Add the barley, potatoes, rosemary and stock.",
+       "min": 3
+      },
+      {
+       "text": "Simmer until the barley is tender, adding the lentils for the last 10 minutes.",
+       "min": 50
+      },
+      {
+       "text": "Season and serve in deep bowls with crusty bread.",
+       "min": 3
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Skippy's birthday cakes",
+   "course": "w",
+   "prep_min": 20,
+   "cook_min": 23,
+   "make_ahead": "Up to 1 day in an airtight tin",
+   "ingredients": [
+    {
+     "q": 125,
+     "u": "g",
+     "item": "butter, softened",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 125,
+     "u": "g",
+     "item": "honey, for the batter",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "self-raising flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "honey, for brushing",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 12,
+     "u": "",
+     "item": "gold chocolate coins",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Beat the butter and honey until pale, then beat in the eggs.",
+     "min": 5
+    },
+    {
+     "text": "Fold in the flour.",
+     "min": 3
+    },
+    {
+     "text": "Spoon into patty pans.",
+     "min": 5
+    },
+    {
+     "text": "Bake at 175C until risen and golden.",
+     "min": 15
+    },
+    {
+     "text": "Cool slightly.",
+     "min": 10
+    },
+    {
+     "text": "Brush with warm honey and press a chocolate coin on top of each.",
+     "min": 5
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Merry Men hot spiced apple punch",
+   "course": "d",
+   "prep_min": 10,
+   "cook_min": 15,
+   "make_ahead": "Simmer and strain the punch up to 2 days ahead and keep chilled; reheat gently or serve cold",
+   "ingredients": [
+    {
+     "q": 1.5,
+     "u": "l",
+     "item": "cloudy apple juice",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 6,
+     "u": "",
+     "item": "cinnamon sticks",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 6,
+     "u": "",
+     "item": "cloves",
+     "aisle": "Spices"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "oranges",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "honey",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Peel strips of zest from one orange, juice it and slice the other.",
+     "min": 4
+    },
+    {
+     "text": "Warm the apple juice, 2 cinnamon sticks, cloves, zest, orange juice and honey over low heat without boiling.",
+     "min": 15
+    },
+    {
+     "text": "Strain and ladle into mugs, each with an orange slice and a cinnamon stick.",
+     "min": 4
+    },
+    {
+     "text": "For a chilled version, cool the punch and top with sparkling apple juice.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  }
+ ]
+}

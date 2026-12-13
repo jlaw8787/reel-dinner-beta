@@ -1,0 +1,601 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Lamb and rosemary pub pies",
+   "course": "s",
+   "prep_min": 20,
+   "cook_min": 60,
+   "make_ahead": "Make the filling up to 2 days ahead; assemble and bake on the night",
+   "ingredients": [
+    {
+     "q": 500,
+     "u": "g",
+     "item": "lamb mince",
+     "aisle": "Meat"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "brown onion",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "garlic cloves",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "tomato paste",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 250,
+     "u": "ml",
+     "item": "beef stock",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tsp",
+     "item": "chopped rosemary",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "sheets shortcrust pastry",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "sheets puff pastry",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "egg",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bottle tomato sauce",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Soften the onion and garlic in the oil.",
+     "min": 5
+    },
+    {
+     "text": "Brown the lamb mince.",
+     "min": 8
+    },
+    {
+     "text": "Stir in the flour, paste, stock and rosemary and simmer until thick, then cool.",
+     "min": 27
+    },
+    {
+     "text": "Cut the pastry into rounds, line the muffin tin, fill and add the puff lids. Brush with egg.",
+     "min": 15
+    },
+    {
+     "text": "Bake at 200C until deep golden.",
+     "min": 25
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Dugout lentil and rosemary pies (vegetarian)",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "",
+       "item": "tin brown lentils, drained (400 g)",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "brown onion",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "garlic cloves",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "carrot, finely diced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "tomato paste",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 250,
+       "u": "ml",
+       "item": "vegetable stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tsp",
+       "item": "chopped rosemary",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "sheets shortcrust pastry",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "sheets puff pastry",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "egg",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bottle tomato sauce",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Soften the onion, garlic and carrot in the oil.",
+       "min": 8
+      },
+      {
+       "text": "Stir in the lentils, flour, paste, stock and rosemary and simmer until thick, then cool.",
+       "min": 27
+      },
+      {
+       "text": "Cut the pastry into rounds, line the muffin tin, fill and add the puff lids. Brush with egg.",
+       "min": 15
+      },
+      {
+       "text": "Bake at 200C until deep golden.",
+       "min": 25
+      }
+     ],
+     "prep_min": 20,
+     "cook_min": 55,
+     "make_ahead": "Make the filling up to 2 days ahead; assemble and bake on the night"
+    }
+   }
+  },
+  {
+   "n": "Silver City pikelets with jam and cream",
+   "course": "s",
+   "prep_min": 10,
+   "cook_min": 15,
+   "make_ahead": "Cook up to 2 hours ahead and keep covered; warm to order",
+   "ingredients": [
+    {
+     "q": 150,
+     "u": "g",
+     "item": "self-raising flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "egg",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 180,
+     "u": "ml",
+     "item": "milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 20,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "jar strawberry jam",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 300,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Whisk the flour, sugar, egg and milk into a thick batter.",
+     "min": 4
+    },
+    {
+     "text": "Cook tablespoons in a buttered pan until bubbles show, then flip for a minute, in batches.",
+     "min": 15
+    },
+    {
+     "text": "Whip the cream and serve the pikelets warm with jam and cream.",
+     "min": 5
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Pepperberry kangaroo with sweet potato",
+   "course": "m",
+   "prep_min": 15,
+   "cook_min": 49,
+   "make_ahead": "Rub the kangaroo with the pepperberry, garlic and oil up to 1 day ahead in the fridge; roast the wedges and sear on the night",
+   "ingredients": [
+    {
+     "q": 800,
+     "u": "g",
+     "item": "kangaroo fillet",
+     "aisle": "Meat"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "ground pepperberry",
+     "aisle": "Spices"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "garlic cloves",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "extra virgin olive oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 800,
+     "u": "g",
+     "item": "sweet potato",
+     "aisle": "Produce"
+    },
+    {
+     "q": 0.5,
+     "u": "cup",
+     "item": "plum sauce",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cut the sweet potato into wedges, toss in oil and roast at 200C.",
+     "min": 10
+    },
+    {
+     "text": "Rub the kangaroo with the pepperberry, crushed garlic and oil.",
+     "min": 5
+    },
+    {
+     "text": "Roast the wedges until golden.",
+     "min": 35
+    },
+    {
+     "text": "Sear the fillet hard in a hot pan to keep it rare.",
+     "min": 6
+    },
+    {
+     "text": "Rest the fillet, then slice. Warm the plum sauce and serve alongside.",
+     "min": 8
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Pepperberry roast eggplant with sweet potato",
+     "prep_min": 15,
+     "cook_min": 41,
+     "make_ahead": "Score and rub the eggplant up to 1 day ahead, covered in the fridge; roast and crumble the feta on the night",
+     "ingredients": [
+      {
+       "q": 2,
+       "u": "",
+       "item": "large eggplants",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "ground pepperberry",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "garlic cloves",
+       "aisle": "Produce"
+      },
+      {
+       "q": 4,
+       "u": "tbsp",
+       "item": "extra virgin olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 0.5,
+       "u": "tsp",
+       "item": "salt",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 800,
+       "u": "g",
+       "item": "sweet potato",
+       "aisle": "Produce"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "feta",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 0.5,
+       "u": "cup",
+       "item": "plum sauce",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Cut the sweet potato into wedges, toss in half the oil and roast at 200C.",
+       "min": 10
+      },
+      {
+       "text": "Halve the eggplants lengthways, score the flesh deeply and rub with the pepperberry, crushed garlic, salt and remaining oil.",
+       "min": 5
+      },
+      {
+       "text": "Roast the eggplant cut side up alongside the wedges until soft and golden.",
+       "min": 35
+      },
+      {
+       "text": "Warm the plum sauce.",
+       "min": 3
+      },
+      {
+       "text": "Crumble the feta over the eggplant and serve with the wedges and plum sauce.",
+       "min": 3
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Frock on a rock pavlova",
+   "course": "w",
+   "prep_min": 25,
+   "cook_min": 120,
+   "make_ahead": "Meringue up to 1 day, top just before serving",
+   "ingredients": [
+    {
+     "q": 4,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 220,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "cornflour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "white vinegar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 300,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "passionfruit",
+     "aisle": "Produce"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "strawberries",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Whip the egg whites to soft peaks, add the sugar gradually until glossy, then fold in the cornflour and vinegar.",
+     "min": 15
+    },
+    {
+     "text": "Shape on a lined tray and bake at 120C for 90 minutes, then cool in the oven with the door closed.",
+     "min": 90
+    },
+    {
+     "text": "Cool completely in the oven.",
+     "min": 30
+    },
+    {
+     "text": "Whip the cream and top the pavlova with cream, passionfruit and sliced strawberries.",
+     "min": 10
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Bernadette's pink champagne bellini",
+   "course": "d",
+   "prep_min": 13,
+   "cook_min": 0,
+   "make_ahead": "Purée up to 1 day, top with sparkling just before serving",
+   "ingredients": [
+    {
+     "q": 150,
+     "u": "g",
+     "item": "raspberries",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "ripe peach",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "sugar syrup",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "ml",
+     "item": "sparkling rose",
+     "aisle": "Bottle shop"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Blend most of the raspberries with the peach and sugar syrup until smooth, then strain.",
+     "min": 8
+    },
+    {
+     "text": "Spoon the purée into four chilled flutes.",
+     "min": 2
+    },
+    {
+     "text": "Top slowly with cold sparkling rosé, stir once gently and drop in a raspberry. Use sparkling grape juice for an alcohol-free version.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Bernadette's pink peach fizz",
+     "prep_min": 13,
+     "cook_min": 0,
+     "make_ahead": "Purée up to 1 day, top with sparkling just before serving",
+     "ingredients": [
+      {
+       "q": 150,
+       "u": "g",
+       "item": "raspberries",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "ripe peach",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "sugar syrup",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 450,
+       "u": "ml",
+       "item": "alcohol-free sparkling rosé",
+       "aisle": "Drinks"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Blend most of the raspberries with the peach and sugar syrup until smooth, then strain.",
+       "min": 8
+      },
+      {
+       "text": "Spoon the purée into four chilled flutes.",
+       "min": 2
+      },
+      {
+       "text": "Top slowly with cold alcohol-free sparkling rosé, stir once gently and drop in a raspberry.",
+       "min": 3
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

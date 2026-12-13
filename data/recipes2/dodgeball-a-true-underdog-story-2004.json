@@ -1,0 +1,690 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Patches's dip platter",
+   "course": "s",
+   "prep_min": 20,
+   "cook_min": 0,
+   "make_ahead": "Up to 4 hours, keep chilled",
+   "ingredients": [
+    {
+     "q": 2,
+     "u": "",
+     "item": "carrots",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "celery sticks",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "continental cucumber",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "red capsicum",
+     "aisle": "Produce"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "hummus",
+     "aisle": "Deli"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "tzatziki",
+     "aisle": "Deli"
+    },
+    {
+     "q": 200,
+     "u": "ml",
+     "item": "sour cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "sweet chilli sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "box water crackers",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cut the carrots, celery, continental cucumber and red capsicum into sticks.",
+     "min": 12
+    },
+    {
+     "text": "Stir the sweet chilli sauce into the sour cream.",
+     "min": 3
+    },
+    {
+     "text": "Serve with the hummus, tzatziki and crackers for anyone who skips the vegetables.",
+     "min": 5
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Dodgeball meatballs",
+   "course": "s",
+   "prep_min": 23,
+   "cook_min": 50,
+   "make_ahead": "Make ahead up to 2 days, reheat gently",
+   "ingredients": [
+    {
+     "q": 250,
+     "u": "g",
+     "item": "beef mince",
+     "aisle": "Meat"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "pork mince",
+     "aisle": "Meat"
+    },
+    {
+     "q": 40,
+     "u": "g",
+     "item": "parmesan",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch parsley",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "garlic clove",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "tin crushed tomatoes",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the minces with parmesan, chopped parsley, garlic and some salt. Roll into balls.",
+     "min": 15
+    },
+    {
+     "text": "Brown the meatballs in batches in a pan.",
+     "min": 10
+    },
+    {
+     "text": "Simmer in the crushed tomatoes until cooked through.",
+     "min": 30
+    },
+    {
+     "text": "Serve on toothpicks.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Dodgeball meatballs (vegetarian)",
+     "prep_min": 13,
+     "cook_min": 40,
+     "make_ahead": "Make ahead up to 2 days, reheat gently",
+     "ingredients": [
+      {
+       "q": 500,
+       "u": "g",
+       "item": "plant-based mince",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "egg",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 40,
+       "u": "g",
+       "item": "vegetarian parmesan-style cheese",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bunch parsley",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "garlic clove",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "tin crushed tomatoes",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Mix the plant-based mince with the egg, grated cheese, chopped parsley, garlic and some salt. Roll into balls.",
+       "min": 15
+      },
+      {
+       "text": "Brown the balls in batches in the oil.",
+       "min": 10
+      },
+      {
+       "text": "Simmer in the crushed tomatoes until hot through.",
+       "min": 25
+      },
+      {
+       "text": "Serve on toothpicks.",
+       "min": 3
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Vegas steak and eggs",
+   "course": "m",
+   "prep_min": 15,
+   "cook_min": 30,
+   "make_ahead": "Season the steaks up to 4 hours ahead and keep chilled; bake the hash browns, cook the steaks and fry the eggs on the night",
+   "ingredients": [
+    {
+     "q": 4,
+     "u": "",
+     "item": "scotch fillet steaks",
+     "aisle": "Meat"
+    },
+    {
+     "q": 8,
+     "u": "",
+     "item": "frozen hash browns",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "tomatoes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 20,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Bake the hash browns at 220C until crisp.",
+     "min": 25
+    },
+    {
+     "text": "Halve the tomatoes and grill until soft.",
+     "min": 10
+    },
+    {
+     "text": "Season the steaks and sear in a hot pan for 3 to 4 minutes a side, then rest.",
+     "min": 12
+    },
+    {
+     "text": "Fry the eggs sunny side up in the butter and place one on each steak.",
+     "min": 5
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Vegas mushroom steak and eggs",
+     "prep_min": 10,
+     "cook_min": 40,
+     "make_ahead": "Rub the mushrooms with the oil, garlic, salt and pepper up to 2 hours ahead; bake the hash browns and fry the eggs on the night",
+     "ingredients": [
+      {
+       "q": 4,
+       "u": "",
+       "item": "large portobello mushrooms",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "garlic cloves, crushed",
+       "aisle": "Produce"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "salt and pepper, to taste",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 8,
+       "u": "",
+       "item": "frozen hash browns",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "tomatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "eggs",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 20,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Bake the hash browns at 220C until crisp.",
+       "min": 25
+      },
+      {
+       "text": "Halve the tomatoes and grill until soft.",
+       "min": 10
+      },
+      {
+       "text": "Rub the mushrooms with the oil, garlic, salt and pepper and sear in a hot pan for 4 minutes a side, pressing them down.",
+       "min": 10
+      },
+      {
+       "text": "Fry the eggs sunny side up in the butter and place one on each mushroom.",
+       "min": 5
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Patches O'Houlihan's chicken pot pie",
+   "course": "m",
+   "prep_min": 25,
+   "cook_min": 45,
+   "make_ahead": "Make the filling up to 2 days ahead and keep it in the fridge; top with pastry and bake on the night",
+   "ingredients": [
+    {
+     "q": 700,
+     "u": "g",
+     "item": "chicken thigh fillets, diced",
+     "aisle": "Meat"
+    },
+    {
+     "q": 30,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "leek, sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "carrots, diced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 300,
+     "u": "ml",
+     "item": "chicken stock",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "sprigs thyme",
+     "aisle": "Produce"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "frozen peas",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "sheets puff pastry",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "egg, beaten",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Brown the chicken in the butter, then add the leek and carrot and soften.",
+     "min": 12
+    },
+    {
+     "text": "Stir in the flour, then the stock, cream and thyme leaves and simmer until thick. Stir in the peas and cool a little.",
+     "min": 10
+    },
+    {
+     "text": "Spoon into a pie dish, lay the pastry over, trim, crimp and brush with egg.",
+     "min": 8
+    },
+    {
+     "text": "Bake at 200C until puffed and deep golden.",
+     "min": 30
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Patches O'Houlihan's mushroom pot pie",
+     "prep_min": 20,
+     "cook_min": 40,
+     "make_ahead": "Make the filling up to 2 days ahead; top with pastry and bake on the night",
+     "ingredients": [
+      {
+       "q": 600,
+       "u": "g",
+       "item": "mixed mushrooms, thickly sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 30,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "leek, sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "carrots, diced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 300,
+       "u": "ml",
+       "item": "vegetable stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 150,
+       "u": "ml",
+       "item": "thickened cream",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "sprigs thyme",
+       "aisle": "Produce"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "frozen peas",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "sheets puff pastry",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "egg, beaten",
+       "aisle": "Dairy"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Brown the mushrooms in the butter, then add the leek and carrot and soften.",
+       "min": 12
+      },
+      {
+       "text": "Stir in the flour, then the stock, cream and thyme and simmer until thick. Add the peas.",
+       "min": 8
+      },
+      {
+       "text": "Spoon into a pie dish, lay the pastry over and brush with egg. Bake at 200C until golden.",
+       "min": 30
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Underdog cake",
+   "course": "w",
+   "prep_min": 28,
+   "cook_min": 55,
+   "make_ahead": "Keeps 3 days in an airtight tin",
+   "ingredients": [
+    {
+     "q": 200,
+     "u": "g",
+     "item": "dark chocolate",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 280,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "self-raising flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "icing sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 40,
+     "u": "g",
+     "item": "cocoa",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "red fondant",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Melt the chocolate with part of the butter. Whisk in the eggs and sugar, then fold in the flour.",
+     "min": 15
+    },
+    {
+     "text": "Bake in a lined tin at 170C.",
+     "min": 40
+    },
+    {
+     "text": "Cool completely.",
+     "min": 10
+    },
+    {
+     "text": "Beat the icing sugar, cocoa and remaining butter into a fudge icing and spread over the top.",
+     "min": 10
+    },
+    {
+     "text": "Top with a red fondant ball.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Average Joe's orange honey cooler",
+   "course": "d",
+   "prep_min": 10,
+   "cook_min": 0,
+   "make_ahead": "Stir the juice, lemon juice and honey up to 1 day ahead and chill; add ice, orange wheels and soda water to serve",
+   "ingredients": [
+    {
+     "q": 500,
+     "u": "ml",
+     "item": "fresh orange juice",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "lemons",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "honey",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "oranges",
+     "aisle": "Produce"
+    },
+    {
+     "q": 400,
+     "u": "ml",
+     "item": "soda water",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch mint",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bag ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Stir the orange juice, lemon juice, honey and a pinch of salt until the honey dissolves.",
+     "min": 5
+    },
+    {
+     "text": "Fill four tall glasses with ice and orange wheels.",
+     "min": 3
+    },
+    {
+     "text": "Pour in the juice and top with soda water. Finish with mint.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  }
+ ]
+}

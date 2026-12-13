@@ -1,0 +1,486 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Roquefort's cheese board",
+   "course": "s",
+   "prep_min": 18,
+   "cook_min": 5,
+   "make_ahead": "Toast the walnuts up to 3 days ahead, airtight; slice the pears and set out the cheese on the night",
+   "ingredients": [
+    {
+     "q": 200,
+     "u": "g",
+     "item": "blue cheese",
+     "aisle": "Deli"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "pears",
+     "aisle": "Produce"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "walnuts",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "honey",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "box water crackers",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Set the cheese out at room temperature.",
+     "min": 10
+    },
+    {
+     "text": "Toast the walnuts in a dry pan.",
+     "min": 5
+    },
+    {
+     "text": "Slice the pears thinly and fan them beside the cheese.",
+     "min": 5
+    },
+    {
+     "text": "Add the walnuts, honey and crackers.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Ham and gruyère croque bites",
+   "course": "s",
+   "prep_min": 17,
+   "cook_min": 18,
+   "make_ahead": "Make the bechamel up to 2 days ahead with cling film on the surface, chilled; assemble and grill on the night",
+   "ingredients": [
+    {
+     "q": 8,
+     "u": "",
+     "item": "slices white bread",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "leg ham",
+     "aisle": "Deli"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "gruyère",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 30,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 250,
+     "u": "ml",
+     "item": "full cream milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "Dijon mustard",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Make a bechamel from the butter, flour and milk.",
+     "min": 12
+    },
+    {
+     "text": "Spread the bread with Dijon, fill with ham and gruyère and arrange on a tray.",
+     "min": 10
+    },
+    {
+     "text": "Top with bechamel and more grated cheese.",
+     "min": 4
+    },
+    {
+     "text": "Grill until bubbling.",
+     "min": 6
+    },
+    {
+     "text": "Cut into small squares and serve on a silver tray.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Mushroom and gruyère croque bites",
+     "prep_min": 17,
+     "cook_min": 24,
+     "make_ahead": "Fry the mushrooms and make the bechamel up to 1 day ahead, kept chilled; assemble and grill on the night",
+     "ingredients": [
+      {
+       "q": 8,
+       "u": "",
+       "item": "slices white bread",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 250,
+       "u": "g",
+       "item": "Swiss brown mushrooms, sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "vegetarian gruyère-style cheese",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 45,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 250,
+       "u": "ml",
+       "item": "full cream milk",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "Dijon mustard",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Fry the mushrooms in a third of the butter until golden.",
+       "min": 6
+      },
+      {
+       "text": "Make a bechamel from the rest of the butter, the flour and milk.",
+       "min": 12
+      },
+      {
+       "text": "Spread the bread with Dijon, fill with mushrooms and grated cheese and arrange on a tray.",
+       "min": 10
+      },
+      {
+       "text": "Top with bechamel and more grated cheese.",
+       "min": 4
+      },
+      {
+       "text": "Grill until bubbling.",
+       "min": 6
+      },
+      {
+       "text": "Cut into small squares and serve on a silver tray.",
+       "min": 3
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Countryside coq au vin",
+   "course": "m",
+   "prep_min": 10,
+   "cook_min": 133,
+   "make_ahead": "The braise keeps up to 2 days chilled, reheat gently; mash the potatoes on the night",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "chicken thighs",
+     "aisle": "Meat"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "bacon, diced",
+     "aisle": "Meat"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "mushrooms",
+     "aisle": "Produce"
+    },
+    {
+     "q": 500,
+     "u": "ml",
+     "item": "red grape juice",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "potatoes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Peel the potatoes and slice the mushrooms.",
+     "min": 10
+    },
+    {
+     "text": "Brown the chicken and bacon.",
+     "min": 15
+    },
+    {
+     "text": "Add the mushrooms and cook until golden.",
+     "min": 8
+    },
+    {
+     "text": "Pour in the red grape juice and water to cover and simmer.",
+     "min": 90
+    },
+    {
+     "text": "Boil and mash the potatoes with butter.",
+     "min": 20
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Countryside mushroom au vin",
+     "prep_min": 10,
+     "cook_min": 60,
+     "make_ahead": "Simmer the mushrooms and beans in the grape juice up to 2 days ahead and reheat gently; mash the potatoes on the night",
+     "ingredients": [
+      {
+       "q": 400,
+       "u": "g",
+       "item": "tin butter beans, drained",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "smoked paprika",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 600,
+       "u": "g",
+       "item": "mushrooms",
+       "aisle": "Produce"
+      },
+      {
+       "q": 500,
+       "u": "ml",
+       "item": "red grape juice",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 250,
+       "u": "ml",
+       "item": "vegetable stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "potatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Peel the potatoes and halve the mushrooms.",
+       "min": 10
+      },
+      {
+       "text": "Brown the mushrooms in the oil in batches with the smoked paprika.",
+       "min": 15
+      },
+      {
+       "text": "Pour in the red grape juice and stock, add the butter beans and simmer until glossy.",
+       "min": 30
+      },
+      {
+       "text": "Boil and mash the potatoes with butter.",
+       "min": 20
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Vanilla bean baked custard",
+   "course": "w",
+   "prep_min": 14,
+   "cook_min": 281,
+   "make_ahead": "Up to 2 days, keep chilled",
+   "ingredients": [
+    {
+     "q": 600,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "vanilla bean",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 6,
+     "u": "",
+     "item": "egg yolks",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "caster sugar, for the custard",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "caster sugar, for the top",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Split the vanilla bean and heat with the cream until steaming.",
+     "min": 3
+    },
+    {
+     "text": "Heat.",
+     "min": 6
+    },
+    {
+     "text": "Whisk the yolks with the sugar for the custard and pour in the cream. Strain into ramekins.",
+     "min": 8
+    },
+    {
+     "text": "Bake in a water bath at 150C.",
+     "min": 35
+    },
+    {
+     "text": "Chill.",
+     "min": 240
+    },
+    {
+     "text": "Sprinkle with the sugar for the top and torch until amber.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Milk truck vanilla honey milkshake",
+   "course": "d",
+   "prep_min": 6,
+   "cook_min": 0,
+   "make_ahead": "Best blended just before serving so it stays thick and frothy; the vanilla bean can steep in the milk up to 1 day ahead",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "",
+     "item": "vanilla bean",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 600,
+     "u": "ml",
+     "item": "full cream milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "scoops vanilla ice cream",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "honey",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "pinch ground nutmeg",
+     "aisle": "Spices"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Split the bean and scrape the seeds into a blender.",
+     "min": 3
+    },
+    {
+     "text": "Add the milk, ice cream and honey and blend until frothy.",
+     "min": 2
+    },
+    {
+     "text": "Pour into four glasses and dust with nutmeg.",
+     "min": 1
+    }
+   ],
+   "veg": true,
+   "af": true
+  }
+ ]
+}

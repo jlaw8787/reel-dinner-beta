@@ -1,0 +1,774 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Roxbury club mini burgers",
+   "course": "s",
+   "prep_min": 15,
+   "cook_min": 6,
+   "make_ahead": "Shape the patties up to 1 day ahead and keep chilled; cook just before serving",
+   "ingredients": [
+    {
+     "q": 500,
+     "u": "g",
+     "item": "beef mince",
+     "aisle": "Meat"
+    },
+    {
+     "q": 6,
+     "u": "",
+     "item": "slices cheddar",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 12,
+     "u": "",
+     "item": "mini burger buns",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "jar dill pickles",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bottle tomato sauce",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Shape the beef mince into small patties and season.",
+     "min": 6
+    },
+    {
+     "text": "Cook on a hot pan for 2 minutes a side, adding half a cheddar slice to each at the end.",
+     "min": 8
+    },
+    {
+     "text": "Put in the mini burger buns with pickles and sauce.",
+     "min": 6
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Roxbury club mini burgers (vegetarian)",
+     "prep_min": 14,
+     "cook_min": 6,
+     "make_ahead": "Shape the plant-based patties up to 1 day ahead and keep chilled; cook on the night",
+     "ingredients": [
+      {
+       "q": 500,
+       "u": "g",
+       "item": "plant-based mince",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 6,
+       "u": "",
+       "item": "slices cheddar",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 12,
+       "u": "",
+       "item": "mini burger buns",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "jar dill pickles",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bottle tomato sauce",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Shape the plant-based mince into 12 small patties and season.",
+       "min": 6
+      },
+      {
+       "text": "Cook on a hot pan for 2 minutes a side, adding half a cheddar slice to each at the end.",
+       "min": 8
+      },
+      {
+       "text": "Put in the mini burger buns with sliced dill pickles and tomato sauce.",
+       "min": 6
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Fake plant shop crudités",
+   "course": "s",
+   "prep_min": 20,
+   "cook_min": 0,
+   "make_ahead": "Cut the vegetables and make the dip up to 1 day ahead, keep chilled; stand the sticks in the jars on the night",
+   "ingredients": [
+    {
+     "q": 2,
+     "u": "",
+     "item": "carrots",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "celery sticks",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "cucumber",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "red capsicum",
+     "aisle": "Produce"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "sour cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch parsley",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch chives",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cut the carrots, the celery sticks, the cucumber and the red capsicum into sticks and stand them in jars.",
+     "min": 10
+    },
+    {
+     "text": "Blitz the sour cream with parsley, chives and a squeeze of lemon for the dip.",
+     "min": 10
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Sunset Strip chipotle chicken tacos",
+   "course": "m",
+   "prep_min": 20,
+   "cook_min": 60,
+   "make_ahead": "Marinate up to 1 day ahead, keep chilled",
+   "ingredients": [
+    {
+     "q": 800,
+     "u": "g",
+     "item": "chicken thigh fillets",
+     "aisle": "Meat"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "tin chipotle in adobo",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "garlic cloves",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "limes",
+     "aisle": "Produce"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "ground cumin, to taste",
+     "aisle": "Spices"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "vegetable oil, to taste",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "red onion",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "avocados",
+     "aisle": "Produce"
+    },
+    {
+     "q": 12,
+     "u": "",
+     "item": "small flour tortillas",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch coriander",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the chipotle in adobo, the crushed garlic cloves, the juice of the lime, the cumin and the oil.",
+     "min": 5
+    },
+    {
+     "text": "Marinate the chicken thigh fillets for 30 minutes.",
+     "min": 28
+    },
+    {
+     "text": "Slice the red onion thin and soak in lime juice and salt for 20 minutes.",
+     "min": 24
+    },
+    {
+     "text": "Grill the chicken on a hot barbecue for 5 minutes a side and slice.",
+     "min": 11
+    },
+    {
+     "text": "Mash the avocados with lime and salt.",
+     "min": 5
+    },
+    {
+     "text": "Warm the small tortillas and fill with avocado, chicken, onion and coriander.",
+     "min": 7
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Sunset Strip chipotle cauliflower tacos",
+     "prep_min": 20,
+     "cook_min": 57,
+     "make_ahead": "Marinate up to 1 day ahead, keep chilled",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "",
+       "item": "large cauliflower, in small florets",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "tin chipotle in adobo",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "garlic cloves",
+       "aisle": "Produce"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "limes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "ground cumin",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "salt",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "red onion",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "avocados",
+       "aisle": "Produce"
+      },
+      {
+       "q": 12,
+       "u": "",
+       "item": "small flour tortillas",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bunch coriander",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Mix the chipotle in adobo, crushed garlic, the juice of 2 limes, the cumin, oil and half the salt.",
+       "min": 5
+      },
+      {
+       "text": "Toss the cauliflower in the marinade and leave for 15 minutes.",
+       "min": 15
+      },
+      {
+       "text": "Slice the red onion thin and soak in the juice of 1 lime and a pinch of the salt for 20 minutes.",
+       "min": 20
+      },
+      {
+       "text": "Roast the cauliflower at 230C until charred at the edges.",
+       "min": 25
+      },
+      {
+       "text": "Mash the avocados with the last lime and the rest of the salt.",
+       "min": 5
+      },
+      {
+       "text": "Warm the tortillas and fill with avocado, cauliflower, onion and coriander.",
+       "min": 7
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Mr Zadir's lamb koobideh",
+   "course": "m",
+   "prep_min": 30,
+   "cook_min": 25,
+   "make_ahead": "Mix and shape the kebabs up to 1 day ahead and chill",
+   "ingredients": [
+    {
+     "q": 800,
+     "u": "g",
+     "item": "lamb mince",
+     "aisle": "Meat"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "brown onion",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "ground sumac",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "ground turmeric",
+     "aisle": "Spices"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "basmati rice",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "pinch saffron",
+     "aisle": "Spices"
+    },
+    {
+     "q": 30,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "tomatoes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "Greek yoghurt",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "bunch",
+     "item": "mint",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "bunch",
+     "item": "parsley",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Grate the onion, squeeze out the juice and mix with the lamb, turmeric and salt until sticky. Shape around 8 flat skewers.",
+     "min": 10
+    },
+    {
+     "text": "Soak the saffron in 2 tbsp hot water. Simmer the rice with 600ml water, covered, for 12 minutes, rest for 5, then stir through the saffron and butter.",
+     "min": 17
+    },
+    {
+     "text": "Grill the kebabs and halved tomatoes on a hot grill for 5 minutes a side.",
+     "min": 12
+    },
+    {
+     "text": "Mix the yoghurt with chopped mint and salt.",
+     "min": 3
+    },
+    {
+     "text": "Dust the kebabs with sumac and serve on the rice with the tomatoes, yoghurt and parsley.",
+     "min": 2
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Mr Zadir's eggplant kebabs",
+     "prep_min": 20,
+     "cook_min": 25,
+     "make_ahead": "Mix and shape the kebabs up to 1 day ahead and chill",
+     "ingredients": [
+      {
+       "q": 2,
+       "u": "",
+       "item": "eggplants",
+       "aisle": "Produce"
+      },
+      {
+       "q": 250,
+       "u": "g",
+       "item": "halloumi",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "ground sumac",
+       "aisle": "Spices"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "ground turmeric",
+       "aisle": "Spices"
+      },
+      {
+       "q": 300,
+       "u": "g",
+       "item": "basmati rice",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "pinch saffron",
+       "aisle": "Spices"
+      },
+      {
+       "q": 30,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "tomatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 200,
+       "u": "g",
+       "item": "Greek yoghurt",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "bunch",
+       "item": "mint",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "bunch",
+       "item": "parsley",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Cut the eggplant and halloumi into chunks, toss with the oil, turmeric and salt and thread onto 8 skewers.",
+       "min": 10
+      },
+      {
+       "text": "Soak the saffron in 2 tbsp hot water. Simmer the rice with 600ml water, covered, for 12 minutes, rest for 5, then stir through the saffron and butter.",
+       "min": 17
+      },
+      {
+       "text": "Grill the kebabs and halved tomatoes on a hot grill for 5 minutes a side.",
+       "min": 12
+      },
+      {
+       "text": "Mix the yoghurt with chopped mint and salt.",
+       "min": 3
+      },
+      {
+       "text": "Dust the kebabs with sumac and serve on the rice with the tomatoes, yoghurt and parsley.",
+       "min": 2
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Neon pink raspberry cheesecake cups",
+   "course": "w",
+   "prep_min": 30,
+   "cook_min": 120,
+   "make_ahead": "Up to 1 day, keep chilled",
+   "ingredients": [
+    {
+     "q": 150,
+     "u": "g",
+     "item": "plain sweet biscuits",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "raspberries",
+     "aisle": "Produce"
+    },
+    {
+     "q": 110,
+     "u": "g",
+     "item": "icing sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "cream cheese",
+     "aisle": "Dairy"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "vanilla extract, to taste",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 200,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 30,
+     "u": "g",
+     "item": "white chocolate",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Crush the plain sweet biscuits and mix with the melted butter.",
+     "min": 4
+    },
+    {
+     "text": "Press into glasses.",
+     "min": 4
+    },
+    {
+     "text": "Blitz the raspberries with the icing sugar and strain.",
+     "min": 4
+    },
+    {
+     "text": "Beat the cream cheese with the icing sugar and the vanilla, then fold in the whipped cream.",
+     "min": 4
+    },
+    {
+     "text": "Fold half the raspberry sauce through to turn it pink.",
+     "min": 4
+    },
+    {
+     "text": "Spoon into the glasses, swirl the rest of the sauce on top and chill 2 hours.",
+     "min": 124
+    },
+    {
+     "text": "Finish with raspberries and grated white chocolate.",
+     "min": 4
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Club cosmopolitan",
+   "course": "d",
+   "prep_min": 4,
+   "cook_min": 0,
+   "make_ahead": "Juice the limes and mix everything but the ice up to 1 day ahead in a jug in the fridge; shake with ice to order",
+   "ingredients": [
+    {
+     "q": 160,
+     "u": "ml",
+     "item": "vodka",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 60,
+     "u": "ml",
+     "item": "orange liqueur",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 500,
+     "u": "ml",
+     "item": "cranberry juice",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "limes",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Shake the vodka, the orange liqueur, the cranberry juice and the lime juice with ice for each glass.",
+     "min": 1
+    },
+    {
+     "text": "Strain into chilled glasses.",
+     "min": 1
+    },
+    {
+     "text": "Make it just before the film starts and keep the jug cold.",
+     "min": 1
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Club cosmopolitan (alcohol-free)",
+     "prep_min": 4,
+     "cook_min": 0,
+     "make_ahead": "Juice the limes and mix the juices up to 1 day ahead in a jug in the fridge; shake with ice to order",
+     "ingredients": [
+      {
+       "q": 400,
+       "u": "ml",
+       "item": "cranberry juice",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 80,
+       "u": "ml",
+       "item": "orange juice",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "limes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bag ice",
+       "aisle": "Frozen"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Shake the cranberry juice, orange juice and lime juice hard with ice for each glass.",
+       "min": 2
+      },
+      {
+       "text": "Strain into chilled glasses.",
+       "min": 1
+      },
+      {
+       "text": "Make it just before the film starts and keep the jug cold.",
+       "min": 1
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,1031 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Beer-battered chips",
+   "course": "s",
+   "prep_min": 20,
+   "cook_min": 50,
+   "make_ahead": "Parboil and steam dry the chips up to 1 day ahead in the fridge, and mix the dipping mayonnaise up to 2 days ahead; batter and fry fresh",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "potatoes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 250,
+     "u": "ml",
+     "item": "lager",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "pinch salt",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "l",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tsp",
+     "item": "chicken salt",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "mayonnaise",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "garlic clove, crushed",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon, juiced",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cut the potatoes into thick chips and parboil, then drain and steam dry.",
+     "min": 20
+    },
+    {
+     "text": "Whisk the flour with the cold lager and salt.",
+     "min": 5
+    },
+    {
+     "text": "Dip the chips in the batter.",
+     "min": 5
+    },
+    {
+     "text": "Fry in batches in the oil at 180C until golden.",
+     "min": 20
+    },
+    {
+     "text": "Drain and toss with chicken salt.",
+     "min": 2
+    },
+    {
+     "text": "Mix the mayonnaise with garlic and lemon juice for dipping.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Crisp battered Tassie chips",
+     "prep_min": 5,
+     "cook_min": 50,
+     "make_ahead": "Parboil and steam dry the chips up to 1 day ahead in the fridge, and mix the dipping mayonnaise up to 2 days ahead; batter and fry fresh",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "potatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 250,
+       "u": "ml",
+       "item": "alcohol-free beer",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "pinch salt",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "l",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tsp",
+       "item": "chicken salt",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "mayonnaise",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "garlic clove, crushed",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "lemon, juiced",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Cut the potatoes into thick chips and parboil, then drain and steam dry.",
+       "min": 20
+      },
+      {
+       "text": "Whisk the flour with the cold alcohol-free beer and salt.",
+       "min": 5
+      },
+      {
+       "text": "Dip the chips in the batter.",
+       "min": 5
+      },
+      {
+       "text": "Fry in batches in the oil at 180C until golden.",
+       "min": 20
+      },
+      {
+       "text": "Drain and toss with chicken salt.",
+       "min": 2
+      },
+      {
+       "text": "Mix the mayonnaise with garlic and lemon juice for dipping.",
+       "min": 3
+      }
+     ]
+    },
+    "veg": {
+     "n": "Beer-battered Tassie chips (vegetarian)",
+     "prep_min": 20,
+     "cook_min": 40,
+     "make_ahead": "Parboil and steam dry the chips up to 1 day ahead in the fridge, and mix the dipping mayonnaise up to 2 days ahead; batter and fry fresh",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "potatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 250,
+       "u": "ml",
+       "item": "lager",
+       "aisle": "Bottle shop"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "pinch salt",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "l",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tsp",
+       "item": "vegetarian chicken-style salt",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "mayonnaise",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "garlic clove, crushed",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "lemon, juiced",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Cut the potatoes into thick chips and parboil, then drain and steam dry.",
+       "min": 20
+      },
+      {
+       "text": "Whisk the flour with the cold lager and salt.",
+       "min": 5
+      },
+      {
+       "text": "Dip the chips in the batter.",
+       "min": 5
+      },
+      {
+       "text": "Fry in batches in the oil at 180C until golden.",
+       "min": 25
+      },
+      {
+       "text": "Drain and toss with the chicken-style salt.",
+       "min": 2
+      },
+      {
+       "text": "Mix the mayonnaise with garlic and lemon juice for dipping.",
+       "min": 3
+      }
+     ],
+     "af": false
+    },
+    "veg_af": {
+     "n": "Battered Tassie chips (vegetarian, alcohol-free)",
+     "prep_min": 20,
+     "cook_min": 40,
+     "make_ahead": "Parboil and steam dry the chips up to 1 day ahead in the fridge, and mix the dipping mayonnaise up to 2 days ahead; batter and fry fresh",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "potatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 250,
+       "u": "ml",
+       "item": "soda water",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "pinch salt",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "l",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tsp",
+       "item": "vegetarian chicken-style salt",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "mayonnaise",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "garlic clove, crushed",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "lemon, juiced",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Cut the potatoes into thick chips and parboil, then drain and steam dry.",
+       "min": 20
+      },
+      {
+       "text": "Whisk the flour with the cold soda water and salt.",
+       "min": 5
+      },
+      {
+       "text": "Dip the chips in the batter.",
+       "min": 5
+      },
+      {
+       "text": "Fry in batches in the oil at 180C until golden.",
+       "min": 25
+      },
+      {
+       "text": "Drain and toss with the chicken-style salt.",
+       "min": 2
+      },
+      {
+       "text": "Mix the mayonnaise with garlic and lemon juice for dipping.",
+       "min": 3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "n": "Rock and roll scallop pies",
+   "course": "s",
+   "prep_min": 28,
+   "cook_min": 55,
+   "make_ahead": "Make the curry cream sauce up to 1 day ahead in the fridge; stir in the scallops, fill the pies and bake on the day",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "",
+     "item": "brown onion, diced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 20,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "curry powder",
+     "aisle": "Spices"
+    },
+    {
+     "q": 200,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "scallops",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "sheets shortcrust pastry",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "sheets puff pastry",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Soften the onion in butter.",
+     "min": 8
+    },
+    {
+     "text": "Add the curry powder and cream and simmer until thick.",
+     "min": 10
+    },
+    {
+     "text": "Stir in the scallops off the heat and cool.",
+     "min": 15
+    },
+    {
+     "text": "Line patty tins with shortcrust and fill.",
+     "min": 12
+    },
+    {
+     "text": "Top with puff.",
+     "min": 3
+    },
+    {
+     "text": "Bake at 200C.",
+     "min": 25
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Rock and roll king oyster mushroom pies",
+     "prep_min": 28,
+     "cook_min": 50,
+     "make_ahead": "Make the filling up to 1 day ahead in the fridge; fill, top and bake the pies on the day",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "",
+       "item": "brown onion, diced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 40,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "curry powder",
+       "aisle": "Spices"
+      },
+      {
+       "q": 200,
+       "u": "ml",
+       "item": "thickened cream",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 300,
+       "u": "g",
+       "item": "king oyster mushrooms",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "sheets shortcrust pastry",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "sheets puff pastry",
+       "aisle": "Frozen"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Soften the onion in half the butter.",
+       "min": 8
+      },
+      {
+       "text": "Add the curry powder and cream and simmer until thick.",
+       "min": 10
+      },
+      {
+       "text": "Cut the mushrooms into thick coins, sear in the rest of the butter until golden, stir into the sauce and cool.",
+       "min": 15
+      },
+      {
+       "text": "Line patty tins with shortcrust and fill.",
+       "min": 12
+      },
+      {
+       "text": "Top with puff.",
+       "min": 3
+      },
+      {
+       "text": "Bake at 200C until golden.",
+       "min": 28
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Einstein farm cider pork chops",
+   "course": "m",
+   "prep_min": 20,
+   "cook_min": 40,
+   "make_ahead": "Cook the pork in the cider up to 1 day ahead and reheat gently; boil and mash the potatoes fresh",
+   "ingredients": [
+    {
+     "q": 4,
+     "u": "",
+     "item": "pork chops",
+     "aisle": "Meat"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "brown onion, sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "apples, sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "sage leaves",
+     "aisle": "Produce"
+    },
+    {
+     "q": 375,
+     "u": "ml",
+     "item": "apple cider",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "potatoes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "green beans",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Brown the chops in oil and set aside.",
+     "min": 10
+    },
+    {
+     "text": "Soften the onion and apples with sage.",
+     "min": 8
+    },
+    {
+     "text": "Pour in the cider, return the chops and simmer until the sauce reduces.",
+     "min": 20
+    },
+    {
+     "text": "Boil the potatoes and mash with butter.",
+     "min": 20
+    },
+    {
+     "text": "Boil the beans 4 minutes, drain and toss with a knob of the butter.",
+     "min": 5
+    }
+   ],
+   "veg": false,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Einstein farm apple and sage pork chops",
+     "prep_min": 20,
+     "cook_min": 40,
+     "make_ahead": "Cook the pork in the apple juice up to 1 day ahead and reheat gently; boil and mash the potatoes fresh",
+     "ingredients": [
+      {
+       "q": 4,
+       "u": "",
+       "item": "pork chops",
+       "aisle": "Meat"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "brown onion, sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "apples, sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "sage leaves",
+       "aisle": "Produce"
+      },
+      {
+       "q": 330,
+       "u": "ml",
+       "item": "cloudy apple juice",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "apple cider vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "potatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 60,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 300,
+       "u": "g",
+       "item": "green beans",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Brown the chops in oil and set aside.",
+       "min": 10
+      },
+      {
+       "text": "Soften the onion and apples with sage.",
+       "min": 8
+      },
+      {
+       "text": "Pour in the apple juice and vinegar, return the chops and simmer until the sauce reduces.",
+       "min": 20
+      },
+      {
+       "text": "Boil the potatoes and mash with butter.",
+       "min": 20
+      },
+      {
+       "text": "Boil the beans 4 minutes, drain and toss with a knob of the butter.",
+       "min": 5
+      }
+     ]
+    },
+    "veg": {
+     "n": "Einstein farm cider smoked tofu",
+     "prep_min": 15,
+     "cook_min": 36,
+     "make_ahead": "Cook the tofu in the cider up to 1 day ahead and reheat gently; boil and mash the potatoes fresh",
+     "ingredients": [
+      {
+       "q": 500,
+       "u": "g",
+       "item": "smoked tofu, cut into 8 thick slabs",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "brown onion, sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "apples, sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "sage leaves",
+       "aisle": "Produce"
+      },
+      {
+       "q": 375,
+       "u": "ml",
+       "item": "apple cider",
+       "aisle": "Bottle shop"
+      },
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "potatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 60,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 300,
+       "u": "g",
+       "item": "green beans",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Brown the tofu in the oil and set aside.",
+       "min": 8
+      },
+      {
+       "text": "Soften the onion and apples with the sage.",
+       "min": 8
+      },
+      {
+       "text": "Pour in the cider, return the tofu and simmer until the sauce reduces.",
+       "min": 15
+      },
+      {
+       "text": "Boil the potatoes and mash with butter.",
+       "min": 20
+      },
+      {
+       "text": "Boil the beans 4 minutes, drain and toss with a knob of the butter.",
+       "min": 5
+      }
+     ],
+     "af": false
+    },
+    "veg_af": {
+     "n": "Einstein farm apple and sage tofu",
+     "prep_min": 15,
+     "cook_min": 36,
+     "make_ahead": "Cook the tofu in the apple juice up to 1 day ahead and reheat gently; boil and mash the potatoes fresh",
+     "ingredients": [
+      {
+       "q": 500,
+       "u": "g",
+       "item": "smoked tofu, cut into 8 thick slabs",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "brown onion, sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "apples, sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "sage leaves",
+       "aisle": "Produce"
+      },
+      {
+       "q": 375,
+       "u": "ml",
+       "item": "cloudy apple juice",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "apple cider vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "potatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 60,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 300,
+       "u": "g",
+       "item": "green beans",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Brown the tofu in the oil and set aside.",
+       "min": 8
+      },
+      {
+       "text": "Soften the onion and apples with the sage.",
+       "min": 8
+      },
+      {
+       "text": "Pour in the apple juice and vinegar, return the tofu and simmer until the sauce reduces.",
+       "min": 15
+      },
+      {
+       "text": "Boil the potatoes and mash with butter.",
+       "min": 20
+      },
+      {
+       "text": "Boil the beans 4 minutes, drain and toss with a knob of the butter.",
+       "min": 5
+      }
+     ]
+    }
+   }
+  },
+  {
+   "n": "Einstein family apple pie",
+   "course": "w",
+   "prep_min": 35,
+   "cook_min": 110,
+   "make_ahead": "Up to 1 day",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "Granny Smith apples, sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 120,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "ground cinnamon",
+     "aisle": "Spices"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "sheets sweet shortcrust pastry",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 300,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Toss the apples with the sugar and cinnamon.",
+     "min": 15
+    },
+    {
+     "text": "Line a pie dish with two pastry sheets and fill.",
+     "min": 8
+    },
+    {
+     "text": "Cover with two more sheets and crimp.",
+     "min": 8
+    },
+    {
+     "text": "Bake at 190C.",
+     "min": 50
+    },
+    {
+     "text": "Cool slightly, then serve warm with cream.",
+     "min": 30
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "E=mc2 lager and cider snakebite",
+   "course": "d",
+   "prep_min": 5,
+   "cook_min": 15,
+   "make_ahead": "Nothing to cook; chill the cider, lager and pint glasses up to 1 day ahead and build each glass just before serving",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "l",
+     "item": "cloudy apple cider, cold",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 1,
+     "u": "l",
+     "item": "lager, cold",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 40,
+     "u": "ml",
+     "item": "blackcurrant cordial",
+     "aisle": "Drinks"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Chill four pint glasses in the freezer.",
+     "min": 15
+    },
+    {
+     "text": "Add cordial to each glass.",
+     "min": 1
+    },
+    {
+     "text": "Pour in the cider down the side, then top slowly with lager so it layers and foams.",
+     "min": 3
+    },
+    {
+     "text": "Serve straight away.",
+     "min": 1
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "E=mc2 blackcurrant snakebite",
+     "prep_min": 5,
+     "cook_min": 15,
+     "make_ahead": "Nothing to cook; chill the apple juice, alcohol-free lager and pint glasses up to 1 day ahead and build each glass just before serving",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "l",
+       "item": "sparkling cloudy apple juice, cold",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 1,
+       "u": "l",
+       "item": "alcohol-free lager, cold",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 40,
+       "u": "ml",
+       "item": "blackcurrant cordial",
+       "aisle": "Drinks"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Chill four pint glasses in the freezer.",
+       "min": 15
+      },
+      {
+       "text": "Add cordial to each glass.",
+       "min": 1
+      },
+      {
+       "text": "Pour in the sparkling apple juice down the side, then top slowly with alcohol-free lager so it layers and foams.",
+       "min": 3
+      },
+      {
+       "text": "Serve straight away.",
+       "min": 1
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

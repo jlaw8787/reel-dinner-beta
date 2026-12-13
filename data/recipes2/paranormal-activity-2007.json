@@ -1,0 +1,409 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "3am toasted cheese sandwiches",
+   "course": "s",
+   "prep_min": 10,
+   "cook_min": 15,
+   "make_ahead": "Butter and fill up to 4 hours ahead, wrapped in the fridge; toast just before serving",
+   "ingredients": [
+    {
+     "q": 8,
+     "u": "",
+     "item": "slices white bread",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 40,
+     "u": "g",
+     "item": "butter, softened",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "cheddar, grated",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 2,
+     "u": "tsp",
+     "item": "Dijon mustard",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Butter the outsides of the bread.",
+     "min": 3
+    },
+    {
+     "text": "Fill the sandwiches with cheddar and a thin spread of Dijon.",
+     "min": 7
+    },
+    {
+     "text": "Toast in a pan over medium heat for 3 minutes a side.",
+     "min": 6
+    },
+    {
+     "text": "Cut into strips.",
+     "min": 4
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Ouija board crackers",
+   "course": "s",
+   "prep_min": 20,
+   "cook_min": 15,
+   "make_ahead": "Bake the crackers up to 3 days ahead, airtight; whip the feta dip up to 2 days ahead and keep it chilled",
+   "ingredients": [
+    {
+     "q": 2,
+     "u": "",
+     "item": "lavash breads",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "extra virgin olive oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "smoked paprika",
+     "aisle": "Spices"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "feta",
+     "aisle": "Deli"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "Greek yoghurt",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Brush the lavash with oil.",
+     "min": 3
+    },
+    {
+     "text": "Stencil letters and numbers on with smoked paprika.",
+     "min": 12
+    },
+    {
+     "text": "Bake at 180C until crisp.",
+     "min": 10
+    },
+    {
+     "text": "Whip the feta with the yoghurt to dip. Don't ask it anything.",
+     "min": 10
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Late night takeout pizza",
+   "course": "m",
+   "prep_min": 20,
+   "cook_min": 15,
+   "make_ahead": "Best baked fresh; portion the dough and slice the mushrooms up to 1 day ahead, keep chilled",
+   "ingredients": [
+    {
+     "q": 500,
+     "u": "g",
+     "item": "pizza dough",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "crushed tomatoes",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "mozzarella",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "pepperoni",
+     "aisle": "Deli"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "mushrooms, sliced",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Stretch the dough into two thin bases.",
+     "min": 8
+    },
+    {
+     "text": "Spread with tomatoes and top with mozzarella, pepperoni and mushrooms.",
+     "min": 12
+    },
+    {
+     "text": "Bake on a hot steel at max heat for 7 minutes. Rewatch the tape.",
+     "min": 7
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Late night takeaway pizza (vegetarian)",
+     "prep_min": 20,
+     "cook_min": 7,
+     "make_ahead": "Best baked fresh; slice the mushrooms and portion the dough up to 1 day ahead, keep chilled",
+     "ingredients": [
+      {
+       "q": 500,
+       "u": "g",
+       "item": "pizza dough",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 200,
+       "u": "g",
+       "item": "crushed tomatoes",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 250,
+       "u": "g",
+       "item": "mozzarella",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "plant-based pepperoni",
+       "aisle": "Deli"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "mushrooms, sliced",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Stretch the dough into two thin bases.",
+       "min": 8
+      },
+      {
+       "text": "Spread with the tomatoes and top with the mozzarella, plant-based pepperoni and mushrooms.",
+       "min": 12
+      },
+      {
+       "text": "Bake on a hot steel at max heat for 7 minutes. Rewatch the tape.",
+       "min": 7
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "3am chocolate pots",
+   "course": "w",
+   "prep_min": 20,
+   "cook_min": 240,
+   "make_ahead": "Up to 1 day ahead, keep chilled",
+   "ingredients": [
+    {
+     "q": 300,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 200,
+     "u": "ml",
+     "item": "milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "dark chocolate, chopped",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "egg yolks",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Warm the cream and milk, pour over the chocolate and stir smooth.",
+     "min": 8
+    },
+    {
+     "text": "Whisk the yolks with the sugar and combine.",
+     "min": 7
+    },
+    {
+     "text": "Pour into small cups and bake in a water bath at 150C for 30 minutes.",
+     "min": 35
+    },
+    {
+     "text": "Chill until set.",
+     "min": 190
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Night-watch espresso martinis",
+   "course": "d",
+   "prep_min": 17,
+   "cook_min": 0,
+   "make_ahead": "Brew and chill the espresso up to 2 days ahead in the fridge; shake with the vodka, liqueur and ice to order",
+   "ingredients": [
+    {
+     "q": 4,
+     "u": "",
+     "item": "shots espresso coffee",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 160,
+     "u": "ml",
+     "item": "vodka",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 80,
+     "u": "ml",
+     "item": "coffee liqueur",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 20,
+     "u": "ml",
+     "item": "sugar syrup",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 6,
+     "u": "",
+     "item": "coffee beans",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "cup",
+     "item": "ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Make the espresso and cool for 5 minutes.",
+     "min": 8
+    },
+    {
+     "text": "For each drink, measure 1 shot espresso coffee, 40ml vodka, 20ml coffee liqueur and 5ml sugar syrup into a shaker.",
+     "min": 2
+    },
+    {
+     "text": "Shake half the batch at a time with plenty of ice for 20 seconds until frothy.",
+     "min": 5
+    },
+    {
+     "text": "Strain into chilled coupes and repeat. Float coffee beans on each.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Night-watch espresso martinis (alcohol-free)",
+     "prep_min": 17,
+     "cook_min": 0,
+     "make_ahead": "Brew and chill the espresso up to 2 days ahead in the fridge; shake with the syrup and ice to order",
+     "ingredients": [
+      {
+       "q": 6,
+       "u": "",
+       "item": "shots espresso coffee",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 40,
+       "u": "ml",
+       "item": "sugar syrup",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "vanilla extract",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 6,
+       "u": "",
+       "item": "coffee beans",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "cup",
+       "item": "ice",
+       "aisle": "Frozen"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Make the espresso and cool for 5 minutes.",
+       "min": 8
+      },
+      {
+       "text": "For each drink, measure 1 and a half shots espresso coffee, 10ml sugar syrup and a couple of drops of vanilla into a shaker.",
+       "min": 2
+      },
+      {
+       "text": "Shake half the batch at a time with plenty of ice for 20 seconds until frothy.",
+       "min": 5
+      },
+      {
+       "text": "Strain into chilled coupes and repeat. Float coffee beans on each.",
+       "min": 2
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

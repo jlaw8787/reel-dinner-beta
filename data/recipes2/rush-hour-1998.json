@@ -1,0 +1,664 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Consulate spring rolls",
+   "course": "s",
+   "prep_min": 27,
+   "cook_min": 28,
+   "make_ahead": "Make and cool the filling and roll the spring rolls up to 1 day ahead, covered in the fridge; fry to serve",
+   "ingredients": [
+    {
+     "q": 30,
+     "u": "g",
+     "item": "glass noodles",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 120,
+     "u": "g",
+     "item": "cabbage, shredded",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "carrot",
+     "aisle": "Produce"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "shiitake mushrooms",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "neutral oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "light soy sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 8,
+     "u": "",
+     "item": "spring roll pastry sheets",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "l",
+     "item": "vegetable oil, for frying",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 40,
+     "u": "ml",
+     "item": "sweet chilli sauce",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Soak the glass noodles in hot water, drain and cut short.",
+     "min": 5
+    },
+    {
+     "text": "Shred the cabbage, grate the carrot and slice the shiitake.",
+     "min": 10
+    },
+    {
+     "text": "Stir-fry the vegetables in oil, add the noodles and soy and stir briefly. Cool completely.",
+     "min": 8
+    },
+    {
+     "text": "Divide among the pastry sheets, roll tightly and seal with a paste of flour and water.",
+     "min": 12
+    },
+    {
+     "text": "Fry in 180C oil until golden.",
+     "min": 8
+    },
+    {
+     "text": "Serve with sweet chilli sauce.",
+     "min": 0
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Five spice chicken wings",
+   "course": "s",
+   "prep_min": 10,
+   "cook_min": 50,
+   "make_ahead": "Coat the wings and keep them covered in the fridge up to 4 hours ahead; bake and toss in the lemon butter just before serving",
+   "ingredients": [
+    {
+     "q": 600,
+     "u": "g",
+     "item": "chicken wings",
+     "aisle": "Meat"
+    },
+    {
+     "q": 0.5,
+     "u": "tsp",
+     "item": "salt",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 25,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 35,
+     "u": "ml",
+     "item": "light soy sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "egg, beaten",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 20,
+     "u": "g",
+     "item": "cornflour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "sliced spring onion",
+     "aisle": "Produce"
+    },
+    {
+     "q": 0.25,
+     "u": "tsp",
+     "item": "Chinese five spice",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "lemon juice",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Pat the wings dry and toss with the salt, soy, five spice, beaten egg and cornflour until coated.",
+     "min": 5
+    },
+    {
+     "text": "Bake on a rack at 220C, turning halfway, until crisp and at least 74C inside.",
+     "min": 45
+    },
+    {
+     "text": "Slice the spring onion and squeeze the lemon juice.",
+     "min": 5
+    },
+    {
+     "text": "Melt the butter with the lemon juice, toss through the wings and scatter with the spring onion.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Five spice cauliflower",
+     "prep_min": 15,
+     "cook_min": 40,
+     "make_ahead": "Cut the cauliflower into florets up to 1 day ahead and keep chilled. Coat, roast and toss on the night.",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "",
+       "item": "large cauliflower",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 0.5,
+       "u": "tsp",
+       "item": "salt",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 25,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 35,
+       "u": "ml",
+       "item": "light soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 80,
+       "u": "g",
+       "item": "egg, beaten",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 20,
+       "u": "g",
+       "item": "cornflour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "sliced spring onion",
+       "aisle": "Produce"
+      },
+      {
+       "q": 0.25,
+       "u": "tsp",
+       "item": "Chinese five spice",
+       "aisle": "Spices"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "lemon juice",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Cut the cauliflower into large florets and toss with the olive oil, salt, soy, five spice, beaten egg and cornflour.",
+       "min": 8
+      },
+      {
+       "text": "Roast on a rack at 220C for 35 minutes, turning halfway, until crisp and browned.",
+       "min": 35
+      },
+      {
+       "text": "Slice the spring onion and squeeze the lemon juice.",
+       "min": 4
+      },
+      {
+       "text": "Melt the butter with the lemon juice, toss through the cauliflower and scatter with the spring onion.",
+       "min": 3
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Beef chow fun",
+   "course": "m",
+   "prep_min": 10,
+   "cook_min": 30,
+   "make_ahead": "Slice and marinate the beef up to 1 day ahead in the fridge; stir-fry everything to serve",
+   "ingredients": [
+    {
+     "q": 400,
+     "u": "g",
+     "item": "beef rump",
+     "aisle": "Meat"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "light soy sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "cornflour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "sesame oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 600,
+     "u": "g",
+     "item": "fresh wide rice noodles",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "neutral oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "bean sprouts",
+     "aisle": "Produce"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "spring onions",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "dark soy sauce",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Thinly slice the beef and marinate with the light soy, cornflour and sesame oil.",
+     "min": 25
+    },
+    {
+     "text": "Gently separate the noodles.",
+     "min": 5
+    },
+    {
+     "text": "Stir-fry the beef in two batches in a hot wok and set aside.",
+     "min": 5
+    },
+    {
+     "text": "Fry the noodles in more oil.",
+     "min": 2
+    },
+    {
+     "text": "Add the bean sprouts, sliced spring onions and soy sauces. Return the beef and toss over high heat until piping hot.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Tofu chow fun (vegetarian)",
+     "prep_min": 10,
+     "cook_min": 16,
+     "make_ahead": "Slice the mushrooms and tofu and toss in the soy mix up to 4 hours ahead in the fridge; stir-fry to serve",
+     "ingredients": [
+      {
+       "q": 300,
+       "u": "g",
+       "item": "shiitake mushrooms, sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 200,
+       "u": "g",
+       "item": "firm tofu, sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "light soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "cornflour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "sesame oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 600,
+       "u": "g",
+       "item": "fresh wide rice noodles",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "neutral oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "bean sprouts",
+       "aisle": "Produce"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "spring onions",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "dark soy sauce",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Toss the tofu and mushrooms with the light soy, cornflour and sesame oil.",
+       "min": 10
+      },
+      {
+       "text": "Gently separate the noodles.",
+       "min": 5
+      },
+      {
+       "text": "Stir-fry the tofu and mushrooms in two batches in a hot wok with some of the oil and set aside.",
+       "min": 6
+      },
+      {
+       "text": "Fry the noodles in the rest of the oil.",
+       "min": 2
+      },
+      {
+       "text": "Add the bean sprouts, sliced spring onions and dark soy. Return the tofu and mushrooms and toss over high heat until piping hot.",
+       "min": 3
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Ransom fortune cookies",
+   "course": "w",
+   "prep_min": 13,
+   "cook_min": 46,
+   "make_ahead": "Up to 2 days, airtight",
+   "ingredients": [
+    {
+     "q": 8,
+     "u": "",
+     "item": "paper fortunes (food-safe strips)",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "egg whites",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 25,
+     "u": "g",
+     "item": "butter, melted",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 40,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 0.5,
+     "u": "tsp",
+     "item": "vanilla extract",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "water",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Write the fortunes on small clean paper strips.",
+     "min": 5
+    },
+    {
+     "text": "Whisk the egg whites and sugar until foamy and stir in the butter, flour, vanilla and water.",
+     "min": 8
+    },
+    {
+     "text": "Spread two thin circles at a time on a lined tray and bake at 180C until the edges turn golden.",
+     "min": 9
+    },
+    {
+     "text": "Working quickly while hot, place a fortune in each, fold in half and bend over a mug rim. Cool in muffin-tin cups. Repeat for the rest.",
+     "min": 27
+    },
+    {
+     "text": "Remind everyone to remove the paper before eating.",
+     "min": 10
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Consulate lychee and jasmine martini",
+   "course": "d",
+   "prep_min": 5,
+   "cook_min": 18,
+   "make_ahead": "Brew and cool the jasmine tea and drain the lychees up to 2 days ahead in the fridge; shake with ice to order",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "",
+     "item": "jasmine tea bag",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 120,
+     "u": "ml",
+     "item": "hot water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "tin lychees (565g)",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 160,
+     "u": "ml",
+     "item": "vodka",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 80,
+     "u": "ml",
+     "item": "lychee syrup (from the tin)",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lime",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "tray ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Brew the tea bag in the hot water and cool.",
+     "min": 18
+    },
+    {
+     "text": "Drain the lychees, keeping the syrup.",
+     "min": 2
+    },
+    {
+     "text": "Shake the vodka, tea, lychee syrup and lime juice with ice.",
+     "min": 2
+    },
+    {
+     "text": "Strain into chilled coupes and drop a lychee into each.",
+     "min": 1
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Consulate lychee and jasmine shaker",
+     "prep_min": 5,
+     "cook_min": 18,
+     "make_ahead": "Brew the jasmine tea and cool it up to 2 days ahead in the fridge; shake with the syrup, lime and ice to order",
+     "ingredients": [
+      {
+       "q": 2,
+       "u": "",
+       "item": "jasmine tea bags",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 240,
+       "u": "ml",
+       "item": "hot water",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "tin lychees (565g)",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 80,
+       "u": "ml",
+       "item": "lychee syrup (from the tin)",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "lime",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "tray ice",
+       "aisle": "Frozen"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Brew the tea bags in the hot water and cool.",
+       "min": 18
+      },
+      {
+       "text": "Drain the lychees, keeping the syrup.",
+       "min": 2
+      },
+      {
+       "text": "Shake the tea, lychee syrup and lime juice with ice.",
+       "min": 2
+      },
+      {
+       "text": "Strain into chilled coupes and drop a lychee into each.",
+       "min": 1
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

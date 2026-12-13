@@ -1,0 +1,522 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Mining camp curried egg sandwiches",
+   "course": "s",
+   "prep_min": 15,
+   "cook_min": 10,
+   "make_ahead": "Make the egg filling up to a day ahead and chill",
+   "ingredients": [
+    {
+     "q": 8,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 4,
+     "u": "tbsp",
+     "item": "whole egg mayonnaise",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "curry powder",
+     "aisle": "Spices"
+    },
+    {
+     "q": 12,
+     "u": "",
+     "item": "slices white bread",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 40,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 0.5,
+     "u": "",
+     "item": "iceberg lettuce",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Boil the eggs for 9 minutes, then cool in cold water and peel.",
+     "min": 12
+    },
+    {
+     "text": "Mash with the mayonnaise, curry powder, salt and pepper.",
+     "min": 5
+    },
+    {
+     "text": "Butter the bread, add lettuce and the egg, sandwich and cut into triangles.",
+     "min": 8
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Barbecued squid",
+   "course": "s",
+   "prep_min": 15,
+   "cook_min": 5,
+   "make_ahead": "Best served hot",
+   "ingredients": [
+    {
+     "q": 600,
+     "u": "g",
+     "item": "cleaned squid tubes",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "olive oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "cloves of garlic, crushed",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "red chilli, chopped",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "salt",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lime, juiced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "handful of coriander",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Score the squid and cut into pieces.",
+     "min": 8
+    },
+    {
+     "text": "Toss with the oil, garlic, chilli and salt.",
+     "min": 4
+    },
+    {
+     "text": "Grill on a very hot barbecue for a minute a side.",
+     "min": 4
+    },
+    {
+     "text": "Finish with lime juice and coriander.",
+     "min": 1
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Barbecued king oyster mushrooms",
+     "prep_min": 13,
+     "cook_min": 5,
+     "make_ahead": "Best served hot",
+     "ingredients": [
+      {
+       "q": 500,
+       "u": "g",
+       "item": "king oyster mushrooms",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "cloves of garlic, crushed",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "red chilli, chopped",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "salt",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "lime, juiced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "handful of coriander",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Slice the mushrooms thickly lengthways and score in a criss-cross.",
+       "min": 8
+      },
+      {
+       "text": "Toss with the oil, garlic, chilli and salt.",
+       "min": 4
+      },
+      {
+       "text": "Grill on a very hot barbecue for 2 minutes a side.",
+       "min": 5
+      },
+      {
+       "text": "Finish with lime juice and coriander.",
+       "min": 1
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Pub sausages, steak and potato salad",
+   "course": "m",
+   "prep_min": 18,
+   "cook_min": 40,
+   "make_ahead": "Potato salad up to 1 day, keep chilled",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "potatoes, peeled and chopped",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "tbsp",
+     "item": "mayonnaise",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "chives, snipped",
+     "aisle": "Produce"
+    },
+    {
+     "q": 8,
+     "u": "",
+     "item": "thick beef sausages",
+     "aisle": "Meat"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "rump steaks",
+     "aisle": "Meat"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "onions, sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "loaf of white bread",
+     "aisle": "Bakery"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Boil the potatoes until tender, cool and dress with mayonnaise and chives.",
+     "min": 25
+    },
+    {
+     "text": "Grill the sausages and steaks over hot coals.",
+     "min": 25
+    },
+    {
+     "text": "Fry the onions on the hotplate until golden.",
+     "min": 15
+    },
+    {
+     "text": "Serve with a stack of white bread and the potato salad.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Pub sausages, mushroom steaks and potato salad (vegetarian)",
+     "prep_min": 18,
+     "cook_min": 40,
+     "make_ahead": "Potato salad up to 1 day, keep chilled",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "potatoes, peeled and chopped",
+       "aisle": "Produce"
+      },
+      {
+       "q": 4,
+       "u": "tbsp",
+       "item": "mayonnaise",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "chives, snipped",
+       "aisle": "Produce"
+      },
+      {
+       "q": 8,
+       "u": "",
+       "item": "thick vegetarian sausages",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "large portobello mushrooms",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "onions, sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "loaf of white bread",
+       "aisle": "Bakery"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Boil the potatoes until tender, cool and dress with mayonnaise and chives.",
+       "min": 25
+      },
+      {
+       "text": "Brush the sausages and mushrooms with oil and grill over medium coals, turning, until browned.",
+       "min": 20
+      },
+      {
+       "text": "Fry the onions on the hotplate until golden.",
+       "min": 15
+      },
+      {
+       "text": "Serve with a stack of white bread and the potato salad.",
+       "min": 3
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Carnarvon mango cheeks with coconut ice cream",
+   "course": "w",
+   "prep_min": 10,
+   "cook_min": 3,
+   "make_ahead": "Cut the mango up to 2 hours ahead and chill",
+   "ingredients": [
+    {
+     "q": 4,
+     "u": "",
+     "item": "mangoes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "l",
+     "item": "coconut ice cream",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lime",
+     "aisle": "Produce"
+    },
+    {
+     "q": 30,
+     "u": "g",
+     "item": "shredded coconut",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Toast the coconut in a dry pan until golden.",
+     "min": 3
+    },
+    {
+     "text": "Cut the cheeks from the mangoes and score the flesh.",
+     "min": 8
+    },
+    {
+     "text": "Serve with a scoop of ice cream, lime zest and the toasted coconut.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Red Dog ruby grapefruit fizz",
+   "course": "d",
+   "prep_min": 10,
+   "cook_min": 20,
+   "make_ahead": "Grapefruit soda up to 1 day, chilled",
+   "ingredients": [
+    {
+     "q": 2,
+     "u": "",
+     "item": "ruby grapefruits, juiced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 400,
+     "u": "ml",
+     "item": "cold soda water",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 1,
+     "u": "l",
+     "item": "cold ginger beer",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "grapefruit, cut into wedges",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Juice the grapefruit and stir with the sugar until dissolved.",
+     "min": 5
+    },
+    {
+     "text": "Mix with the soda water and chill well.",
+     "min": 20
+    },
+    {
+     "text": "Half fill 4 tall glasses with ginger beer.",
+     "min": 2
+    },
+    {
+     "text": "Top with the grapefruit soda and add a wedge. Serve the soda on its own for the drivers.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Red Dog ruby grapefruit ginger fizz (alcohol-free)",
+     "prep_min": 10,
+     "cook_min": 20,
+     "make_ahead": "Grapefruit soda up to 1 day, chilled",
+     "ingredients": [
+      {
+       "q": 2,
+       "u": "",
+       "item": "ruby grapefruits, juiced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "caster sugar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 400,
+       "u": "ml",
+       "item": "cold soda water",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 1,
+       "u": "l",
+       "item": "cold ginger beer",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "grapefruit, cut into wedges",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Juice the grapefruit and stir with the sugar until dissolved.",
+       "min": 5
+      },
+      {
+       "text": "Mix with the soda water and chill well.",
+       "min": 20
+      },
+      {
+       "text": "Half fill 4 tall glasses with the ginger beer.",
+       "min": 2
+      },
+      {
+       "text": "Top with the grapefruit soda and add a wedge.",
+       "min": 3
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,693 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Frank the Tank's wings",
+   "course": "s",
+   "prep_min": 13,
+   "cook_min": 765,
+   "make_ahead": "Dry the wings overnight",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "chicken wings",
+     "aisle": "Meat"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 80,
+     "u": "ml",
+     "item": "hot sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "honey",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "blue cheese",
+     "aisle": "Deli"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "sour cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "celery sticks",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Dry the wings uncovered in the fridge overnight.",
+     "min": 720
+    },
+    {
+     "text": "Bake at 220C until crisp.",
+     "min": 45
+    },
+    {
+     "text": "Melt the butter with the hot sauce and honey and toss the wings.",
+     "min": 5
+    },
+    {
+     "text": "Mash the blue cheese into the sour cream to dip.",
+     "min": 5
+    },
+    {
+     "text": "Serve with celery sticks.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Frank the Tank's cauliflower bites",
+     "prep_min": 21,
+     "cook_min": 40,
+     "make_ahead": "Cut the cauliflower and mash the blue cheese into the sour cream up to 1 day ahead in the fridge; batter and bake on the night",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "cauliflower (1 large head)",
+       "aisle": "Produce"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 150,
+       "u": "ml",
+       "item": "water",
+       "aisle": "Pantry"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "salt, to taste",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 60,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 80,
+       "u": "ml",
+       "item": "hot sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "honey",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 80,
+       "u": "g",
+       "item": "blue cheese",
+       "aisle": "Deli"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "sour cream",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "celery sticks",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Cut the cauliflower into bite-sized florets.",
+       "min": 8
+      },
+      {
+       "text": "Whisk the flour, water and salt into a batter and toss the florets through.",
+       "min": 5
+      },
+      {
+       "text": "Spread on a lined tray and bake at 220C, turning once, until crisp at the edges.",
+       "min": 30
+      },
+      {
+       "text": "Melt the butter with the hot sauce and honey, toss the cauliflower through and bake 5 minutes more.",
+       "min": 10
+      },
+      {
+       "text": "Mash the blue cheese into the sour cream to dip.",
+       "min": 5
+      },
+      {
+       "text": "Serve with celery sticks.",
+       "min": 3
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Ring of fire jalapeño poppers",
+   "course": "s",
+   "prep_min": 25,
+   "cook_min": 20,
+   "make_ahead": "Fill the jalapenos up to 1 day ahead in the fridge; wrap in bacon and bake on the day",
+   "ingredients": [
+    {
+     "q": 12,
+     "u": "",
+     "item": "jalapenos",
+     "aisle": "Produce"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "cream cheese",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "cheddar",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 12,
+     "u": "",
+     "item": "rashers bacon",
+     "aisle": "Meat"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Halve and seed the jalapenos.",
+     "min": 10
+    },
+    {
+     "text": "Mix the cream cheese with the grated cheddar and fill each half.",
+     "min": 10
+    },
+    {
+     "text": "Wrap in half a rasher of bacon each.",
+     "min": 5
+    },
+    {
+     "text": "Bake at 200C until the bacon is crisp.",
+     "min": 20
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Ring of fire smoky eggplant jalapeño poppers",
+     "prep_min": 28,
+     "cook_min": 32,
+     "make_ahead": "Fill and wrap the jalapenos in the eggplant strips up to 1 day ahead in the fridge; bake on the day",
+     "ingredients": [
+      {
+       "q": 12,
+       "u": "",
+       "item": "jalapenos",
+       "aisle": "Produce"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "cream cheese",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 60,
+       "u": "g",
+       "item": "cheddar",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "large eggplant",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "smoked paprika",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Halve and seed the jalapenos.",
+       "min": 10
+      },
+      {
+       "text": "Mix the cream cheese with the grated cheddar and fill each half.",
+       "min": 10
+      },
+      {
+       "text": "Slice the eggplant lengthways into 24 thin strips. Brush with the oil, paprika and soy and cook in a hot pan for 1 minute a side until bendy.",
+       "min": 12
+      },
+      {
+       "text": "Wrap each jalapeno half in a strip of eggplant and hold with a toothpick.",
+       "min": 8
+      },
+      {
+       "text": "Bake at 200C until the eggplant is crisp at the edges.",
+       "min": 20
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Backyard brisket",
+   "course": "m",
+   "prep_min": 20,
+   "cook_min": 560,
+   "make_ahead": "Cook the day before, slice cold and reheat",
+   "ingredients": [
+    {
+     "q": 2,
+     "u": "kg",
+     "item": "beef brisket",
+     "aisle": "Meat"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "salt",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "cracked black pepper",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "smoked paprika",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "loaf white bread",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "jar dill pickles",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bottle barbecue sauce",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rub the brisket with salt, pepper and paprika.",
+     "min": 10
+    },
+    {
+     "text": "Wrap tightly.",
+     "min": 10
+    },
+    {
+     "text": "Cook at 140C until it wobbles.",
+     "min": 480
+    },
+    {
+     "text": "Rest for an hour.",
+     "min": 60
+    },
+    {
+     "text": "Slice thick and serve with white bread, pickles and barbecue sauce.",
+     "min": 10
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Backyard barbecue jackfruit",
+     "prep_min": 20,
+     "cook_min": 55,
+     "make_ahead": "Cook up to 2 days ahead and reheat",
+     "ingredients": [
+      {
+       "q": 1.1,
+       "u": "kg",
+       "item": "young green jackfruit in brine (2 tins), drained",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "onion, sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "salt",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "cracked black pepper",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "smoked paprika",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "loaf white bread",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "jar dill pickles",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bottle barbecue sauce",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Cut the hard core from the jackfruit and pull the pieces apart with two forks.",
+       "min": 10
+      },
+      {
+       "text": "Toss with the onion, oil, salt, pepper and paprika.",
+       "min": 5
+      },
+      {
+       "text": "Roast at 200C until browned at the edges.",
+       "min": 30
+      },
+      {
+       "text": "Stir through half the barbecue sauce and roast again until sticky.",
+       "min": 25
+      },
+      {
+       "text": "Serve piled on white bread with pickles and the rest of the barbecue sauce.",
+       "min": 5
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Blue's birthday sheet cake",
+   "course": "w",
+   "prep_min": 30,
+   "cook_min": 55,
+   "make_ahead": "Bake a day ahead",
+   "ingredients": [
+    {
+     "q": 350,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "self-raising flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 90,
+     "u": "g",
+     "item": "cocoa",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 200,
+     "u": "ml",
+     "item": "full cream milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "icing sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "jar sprinkles",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Beat part of the butter with the sugar, add the eggs, then fold in the flour, part of the cocoa and the milk.",
+     "min": 15
+    },
+    {
+     "text": "Bake in a tray at 175C.",
+     "min": 30
+    },
+    {
+     "text": "Cool.",
+     "min": 20
+    },
+    {
+     "text": "Beat the remaining butter, icing sugar and cocoa, spread on and cover with sprinkles.",
+     "min": 10
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Frank's lemonade punch, ice included",
+   "course": "d",
+   "prep_min": 15,
+   "cook_min": 0,
+   "make_ahead": "Mix the bourbon, lemon juice, syrup and peach nectar up to 1 day ahead in the fridge; add ice, lager and garnish just before serving",
+   "ingredients": [
+    {
+     "q": 200,
+     "u": "ml",
+     "item": "bourbon",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "lemons",
+     "aisle": "Produce"
+    },
+    {
+     "q": 60,
+     "u": "ml",
+     "item": "sugar syrup",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 500,
+     "u": "ml",
+     "item": "peach nectar",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 750,
+     "u": "ml",
+     "item": "cold lager",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch mint",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bag ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Stir the bourbon, lemon juice, syrup and peach nectar in a big bowl.",
+     "min": 8
+    },
+    {
+     "text": "Just before serving, add plenty of ice and top with lager.",
+     "min": 4
+    },
+    {
+     "text": "Float lemon wheels and mint on top and ladle into red plastic cups.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Mitch's house peach lemonade punch",
+     "prep_min": 15,
+     "cook_min": 12,
+     "make_ahead": "Brew and cool the tea, then mix the base up to 1 day ahead in the fridge; add ice and the alcohol-free lager just before serving",
+     "ingredients": [
+      {
+       "q": 3,
+       "u": "",
+       "item": "black tea bags",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 250,
+       "u": "ml",
+       "item": "boiling water",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "lemons",
+       "aisle": "Produce"
+      },
+      {
+       "q": 60,
+       "u": "ml",
+       "item": "sugar syrup",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 500,
+       "u": "ml",
+       "item": "peach nectar",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 0.5,
+       "u": "tsp",
+       "item": "vanilla extract",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 750,
+       "u": "ml",
+       "item": "cold alcohol-free lager",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bunch mint",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bag ice",
+       "aisle": "Frozen"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Steep the tea bags in the boiling water for 4 minutes, remove and cool.",
+       "min": 12
+      },
+      {
+       "text": "Stir the cold tea, lemon juice, syrup, peach nectar and vanilla in a big bowl.",
+       "min": 8
+      },
+      {
+       "text": "Just before serving, add plenty of ice and top with the alcohol-free lager.",
+       "min": 4
+      },
+      {
+       "text": "Float lemon wheels and mint on top and ladle into red plastic cups.",
+       "min": 3
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

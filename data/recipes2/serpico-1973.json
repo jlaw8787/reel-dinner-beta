@@ -1,0 +1,619 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Village bagels and lox",
+   "course": "s",
+   "prep_min": 10,
+   "cook_min": 3,
+   "make_ahead": "Best eaten straight away",
+   "ingredients": [
+    {
+     "q": 4,
+     "u": "",
+     "item": "bagels",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "cream cheese",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "smoked salmon",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "capers",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "red onion, thinly sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch dill",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Split and toast the bagels.",
+     "min": 3
+    },
+    {
+     "text": "Spread each half thickly with cream cheese, then top with smoked salmon, capers, onion and small sprigs of dill. Cut each half in two to share.",
+     "min": 7
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Village bagels and carrot lox",
+     "prep_min": 30,
+     "cook_min": 4,
+     "make_ahead": "Carrot up to 2 days ahead, keep chilled",
+     "ingredients": [
+      {
+       "q": 3,
+       "u": "",
+       "item": "carrots, peeled into long ribbons",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "lemon juice",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 0.5,
+       "u": "tsp",
+       "item": "smoked paprika",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "bagels",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 200,
+       "u": "g",
+       "item": "cream cheese",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "capers",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "red onion, thinly sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bunch dill",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Blanch the carrot ribbons in boiling water for 1 minute, drain and cool.",
+       "min": 4
+      },
+      {
+       "text": "Toss with the olive oil, lemon juice, soy and smoked paprika and leave for 20 minutes.",
+       "min": 20
+      },
+      {
+       "text": "Split and toast the bagels.",
+       "min": 3
+      },
+      {
+       "text": "Spread each half thickly with cream cheese, then top with the carrot, capers, onion and small sprigs of dill. Cut each half in two to share.",
+       "min": 7
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Deli pastrami on rye",
+   "course": "s",
+   "prep_min": 5,
+   "cook_min": 8,
+   "make_ahead": "Best eaten straight away",
+   "ingredients": [
+    {
+     "q": 500,
+     "u": "g",
+     "item": "sliced pastrami",
+     "aisle": "Meat"
+    },
+    {
+     "q": 8,
+     "u": "",
+     "item": "slices rye bread",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 4,
+     "u": "tbsp",
+     "item": "deli mustard",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "dill pickles",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Steam the pastrami in a covered colander over simmering water until hot and soft.",
+     "min": 8
+    },
+    {
+     "text": "Spread the rye with mustard, pile the pastrami high on half the slices and close. Cut in half and serve with a pickle each.",
+     "min": 5
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Deli beetroot pastrami on rye",
+     "prep_min": 9,
+     "cook_min": 15,
+     "make_ahead": "Beetroot up to 1 day ahead, warm to serve",
+     "ingredients": [
+      {
+       "q": 500,
+       "u": "g",
+       "item": "cooked beetroot, thinly sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "coriander seeds, crushed",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "cracked black pepper",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "smoked paprika",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "brown sugar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 8,
+       "u": "",
+       "item": "slices rye bread",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 4,
+       "u": "tbsp",
+       "item": "deli mustard",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "dill pickles",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Toss the beetroot with the oil, coriander seeds, pepper, smoked paprika, sugar and soy.",
+       "min": 4
+      },
+      {
+       "text": "Spread on a lined tray and bake at 200C for 15 minutes until the edges darken.",
+       "min": 15
+      },
+      {
+       "text": "Spread the rye with mustard, pile the beetroot high on half the slices and close. Cut in half and serve with a pickle each.",
+       "min": 5
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Deli hero, paid for",
+   "course": "m",
+   "prep_min": 15,
+   "cook_min": 10,
+   "make_ahead": "Dressing and slaw up to 1 day ahead",
+   "ingredients": [
+    {
+     "q": 500,
+     "u": "g",
+     "item": "sliced pastrami",
+     "aisle": "Meat"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "mayonnaise",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "tomato sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "horseradish",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "dill pickle, chopped",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "coleslaw mix",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "long rolls",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 8,
+     "u": "",
+     "item": "slices Swiss cheese",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Steam the pastrami until glossy.",
+     "min": 10
+    },
+    {
+     "text": "Mix the mayonnaise, tomato sauce, horseradish and pickle for Russian dressing.",
+     "min": 5
+    },
+    {
+     "text": "Toss the coleslaw mix with half the dressing.",
+     "min": 5
+    },
+    {
+     "text": "Fill the rolls with pastrami, Swiss cheese, slaw and the rest of the dressing.",
+     "min": 5
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Deli hero, paid for (vegetarian)",
+     "prep_min": 15,
+     "cook_min": 10,
+     "make_ahead": "Dressing and slaw up to 1 day ahead",
+     "ingredients": [
+      {
+       "q": 400,
+       "u": "g",
+       "item": "smoked tofu, thinly sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "ground coriander",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "cracked black pepper",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "smoked paprika",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "mayonnaise",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "tomato sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "horseradish",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "dill pickle, chopped",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 250,
+       "u": "g",
+       "item": "coleslaw mix",
+       "aisle": "Produce"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "long rolls",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 8,
+       "u": "",
+       "item": "slices Swiss cheese",
+       "aisle": "Dairy"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Toss the smoked tofu with the coriander, pepper and smoked paprika and fry in the oil until crisp at the edges.",
+       "min": 10
+      },
+      {
+       "text": "Mix the mayonnaise, tomato sauce, horseradish and pickle for Russian dressing.",
+       "min": 5
+      },
+      {
+       "text": "Toss the coleslaw mix with half the dressing.",
+       "min": 5
+      },
+      {
+       "text": "Fill the rolls with tofu, Swiss cheese, slaw and the rest of the dressing.",
+       "min": 5
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Black and white cookies",
+   "course": "w",
+   "prep_min": 15,
+   "cook_min": 22,
+   "make_ahead": "Up to 2 days in an airtight tin",
+   "ingredients": [
+    {
+     "q": 115,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "egg",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "sour cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "vanilla extract",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "baking powder",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "icing sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "cocoa powder",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Beat the butter and sugar, add the egg, sour cream and vanilla, then mix in the flour and baking powder.",
+     "min": 10
+    },
+    {
+     "text": "Scoop 12 mounds onto lined trays.",
+     "min": 5
+    },
+    {
+     "text": "Bake at 180C until set, then cool completely.",
+     "min": 12
+    },
+    {
+     "text": "Make a thick icing with the icing sugar and a little hot water. Ice half of each flat side, then stir the cocoa into the rest and ice the other half.",
+     "min": 10
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Village vanilla iced coffee, paid for",
+   "course": "d",
+   "prep_min": 15,
+   "cook_min": 735,
+   "make_ahead": "Iced coffee keeps 3 days in the fridge",
+   "ingredients": [
+    {
+     "q": 80,
+     "u": "g",
+     "item": "coarse ground coffee",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 800,
+     "u": "ml",
+     "item": "cold water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 50,
+     "u": "ml",
+     "item": "water, for syrup",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 0.5,
+     "u": "tsp",
+     "item": "vanilla extract",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 350,
+     "u": "ml",
+     "item": "milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 500,
+     "u": "ml",
+     "item": "vanilla ice cream",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 4,
+     "u": "cup",
+     "item": "ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Stir the coffee into the cold water the night before and refrigerate.",
+     "min": 5
+    },
+    {
+     "text": "Steep for 12 hours, then strain through a paper filter.",
+     "min": 720
+    },
+    {
+     "text": "Simmer the sugar with the syrup water and vanilla and cool.",
+     "min": 3
+    },
+    {
+     "text": "Fill 4 glasses with ice and add coffee, syrup and milk to each. Top with a small scoop of ice cream.",
+     "min": 7
+    }
+   ],
+   "veg": true,
+   "af": true
+  }
+ ]
+}

@@ -1,0 +1,860 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Lighthouse cheese straws",
+   "course": "s",
+   "prep_min": 15,
+   "cook_min": 12,
+   "make_ahead": "Cut and twist the straws up to 1 day ahead and keep them uncooked on a tray in the fridge; bake to serve",
+   "ingredients": [
+    {
+     "q": 2,
+     "u": "",
+     "item": "sheets puff pastry",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "egg, beaten",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "parmesan, grated",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 0.5,
+     "u": "tsp",
+     "item": "sweet paprika",
+     "aisle": "Spices"
+    },
+    {
+     "q": 0.25,
+     "u": "tsp",
+     "item": "cayenne pepper",
+     "aisle": "Spices"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Brush the pastry with egg.",
+     "min": 3
+    },
+    {
+     "text": "Cover one sheet with parmesan, paprika and cayenne, lay the other on top and press.",
+     "min": 5
+    },
+    {
+     "text": "Cut into strips and twist.",
+     "min": 7
+    },
+    {
+     "text": "Bake at 200C.",
+     "min": 12
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Barefoot Rachel baked beans on toast",
+   "course": "s",
+   "prep_min": 20,
+   "cook_min": 290,
+   "make_ahead": "Soak the beans the night before. Cooked beans keep 3 days chilled",
+   "ingredients": [
+    {
+     "q": 300,
+     "u": "g",
+     "item": "dried navy beans",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "speck, diced",
+     "aisle": "Meat"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "brown onion, chopped",
+     "aisle": "Produce"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "molasses",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "mustard powder",
+     "aisle": "Spices"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "slices sourdough",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 30,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Soak the beans overnight",
+     "min": 480
+    },
+    {
+     "text": "Simmer the beans.",
+     "min": 30
+    },
+    {
+     "text": "Bake at 150C with the speck, onion, molasses, mustard powder and enough water to cover.",
+     "min": 240
+    },
+    {
+     "text": "Toast the sourdough and butter it.",
+     "min": 8
+    },
+    {
+     "text": "Spoon the beans over the toast.",
+     "min": 2
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Ashecliffe baked beans on toast (vegetarian)",
+     "prep_min": 25,
+     "cook_min": 270,
+     "make_ahead": "Soak the beans the night before. Cooked beans keep 3 days chilled",
+     "ingredients": [
+      {
+       "q": 300,
+       "u": "g",
+       "item": "dried navy beans",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "smoked tofu, diced",
+       "aisle": "Deli"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "brown onion, chopped",
+       "aisle": "Produce"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "molasses",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "mustard powder",
+       "aisle": "Spices"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "smoked paprika",
+       "aisle": "Spices"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "slices sourdough",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 30,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Soak the beans overnight.",
+       "min": 480
+      },
+      {
+       "text": "Drain and simmer the beans in fresh water until just tender.",
+       "min": 30
+      },
+      {
+       "text": "Fry the smoked tofu and onion in the oil until golden.",
+       "min": 8
+      },
+      {
+       "text": "Bake at 150C with the beans, molasses, mustard powder, smoked paprika, soy and enough water to cover.",
+       "min": 240
+      },
+      {
+       "text": "Toast the sourdough and butter it.",
+       "min": 8
+      },
+      {
+       "text": "Spoon the beans over the toast.",
+       "min": 2
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Chuck and Teddy's storm chowder",
+   "course": "m",
+   "prep_min": 20,
+   "cook_min": 35,
+   "make_ahead": "Make the chowder up to the milk step up to 1 day ahead and chill it with the clams; reheat, then stir in the cream, clams and thyme to serve",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "clams",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 125,
+     "u": "ml",
+     "item": "white wine",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "bacon, diced",
+     "aisle": "Meat"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "brown onion, diced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "celery sticks, diced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 500,
+     "u": "g",
+     "item": "potatoes, diced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 500,
+     "u": "ml",
+     "item": "full cream milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 150,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "thyme leaves",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Steam the clams open in the wine, then strain the liquid.",
+     "min": 10
+    },
+    {
+     "text": "Render the bacon, then add the onion, celery and potato.",
+     "min": 10
+    },
+    {
+     "text": "Add the clam liquid and milk and simmer.",
+     "min": 15
+    },
+    {
+     "text": "Stir in the cream, clams and thyme.",
+     "min": 5
+    }
+   ],
+   "veg": false,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Chuck and Teddy's storm chowder",
+     "prep_min": 20,
+     "cook_min": 20,
+     "make_ahead": "Make the chowder with the fish stock up to the milk step, up to 1 day ahead, and chill it with the clams; reheat, then stir in the cream, clams and thyme to serve",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "clams",
+       "aisle": "Seafood"
+      },
+      {
+       "q": 125,
+       "u": "ml",
+       "item": "fish stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "bacon, diced",
+       "aisle": "Meat"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "brown onion, diced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "celery sticks, diced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 500,
+       "u": "g",
+       "item": "potatoes, diced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 500,
+       "u": "ml",
+       "item": "full cream milk",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 150,
+       "u": "ml",
+       "item": "thickened cream",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "thyme leaves",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Steam the clams open in the fish stock, then strain the liquid.",
+       "min": 10
+      },
+      {
+       "text": "Render the bacon, then add the onion, celery and potato.",
+       "min": 10
+      },
+      {
+       "text": "Add the clam liquid and milk and simmer.",
+       "min": 15
+      },
+      {
+       "text": "Stir in the cream, clams and thyme.",
+       "min": 5
+      }
+     ]
+    },
+    "veg": {
+     "n": "Chuck and Teddy's storm chowder (vegetarian)",
+     "prep_min": 20,
+     "cook_min": 26,
+     "make_ahead": "Crisp the swiss brown mushrooms and make the soup up to the milk step up to 1 day ahead in the fridge; reheat, then stir in the cream, corn and oyster mushrooms to serve",
+     "ingredients": [
+      {
+       "q": 150,
+       "u": "g",
+       "item": "swiss brown mushrooms, finely diced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "smoked paprika",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 250,
+       "u": "g",
+       "item": "oyster mushrooms, torn",
+       "aisle": "Produce"
+      },
+      {
+       "q": 20,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 125,
+       "u": "ml",
+       "item": "white wine",
+       "aisle": "Bottle shop"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "brown onion, diced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "celery sticks, diced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 500,
+       "u": "g",
+       "item": "potatoes, diced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 300,
+       "u": "ml",
+       "item": "vegetable stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "sheet nori, crumbled",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 500,
+       "u": "ml",
+       "item": "full cream milk",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 150,
+       "u": "ml",
+       "item": "thickened cream",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 200,
+       "u": "g",
+       "item": "frozen corn kernels",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "thyme leaves",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Fry the swiss brown mushrooms in the oil with the paprika until dark and crisp, then set aside.",
+       "min": 10
+      },
+      {
+       "text": "Fry the oyster mushrooms in the butter until golden, add the wine, reduce by half and tip into a bowl.",
+       "min": 6
+      },
+      {
+       "text": "Soften the onion, celery and potato in the same pot.",
+       "min": 10
+      },
+      {
+       "text": "Add the stock, nori and milk and simmer until the potato is tender.",
+       "min": 15
+      },
+      {
+       "text": "Stir in the cream, corn, oyster mushrooms and thyme and heat through. Serve topped with the crisp mushrooms.",
+       "min": 5
+      }
+     ],
+     "af": false
+    },
+    "veg_af": {
+     "n": "Chuck and Teddy's storm chowder (vegetarian)",
+     "prep_min": 20,
+     "cook_min": 26,
+     "make_ahead": "Crisp the swiss brown mushrooms and make the soup up to the milk step up to 1 day ahead in the fridge; reheat, then stir in the cream, corn and oyster mushrooms to serve",
+     "ingredients": [
+      {
+       "q": 150,
+       "u": "g",
+       "item": "swiss brown mushrooms, finely diced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "smoked paprika",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 250,
+       "u": "g",
+       "item": "oyster mushrooms, torn",
+       "aisle": "Produce"
+      },
+      {
+       "q": 20,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 125,
+       "u": "ml",
+       "item": "vegetable stock, extra, for the mushrooms",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "lemon juice",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "brown onion, diced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "celery sticks, diced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 500,
+       "u": "g",
+       "item": "potatoes, diced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 300,
+       "u": "ml",
+       "item": "vegetable stock, for the soup",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "sheet nori, crumbled",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 500,
+       "u": "ml",
+       "item": "full cream milk",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 150,
+       "u": "ml",
+       "item": "thickened cream",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 200,
+       "u": "g",
+       "item": "frozen corn kernels",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "thyme leaves",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Fry the swiss brown mushrooms in the oil with the paprika until dark and crisp, then set aside.",
+       "min": 10
+      },
+      {
+       "text": "Fry the oyster mushrooms in the butter until golden, add the extra stock and lemon juice, reduce by half and tip into a bowl.",
+       "min": 6
+      },
+      {
+       "text": "Soften the onion, celery and potato in the same pot.",
+       "min": 10
+      },
+      {
+       "text": "Add the stock, nori and milk and simmer until the potato is tender.",
+       "min": 15
+      },
+      {
+       "text": "Stir in the cream, corn, oyster mushrooms and thyme and heat through. Serve topped with the crisp mushrooms.",
+       "min": 5
+      }
+     ]
+    }
+   }
+  },
+  {
+   "n": "Ashecliffe Boston cream pie",
+   "course": "w",
+   "prep_min": 45,
+   "cook_min": 55,
+   "make_ahead": "Assemble on the day",
+   "ingredients": [
+    {
+     "q": 7,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 230,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "self-raising flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 400,
+     "u": "ml",
+     "item": "full cream milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "cornflour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "dark chocolate",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Whisk four eggs with the sugar until thick and fold in the flour.",
+     "min": 12
+    },
+    {
+     "text": "Bake in two tins at 175C.",
+     "min": 20
+    },
+    {
+     "text": "Cook the milk, yolks, a little sugar and cornflour until thick, then cool.",
+     "min": 25
+    },
+    {
+     "text": "Cool the sponges.",
+     "min": 30
+    },
+    {
+     "text": "Fill the sponges with the custard.",
+     "min": 8
+    },
+    {
+     "text": "Melt the chocolate with the cream and pour over.",
+     "min": 5
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Dr Cawley's brandy Alexander",
+   "course": "d",
+   "prep_min": 7,
+   "cook_min": 0,
+   "make_ahead": "Best shaken to order; chill the coupes and measure the brandy and creme de cacao into a jug up to 1 day ahead",
+   "ingredients": [
+    {
+     "q": 160,
+     "u": "ml",
+     "item": "brandy",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 120,
+     "u": "ml",
+     "item": "creme de cacao",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 120,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 0.25,
+     "u": "tsp",
+     "item": "nutmeg, freshly grated",
+     "aisle": "Spices"
+    },
+    {
+     "q": 2,
+     "u": "cup",
+     "item": "ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Chill four coupe glasses.",
+     "min": 2
+    },
+    {
+     "text": "For each drink, measure 40ml brandy, 30ml creme de cacao and 30ml thickened cream into a shaker.",
+     "min": 2
+    },
+    {
+     "text": "Shake each drink with ice for 15 seconds.",
+     "min": 2
+    },
+    {
+     "text": "Strain into the coupes and grate nutmeg over the top. Serve a strong coffee alongside for anyone who would rather not.",
+     "min": 1
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Dr Cawley's cocoa Alexander",
+     "prep_min": 7,
+     "cook_min": 10,
+     "make_ahead": "Steep and cool the tea up to 2 days ahead in the fridge; shake with the syrup, cream and ice to order",
+     "ingredients": [
+      {
+       "q": 2,
+       "u": "",
+       "item": "black tea bags",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 150,
+       "u": "ml",
+       "item": "boiling water",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 60,
+       "u": "ml",
+       "item": "chocolate syrup",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 160,
+       "u": "ml",
+       "item": "thickened cream",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 0.5,
+       "u": "tsp",
+       "item": "vanilla extract",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 0.25,
+       "u": "tsp",
+       "item": "nutmeg, freshly grated",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "cup",
+       "item": "ice",
+       "aisle": "Frozen"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Steep the tea bags in the boiling water for 4 minutes, remove and cool.",
+       "min": 10
+      },
+      {
+       "text": "Chill four coupe glasses.",
+       "min": 2
+      },
+      {
+       "text": "For each drink, measure 30ml cold tea, 15ml chocolate syrup, 40ml thickened cream and a drop of vanilla extract into a shaker.",
+       "min": 2
+      },
+      {
+       "text": "Shake each drink with ice for 15 seconds.",
+       "min": 2
+      },
+      {
+       "text": "Strain into the coupes and grate nutmeg over the top.",
+       "min": 1
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

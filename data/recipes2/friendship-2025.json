@@ -1,0 +1,681 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Austin's first-night hot honey halloumi",
+   "course": "s",
+   "prep_min": 10,
+   "cook_min": 5,
+   "make_ahead": "Slice the haloumi up to 1 day ahead and keep chilled; warm the honey and sear the haloumi to serve",
+   "ingredients": [
+    {
+     "q": 500,
+     "u": "g",
+     "item": "haloumi",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 4,
+     "u": "tbsp",
+     "item": "honey",
+     "aisle": "Pantry"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "chilli flakes, to taste",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "cider vinegar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "vegetable oil, to taste",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch mint",
+     "aisle": "Produce"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "sesame seeds, to taste",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Slice the blocks of haloumi 1cm thick and pat dry.",
+     "min": 3
+    },
+    {
+     "text": "Warm the honey with the chilli flakes and the cider vinegar for 2 minutes.",
+     "min": 3
+    },
+    {
+     "text": "Heat a heavy pan over medium-high heat with the oil and sear the haloumi 1 to 2 minutes a side until deep golden.",
+     "min": 6
+    },
+    {
+     "text": "Arrange on a platter, drizzle with the hot honey and a squeeze of lemon, and scatter with torn mint and toasted sesame seeds.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Just ask French onion dip and chips",
+   "course": "s",
+   "prep_min": 12,
+   "cook_min": 85,
+   "make_ahead": "Up to 1 day, keep chilled",
+   "ingredients": [
+    {
+     "q": 2,
+     "u": "",
+     "item": "brown onions",
+     "aisle": "Produce"
+    },
+    {
+     "q": 30,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "sour cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "mayonnaise",
+     "aisle": "Pantry"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "garlic powder, to taste",
+     "aisle": "Spices"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "Worcestershire sauce, to taste",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch chives",
+     "aisle": "Produce"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "thick-cut potato chips",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Slowly cook the thinly sliced onions in the butter for 25 minutes until deep golden.",
+     "min": 28
+    },
+    {
+     "text": "Cool and chop.",
+     "min": 1
+    },
+    {
+     "text": "Mix with the sour cream, the mayonnaise, a little garlic powder, the Worcestershire, the chopped chives, salt and pepper.",
+     "min": 6
+    },
+    {
+     "text": "Chill 1 hour so the flavours settle.",
+     "min": 60
+    },
+    {
+     "text": "Serve with the thick-cut salted potato chips.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "From-scratch French onion dip and chips (vegetarian)",
+     "prep_min": 14,
+     "cook_min": 85,
+     "make_ahead": "Up to 1 day, keep chilled",
+     "ingredients": [
+      {
+       "q": 2,
+       "u": "",
+       "item": "brown onions",
+       "aisle": "Produce"
+      },
+      {
+       "q": 30,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 300,
+       "u": "g",
+       "item": "sour cream",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "mayonnaise",
+       "aisle": "Pantry"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "garlic powder, to taste",
+       "aisle": "Pantry"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "soy sauce, to taste",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bunch chives",
+       "aisle": "Produce"
+      },
+      {
+       "q": 200,
+       "u": "g",
+       "item": "thick-cut potato chips",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Slowly cook the thinly sliced onions in the butter for 25 minutes until deep golden.",
+       "min": 28
+      },
+      {
+       "text": "Cool and chop.",
+       "min": 2
+      },
+      {
+       "text": "Mix with the sour cream, the mayonnaise, a little garlic powder, a dash of soy sauce, the chopped chives, salt and pepper.",
+       "min": 6
+      },
+      {
+       "text": "Chill 1 hour so the flavours settle.",
+       "min": 60
+      },
+      {
+       "text": "Serve with the thick-cut potato chips.",
+       "min": 3
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Cheap shot sirloin with chimichurri",
+   "course": "m",
+   "prep_min": 17,
+   "cook_min": 61,
+   "make_ahead": "Make the chimichurri up to 1 day ahead and keep chilled; roast the potatoes and grill the steak on the night",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "rump steak",
+     "aisle": "Meat"
+    },
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "baby potatoes",
+     "aisle": "Produce"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "olive oil, to taste",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch parsley",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "garlic cloves",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "red chilli",
+     "aisle": "Produce"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "red wine vinegar, to taste",
+     "aisle": "Pantry"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "dried oregano, to taste",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bag mixed salad leaves",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Boil the baby potatoes 15 minutes, smash on an oiled tray and roast at 220C for 30 minutes.",
+     "min": 47
+    },
+    {
+     "text": "Chop a bunch of parsley, the garlic cloves and the red chilli and mix with the olive oil, the red wine vinegar and dried oregano.",
+     "min": 6
+    },
+    {
+     "text": "Season the rump steak and grill on a very hot barbecue 4 minutes a side for medium rare.",
+     "min": 14
+    },
+    {
+     "text": "Rest 8 minutes, slice and spoon the chimichurri over.",
+     "min": 8
+    },
+    {
+     "text": "Serve with the potatoes and a dressed green salad.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Dinner party cauliflower steaks with chimichurri",
+     "prep_min": 20,
+     "cook_min": 73,
+     "make_ahead": "Make the chimichurri up to 1 day ahead and keep chilled; roast the potatoes and cauliflower steaks on the night",
+     "ingredients": [
+      {
+       "q": 2,
+       "u": "",
+       "item": "large cauliflowers",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "baby potatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "olive oil, to taste",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bunch parsley",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "garlic cloves",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "red chilli",
+       "aisle": "Produce"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "red wine vinegar, to taste",
+       "aisle": "Pantry"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "dried oregano, to taste",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bag mixed salad leaves",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Boil the baby potatoes 15 minutes, smash on an oiled tray and roast at 220C for 30 minutes.",
+       "min": 47
+      },
+      {
+       "text": "Chop the parsley, garlic cloves and red chilli and mix with olive oil, red wine vinegar and dried oregano.",
+       "min": 6
+      },
+      {
+       "text": "Cut 2 thick steaks from the centre of each cauliflower, brush with olive oil, season and roast at 220C for 25 minutes, turning once.",
+       "min": 28
+      },
+      {
+       "text": "Char the cauliflower steaks on a very hot barbecue 2 minutes a side, then spoon the chimichurri over.",
+       "min": 6
+      },
+      {
+       "text": "Serve with the potatoes and the salad leaves dressed with olive oil.",
+       "min": 6
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Play hooky broccolini with whipped feta",
+   "course": "m",
+   "prep_min": 10,
+   "cook_min": 8,
+   "make_ahead": "Whip the feta up to 2 days ahead in the fridge; char the broccolini just before serving",
+   "ingredients": [
+    {
+     "q": 2,
+     "u": "",
+     "item": "bunches broccolini",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "olive oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "feta",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "Greek yoghurt",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon",
+     "aisle": "Produce"
+    },
+    {
+     "q": 0.5,
+     "u": "tsp",
+     "item": "chilli flakes",
+     "aisle": "Spices"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Blend the feta with the yoghurt until smooth and spread over a platter.",
+     "min": 4
+    },
+    {
+     "text": "Toss the broccolini in oil and salt and char in a very hot pan, turning, until tender.",
+     "min": 8
+    },
+    {
+     "text": "Pile onto the feta and finish with lemon zest, a squeeze of juice, chilli flakes and a drizzle of oil.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Welcome-back party meringues",
+   "course": "w",
+   "prep_min": 25,
+   "cook_min": 80,
+   "make_ahead": "Bake and cool the meringues up to 2 days ahead, airtight; top with cream and fruit just before serving",
+   "ingredients": [
+    {
+     "q": 4,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 220,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "cornflour, to taste",
+     "aisle": "Pantry"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "white vinegar, to taste",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 300,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "mixed berries",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "passionfruit",
+     "aisle": "Produce"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "lemon curd",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 120C.",
+     "min": 5
+    },
+    {
+     "text": "Whisk the egg whites to stiff peaks, then add the caster sugar a spoon at a time until glossy.",
+     "min": 5
+    },
+    {
+     "text": "Fold in the cornflour and the white vinegar.",
+     "min": 5
+    },
+    {
+     "text": "Spoon the tall cloud shapes onto lined trays and bake 50 minutes, then cool in the turned-off oven.",
+     "min": 85
+    },
+    {
+     "text": "Top with the whipped cream, the berries, the pulp of the passionfruit and a drizzle of lemon curd.",
+     "min": 5
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Yellow sports car grapefruit radler",
+   "course": "d",
+   "prep_min": 5,
+   "cook_min": 30,
+   "make_ahead": "Chill the glasses in the freezer and the ale in the fridge up to 1 day ahead; mix the grapefruit soda and pour to serve",
+   "ingredients": [
+    {
+     "q": 4,
+     "u": "",
+     "item": "375ml cans pale ale",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "pink grapefruit",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "sugar syrup",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 400,
+     "u": "ml",
+     "item": "soda water",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lime",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Chill the pint glasses in the freezer for 30 minutes.",
+     "min": 30
+    },
+    {
+     "text": "Mix the juice of the pink grapefruit with the sugar syrup and the cold soda water.",
+     "min": 1
+    },
+    {
+     "text": "Pour the cold pale ale into each glass, then top with the grapefruit soda.",
+     "min": 1
+    },
+    {
+     "text": "Add a squeeze of lime and a grapefruit wedge.",
+     "min": 1
+    },
+    {
+     "text": "For non-drinkers, use ginger beer in place of the ale.",
+     "min": 1
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Grapefruit malt radler",
+     "prep_min": 5,
+     "cook_min": 28,
+     "make_ahead": "Chill the glasses in the freezer and the ale in the fridge up to 1 day ahead; mix the grapefruit soda and pour to serve",
+     "ingredients": [
+      {
+       "q": 4,
+       "u": "",
+       "item": "375ml cans alcohol-free pale ale",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "pink grapefruit",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "sugar syrup",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 400,
+       "u": "ml",
+       "item": "soda water",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "lime",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Chill the pint glasses in the freezer for 30 minutes.",
+       "min": 30
+      },
+      {
+       "text": "Mix the juice of the pink grapefruit with the sugar syrup and the cold soda water.",
+       "min": 1
+      },
+      {
+       "text": "Pour the cold alcohol-free pale ale into each glass, then top with the grapefruit soda.",
+       "min": 1
+      },
+      {
+       "text": "Add a squeeze of lime and a grapefruit wedge.",
+       "min": 1
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

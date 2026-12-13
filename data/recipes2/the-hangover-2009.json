@@ -1,0 +1,576 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Wolfpack buffet shrimp",
+   "course": "s",
+   "prep_min": 20,
+   "cook_min": 20,
+   "make_ahead": "Sauce up to 1 day ahead",
+   "ingredients": [
+    {
+     "q": 600,
+     "u": "g",
+     "item": "green prawns",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 125,
+     "u": "ml",
+     "item": "tomato sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "horseradish",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "lemons",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bag ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Poach the prawns in salted water for 2 minutes, plunge into iced water and peel, leaving the tails on.",
+     "min": 15
+    },
+    {
+     "text": "Mix the tomato sauce with horseradish and lemon juice.",
+     "min": 5
+    },
+    {
+     "text": "Chill the prawns.",
+     "min": 20
+    },
+    {
+     "text": "Pile the prawns on a bag of crushed ice with the sauce and lemon wedges.",
+     "min": 0
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Wolfpack buffet hearts of palm cocktail",
+     "prep_min": 16,
+     "cook_min": 20,
+     "make_ahead": "Sauce up to 1 day ahead",
+     "ingredients": [
+      {
+       "q": 500,
+       "u": "g",
+       "item": "tinned hearts of palm, drained",
+       "aisle": "Pantry"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "salt, a pinch",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 125,
+       "u": "ml",
+       "item": "tomato sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "horseradish",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "lemons",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bag ice",
+       "aisle": "Frozen"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Drain and rinse the hearts of palm, cut into thick pieces and toss with a squeeze of lemon and a pinch of salt.",
+       "min": 8
+      },
+      {
+       "text": "Mix the tomato sauce with horseradish and lemon juice.",
+       "min": 5
+      },
+      {
+       "text": "Chill the hearts of palm.",
+       "min": 20
+      },
+      {
+       "text": "Pile them on a bag of crushed ice with the sauce and lemon wedges.",
+       "min": 3
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Morning after hash browns",
+   "course": "s",
+   "prep_min": 20,
+   "cook_min": 20,
+   "make_ahead": "Best made just before serving so the cakes stay crisp; fry them up to 1 hour ahead and keep warm in a 120C oven",
+   "ingredients": [
+    {
+     "q": 800,
+     "u": "g",
+     "item": "potatoes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 40,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 8,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch chives",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Grate the potatoes, squeeze out as much liquid as you can and season well.",
+     "min": 12
+    },
+    {
+     "text": "Press into 8 thin cakes.",
+     "min": 8
+    },
+    {
+     "text": "Fry in butter and oil until deep golden each side.",
+     "min": 10
+    },
+    {
+     "text": "Fry the eggs and top each cake with one and chives.",
+     "min": 10
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Baby Carlos breakfast burrito",
+   "course": "m",
+   "prep_min": 20,
+   "cook_min": 25,
+   "make_ahead": "Make the salsa and cook the potato and chorizo up to 1 day ahead in the fridge; reheat, scramble the eggs and roll on the night",
+   "ingredients": [
+    {
+     "q": 300,
+     "u": "g",
+     "item": "potatoes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "chorizo",
+     "aisle": "Deli"
+    },
+    {
+     "q": 8,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "flour tortillas",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "cheddar",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "tomatoes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "onion",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Dice and fry the potatoes until crisp, then add the diced chorizo.",
+     "min": 15
+    },
+    {
+     "text": "Make a fresh salsa of diced tomatoes and onion.",
+     "min": 5
+    },
+    {
+     "text": "Softly scramble the eggs.",
+     "min": 5
+    },
+    {
+     "text": "Fill the tortillas with the eggs, potato, chorizo, cheddar and salsa.",
+     "min": 10
+    },
+    {
+     "text": "Roll and toast in a dry pan.",
+     "min": 10
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Baby Carlos breakfast burrito (vegetarian)",
+     "prep_min": 20,
+     "cook_min": 25,
+     "make_ahead": "Make the salsa and cook the potato and beans up to 1 day ahead in the fridge; reheat, scramble the eggs and roll on the night",
+     "ingredients": [
+      {
+       "q": 300,
+       "u": "g",
+       "item": "potatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 400,
+       "u": "g",
+       "item": "tin black beans, drained",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "smoked paprika",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 8,
+       "u": "",
+       "item": "eggs",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "flour tortillas",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "cheddar",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "tomatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "onion",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Dice the potatoes and fry in the oil until crisp, then add the black beans and smoked paprika.",
+       "min": 15
+      },
+      {
+       "text": "Make a fresh salsa of diced tomatoes and onion.",
+       "min": 5
+      },
+      {
+       "text": "Softly scramble the eggs.",
+       "min": 5
+      },
+      {
+       "text": "Fill the tortillas with the eggs, potato, beans, grated cheddar and salsa.",
+       "min": 10
+      },
+      {
+       "text": "Roll and toast in a dry pan.",
+       "min": 10
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Wedding cake for Doug",
+   "course": "w",
+   "prep_min": 40,
+   "cook_min": 105,
+   "make_ahead": "Make the day before",
+   "ingredients": [
+    {
+     "q": 450,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "self-raising flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "tbsp",
+     "item": "lemon curd",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 400,
+     "u": "g",
+     "item": "icing sugar",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Beat part of the butter with the sugar, add the eggs, then fold in the flour and lemon zest.",
+     "min": 15
+    },
+    {
+     "text": "Bake in two tins at 170C.",
+     "min": 25
+    },
+    {
+     "text": "Cool.",
+     "min": 25
+    },
+    {
+     "text": "Fill with lemon curd and cover with the remaining butter beaten with the icing sugar.",
+     "min": 25
+    },
+    {
+     "text": "Chill before slicing.",
+     "min": 55
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Rooftop herbal liqueur ginger fizz",
+   "course": "d",
+   "prep_min": 10,
+   "cook_min": 60,
+   "make_ahead": "Put the herbal liqueur in the freezer up to 1 day ahead; pour over ice with the lime and ginger beer to serve",
+   "ingredients": [
+    {
+     "q": 120,
+     "u": "ml",
+     "item": "herbal liqueur",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "limes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 600,
+     "u": "ml",
+     "item": "ginger beer",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "orange",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bag ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Put the herbal liqueur in the freezer.",
+     "min": 60
+    },
+    {
+     "text": "Fill four tall glasses with ice.",
+     "min": 3
+    },
+    {
+     "text": "Add liqueur and lime juice to each, then top with cold ginger beer.",
+     "min": 5
+    },
+    {
+     "text": "Stir once, add an orange slice and toast on the roof.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Rooftop spiced tea ginger fizz",
+     "prep_min": 10,
+     "cook_min": 55,
+     "make_ahead": "Herbal tea up to 2 days ahead, keep chilled",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "",
+       "item": "black tea bag",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 150,
+       "u": "ml",
+       "item": "boiling water",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "star anise",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "cinnamon stick",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "whole cloves",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "honey",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "limes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 600,
+       "u": "ml",
+       "item": "ginger beer",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "orange",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bag ice",
+       "aisle": "Frozen"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Steep the tea bag, star anise, cinnamon and cloves in the boiling water with the honey for 10 minutes, then strain.",
+       "min": 10
+      },
+      {
+       "text": "Put the herbal tea in the freezer until icy cold.",
+       "min": 45
+      },
+      {
+       "text": "Fill four tall glasses with ice.",
+       "min": 3
+      },
+      {
+       "text": "Add the herbal tea and lime juice to each, then top with cold ginger beer.",
+       "min": 5
+      },
+      {
+       "text": "Stir once, add an orange slice and toast on the roof.",
+       "min": 2
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

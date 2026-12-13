@@ -1,0 +1,798 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "King Argotron's roast battle drumsticks",
+   "course": "s",
+   "prep_min": 10,
+   "cook_min": 45,
+   "make_ahead": "Rub the drumsticks up to 1 day ahead and keep covered in the fridge; roast and glaze on the night",
+   "ingredients": [
+    {
+     "q": 12,
+     "u": "",
+     "item": "chicken drumsticks",
+     "aisle": "Meat"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "vegetable oil, to taste",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "garlic cloves",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch rosemary",
+     "aisle": "Produce"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "smoked paprika, to taste",
+     "aisle": "Spices"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "honey",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "wholegrain mustard",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 200C.",
+     "min": 2
+    },
+    {
+     "text": "Rub the chicken drumsticks with the oil, the crushed garlic cloves, the chopped rosemary, the smoked paprika and salt.",
+     "min": 2
+    },
+    {
+     "text": "Roast on a lined tray for 35 minutes.",
+     "min": 36
+    },
+    {
+     "text": "Mix the honey and the wholegrain mustard, brush over and roast 10 minutes more until sticky.",
+     "min": 12
+    },
+    {
+     "text": "Wrap the bones in baking paper and serve on a board.",
+     "min": 2
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "King Argotron's roast battle mushroom drumsticks",
+     "prep_min": 11,
+     "cook_min": 30,
+     "make_ahead": "Halve and score the mushrooms up to 1 day ahead, covered in the fridge; rub, roast and glaze on the night",
+     "ingredients": [
+      {
+       "q": 8,
+       "u": "",
+       "item": "king oyster mushrooms",
+       "aisle": "Produce"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "vegetable oil, to taste",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "garlic cloves",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bunch rosemary",
+       "aisle": "Produce"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "smoked paprika, to taste",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "honey",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "wholegrain mustard",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Heat the oven to 200C.",
+       "min": 2
+      },
+      {
+       "text": "Halve the king oyster mushrooms lengthways, score the cut sides and rub with the oil, the crushed garlic cloves, the chopped rosemary, the smoked paprika and salt.",
+       "min": 5
+      },
+      {
+       "text": "Roast on a lined tray for 20 minutes.",
+       "min": 20
+      },
+      {
+       "text": "Mix the honey and the wholegrain mustard, brush over and roast 10 minutes more until sticky.",
+       "min": 12
+      },
+      {
+       "text": "Wrap the stalk ends in baking paper and serve on a board.",
+       "min": 2
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Honey soy chicken wings",
+   "course": "s",
+   "prep_min": 12,
+   "cook_min": 50,
+   "make_ahead": "Toss the wings with the baking powder and salt up to 1 day ahead and leave uncovered on a rack in the fridge to dry the skin; bake and glaze on the night",
+   "ingredients": [
+    {
+     "q": 1.2,
+     "u": "kg",
+     "item": "chicken wings",
+     "aisle": "Meat"
+    },
+    {
+     "q": 2,
+     "u": "tsp",
+     "item": "baking powder",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "tbsp",
+     "item": "honey",
+     "aisle": "Pantry"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "soy sauce, to taste",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "garlic cloves",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "knob ginger",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "rice vinegar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "sesame seeds, to taste",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "spring onions",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "salt",
+     "aisle": "Spices"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 220C.",
+     "min": 4
+    },
+    {
+     "text": "Toss the chicken wings with the baking powder and the salt and bake on a rack for 45 minutes, turning once, until crisp.",
+     "min": 50
+    },
+    {
+     "text": "Simmer the honey, the soy, the crushed garlic cloves, the grated ginger and the rice vinegar for 3 minutes until syrupy.",
+     "min": 5
+    },
+    {
+     "text": "Toss the wings in the glaze and scatter with sesame seeds and sliced spring onion.",
+     "min": 4
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Sturdy Wings honey soy tempeh wings",
+     "prep_min": 20,
+     "cook_min": 35,
+     "make_ahead": "Simmer and cut the tempeh up to 1 day ahead and keep it chilled; make the honey soy glaze up to 3 days ahead. Bake and glaze on the night.",
+     "ingredients": [
+      {
+       "q": 500,
+       "u": "g",
+       "item": "tempeh",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "salt",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "tbsp",
+       "item": "honey",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "garlic cloves, crushed",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "knob ginger, grated",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "rice vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "sesame seeds",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "spring onions, sliced",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Heat the oven to 220C. Cut the tempeh into thick fingers, simmer in water for 10 minutes, then drain well.",
+       "min": 12
+      },
+      {
+       "text": "Toss the tempeh with the vegetable oil and salt and bake on a rack for 25 minutes, turning once, until crisp.",
+       "min": 25
+      },
+      {
+       "text": "Simmer the honey, soy, garlic, ginger and rice vinegar for 3 minutes until syrupy.",
+       "min": 4
+      },
+      {
+       "text": "Toss the tempeh in the glaze and scatter with the sesame seeds and spring onions.",
+       "min": 3
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Ronnie's double cheeseburgers and fries",
+   "course": "m",
+   "prep_min": 25,
+   "cook_min": 30,
+   "make_ahead": "Make the burger sauce up to 2 days ahead and roll the patties up to 1 day ahead, both chilled; bake the chips and smash the patties on the night",
+   "ingredients": [
+    {
+     "q": 750,
+     "u": "g",
+     "item": "frozen chips",
+     "aisle": "Frozen"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "paprika, to taste",
+     "aisle": "Spices"
+    },
+    {
+     "q": 800,
+     "u": "g",
+     "item": "beef mince",
+     "aisle": "Meat"
+    },
+    {
+     "q": 8,
+     "u": "",
+     "item": "cheese slices",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 4,
+     "u": "tbsp",
+     "item": "mayonnaise",
+     "aisle": "Pantry"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "tomato sauce, to taste",
+     "aisle": "Pantry"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "mustard, to taste",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "jar dill pickles",
+     "aisle": "Deli"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "white onion",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "burger buns",
+     "aisle": "Bakery"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Bake the frozen chips at 220C for 25 minutes and toss with salt and paprika.",
+     "min": 26
+    },
+    {
+     "text": "Roll the beef mince into balls.",
+     "min": 7
+    },
+    {
+     "text": "Smash flat on a very hot plate, season and cook 2 minutes, flip, add cheese and cook 1 minute.",
+     "min": 9
+    },
+    {
+     "text": "Mix the mayonnaise, the tomato sauce, the mustard and chopped pickles.",
+     "min": 7
+    },
+    {
+     "text": "Toast the buns, spread with sauce and stack the patties with diced onion and pickles.",
+     "min": 6
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Ronnie's double cheeseburgers and fries (vegetarian)",
+     "prep_min": 25,
+     "cook_min": 30,
+     "make_ahead": "Make the burger sauce up to 2 days ahead and roll the patties up to 1 day ahead, both chilled; bake the chips and smash the patties on the night",
+     "ingredients": [
+      {
+       "q": 750,
+       "u": "g",
+       "item": "frozen chips",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "salt",
+       "aisle": "Pantry"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "paprika, to taste",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 800,
+       "u": "g",
+       "item": "plant-based mince",
+       "aisle": "Produce"
+      },
+      {
+       "q": 8,
+       "u": "",
+       "item": "cheese slices",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 4,
+       "u": "tbsp",
+       "item": "mayonnaise",
+       "aisle": "Pantry"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "tomato sauce, to taste",
+       "aisle": "Pantry"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "mustard, to taste",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "jar dill pickles",
+       "aisle": "Deli"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "white onion",
+       "aisle": "Produce"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "burger buns",
+       "aisle": "Bakery"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Bake the frozen chips at 220C for 25 minutes and toss with salt and paprika.",
+       "min": 26
+      },
+      {
+       "text": "Roll the plant-based mince into 8 balls.",
+       "min": 7
+      },
+      {
+       "text": "Smash flat on a very hot plate, season and cook 2 minutes, flip, add cheese and cook 1 minute.",
+       "min": 9
+      },
+      {
+       "text": "Mix the mayonnaise, the tomato sauce, the mustard and chopped pickles.",
+       "min": 7
+      },
+      {
+       "text": "Toast the buns, spread with sauce and stack the patties with diced onion and pickles.",
+       "min": 6
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Gayle's Sturdy Wings vegetable chilli with cornbread",
+   "course": "m",
+   "prep_min": 20,
+   "cook_min": 40,
+   "make_ahead": "Chilli up to 3 days ahead, reheat gently; bake the cornbread on the day",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "",
+     "item": "onion, diced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "garlic cloves, crushed",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "red capsicum, diced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 400,
+     "u": "g",
+     "item": "sweet potato, diced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "tsp",
+     "item": "ground cumin",
+     "aisle": "Spices"
+    },
+    {
+     "q": 2,
+     "u": "tsp",
+     "item": "chilli powder",
+     "aisle": "Spices"
+    },
+    {
+     "q": 800,
+     "u": "g",
+     "item": "tinned chopped tomatoes",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 400,
+     "u": "g",
+     "item": "tin black beans, drained",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 400,
+     "u": "g",
+     "item": "tin kidney beans, drained",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "packet cornbread mix",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "sour cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "cheddar, grated",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "olive oil",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Soften the onion, garlic and capsicum in the oil.",
+     "min": 6
+    },
+    {
+     "text": "Add the sweet potato, cumin and chilli powder and cook for a minute.",
+     "min": 2
+    },
+    {
+     "text": "Add the tomatoes and beans and simmer until the sweet potato is soft. Meanwhile bake the cornbread to the packet directions.",
+     "min": 30
+    },
+    {
+     "text": "Serve with sour cream, cheddar and warm cornbread.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Kiss-My-Anthia honey spice cakes",
+   "course": "w",
+   "prep_min": 20,
+   "cook_min": 34,
+   "make_ahead": "Bake the cakes up to 1 day ahead in an airtight tin; warm them through, then glaze and serve with cream and almonds on the night",
+   "ingredients": [
+    {
+     "q": 125,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 230,
+     "u": "g",
+     "item": "honey",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "self-raising flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "mixed spice, to taste",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 80,
+     "u": "ml",
+     "item": "milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "orange",
+     "aisle": "Produce"
+    },
+    {
+     "q": 200,
+     "u": "ml",
+     "item": "thick cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 30,
+     "u": "g",
+     "item": "flaked almonds",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 175C.",
+     "min": 4
+    },
+    {
+     "text": "Melt the butter with the honey, cool slightly, then whisk in the eggs.",
+     "min": 4
+    },
+    {
+     "text": "Fold in the self-raising flour, the mixed spice and the milk.",
+     "min": 4
+    },
+    {
+     "text": "Divide between the greased muffin holes and bake 18 to 20 minutes.",
+     "min": 33
+    },
+    {
+     "text": "Warm the honey with the juice of the orange and spoon over the hot cakes.",
+     "min": 6
+    },
+    {
+     "text": "Serve with thick cream and toasted flaked almonds.",
+     "min": 4
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Minotaur ginger and lime fizz",
+   "course": "d",
+   "prep_min": 8,
+   "cook_min": 10,
+   "make_ahead": "Simmer, cool and strain the ginger syrup up to 5 days ahead in the fridge; add the lime juice and soda water to order",
+   "ingredients": [
+    {
+     "q": 100,
+     "u": "g",
+     "item": "ginger",
+     "aisle": "Produce"
+    },
+    {
+     "q": 120,
+     "u": "g",
+     "item": "sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "chilli flakes, to taste",
+     "aisle": "Spices"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "limes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 800,
+     "u": "ml",
+     "item": "soda water",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch mint",
+     "aisle": "Produce"
+    },
+    {
+     "q": 3,
+     "u": "cup",
+     "item": "crushed ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Simmer the sliced ginger, the sugar, the water and a pinch of chilli flakes for 10 minutes.",
+     "min": 11
+    },
+    {
+     "text": "Cool and strain.",
+     "min": 1
+    },
+    {
+     "text": "Fill the tall glasses with crushed ice.",
+     "min": 2
+    },
+    {
+     "text": "Add the ginger syrup and the lime juice to each and top with the cold soda water.",
+     "min": 2
+    },
+    {
+     "text": "Stir and garnish with a lime wheel and mint.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  }
+ ]
+}

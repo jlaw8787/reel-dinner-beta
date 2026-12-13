@@ -1,0 +1,907 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Smoked mackerel pâté",
+   "course": "s",
+   "prep_min": 15,
+   "cook_min": 5,
+   "make_ahead": "Up to 2 days ahead, keep chilled",
+   "ingredients": [
+    {
+     "q": 250,
+     "u": "g",
+     "item": "smoked mackerel",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "cream cheese",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "horseradish",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon",
+     "aisle": "Produce"
+    },
+    {
+     "q": 6,
+     "u": "",
+     "item": "slices rye bread",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "Lebanese cucumber",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Flake the mackerel, removing the skin and bones.",
+     "min": 5
+    },
+    {
+     "text": "Blitz with the cream cheese, horseradish, lemon juice and black pepper until mostly smooth.",
+     "min": 5
+    },
+    {
+     "text": "Toast the rye.",
+     "min": 5
+    },
+    {
+     "text": "Spread on the toast and top with thin cucumber slices.",
+     "min": 5
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Smoked tofu and horseradish pâté",
+     "prep_min": 15,
+     "cook_min": 5,
+     "make_ahead": "Up to 2 days ahead, keep chilled",
+     "ingredients": [
+      {
+       "q": 200,
+       "u": "g",
+       "item": "smoked tofu",
+       "aisle": "Deli"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "cream cheese",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "horseradish",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "lemon",
+       "aisle": "Produce"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "cracked black pepper, to taste",
+       "aisle": "Spices"
+      },
+      {
+       "q": 6,
+       "u": "",
+       "item": "slices rye bread",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "Lebanese cucumber",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Crumble the smoked tofu into a food processor.",
+       "min": 5
+      },
+      {
+       "text": "Blitz with the cream cheese, horseradish, lemon juice and black pepper until mostly smooth.",
+       "min": 5
+      },
+      {
+       "text": "Toast the rye.",
+       "min": 5
+      },
+      {
+       "text": "Spread on the toast and top with thin cucumber slices.",
+       "min": 5
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Vinegar pork scratchings",
+   "course": "s",
+   "prep_min": 15,
+   "cook_min": 750,
+   "make_ahead": "Keeps 3 days in paper bags",
+   "ingredients": [
+    {
+     "q": 500,
+     "u": "g",
+     "item": "pork rind",
+     "aisle": "Meat"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "salt",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "malt vinegar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "box sea salt flakes",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Score the pork rind into strips and rub well with salt.",
+     "min": 10
+    },
+    {
+     "text": "Dry uncovered in the fridge overnight.",
+     "min": 700
+    },
+    {
+     "text": "Roast on a rack at 220C until puffed and crackling.",
+     "min": 30
+    },
+    {
+     "text": "Brush lightly with malt vinegar while hot, then toss in sea salt flakes.",
+     "min": 5
+    },
+    {
+     "text": "Tip into paper bags.",
+     "min": 5
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Hatchet Harry's vinegar rice paper crackling",
+     "prep_min": 15,
+     "cook_min": 30,
+     "make_ahead": "Best eaten the same day",
+     "ingredients": [
+      {
+       "q": 16,
+       "u": "",
+       "item": "rice paper sheets",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "l",
+       "item": "vegetable oil, for frying",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "malt vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "smoked paprika",
+       "aisle": "Spices"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "sea salt flakes",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Cut the rice paper into strips with scissors.",
+       "min": 10
+      },
+      {
+       "text": "Heat the oil to 190C in a deep pot.",
+       "min": 10
+      },
+      {
+       "text": "Fry a few strips at a time for a few seconds until puffed and crackling, then drain on paper towel.",
+       "min": 15
+      },
+      {
+       "text": "Brush very lightly with malt vinegar while hot, then toss in the salt flakes and paprika.",
+       "min": 5
+      },
+      {
+       "text": "Tip into paper bags.",
+       "min": 5
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Big Chris's pie and chips",
+   "course": "m",
+   "prep_min": 40,
+   "cook_min": 195,
+   "make_ahead": "Filling up to 2 days ahead",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "beef chuck, diced",
+     "aisle": "Meat"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "brown onions",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch thyme",
+     "aisle": "Produce"
+    },
+    {
+     "q": 375,
+     "u": "ml",
+     "item": "English ale",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "sheet puff pastry",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "potatoes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "l",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "frozen peas",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 30,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch mint",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Brown the beef with the sliced onions and thyme.",
+     "min": 20
+    },
+    {
+     "text": "Add the ale and braise.",
+     "min": 150
+    },
+    {
+     "text": "Thicken with the flour, pour into a dish, cover with puff pastry and bake at 200C.",
+     "min": 30
+    },
+    {
+     "text": "Cut the potatoes into thick chips and fry twice in the vegetable oil until golden.",
+     "min": 25
+    },
+    {
+     "text": "Cook the peas and crush with the butter and mint.",
+     "min": 10
+    }
+   ],
+   "veg": false,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Big Chris's pie and chips",
+     "prep_min": 40,
+     "cook_min": 195,
+     "make_ahead": "Filling up to 2 days ahead",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "beef chuck, diced",
+       "aisle": "Meat"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "brown onions",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bunch thyme",
+       "aisle": "Produce"
+      },
+      {
+       "q": 375,
+       "u": "ml",
+       "item": "beef stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "Worcestershire sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "sheet puff pastry",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "potatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "l",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 300,
+       "u": "g",
+       "item": "frozen peas",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 30,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bunch mint",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Brown the beef with the sliced onions and thyme.",
+       "min": 20
+      },
+      {
+       "text": "Add the stock and Worcestershire and braise.",
+       "min": 150
+      },
+      {
+       "text": "Thicken with the flour, pour into a dish, cover with puff pastry and bake at 200C.",
+       "min": 30
+      },
+      {
+       "text": "Cut the potatoes into thick chips and fry twice in the vegetable oil until golden.",
+       "min": 25
+      },
+      {
+       "text": "Cook the peas and crush with the butter and mint.",
+       "min": 10
+      }
+     ]
+    },
+    "veg": {
+     "n": "Big Chris's mushroom and ale pie and chips",
+     "prep_min": 40,
+     "cook_min": 75,
+     "make_ahead": "Filling up to 2 days ahead",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "mixed mushrooms, thickly sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "tin brown lentils (400g), drained",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "brown onions",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bunch thyme",
+       "aisle": "Produce"
+      },
+      {
+       "q": 375,
+       "u": "ml",
+       "item": "English ale",
+       "aisle": "Bottle shop"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "sheet puff pastry",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "potatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "l",
+       "item": "vegetable oil, plus 2 tbsp for the mushrooms",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 300,
+       "u": "g",
+       "item": "frozen peas",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 30,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bunch mint",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Brown the mushrooms in batches in 2 tbsp of the oil with the sliced onions and thyme.",
+       "min": 20
+      },
+      {
+       "text": "Add the ale, lentils and soy sauce and simmer for 30 minutes.",
+       "min": 30
+      },
+      {
+       "text": "Thicken with the flour, pour into a dish, cover with puff pastry and bake at 200C.",
+       "min": 30
+      },
+      {
+       "text": "Cut the potatoes into thick chips and fry twice in the rest of the oil until golden.",
+       "min": 25
+      },
+      {
+       "text": "Cook the peas and crush with the butter and mint.",
+       "min": 10
+      }
+     ],
+     "af": false
+    },
+    "veg_af": {
+     "n": "Big Chris's mushroom pie and chips (alcohol free)",
+     "prep_min": 40,
+     "cook_min": 75,
+     "make_ahead": "Filling up to 2 days ahead",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "mixed mushrooms, thickly sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "tin brown lentils (400g), drained",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "brown onions",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bunch thyme",
+       "aisle": "Produce"
+      },
+      {
+       "q": 375,
+       "u": "ml",
+       "item": "vegetable stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "malt vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "sheet puff pastry",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "potatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "l",
+       "item": "vegetable oil, plus 2 tbsp for the mushrooms",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 300,
+       "u": "g",
+       "item": "frozen peas",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 30,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bunch mint",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Brown the mushrooms in batches in 2 tbsp of the oil with the sliced onions and thyme.",
+       "min": 20
+      },
+      {
+       "text": "Add the vegetable stock, malt vinegar, lentils and soy sauce and simmer for 30 minutes.",
+       "min": 30
+      },
+      {
+       "text": "Thicken with the flour, pour into a dish, cover with puff pastry and bake at 200C.",
+       "min": 30
+      },
+      {
+       "text": "Cut the potatoes into thick chips and fry twice in the rest of the oil until golden.",
+       "min": 25
+      },
+      {
+       "text": "Cook the peas and crush with the butter and mint.",
+       "min": 10
+      }
+     ]
+    }
+   }
+  },
+  {
+   "n": "Spotted dick and custard",
+   "course": "w",
+   "prep_min": 20,
+   "cook_min": 105,
+   "make_ahead": "Best fresh from the steamer",
+   "ingredients": [
+    {
+     "q": 100,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "self-raising flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 75,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "currants",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "ml",
+     "item": "full cream milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 600,
+     "u": "ml",
+     "item": "custard",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rub the butter into the flour, then stir in the sugar and currants.",
+     "min": 10
+    },
+    {
+     "text": "Add the milk to a soft dough.",
+     "min": 5
+    },
+    {
+     "text": "Press into a greased basin and cover with paper and foil.",
+     "min": 5
+    },
+    {
+     "text": "Steam.",
+     "min": 90
+    },
+    {
+     "text": "Turn out and serve with hot custard.",
+     "min": 5
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Two smoking barrels peated whisky sour",
+   "course": "d",
+   "prep_min": 10,
+   "cook_min": 0,
+   "make_ahead": "Make the honey syrup up to 1 week ahead and keep in the fridge; juice the lemons up to 1 day ahead. Shake each drink to order",
+   "ingredients": [
+    {
+     "q": 200,
+     "u": "ml",
+     "item": "peated Scotch whisky",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "lemons",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "honey",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "warm water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "egg whites",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bottle aromatic bitters",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bag ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the honey with warm water for honey syrup.",
+     "min": 2
+    },
+    {
+     "text": "Shake the whisky, lemon juice, syrup and egg white hard without ice, one drink at a time.",
+     "min": 5
+    },
+    {
+     "text": "Shake again with ice and strain into a tumbler over ice.",
+     "min": 2
+    },
+    {
+     "text": "Dot the foam with aromatic bitters.",
+     "min": 1
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Two smoking barrels smoked tea sour",
+     "prep_min": 10,
+     "cook_min": 20,
+     "make_ahead": "Tea up to 2 days ahead, keep chilled",
+     "ingredients": [
+      {
+       "q": 3,
+       "u": "",
+       "item": "smoked black tea bags",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 250,
+       "u": "ml",
+       "item": "boiling water",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "lemons",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "honey",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "warm water",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "egg whites",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "whole nutmeg",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bag ice",
+       "aisle": "Frozen"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Steep the tea bags in the boiling water for 5 minutes, lift out and chill until cold.",
+       "min": 20
+      },
+      {
+       "text": "Mix the honey with warm water for honey syrup and juice the lemons.",
+       "min": 2
+      },
+      {
+       "text": "Shake 50ml of the smoky tea with the lemon juice, syrup and egg white hard without ice, one drink at a time.",
+       "min": 5
+      },
+      {
+       "text": "Shake again with ice and strain into a tumbler over ice.",
+       "min": 2
+      },
+      {
+       "text": "Grate a little nutmeg over the foam.",
+       "min": 1
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

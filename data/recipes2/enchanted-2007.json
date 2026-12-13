@@ -1,0 +1,330 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Curtain dress pink meringues",
+   "course": "w",
+   "prep_min": 32,
+   "cook_min": 75,
+   "make_ahead": "Meringues up to 2 days airtight, dip berries just before serving",
+   "ingredients": [
+    {
+     "q": 2,
+     "u": "",
+     "item": "egg whites",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 120,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "pink food colouring, a drop",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "strawberries",
+     "aisle": "Produce"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "white chocolate",
+     "aisle": "Pantry"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "edible glitter, to dust",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Whisk the egg whites to stiff peaks, adding the sugar a spoon at a time and a drop of pink colouring.",
+     "min": 10
+    },
+    {
+     "text": "Pipe small kisses onto lined trays.",
+     "min": 8
+    },
+    {
+     "text": "Bake at 100C until crisp, then cool on the tray.",
+     "min": 60
+    },
+    {
+     "text": "Cool the meringues completely.",
+     "min": 15
+    },
+    {
+     "text": "Melt the white chocolate gently.",
+     "min": 4
+    },
+    {
+     "text": "Dip the strawberries halfway in the chocolate and set on baking paper.",
+     "min": 8
+    },
+    {
+     "text": "Dust with edible glitter and serve both together.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Pip's acorn nuts",
+   "course": "s",
+   "prep_min": 5,
+   "cook_min": 32,
+   "make_ahead": "Up to 1 week in an airtight jar",
+   "ingredients": [
+    {
+     "q": 150,
+     "u": "g",
+     "item": "hazelnuts",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "almonds",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "honey",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 0.5,
+     "u": "tsp",
+     "item": "ground cinnamon",
+     "aisle": "Spices"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Toss the hazelnuts and almonds with the honey and cinnamon.",
+     "min": 3
+    },
+    {
+     "text": "Spread on a lined tray.",
+     "min": 2
+    },
+    {
+     "text": "Roast at 170C, stirring once.",
+     "min": 12
+    },
+    {
+     "text": "Cool on baking paper, then break into clusters.",
+     "min": 20
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Ballroom roast salmon with herbed potatoes",
+   "course": "m",
+   "prep_min": 15,
+   "cook_min": 25,
+   "make_ahead": "Boil the potatoes up to 1 day ahead; warm them in the butter and herbs to serve",
+   "ingredients": [
+    {
+     "q": 800,
+     "u": "g",
+     "item": "baby potatoes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "salmon fillets, skin on",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "lemons",
+     "aisle": "Produce"
+    },
+    {
+     "q": 0.5,
+     "u": "",
+     "item": "bunch dill",
+     "aisle": "Produce"
+    },
+    {
+     "q": 0.5,
+     "u": "",
+     "item": "bunch flat-leaf parsley, chopped",
+     "aisle": "Produce"
+    },
+    {
+     "q": 0.5,
+     "u": "",
+     "item": "bunch chives, chopped",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Boil the potatoes until tender, 18 min.",
+     "min": 18
+    },
+    {
+     "text": "Top the salmon with lemon, dill and butter and roast at 200C, 12 min.",
+     "min": 14
+    },
+    {
+     "text": "Toss the potatoes with butter and herbs and serve under the salmon.",
+     "min": 4
+    }
+   ],
+   "veg": false,
+   "af": true
+  },
+  {
+   "n": "Poison candy apples",
+   "course": "w",
+   "prep_min": 11,
+   "cook_min": 35,
+   "make_ahead": "Best the same day; dip the apples up to 4 hours ahead and leave them uncovered on baking paper in a cool, dry spot",
+   "ingredients": [
+    {
+     "q": 6,
+     "u": "",
+     "item": "red apples",
+     "aisle": "Produce"
+    },
+    {
+     "q": 6,
+     "u": "",
+     "item": "wooden sticks",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 400,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "ml",
+     "item": "water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "red food colouring, a few drops",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Push a stick into each apple.",
+     "min": 3
+    },
+    {
+     "text": "Boil the sugar, water and red colouring to 150C without stirring.",
+     "min": 15
+    },
+    {
+     "text": "Dip each apple and twist to coat.",
+     "min": 8
+    },
+    {
+     "text": "Set on baking paper and leave to harden.",
+     "min": 20
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Giselle's pink lemonade float",
+   "course": "d",
+   "prep_min": 18,
+   "cook_min": 0,
+   "make_ahead": "Blend and strain the raspberry and lemon mix up to 2 days ahead in the fridge; stir into the soda water, scoop the sorbet and pour just before serving",
+   "ingredients": [
+    {
+     "q": 250,
+     "u": "g",
+     "item": "raspberries",
+     "aisle": "Produce"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "lemons",
+     "aisle": "Produce"
+    },
+    {
+     "q": 800,
+     "u": "ml",
+     "item": "chilled soda water",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 500,
+     "u": "ml",
+     "item": "lemon sorbet",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "mint leaves",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Blend half the raspberries with the sugar and lemon juice, then strain through a sieve.",
+     "min": 8
+    },
+    {
+     "text": "Stir the strained mix into the soda water in a jug.",
+     "min": 2
+    },
+    {
+     "text": "Put a scoop of sorbet into each tall glass.",
+     "min": 3
+    },
+    {
+     "text": "Slowly pour over the pink lemonade so it foams up.",
+     "min": 3
+    },
+    {
+     "text": "Drop in a few whole raspberries and a mint leaf, and serve with a spoon and a straw.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  }
+ ]
+}

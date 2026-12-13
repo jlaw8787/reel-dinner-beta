@@ -1,0 +1,708 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Jersey gravy fries with melted cheese",
+   "course": "s",
+   "prep_min": 12,
+   "cook_min": 33,
+   "make_ahead": "Make the gravy up to 3 days ahead in the fridge and reheat; bake the chips and melt the cheese on the night",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "frozen crinkle-cut chips",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 30,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 500,
+     "u": "ml",
+     "item": "beef stock",
+     "aisle": "Pantry"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "Worcestershire sauce, to taste",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "mozzarella",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "spring onions",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Bake the frozen crinkle-cut chips at 220C for 25 minutes until crisp.",
+     "min": 26
+    },
+    {
+     "text": "Melt the butter, stir in the flour for 1 minute, then whisk in the beef stock and the Worcestershire and simmer 5 minutes until thick.",
+     "min": 10
+    },
+    {
+     "text": "Pile the chips onto a tray, scatter with the grated mozzarella and grill 2 minutes until melted.",
+     "min": 6
+    },
+    {
+     "text": "Pour over the hot gravy and top with pepper and sliced spring onion.",
+     "min": 4
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Jersey mushroom gravy fries with melted cheese",
+     "prep_min": 15,
+     "cook_min": 33,
+     "make_ahead": "Make the mushroom gravy up to 3 days ahead in the fridge and reheat; bake the chips and melt the cheese on the night",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "frozen crinkle-cut chips",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 30,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "button mushrooms",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 500,
+       "u": "ml",
+       "item": "vegetable stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "mozzarella",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "spring onions",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Bake the frozen crinkle-cut chips at 220C for 25 minutes until crisp.",
+       "min": 26
+      },
+      {
+       "text": "Melt the butter and fry the finely chopped button mushrooms until brown, stir in the flour for 1 minute, then whisk in the vegetable stock and the soy sauce and simmer 5 minutes until thick.",
+       "min": 12
+      },
+      {
+       "text": "Pile the chips onto a tray, scatter with the grated mozzarella and grill 2 minutes until melted.",
+       "min": 6
+      },
+      {
+       "text": "Pour over the hot gravy and top with pepper and sliced spring onion.",
+       "min": 4
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Freakshow fried pickle spears",
+   "course": "s",
+   "prep_min": 25,
+   "cook_min": 10,
+   "make_ahead": "Best fried just before serving; make the dipping sauce up to 2 days ahead in the fridge",
+   "ingredients": [
+    {
+     "q": 16,
+     "u": "",
+     "item": "dill pickle spears",
+     "aisle": "Deli"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "egg",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 185,
+     "u": "ml",
+     "item": "buttermilk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 75,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 75,
+     "u": "g",
+     "item": "fine polenta",
+     "aisle": "Pantry"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "smoked paprika, to taste",
+     "aisle": "Spices"
+    },
+    {
+     "q": 2,
+     "u": "l",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "sour cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "mayonnaise",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch dill",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch chives",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "garlic clove",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Pat the dill pickle spears very dry.",
+     "min": 5
+    },
+    {
+     "text": "Whisk the egg and the buttermilk.",
+     "min": 5
+    },
+    {
+     "text": "Mix the plain flour, the fine polenta, the smoked paprika and salt.",
+     "min": 5
+    },
+    {
+     "text": "Dip the spears in buttermilk, then the flour mix.",
+     "min": 5
+    },
+    {
+     "text": "Fry in the vegetable oil at 180C for 2 to 3 minutes until golden and drain.",
+     "min": 12
+    },
+    {
+     "text": "Mix the sour cream, the buttermilk, the mayonnaise, chopped dill, chives and a crushed garlic clove for dipping.",
+     "min": 5
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Cheetah ride steamed onion sliders",
+   "course": "m",
+   "prep_min": 15,
+   "cook_min": 15,
+   "make_ahead": "Dice the onions up to 1 day ahead in the fridge and press and cut the patties up to 4 hours ahead; steam and assemble on the night",
+   "ingredients": [
+    {
+     "q": 600,
+     "u": "g",
+     "item": "beef mince",
+     "aisle": "Meat"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "onions",
+     "aisle": "Produce"
+    },
+    {
+     "q": 8,
+     "u": "",
+     "item": "slices cheddar",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 16,
+     "u": "",
+     "item": "slider buns",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "jar dill pickles",
+     "aisle": "Spices"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Press the beef mince thin across a lined tray and cut into squares.",
+     "min": 5
+    },
+    {
+     "text": "Spread the finely diced onions in a hot pan with a splash of water, lay the patties on top, cover and steam 3 minutes.",
+     "min": 20
+    },
+    {
+     "text": "Add the cheddar and serve in the small soft buns with pickles.",
+     "min": 5
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Cheetah ride steamed onion sliders (vegetarian)",
+     "prep_min": 15,
+     "cook_min": 15,
+     "make_ahead": "Dice the onions up to 1 day ahead in the fridge and press and cut the plant-based patties up to 4 hours ahead; steam and assemble on the night",
+     "ingredients": [
+      {
+       "q": 600,
+       "u": "g",
+       "item": "plant-based mince",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "onions",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 8,
+       "u": "",
+       "item": "slices cheddar",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 16,
+       "u": "",
+       "item": "slider buns",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "jar dill pickles",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Press the plant-based mince thin between sheets of baking paper and cut into 16 squares.",
+       "min": 7
+      },
+      {
+       "text": "Finely dice the onions and spread them in a hot pan with the oil and a splash of water. Lay the patties on top, cover and steam for 3 to 4 minutes, in batches.",
+       "min": 18
+      },
+      {
+       "text": "Add the cheddar and serve in the small soft buns with pickles.",
+       "min": 5
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Crispy fish sliders with tartare",
+   "course": "m",
+   "prep_min": 15,
+   "cook_min": 12,
+   "make_ahead": "Make the tartare up to 2 days ahead, keep chilled",
+   "ingredients": [
+    {
+     "q": 600,
+     "u": "g",
+     "item": "white fish fillets, cut into squares",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "panko breadcrumbs",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 100,
+     "u": "ml",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 12,
+     "u": "",
+     "item": "slider buns",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 6,
+     "u": "",
+     "item": "slices cheddar, halved",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 0.25,
+     "u": "",
+     "item": "iceberg lettuce, shredded",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "tbsp",
+     "item": "whole egg mayonnaise",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "capers and gherkins, chopped",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the mayonnaise, capers, gherkins and a squeeze of lemon for the tartare.",
+     "min": 4
+    },
+    {
+     "text": "Dust the fish in flour, dip in beaten egg and coat in panko.",
+     "min": 3
+    },
+    {
+     "text": "Shallow fry until golden and cooked through.",
+     "min": 8
+    },
+    {
+     "text": "Fill the buns with lettuce, fish, cheese and tartare.",
+     "min": 5
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Harold's crispy halloumi sliders with tartare",
+     "prep_min": 15,
+     "cook_min": 12,
+     "make_ahead": "Make the tartare up to 2 days ahead, keep chilled",
+     "ingredients": [
+      {
+       "q": 500,
+       "u": "g",
+       "item": "haloumi, cut into squares",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "panko breadcrumbs",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 50,
+       "u": "g",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "eggs",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 100,
+       "u": "ml",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 12,
+       "u": "",
+       "item": "slider buns",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 0.25,
+       "u": "",
+       "item": "iceberg lettuce, shredded",
+       "aisle": "Produce"
+      },
+      {
+       "q": 4,
+       "u": "tbsp",
+       "item": "whole egg mayonnaise",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "capers and gherkins, chopped",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "lemon",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Mix the mayonnaise, capers, gherkins and a squeeze of lemon for the tartare.",
+       "min": 4
+      },
+      {
+       "text": "Dust the haloumi in flour, dip in beaten egg and coat in panko.",
+       "min": 3
+      },
+      {
+       "text": "Shallow fry until golden.",
+       "min": 6
+      },
+      {
+       "text": "Fill the buns with lettuce, haloumi and tartare.",
+       "min": 5
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Doogie's caramel malt shakes",
+   "course": "w",
+   "prep_min": 8,
+   "cook_min": 0,
+   "make_ahead": "Make the caramel up to 1 week ahead and keep it in the fridge; blend the shakes to order",
+   "ingredients": [
+    {
+     "q": 100,
+     "u": "g",
+     "item": "sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 180,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 20,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "l",
+     "item": "vanilla ice cream",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 400,
+     "u": "ml",
+     "item": "milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "malted milk powder",
+     "aisle": "Pantry"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "sea salt flakes, to taste",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Make caramel: melt the sugar until amber, whisk in the cream and the butter, then a little salt, and cool.",
+     "min": 2
+    },
+    {
+     "text": "Drizzle some inside the tall glasses.",
+     "min": 2
+    },
+    {
+     "text": "Blend the vanilla ice cream with the cold milk, the malted milk powder and the caramel until thick.",
+     "min": 2
+    },
+    {
+     "text": "Pour into the glasses, top with whipped cream and a drizzle more caramel.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Harold's large cherry vanilla cola",
+   "course": "d",
+   "prep_min": 8,
+   "cook_min": 10,
+   "make_ahead": "Simmer and strain the cherry syrup up to 1 week ahead and keep it chilled; build the glasses with ice and cola on the night",
+   "ingredients": [
+    {
+     "q": 200,
+     "u": "g",
+     "item": "frozen pitted cherries",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "vanilla extract, to taste",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "limes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "l",
+     "item": "cola",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 3,
+     "u": "cup",
+     "item": "crushed ice",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 80,
+     "u": "ml",
+     "item": "water",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Simmer the frozen pitted cherries with the sugar and the water for 10 minutes, mashing them, then strain and stir in the vanilla.",
+     "min": 11
+    },
+    {
+     "text": "Cool.",
+     "min": 1
+    },
+    {
+     "text": "Fill the tall glasses with crushed ice.",
+     "min": 2
+    },
+    {
+     "text": "Add the cherry syrup and a squeeze of lime to each, then top with the cold cola.",
+     "min": 2
+    },
+    {
+     "text": "Stir gently and add a cherry and a lime wedge.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  }
+ ]
+}

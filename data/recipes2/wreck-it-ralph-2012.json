@@ -1,0 +1,482 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Dark chocolate gummy candy bark",
+   "course": "s",
+   "prep_min": 21,
+   "cook_min": 60,
+   "make_ahead": "Chill the bark until set up to 1 week ahead, then smash into shards and keep in an airtight tin",
+   "ingredients": [
+    {
+     "q": 300,
+     "u": "g",
+     "item": "dark chocolate",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "white chocolate",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "gummy lollies, chopped",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "honeycomb, crushed",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "mini marshmallows",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "sprinkles",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Melt the dark and white chocolate separately.",
+     "min": 8
+    },
+    {
+     "text": "Spread the dark chocolate over a lined tray and drizzle with the white, then swirl with a skewer.",
+     "min": 5
+    },
+    {
+     "text": "Scatter over the lollies, honeycomb, marshmallows and sprinkles, pressing them in lightly.",
+     "min": 5
+    },
+    {
+     "text": "Chill until set.",
+     "min": 60
+    },
+    {
+     "text": "Smash into shards.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Dark chocolate gummy lolly bark (vegetarian)",
+     "prep_min": 21,
+     "cook_min": 60,
+     "make_ahead": "Chill the bark until set up to 1 week ahead, then smash into shards and keep in an airtight tin",
+     "ingredients": [
+      {
+       "q": 300,
+       "u": "g",
+       "item": "dark chocolate",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "white chocolate",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "vegetarian gummy lollies, chopped",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 50,
+       "u": "g",
+       "item": "honeycomb, crushed",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 50,
+       "u": "g",
+       "item": "vegetarian mini marshmallows",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "sprinkles",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Melt the dark and white chocolate separately.",
+       "min": 8
+      },
+      {
+       "text": "Spread the dark chocolate over a lined tray and drizzle with the white, then swirl with a skewer.",
+       "min": 5
+      },
+      {
+       "text": "Scatter over the lollies, honeycomb, marshmallows and sprinkles, pressing them in lightly.",
+       "min": 5
+      },
+      {
+       "text": "Chill until set.",
+       "min": 60
+      },
+      {
+       "text": "Smash into shards.",
+       "min": 3
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Candy kart pretzel rods",
+   "course": "s",
+   "prep_min": 12,
+   "cook_min": 19,
+   "make_ahead": "Dip and set the rods up to 2 days ahead, airtight at room temperature; stand them in a glass to serve",
+   "ingredients": [
+    {
+     "q": 20,
+     "u": "",
+     "item": "pretzel rods",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "white chocolate",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "sprinkles",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Melt the white chocolate.",
+     "min": 4
+    },
+    {
+     "text": "Dip each pretzel rod two-thirds of the way in, letting the extra drip off, and roll in sprinkles straight away.",
+     "min": 10
+    },
+    {
+     "text": "Lay on baking paper to set.",
+     "min": 15
+    },
+    {
+     "text": "Stand them in a glass like a bunch of candy karts.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Ralph's wrecking ball meatballs",
+   "course": "m",
+   "prep_min": 18,
+   "cook_min": 47,
+   "make_ahead": "Mix and roll the meatballs up to 1 day ahead, covered in the fridge; brown, simmer and boil the spaghetti on the night",
+   "ingredients": [
+    {
+     "q": 600,
+     "u": "g",
+     "item": "beef mince",
+     "aisle": "Meat"
+    },
+    {
+     "q": 0.5,
+     "u": "cup",
+     "item": "breadcrumbs",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "egg",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "parmesan, grated",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "garlic cloves, crushed",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "olive oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 700,
+     "u": "g",
+     "item": "tomato passata",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "spaghetti",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the mince, breadcrumbs, egg, parmesan and garlic. Roll into big meatballs.",
+     "min": 15
+    },
+    {
+     "text": "Brown the meatballs all over in the oil.",
+     "min": 10
+    },
+    {
+     "text": "Add the passata and simmer.",
+     "min": 25
+    },
+    {
+     "text": "Boil the spaghetti until al dente and drain.",
+     "min": 12
+    },
+    {
+     "text": "Serve the meatballs and sauce over the spaghetti.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Ralph's wrecking ball lentil meatballs",
+     "prep_min": 25,
+     "cook_min": 43,
+     "make_ahead": "Fry the mushrooms and mix and roll the lentil meatballs up to 1 day ahead, covered in the fridge; brown, simmer and boil the spaghetti on the night",
+     "ingredients": [
+      {
+       "q": 400,
+       "u": "g",
+       "item": "can brown lentils, drained",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 200,
+       "u": "g",
+       "item": "mushrooms, finely chopped",
+       "aisle": "Produce"
+      },
+      {
+       "q": 0.75,
+       "u": "cup",
+       "item": "breadcrumbs",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "egg",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 50,
+       "u": "g",
+       "item": "vegetarian parmesan-style cheese, grated",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "garlic cloves, crushed",
+       "aisle": "Produce"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 700,
+       "u": "g",
+       "item": "tomato passata",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 200,
+       "u": "g",
+       "item": "spaghetti",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Fry the mushrooms and garlic in 1 tbsp of the oil until dry, then cool.",
+       "min": 8
+      },
+      {
+       "text": "Mash the lentils with the mushrooms, breadcrumbs, egg and cheese, roll into 8 big meatballs and chill for 10 minutes.",
+       "min": 15
+      },
+      {
+       "text": "Brown the meatballs gently all over in the remaining oil.",
+       "min": 10
+      },
+      {
+       "text": "Add the passata and simmer gently.",
+       "min": 20
+      },
+      {
+       "text": "Boil the spaghetti until al dente and drain.",
+       "min": 12
+      },
+      {
+       "text": "Serve the meatballs and sauce over the spaghetti.",
+       "min": 3
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Nicelander window pie",
+   "course": "w",
+   "prep_min": 35,
+   "cook_min": 82,
+   "make_ahead": "Up to 1 day, reheat to serve",
+   "ingredients": [
+    {
+     "q": 6,
+     "u": "",
+     "item": "green apples, sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "brown sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "ground cinnamon",
+     "aisle": "Spices"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "sheets shortcrust pastry, thawed",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 500,
+     "u": "ml",
+     "item": "vanilla ice cream",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "tube gold icing",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Peel and slice the apples.",
+     "min": 12
+    },
+    {
+     "text": "Cook the apples with the butter, brown sugar and cinnamon until just soft.",
+     "min": 10
+    },
+    {
+     "text": "Cool the filling.",
+     "min": 30
+    },
+    {
+     "text": "Line a pie dish with shortcrust.",
+     "min": 5
+    },
+    {
+     "text": "Fill and weave a lattice top.",
+     "min": 12
+    },
+    {
+     "text": "Bake at 190C until golden.",
+     "min": 45
+    },
+    {
+     "text": "Pipe a gold star on top and serve with ice cream.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Cola Mountain float",
+   "course": "d",
+   "prep_min": 9,
+   "cook_min": 0,
+   "make_ahead": "Best poured just before serving so it froths; chill the cola and glasses up to 1 day ahead",
+   "ingredients": [
+    {
+     "q": 300,
+     "u": "ml",
+     "item": "vanilla ice cream",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 1,
+     "u": "l",
+     "item": "cola, cold",
+     "aisle": "Drinks"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Put a scoop of ice cream into each tall glass.",
+     "min": 3
+    },
+    {
+     "text": "Slowly pour the cola over the top so it fizzes up and froths over the rim like a volcano.",
+     "min": 4
+    },
+    {
+     "text": "Stand the glasses on plates and serve with long spoons.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  }
+ ]
+}

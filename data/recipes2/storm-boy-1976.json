@@ -1,0 +1,588 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Fingerbone Bill's smoked Coorong mullet",
+   "course": "s",
+   "prep_min": 10,
+   "cook_min": 5,
+   "make_ahead": "Flake the fish up to a day ahead and chill",
+   "ingredients": [
+    {
+     "q": 400,
+     "u": "g",
+     "item": "hot-smoked mullet or other smoked fish",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 8,
+     "u": "",
+     "item": "slices sourdough",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 40,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch parsley",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Flake the fish, discarding the skin and bones.",
+     "min": 5
+    },
+    {
+     "text": "Toast and butter the sourdough.",
+     "min": 5
+    },
+    {
+     "text": "Pile on the fish and finish with lemon juice, pepper and chopped parsley.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": true
+  },
+  {
+   "n": "Coorong garlic chilli pipis",
+   "course": "s",
+   "prep_min": 9,
+   "cook_min": 65,
+   "make_ahead": "Soak the pipis in cold salted water up to 2 hours ahead, then rinse; cook just before serving",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "pipis",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "garlic cloves",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "red chilli",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "olive oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "ml",
+     "item": "fish stock",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 30,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch of parsley",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "crusty loaf",
+     "aisle": "Bakery"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Soak the pipis in cold salted water to purge the sand, then rinse.",
+     "min": 60
+    },
+    {
+     "text": "Slice the garlic and chilli.",
+     "min": 5
+    },
+    {
+     "text": "Fry the garlic and chilli in olive oil.",
+     "min": 1
+    },
+    {
+     "text": "Add the pipis and fish stock, cover and steam until they open, discarding any that stay shut.",
+     "min": 4
+    },
+    {
+     "text": "Stir in butter, lemon juice and parsley.",
+     "min": 2
+    },
+    {
+     "text": "Serve with crusty bread.",
+     "min": 2
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Coorong garlic chilli mushrooms",
+     "prep_min": 13,
+     "cook_min": 12,
+     "make_ahead": "Cook just before serving",
+     "ingredients": [
+      {
+       "q": 600,
+       "u": "g",
+       "item": "mixed mushrooms, such as Swiss brown and shiitake",
+       "aisle": "Produce"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "garlic cloves",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "red chilli",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 100,
+       "u": "ml",
+       "item": "vegetable stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 30,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "lemon",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bunch of parsley",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "crusty loaf",
+       "aisle": "Bakery"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Tear or thickly slice the mushrooms.",
+       "min": 6
+      },
+      {
+       "text": "Slice the garlic and chilli.",
+       "min": 5
+      },
+      {
+       "text": "Fry the mushrooms in the olive oil over high heat until golden.",
+       "min": 6
+      },
+      {
+       "text": "Add the garlic and chilli and fry for a minute.",
+       "min": 1
+      },
+      {
+       "text": "Add the stock, cover and steam briefly.",
+       "min": 3
+      },
+      {
+       "text": "Stir in butter, lemon juice and parsley.",
+       "min": 2
+      },
+      {
+       "text": "Serve with crusty bread.",
+       "min": 2
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Hide-Away Tom's crisp fish and chips",
+   "course": "m",
+   "prep_min": 17,
+   "cook_min": 35,
+   "make_ahead": "Eat straight away",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "frozen thick-cut chips",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 180,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "baking powder",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 250,
+     "u": "ml",
+     "item": "soda water",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "firm white fish fillets",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "mayonnaise",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "capers",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "jar of dill pickles",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch of dill",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "tsp",
+     "item": "chicken salt",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "lemons",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "l",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Bake the chips at 220C.",
+     "min": 30
+    },
+    {
+     "text": "Whisk the flour, baking powder and cold soda water into a batter.",
+     "min": 5
+    },
+    {
+     "text": "Dust the fish fillets in flour and dip in the batter.",
+     "min": 3
+    },
+    {
+     "text": "Fry in the vegetable oil at 180C until golden.",
+     "min": 5
+    },
+    {
+     "text": "Mix the mayonnaise with chopped capers, pickles and dill for tartare.",
+     "min": 6
+    },
+    {
+     "text": "Toss the chips in chicken salt and serve wrapped in paper with lemon.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Hide-Away Tom's crisp banana blossom and chips",
+     "prep_min": 22,
+     "cook_min": 35,
+     "make_ahead": "Eat straight away",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "frozen thick-cut chips",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 180,
+       "u": "g",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "baking powder",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 250,
+       "u": "ml",
+       "item": "soda water",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "cans banana blossom in brine (about 510 g each), drained",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "sheet nori, crumbled",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "mayonnaise",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "capers",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "jar of dill pickles",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bunch of dill",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "celery salt",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "sweet paprika",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "lemons",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "l",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Bake the chips at 220C.",
+       "min": 30
+      },
+      {
+       "text": "Whisk the flour, baking powder and cold soda water into a batter, keeping a little flour back.",
+       "min": 5
+      },
+      {
+       "text": "Pat the banana blossom dry and press into 8 fillet shapes. Sprinkle with the nori, dust in the saved flour and dip in the batter.",
+       "min": 8
+      },
+      {
+       "text": "Fry in the oil at 180C until golden.",
+       "min": 5
+      },
+      {
+       "text": "Mix the mayonnaise with chopped capers, pickles and dill for tartare.",
+       "min": 6
+      },
+      {
+       "text": "Toss the chips in the celery salt and paprika and serve wrapped in paper with lemon.",
+       "min": 3
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Hide-Away Tom's apple turnovers",
+   "course": "w",
+   "prep_min": 15,
+   "cook_min": 26,
+   "make_ahead": "Fill and fold up to 4 hours ahead and chill; bake to order",
+   "ingredients": [
+    {
+     "q": 3,
+     "u": "",
+     "item": "green apples, peeled and diced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 40,
+     "u": "g",
+     "item": "raisins",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "ground cinnamon",
+     "aisle": "Spices"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "sheets puff pastry",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "egg, beaten",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cook the apple, raisins, 2 tbsp of the sugar and the cinnamon with a splash of water until soft, then cool.",
+     "min": 8
+    },
+    {
+     "text": "Heat the oven to 200C. Cut the pastry into quarters, spoon on the apple, fold into triangles and press the edges.",
+     "min": 10
+    },
+    {
+     "text": "Brush with egg, sprinkle with the rest of the sugar and bake until puffed and golden.",
+     "min": 18
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Shack gum leaf billy tea",
+   "course": "d",
+   "prep_min": 5,
+   "cook_min": 13,
+   "make_ahead": "Brew fresh",
+   "ingredients": [
+    {
+     "q": 6,
+     "u": "",
+     "item": "black tea bags",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "honey",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 300,
+     "u": "ml",
+     "item": "full cream milk",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Bring the water to the boil in a billy or saucepan.",
+     "min": 8
+    },
+    {
+     "text": "Add the tea bags and a clean gum leaf, and take off the heat.",
+     "min": 2
+    },
+    {
+     "text": "Steep, then remove the bags and leaf.",
+     "min": 5
+    },
+    {
+     "text": "Stir in the honey.",
+     "min": 1
+    },
+    {
+     "text": "Pour into enamel mugs and serve with milk on the side.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  }
+ ]
+}

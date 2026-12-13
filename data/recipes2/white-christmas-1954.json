@@ -1,0 +1,695 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Midnight liverwurst on rye and buttermilk",
+   "course": "s",
+   "prep_min": 15,
+   "cook_min": 0,
+   "make_ahead": "Make the sandwiches up to 2 hours ahead, covered with a damp cloth in the fridge; pour the buttermilk to serve",
+   "ingredients": [
+    {
+     "q": 8,
+     "u": "",
+     "item": "slices rye bread",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 30,
+     "u": "g",
+     "item": "butter, soft",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "wholegrain mustard",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "liverwurst or smooth pork pate",
+     "aisle": "Meat"
+    },
+    {
+     "q": 8,
+     "u": "",
+     "item": "dill pickle slices",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "red onion, in rings",
+     "aisle": "Produce"
+    },
+    {
+     "q": 400,
+     "u": "ml",
+     "item": "well-chilled buttermilk",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Spread the bread with butter and a thin layer of mustard.",
+     "min": 4
+    },
+    {
+     "text": "Slice the liverwurst and lay it over half the slices. Top with pickles and red onion, then the other slices.",
+     "min": 5
+    },
+    {
+     "text": "Press down, trim the crusts and cut into fingers.",
+     "min": 4
+    },
+    {
+     "text": "Pour the buttermilk into small glasses and serve together.",
+     "min": 2
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Midnight mushroom pate on rye and buttermilk",
+     "prep_min": 25,
+     "cook_min": 10,
+     "make_ahead": "Make the mushroom pate up to 2 days ahead in the fridge; build the sandwiches up to 2 hours ahead",
+     "ingredients": [
+      {
+       "q": 8,
+       "u": "",
+       "item": "slices rye bread",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 50,
+       "u": "g",
+       "item": "butter, soft",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "wholegrain mustard",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 300,
+       "u": "g",
+       "item": "Swiss brown mushrooms, chopped",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "garlic clove, crushed",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "thyme leaves",
+       "aisle": "Produce"
+      },
+      {
+       "q": 80,
+       "u": "g",
+       "item": "cream cheese",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 8,
+       "u": "",
+       "item": "dill pickle slices",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "red onion, in rings",
+       "aisle": "Produce"
+      },
+      {
+       "q": 400,
+       "u": "ml",
+       "item": "well-chilled buttermilk",
+       "aisle": "Dairy"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Fry the mushrooms, garlic and thyme in a third of the butter until dark and dry.",
+       "min": 10
+      },
+      {
+       "text": "Blitz with the cream cheese, salt and pepper until smooth, then cool.",
+       "min": 10
+      },
+      {
+       "text": "Spread the bread with the rest of the butter and a thin layer of mustard.",
+       "min": 4
+      },
+      {
+       "text": "Spread the mushroom pate thickly over half the slices. Top with pickles and red onion, then the other slices.",
+       "min": 5
+      },
+      {
+       "text": "Press down, trim the crusts and cut into fingers.",
+       "min": 4
+      },
+      {
+       "text": "Pour the buttermilk into small glasses and serve together.",
+       "min": 2
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Club car cheese straws",
+   "course": "s",
+   "prep_min": 15,
+   "cook_min": 15,
+   "make_ahead": "Bake up to 1 day ahead and keep in an airtight tin; warm for 3 minutes",
+   "ingredients": [
+    {
+     "q": 2,
+     "u": "",
+     "item": "sheets puff pastry, thawed",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "egg, beaten",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 120,
+     "u": "g",
+     "item": "sharp cheddar, grated",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "sweet paprika",
+     "aisle": "Spices"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 200C and line two trays.",
+     "min": 2
+    },
+    {
+     "text": "Brush the pastry with egg, scatter one sheet with cheddar and paprika and lay the other on top.",
+     "min": 5
+    },
+    {
+     "text": "Cut into strips and twist each one onto the trays.",
+     "min": 8
+    },
+    {
+     "text": "Bake until puffed and golden.",
+     "min": 15
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Vermont inn roast turkey",
+   "course": "m",
+   "prep_min": 30,
+   "cook_min": 80,
+   "make_ahead": "Mix the stuffing up to 1 day ahead in the fridge; rub the turkey with butter and herbs up to 1 day ahead",
+   "ingredients": [
+    {
+     "q": 1.5,
+     "u": "kg",
+     "item": "turkey breast",
+     "aisle": "Meat"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "mixed dried herbs",
+     "aisle": "Spices"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "breadcrumbs",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "onion, diced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "small bunch sage",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "potatoes, cut into chunks",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "jar cranberry sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "olive oil",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rub the turkey with some of the butter and the herbs.",
+     "min": 5
+    },
+    {
+     "text": "Roast at 180C.",
+     "min": 80
+    },
+    {
+     "text": "Mix the breadcrumbs with the onion, chopped sage and melted butter and bake the stuffing alongside the turkey.",
+     "min": 10
+    },
+    {
+     "text": "Toss the potatoes in oil and roast on another tray.",
+     "min": 5
+    },
+    {
+     "text": "Rest the turkey and serve with stuffing, cranberry sauce and potatoes.",
+     "min": 10
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Vermont inn roast celeriac",
+     "prep_min": 30,
+     "cook_min": 93,
+     "make_ahead": "Mix the stuffing up to 1 day ahead in the fridge; rub the celeriac with butter and herbs up to 1 day ahead",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "",
+       "item": "large celeriac, about 1.2kg",
+       "aisle": "Produce"
+      },
+      {
+       "q": 60,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "mixed dried herbs",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "breadcrumbs",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "onion, diced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "small bunch sage",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "potatoes, cut into chunks",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "jar cranberry sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Scrub the celeriac, trim the root and rub with 20g of the butter, softened, and the herbs.",
+       "min": 8
+      },
+      {
+       "text": "Wrap loosely in foil and roast at 180C, then unwrap for the last 20 minutes until golden and tender to a skewer.",
+       "min": 90
+      },
+      {
+       "text": "Mix the breadcrumbs with the onion, chopped sage and the remaining butter, melted, and bake the stuffing alongside for the last 25 minutes.",
+       "min": 10
+      },
+      {
+       "text": "Toss the potatoes in the oil and roast on another tray.",
+       "min": 5
+      },
+      {
+       "text": "Rest the celeriac for 10 minutes, cut into wedges and serve with the stuffing, cranberry sauce and potatoes.",
+       "min": 10
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "General Waverly's maple glazed ham",
+   "course": "m",
+   "prep_min": 15,
+   "cook_min": 50,
+   "make_ahead": "Make the glaze up to 3 days ahead; bake the ham up to 1 day ahead and serve warm or at room temperature",
+   "ingredients": [
+    {
+     "q": 2,
+     "u": "kg",
+     "item": "half leg ham",
+     "aisle": "Meat"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "whole cloves",
+     "aisle": "Spices"
+    },
+    {
+     "q": 125,
+     "u": "ml",
+     "item": "maple syrup",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "Dijon mustard",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "orange",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "brown sugar",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Peel the rind off the ham, leaving the fat, score it in diamonds and stud with cloves.",
+     "min": 10
+    },
+    {
+     "text": "Simmer the maple syrup with the mustard, sugar and juice of the orange until syrupy.",
+     "min": 6
+    },
+    {
+     "text": "Bake the ham at 180C, brushing with glaze every 10 minutes, until sticky and dark.",
+     "min": 45
+    },
+    {
+     "text": "Rest, then carve thick.",
+     "min": 5
+    }
+   ],
+   "veg": false,
+   "af": true
+  },
+  {
+   "n": "Snowy coconut cake",
+   "course": "w",
+   "prep_min": 30,
+   "cook_min": 45,
+   "make_ahead": "Bake and wrap the cakes up to 2 days ahead; ice and roll in coconut on the day",
+   "ingredients": [
+    {
+     "q": 200,
+     "u": "g",
+     "item": "butter, soft",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "self-raising flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 160,
+     "u": "g",
+     "item": "desiccated coconut",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "ml",
+     "item": "coconut milk",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "cream cheese",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "icing sugar",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Beat the butter with the sugar until pale, then add the eggs, flour, some of the coconut and the coconut milk.",
+     "min": 10
+    },
+    {
+     "text": "Bake in two tins at 175C.",
+     "min": 28
+    },
+    {
+     "text": "Cool the cakes.",
+     "min": 25
+    },
+    {
+     "text": "Beat the cream cheese with the icing sugar, sandwich and cover the cakes.",
+     "min": 7
+    },
+    {
+     "text": "Roll the sides in the rest of the coconut.",
+     "min": 5
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "White Christmas eggnog",
+   "course": "d",
+   "prep_min": 15,
+   "cook_min": 123,
+   "make_ahead": "Up to 2 days, keep chilled",
+   "ingredients": [
+    {
+     "q": 4,
+     "u": "",
+     "item": "eggs (yolks only)",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 600,
+     "u": "ml",
+     "item": "full cream milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 200,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "cinnamon stick",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "whole nutmeg",
+     "aisle": "Spices"
+    },
+    {
+     "q": 120,
+     "u": "ml",
+     "item": "brandy",
+     "aisle": "Bottle shop"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Whisk the yolks with the sugar.",
+     "min": 3
+    },
+    {
+     "text": "Heat the milk, cream and cinnamon stick until steaming, whisk into the yolks and return to the pan.",
+     "min": 7
+    },
+    {
+     "text": "Stir over low heat until it coats a spoon.",
+     "min": 5
+    },
+    {
+     "text": "Chill.",
+     "min": 120
+    },
+    {
+     "text": "Serve with grated nutmeg and brandy on the side.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "White Christmas eggnog",
+     "prep_min": 15,
+     "cook_min": 123,
+     "make_ahead": "Up to 2 days, keep chilled",
+     "ingredients": [
+      {
+       "q": 4,
+       "u": "",
+       "item": "eggs (yolks only)",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "caster sugar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 600,
+       "u": "ml",
+       "item": "full cream milk",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 200,
+       "u": "ml",
+       "item": "thickened cream",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "cinnamon stick",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "vanilla extract",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "whole nutmeg",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Whisk the yolks with the sugar.",
+       "min": 3
+      },
+      {
+       "text": "Heat the milk, cream, cinnamon stick and vanilla until steaming, whisk into the yolks and return to the pan.",
+       "min": 7
+      },
+      {
+       "text": "Stir over low heat until it coats a spoon.",
+       "min": 5
+      },
+      {
+       "text": "Chill.",
+       "min": 120
+      },
+      {
+       "text": "Serve with grated nutmeg.",
+       "min": 3
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

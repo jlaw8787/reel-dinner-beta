@@ -1,0 +1,741 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Paul Bunyan cheese curds",
+   "course": "s",
+   "prep_min": 15,
+   "cook_min": 10,
+   "make_ahead": "Mix the ranch up to 2 days ahead in the fridge; make the batter and fry the curds just before serving",
+   "ingredients": [
+    {
+     "q": 120,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 375,
+     "u": "ml",
+     "item": "lager",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "cheese curds",
+     "aisle": "Deli"
+    },
+    {
+     "q": 1,
+     "u": "l",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "sour cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "mayonnaise",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "dill, chopped",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "chives, chopped",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Whisk the flour with some of the cold lager into a batter.",
+     "min": 5
+    },
+    {
+     "text": "Mix the sour cream, mayonnaise, dill and chives for ranch.",
+     "min": 5
+    },
+    {
+     "text": "Heat the oil to 185C.",
+     "min": 7
+    },
+    {
+     "text": "Dip the curds and fry for about a minute until puffed.",
+     "min": 5
+    },
+    {
+     "text": "Serve hot with the ranch.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Paul Bunyan cheese curds",
+     "prep_min": 15,
+     "cook_min": 10,
+     "make_ahead": "Make the ranch up to 2 days ahead; whisk the batter and fry the curds to order",
+     "ingredients": [
+      {
+       "q": 120,
+       "u": "g",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 375,
+       "u": "ml",
+       "item": "alcohol-free lager",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 300,
+       "u": "g",
+       "item": "cheese curds",
+       "aisle": "Deli"
+      },
+      {
+       "q": 1,
+       "u": "l",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "sour cream",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "mayonnaise",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "dill, chopped",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "chives, chopped",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Whisk the flour with some of the cold alcohol-free lager into a batter.",
+       "min": 5
+      },
+      {
+       "text": "Mix the sour cream, mayonnaise, dill and chives for ranch.",
+       "min": 5
+      },
+      {
+       "text": "Heat the oil to 185C.",
+       "min": 7
+      },
+      {
+       "text": "Dip the curds and fry for about a minute until puffed.",
+       "min": 5
+      },
+      {
+       "text": "Serve hot with the ranch.",
+       "min": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "n": "Marge's lunch buffet relish tray",
+   "course": "s",
+   "prep_min": 18,
+   "cook_min": 0,
+   "make_ahead": "Cut the vegetables up to 1 day ahead and keep them in cold water in the fridge; mix the dip up to 2 days ahead and set the tray on ice to serve",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "",
+     "item": "jar dill pickle spears",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "cup",
+     "item": "green olives",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch radishes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "celery sticks",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "carrots",
+     "aisle": "Produce"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "sour cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "dill, chopped",
+     "aisle": "Produce"
+    },
+    {
+     "q": 0.25,
+     "u": "tsp",
+     "item": "salt",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "cup",
+     "item": "ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cut the celery and carrots into sticks and trim the radishes.",
+     "min": 8
+    },
+    {
+     "text": "Arrange the pickles, olives and vegetables on a tray of ice.",
+     "min": 3
+    },
+    {
+     "text": "Mix the sour cream with dill and salt for a dip.",
+     "min": 5
+    },
+    {
+     "text": "Serve like a church buffet, you betcha.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Walleye fish fry",
+   "course": "m",
+   "prep_min": 30,
+   "cook_min": 20,
+   "make_ahead": "Cut the chips up to 4 hours ahead and keep them in cold water, then dry well; make the slaw up to 4 hours ahead, batter and fry the fish to order",
+   "ingredients": [
+    {
+     "q": 150,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 375,
+     "u": "ml",
+     "item": "lager",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 600,
+     "u": "g",
+     "item": "flathead fillets",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "potatoes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "l",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 0.25,
+     "u": "",
+     "item": "cabbage, shredded",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "mayonnaise",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "white vinegar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 0.5,
+     "u": "cup",
+     "item": "tartare sauce",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cut the potatoes into chips and dry well.",
+     "min": 10
+    },
+    {
+     "text": "Shred the cabbage and toss with mayonnaise and vinegar.",
+     "min": 7
+    },
+    {
+     "text": "Fry the chips in the vegetable oil twice, once to cook through and once to crisp.",
+     "min": 20
+    },
+    {
+     "text": "Whisk the flour with cold lager into a batter, dip the flathead fillets and fry until golden.",
+     "min": 10
+    },
+    {
+     "text": "Serve with tartare.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Walleye fish fry",
+     "prep_min": 30,
+     "cook_min": 20,
+     "make_ahead": "Cut the chips up to 4 hours ahead in cold water, then dry well; shred and dress the cabbage up to 4 hours ahead, batter and fry the fish just before serving",
+     "ingredients": [
+      {
+       "q": 150,
+       "u": "g",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 375,
+       "u": "ml",
+       "item": "alcohol-free lager",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 600,
+       "u": "g",
+       "item": "flathead fillets",
+       "aisle": "Seafood"
+      },
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "potatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "l",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 0.25,
+       "u": "",
+       "item": "cabbage, shredded",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "mayonnaise",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "white vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 0.5,
+       "u": "cup",
+       "item": "tartare sauce",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Cut the potatoes into chips and dry well.",
+       "min": 10
+      },
+      {
+       "text": "Shred the cabbage and toss with mayonnaise and vinegar.",
+       "min": 7
+      },
+      {
+       "text": "Fry the chips in the vegetable oil twice, once to cook through and once to crisp.",
+       "min": 20
+      },
+      {
+       "text": "Whisk the flour with cold alcohol-free lager into a batter, dip the flathead fillets and fry until golden.",
+       "min": 10
+      },
+      {
+       "text": "Serve with tartare.",
+       "min": 3
+      }
+     ]
+    },
+    "veg": {
+     "n": "Walleye fish fry (vegetarian)",
+     "prep_min": 30,
+     "cook_min": 20,
+     "make_ahead": "Cut the chips and haloumi fingers up to 4 hours ahead, chips in cold water; make the slaw up to 4 hours ahead and fry everything to order",
+     "ingredients": [
+      {
+       "q": 150,
+       "u": "g",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 375,
+       "u": "ml",
+       "item": "lager",
+       "aisle": "Bottle shop"
+      },
+      {
+       "q": 500,
+       "u": "g",
+       "item": "haloumi",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "potatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "l",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 0.25,
+       "u": "",
+       "item": "cabbage, shredded",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "mayonnaise",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "white vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 0.5,
+       "u": "cup",
+       "item": "tartare sauce",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Cut the potatoes into chips and dry well. Cut the haloumi into thick fingers and pat dry.",
+       "min": 12
+      },
+      {
+       "text": "Shred the cabbage and toss with the mayonnaise and vinegar.",
+       "min": 7
+      },
+      {
+       "text": "Fry the chips in the oil twice, once to cook through and once to crisp.",
+       "min": 20
+      },
+      {
+       "text": "Whisk the flour with cold lager into a batter, dip the haloumi and fry for 2 minutes until golden.",
+       "min": 8
+      },
+      {
+       "text": "Serve with tartare.",
+       "min": 3
+      }
+     ],
+     "af": false
+    },
+    "veg_af": {
+     "n": "Walleye fish fry (vegetarian, alcohol free)",
+     "prep_min": 30,
+     "cook_min": 20,
+     "make_ahead": "Cut the chips up to 4 hours ahead in cold water and the haloumi up to 1 day ahead; dress the slaw up to 4 hours ahead and fry to order",
+     "ingredients": [
+      {
+       "q": 150,
+       "u": "g",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 375,
+       "u": "ml",
+       "item": "cold soda water",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 500,
+       "u": "g",
+       "item": "haloumi",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "potatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "l",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 0.25,
+       "u": "",
+       "item": "cabbage, shredded",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "mayonnaise",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "white vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 0.5,
+       "u": "cup",
+       "item": "tartare sauce",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Cut the potatoes into chips and dry well. Cut the haloumi into thick fingers and pat dry.",
+       "min": 12
+      },
+      {
+       "text": "Shred the cabbage and toss with the mayonnaise and vinegar.",
+       "min": 7
+      },
+      {
+       "text": "Fry the chips in the oil twice, once to cook through and once to crisp.",
+       "min": 20
+      },
+      {
+       "text": "Whisk the flour with cold soda water into a batter, dip the haloumi and fry for 2 minutes until golden.",
+       "min": 8
+      },
+      {
+       "text": "Serve with tartare.",
+       "min": 3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "n": "Minnesota apple lattice pie",
+   "course": "w",
+   "prep_min": 35,
+   "cook_min": 110,
+   "make_ahead": "Up to 1 day",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "Granny Smith apples",
+     "aisle": "Produce"
+    },
+    {
+     "q": 120,
+     "u": "g",
+     "item": "brown sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tsp",
+     "item": "ground cinnamon",
+     "aisle": "Spices"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "cornflour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 0.5,
+     "u": "",
+     "item": "lemon, juiced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "sheets shortcrust pastry",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "egg, beaten",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "l",
+     "item": "vanilla ice cream",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Peel and slice the apples and toss with the sugar, cinnamon, cornflour and lemon juice.",
+     "min": 15
+    },
+    {
+     "text": "Line a 23cm pie dish with two pastry sheets and fill.",
+     "min": 8
+    },
+    {
+     "text": "Cut the remaining sheets into strips, weave a lattice, brush with egg and sprinkle with sugar.",
+     "min": 12
+    },
+    {
+     "text": "Bake at 190C until golden and bubbling.",
+     "min": 50
+    },
+    {
+     "text": "Rest before serving with ice cream.",
+     "min": 30
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Norm's three-cent stamp thermos mocha",
+   "course": "d",
+   "prep_min": 10,
+   "cook_min": 10,
+   "make_ahead": "Make the mocha up to 1 day ahead in the fridge and reheat into the thermos; whip the maple cream up to 4 hours ahead",
+   "ingredients": [
+    {
+     "q": 500,
+     "u": "ml",
+     "item": "brewed coffee",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 500,
+     "u": "ml",
+     "item": "full cream milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "dark chocolate, chopped",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "brown sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "maple syrup",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Brew the coffee.",
+     "min": 5
+    },
+    {
+     "text": "Heat the milk until steaming and whisk in the chocolate and sugar until smooth.",
+     "min": 5
+    },
+    {
+     "text": "Stir in the coffee and pour into a warmed thermos.",
+     "min": 2
+    },
+    {
+     "text": "Whip the cream with maple syrup to soft peaks.",
+     "min": 3
+    },
+    {
+     "text": "Pour into mugs and spoon the cream on top.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  }
+ ]
+}

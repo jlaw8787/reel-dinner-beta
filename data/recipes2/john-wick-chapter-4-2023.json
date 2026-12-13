@@ -1,0 +1,671 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Bar yakitori skewers",
+   "course": "s",
+   "prep_min": 20,
+   "cook_min": 15,
+   "make_ahead": "Make the tare up to a week ahead and thread the skewers in the morning; grill to serve",
+   "ingredients": [
+    {
+     "q": 600,
+     "u": "g",
+     "item": "chicken thigh fillets, cubed",
+     "aisle": "Meat"
+    },
+    {
+     "q": 1,
+     "u": "bunch",
+     "item": "spring onions, in 3cm lengths",
+     "aisle": "Produce"
+    },
+    {
+     "q": 80,
+     "u": "ml",
+     "item": "soy sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 80,
+     "u": "ml",
+     "item": "mirin",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 60,
+     "u": "ml",
+     "item": "sake",
+     "aisle": "Liquor"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "shichimi togarashi",
+     "aisle": "Spices"
+    },
+    {
+     "q": 12,
+     "u": "",
+     "item": "bamboo skewers, soaked",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Simmer the soy, mirin, sake and sugar until syrupy for the tare.",
+     "min": 8
+    },
+    {
+     "text": "Thread the chicken and spring onion onto the skewers.",
+     "min": 10
+    },
+    {
+     "text": "Grill hot, turning and brushing with the tare, until charred and cooked through.",
+     "min": 12
+    },
+    {
+     "text": "Brush once more with tare and finish with shichimi.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": false
+  },
+  {
+   "n": "Cheese puffs (gougères)",
+   "course": "s",
+   "prep_min": 25,
+   "cook_min": 20,
+   "make_ahead": "Best fresh from the oven",
+   "ingredients": [
+    {
+     "q": 125,
+     "u": "ml",
+     "item": "water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 75,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "gruyère",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "pinch nutmeg",
+     "aisle": "Spices"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Boil the water and butter, beat in the flour and stir over heat for a minute.",
+     "min": 5
+    },
+    {
+     "text": "Cool slightly, beat in the eggs one at a time, then the grated gruyère and nutmeg.",
+     "min": 12
+    },
+    {
+     "text": "Pipe small rounds.",
+     "min": 8
+    },
+    {
+     "text": "Bake at 200C.",
+     "min": 20
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Steak frites",
+   "course": "m",
+   "prep_min": 25,
+   "cook_min": 750,
+   "make_ahead": "Salt the steaks the night before",
+   "ingredients": [
+    {
+     "q": 4,
+     "u": "",
+     "item": "sirloin steaks",
+     "aisle": "Meat"
+    },
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "potatoes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "l",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "black peppercorns",
+     "aisle": "Spices"
+    },
+    {
+     "q": 60,
+     "u": "ml",
+     "item": "brandy",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 200,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 30,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Dry-brine the steaks overnight.",
+     "min": 720
+    },
+    {
+     "text": "Cut the potatoes thin and fry in the vegetable oil at 140C, drain, then fry at 185C until crisp.",
+     "min": 20
+    },
+    {
+     "text": "Sear the steaks hard in cast iron, pull at 54C and rest.",
+     "min": 15
+    },
+    {
+     "text": "Crush the peppercorns in the pan, flame the brandy, add the cream and reduce until it coats a spoon.",
+     "min": 10
+    },
+    {
+     "text": "Finish with the butter and serve.",
+     "min": 5
+    }
+   ],
+   "veg": false,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Steak frites",
+     "prep_min": 25,
+     "cook_min": 750,
+     "make_ahead": "Salt the steaks the night before",
+     "ingredients": [
+      {
+       "q": 4,
+       "u": "",
+       "item": "sirloin steaks",
+       "aisle": "Meat"
+      },
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "potatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "l",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "black peppercorns",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 80,
+       "u": "ml",
+       "item": "beef stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 200,
+       "u": "ml",
+       "item": "thickened cream",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 30,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Dry-brine the steaks overnight.",
+       "min": 720
+      },
+      {
+       "text": "Cut the potatoes thin and fry in the vegetable oil at 140C, drain, then fry at 185C until crisp.",
+       "min": 20
+      },
+      {
+       "text": "Sear the steaks hard in cast iron, pull at 54C and rest.",
+       "min": 15
+      },
+      {
+       "text": "Crush the peppercorns in the pan, add the stock and let it bubble, then add the cream and reduce until it coats a spoon.",
+       "min": 10
+      },
+      {
+       "text": "Finish with the butter and serve.",
+       "min": 5
+      }
+     ]
+    },
+    "veg": {
+     "n": "Paris portobello steak frites",
+     "prep_min": 15,
+     "cook_min": 37,
+     "make_ahead": "Cut the potatoes up to 4 hours ahead and keep in cold water",
+     "ingredients": [
+      {
+       "q": 8,
+       "u": "",
+       "item": "large portobello mushrooms",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "salt and pepper, to taste",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "potatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "l",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "black peppercorns",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 60,
+       "u": "ml",
+       "item": "brandy",
+       "aisle": "Bottle shop"
+      },
+      {
+       "q": 200,
+       "u": "ml",
+       "item": "thickened cream",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 30,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Cut the potatoes thin and fry in the vegetable oil at 140C, drain, then fry at 185C until crisp.",
+       "min": 25
+      },
+      {
+       "text": "Season the portobellos with salt and pepper and sear hard in the olive oil in cast iron, pressing down, until browned and tender.",
+       "min": 12
+      },
+      {
+       "text": "Crush the peppercorns in the pan, flame the brandy, add the cream and reduce until it coats a spoon.",
+       "min": 10
+      },
+      {
+       "text": "Finish with the butter and serve over the mushrooms with the frites.",
+       "min": 5
+      }
+     ],
+     "af": false
+    },
+    "veg_af": {
+     "n": "Paris portobello steak frites (alcohol-free)",
+     "prep_min": 15,
+     "cook_min": 37,
+     "make_ahead": "Cut the potatoes up to 4 hours ahead and keep in cold water",
+     "ingredients": [
+      {
+       "q": 8,
+       "u": "",
+       "item": "large portobello mushrooms",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "salt and pepper, to taste",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "potatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "l",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "black peppercorns",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 60,
+       "u": "ml",
+       "item": "vegetable stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "apple cider vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 200,
+       "u": "ml",
+       "item": "thickened cream",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 30,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Cut the potatoes thin and fry in the vegetable oil at 140C, drain, then fry at 185C until crisp.",
+       "min": 25
+      },
+      {
+       "text": "Season the portobellos with salt and pepper and sear hard in the olive oil in cast iron, pressing down, until browned and tender.",
+       "min": 12
+      },
+      {
+       "text": "Crush the peppercorns in the pan, add the stock and vinegar and bubble for a minute, add the cream and reduce until it coats a spoon.",
+       "min": 10
+      },
+      {
+       "text": "Finish with the butter and serve over the mushrooms with the frites.",
+       "min": 5
+      }
+     ]
+    }
+   }
+  },
+  {
+   "n": "Croissant pudding",
+   "course": "w",
+   "prep_min": 15,
+   "cook_min": 55,
+   "make_ahead": "Best fresh from the oven",
+   "ingredients": [
+    {
+     "q": 6,
+     "u": "",
+     "item": "stale croissants",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "dark chocolate",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 300,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 200,
+     "u": "ml",
+     "item": "full cream milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Tear the croissants into a buttered dish and scatter with chopped chocolate.",
+     "min": 8
+    },
+    {
+     "text": "Whisk the eggs, cream, milk and sugar and pour over.",
+     "min": 7
+    },
+    {
+     "text": "Rest so the croissants soak it up.",
+     "min": 20
+    },
+    {
+     "text": "Bake at 170C until puffed and just set.",
+     "min": 35
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Cognac sidecar",
+   "course": "d",
+   "prep_min": 10,
+   "cook_min": 0,
+   "make_ahead": "Juice the lemons up to 1 day ahead and keep chilled; chill the coupes and shake each drink to order",
+   "ingredients": [
+    {
+     "q": 200,
+     "u": "ml",
+     "item": "cognac",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 80,
+     "u": "ml",
+     "item": "orange liqueur",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "lemons",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "orange",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bag ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Chill four coupes. Rub the rims with lemon and dip in sugar.",
+     "min": 5
+    },
+    {
+     "text": "Shake the cognac, orange liqueur and fresh lemon juice hard with ice for 15 seconds, one drink at a time.",
+     "min": 4
+    },
+    {
+     "text": "Strain into the coupes and twist orange peel over the top.",
+     "min": 1
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Sacré-Cœur steps orange sidecar",
+     "prep_min": 18,
+     "cook_min": 0,
+     "make_ahead": "Steep and chill the tea up to 2 days ahead in the fridge and juice the lemons the day before; shake to order",
+     "ingredients": [
+      {
+       "q": 2,
+       "u": "",
+       "item": "black tea bags",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 200,
+       "u": "ml",
+       "item": "boiling water",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 80,
+       "u": "ml",
+       "item": "fresh orange juice",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "lemons",
+       "aisle": "Produce"
+      },
+      {
+       "q": 30,
+       "u": "ml",
+       "item": "sugar syrup",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 0.5,
+       "u": "tsp",
+       "item": "vanilla extract",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "caster sugar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "orange",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bag ice",
+       "aisle": "Frozen"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Steep the tea bags in the boiling water for 5 minutes, then lift out and cool the tea over a few cubes of ice.",
+       "min": 8
+      },
+      {
+       "text": "Chill four coupes. Rub the rims with lemon and dip in sugar.",
+       "min": 5
+      },
+      {
+       "text": "Shake the cold tea, orange juice, fresh lemon juice, sugar syrup and a drop of vanilla hard with ice for 15 seconds, one drink at a time.",
+       "min": 4
+      },
+      {
+       "text": "Strain into the coupes and twist orange peel over the top.",
+       "min": 1
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

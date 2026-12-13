@@ -1,0 +1,784 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Parmesan thyme crisps",
+   "course": "s",
+   "prep_min": 12,
+   "cook_min": 16,
+   "make_ahead": "Up to 2 days in an airtight tin",
+   "ingredients": [
+    {
+     "q": 150,
+     "u": "g",
+     "item": "parmesan, grated",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "thyme leaves",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "tbsp",
+     "item": "fig jam",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the parmesan with the thyme.",
+     "min": 6
+    },
+    {
+     "text": "Spoon small rounds onto a lined tray and flatten into coins.",
+     "min": 6
+    },
+    {
+     "text": "Bake at 190C until golden and lacy.",
+     "min": 6
+    },
+    {
+     "text": "Cool on the tray.",
+     "min": 10
+    },
+    {
+     "text": "Pile up like a vault full of gold and serve with fig jam.",
+     "min": 0
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "D.A. chilli wings",
+   "course": "s",
+   "prep_min": 10,
+   "cook_min": 49,
+   "make_ahead": "Salt the wings up to 1 day ahead and leave uncovered in the fridge; bake and glaze on the night",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "chicken wings",
+     "aisle": "Meat"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "salt",
+     "aisle": "Spices"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "honey",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "soy sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "red chillies, chopped",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "sesame seeds",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Toss the wings with salt.",
+     "min": 4
+    },
+    {
+     "text": "Bake at 220C until crisp.",
+     "min": 45
+    },
+    {
+     "text": "Warm the honey with the soy sauce and the chopped red chillies until sticky.",
+     "min": 5
+    },
+    {
+     "text": "Toss the wings through the sauce.",
+     "min": 4
+    },
+    {
+     "text": "Scatter with sesame seeds.",
+     "min": 1
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Dragon escape chilli cauliflower",
+     "prep_min": 12,
+     "cook_min": 45,
+     "make_ahead": "Cut the cauliflower into florets and chop the chillies up to 1 day ahead, keep chilled; batter, bake and glaze just before serving",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "",
+       "item": "large cauliflower",
+       "aisle": "Produce"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 125,
+       "u": "ml",
+       "item": "water",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "salt",
+       "aisle": "Spices"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "honey",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "red chillies, chopped",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "sesame seeds",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Cut the cauliflower into large florets.",
+       "min": 6
+      },
+      {
+       "text": "Whisk the flour, water and salt into a batter and coat the florets.",
+       "min": 5
+      },
+      {
+       "text": "Spread on an oiled tray, drizzle with the rest of the oil and bake at 220C until crisp.",
+       "min": 30
+      },
+      {
+       "text": "Warm the honey with the soy sauce and the chopped red chillies until sticky.",
+       "min": 5
+      },
+      {
+       "text": "Toss the florets through the sauce and bake again until glazed.",
+       "min": 10
+      },
+      {
+       "text": "Scatter with sesame seeds.",
+       "min": 1
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Lamb and stout stew over mash",
+   "course": "m",
+   "prep_min": 25,
+   "cook_min": 213,
+   "make_ahead": "Stew up to 2 days, reheats well",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "lamb shoulder, diced",
+     "aisle": "Meat"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "olive oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "brown onions, chopped",
+     "aisle": "Produce"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "carrots, chopped",
+     "aisle": "Produce"
+    },
+    {
+     "q": 375,
+     "u": "ml",
+     "item": "stout",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 500,
+     "u": "ml",
+     "item": "water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "potatoes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 100,
+     "u": "ml",
+     "item": "milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "crusty loaf",
+     "aisle": "Bakery"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Chop the onions and carrots.",
+     "min": 15
+    },
+    {
+     "text": "Brown the lamb in the olive oil in batches.",
+     "min": 12
+    },
+    {
+     "text": "Add the onions, carrots, stout and water.",
+     "min": 3
+    },
+    {
+     "text": "Simmer until tender.",
+     "min": 180
+    },
+    {
+     "text": "Peel and boil the potatoes, then mash with butter and milk.",
+     "min": 25
+    },
+    {
+     "text": "Serve over the mash with crusty bread on the side.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Lamb and root vegetable stew over mash",
+     "prep_min": 25,
+     "cook_min": 213,
+     "make_ahead": "Stew up to 2 days, reheats well",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "lamb shoulder, diced",
+       "aisle": "Meat"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "brown onions, chopped",
+       "aisle": "Produce"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "carrots, chopped",
+       "aisle": "Produce"
+      },
+      {
+       "q": 375,
+       "u": "ml",
+       "item": "beef stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "Worcestershire sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 500,
+       "u": "ml",
+       "item": "water",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "potatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 60,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 100,
+       "u": "ml",
+       "item": "milk",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "crusty loaf",
+       "aisle": "Bakery"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Chop the onions and carrots.",
+       "min": 15
+      },
+      {
+       "text": "Brown the lamb in batches in the oil.",
+       "min": 12
+      },
+      {
+       "text": "Add the onions, carrots, stock, Worcestershire sauce and water.",
+       "min": 3
+      },
+      {
+       "text": "Simmer until tender.",
+       "min": 180
+      },
+      {
+       "text": "Peel and boil the potatoes, then mash with butter and milk.",
+       "min": 25
+      },
+      {
+       "text": "Serve over the mash with crusty bread on the side.",
+       "min": 3
+      }
+     ]
+    },
+    "veg": {
+     "n": "Mushroom and stout stew over mash",
+     "prep_min": 25,
+     "cook_min": 83,
+     "make_ahead": "Stew up to 2 days, reheats well",
+     "ingredients": [
+      {
+       "q": 800,
+       "u": "g",
+       "item": "field and Swiss brown mushrooms, thickly sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "brown onions, chopped",
+       "aisle": "Produce"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "carrots, chopped",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 375,
+       "u": "ml",
+       "item": "stout",
+       "aisle": "Bottle shop"
+      },
+      {
+       "q": 500,
+       "u": "ml",
+       "item": "vegetable stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 400,
+       "u": "g",
+       "item": "can brown lentils, drained",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "potatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 60,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 100,
+       "u": "ml",
+       "item": "milk",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "crusty loaf",
+       "aisle": "Bakery"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Chop the onions and carrots.",
+       "min": 15
+      },
+      {
+       "text": "Brown the mushrooms in the oil in batches.",
+       "min": 12
+      },
+      {
+       "text": "Soften the onions and carrots in the same pot, then stir in the flour.",
+       "min": 8
+      },
+      {
+       "text": "Add the mushrooms, stout, stock, soy and lentils and simmer until thick.",
+       "min": 45
+      },
+      {
+       "text": "Peel and boil the potatoes, then mash with butter and milk.",
+       "min": 25
+      },
+      {
+       "text": "Serve over the mash with crusty bread on the side.",
+       "min": 3
+      }
+     ],
+     "af": false
+    },
+    "veg_af": {
+     "n": "Mushroom and lentil stew over mash",
+     "prep_min": 25,
+     "cook_min": 83,
+     "make_ahead": "Stew up to 2 days, reheats well",
+     "ingredients": [
+      {
+       "q": 800,
+       "u": "g",
+       "item": "field and Swiss brown mushrooms, thickly sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "brown onions, chopped",
+       "aisle": "Produce"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "carrots, chopped",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 375,
+       "u": "ml",
+       "item": "extra vegetable stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "malt vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 500,
+       "u": "ml",
+       "item": "vegetable stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 400,
+       "u": "g",
+       "item": "can brown lentils, drained",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "potatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 60,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 100,
+       "u": "ml",
+       "item": "milk",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "crusty loaf",
+       "aisle": "Bakery"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Chop the onions and carrots.",
+       "min": 15
+      },
+      {
+       "text": "Brown the mushrooms in the oil in batches.",
+       "min": 12
+      },
+      {
+       "text": "Soften the onions and carrots in the same pot, then stir in the flour.",
+       "min": 8
+      },
+      {
+       "text": "Add the mushrooms, all the stock, malt vinegar, soy and lentils and simmer until thick.",
+       "min": 45
+      },
+      {
+       "text": "Peel and boil the potatoes, then mash with butter and milk.",
+       "min": 25
+      },
+      {
+       "text": "Serve over the mash with crusty bread on the side.",
+       "min": 3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "n": "Treacle tart",
+   "course": "w",
+   "prep_min": 17,
+   "cook_min": 65,
+   "make_ahead": "Bake up to 1 day ahead and keep at room temperature; warm gently before serving with cream",
+   "ingredients": [
+    {
+     "q": 2,
+     "u": "",
+     "item": "sheets shortcrust pastry, thawed",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 400,
+     "u": "g",
+     "item": "golden syrup",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "breadcrumbs",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon",
+     "aisle": "Produce"
+    },
+    {
+     "q": 300,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Line a tart tin with the pastry.",
+     "min": 8
+    },
+    {
+     "text": "Blind bake the case.",
+     "min": 20
+    },
+    {
+     "text": "Warm the golden syrup with the breadcrumbs and lemon zest and juice.",
+     "min": 5
+    },
+    {
+     "text": "Pour into the case.",
+     "min": 2
+    },
+    {
+     "text": "Bake at 180C until just set.",
+     "min": 30
+    },
+    {
+     "text": "Cool slightly.",
+     "min": 15
+    },
+    {
+     "text": "Serve warm with a pour of cream.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Victory pumpkin juice",
+   "course": "d",
+   "prep_min": 12,
+   "cook_min": 120,
+   "make_ahead": "Up to 2 days, keep chilled",
+   "ingredients": [
+    {
+     "q": 300,
+     "u": "g",
+     "item": "butternut pumpkin, chopped",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "l",
+     "item": "apple juice",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "honey",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 0.25,
+     "u": "tsp",
+     "item": "ground cinnamon",
+     "aisle": "Spices"
+    },
+    {
+     "q": 3,
+     "u": "cup",
+     "item": "ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Chop the pumpkin.",
+     "min": 6
+    },
+    {
+     "text": "Roast at 200C until soft.",
+     "min": 30
+    },
+    {
+     "text": "Cool.",
+     "min": 30
+    },
+    {
+     "text": "Blend with the apple juice, honey and cinnamon until smooth.",
+     "min": 3
+    },
+    {
+     "text": "Strain into a jug and chill.",
+     "min": 60
+    },
+    {
+     "text": "Pour over ice.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": true
+  }
+ ]
+}

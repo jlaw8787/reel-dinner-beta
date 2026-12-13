@@ -1,0 +1,604 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Keg party chips",
+   "course": "s",
+   "prep_min": 10,
+   "cook_min": 45,
+   "make_ahead": "Onion dip up to 2 days, keep chilled",
+   "ingredients": [
+    {
+     "q": 2,
+     "u": "",
+     "item": "brown onions, sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "sour cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "small bunch chives",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "big bag thick-cut potato chips",
+     "aisle": "Pantry"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "salt, to taste",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cook the onions slowly in the oil until deep brown.",
+     "min": 40
+    },
+    {
+     "text": "Cool and chop.",
+     "min": 3
+    },
+    {
+     "text": "Fold into the sour cream with salt and chopped chives.",
+     "min": 3
+    },
+    {
+     "text": "Serve with the chips.",
+     "min": 1
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Freshman paddle pretzels",
+   "course": "s",
+   "prep_min": 15,
+   "cook_min": 30,
+   "make_ahead": "Up to 2 days, airtight",
+   "ingredients": [
+    {
+     "q": 100,
+     "u": "g",
+     "item": "peanut butter",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "honey",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 20,
+     "u": "",
+     "item": "pretzel rods",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "milk chocolate",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Warm the peanut butter with the honey.",
+     "min": 3
+    },
+    {
+     "text": "Dip the pretzels halfway and chill.",
+     "min": 17
+    },
+    {
+     "text": "Melt the chocolate and dip the pretzels again.",
+     "min": 6
+    },
+    {
+     "text": "Set on baking paper.",
+     "min": 4
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Emporium chicken fried steak",
+   "course": "m",
+   "prep_min": 20,
+   "cook_min": 20,
+   "make_ahead": "Pound the steaks up to 1 day ahead and keep chilled; flour, fry and make the gravy just before serving",
+   "ingredients": [
+    {
+     "q": 4,
+     "u": "",
+     "item": "thin beef minute steaks",
+     "aisle": "Meat"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "eggs, beaten",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 500,
+     "u": "ml",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 500,
+     "u": "ml",
+     "item": "full cream milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "cracked black pepper",
+     "aisle": "Spices"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "salt, to taste",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Pound the steaks thin and season the flour.",
+     "min": 6
+    },
+    {
+     "text": "Dip in seasoned flour, then egg, then flour again.",
+     "min": 7
+    },
+    {
+     "text": "Shallow fry in about 1cm oil until golden each side.",
+     "min": 8
+    },
+    {
+     "text": "For the gravy, cook some flour in a little of the oil, whisk in the milk and simmer until thick. Season with lots of pepper.",
+     "min": 10
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Emporium chicken fried mushroom steak",
+     "prep_min": 15,
+     "cook_min": 16,
+     "make_ahead": "Trim and press the mushrooms up to 1 day ahead, chilled; flour, fry and make the gravy on the night",
+     "ingredients": [
+      {
+       "q": 4,
+       "u": "",
+       "item": "large field mushrooms",
+       "aisle": "Produce"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "eggs, beaten",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 500,
+       "u": "ml",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 500,
+       "u": "ml",
+       "item": "full cream milk",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "cracked black pepper",
+       "aisle": "Pantry"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "salt, to taste",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Remove the mushroom stalks, press the caps flat with a plate and season the flour.",
+       "min": 6
+      },
+      {
+       "text": "Dip in seasoned flour, then egg, then flour again.",
+       "min": 7
+      },
+      {
+       "text": "Shallow fry in about 1cm oil until golden each side.",
+       "min": 8
+      },
+      {
+       "text": "For the gravy, cook a spoon of the leftover flour in a little of the oil, whisk in the milk and simmer until thick. Season with lots of pepper.",
+       "min": 10
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Last day of '76 sweet tea popsicles",
+   "course": "w",
+   "prep_min": 10,
+   "cook_min": 380,
+   "make_ahead": "Freeze the blocks up to 1 week ahead and keep them frozen in the moulds until serving",
+   "ingredients": [
+    {
+     "q": 4,
+     "u": "",
+     "item": "black tea bags",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 750,
+     "u": "ml",
+     "item": "boiling water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Steep the tea bags in the boiling water, then remove.",
+     "min": 5
+    },
+    {
+     "text": "Stir in the sugar while hot and add the lemon juice. Cool.",
+     "min": 15
+    },
+    {
+     "text": "Pour into ice block moulds and add sticks.",
+     "min": 3
+    },
+    {
+     "text": "Freeze until solid.",
+     "min": 360
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Wooderson's red beer",
+   "course": "d",
+   "prep_min": 10,
+   "cook_min": 0,
+   "make_ahead": "Mix the chilli salt for the rims up to 1 week ahead; build over ice and top with cold lager just before serving",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "salt",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "chilli powder",
+     "aisle": "Spices"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "limes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 120,
+     "u": "ml",
+     "item": "tomato juice",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 12,
+     "u": "",
+     "item": "dashes hot sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 8,
+     "u": "",
+     "item": "dashes Worcestershire sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1.32,
+     "u": "l",
+     "item": "cold lager (4 x 330ml)",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 4,
+     "u": "cup",
+     "item": "ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the salt with the chilli powder on a saucer. Rub the glass rims with lime and dip in the salt.",
+     "min": 4
+    },
+    {
+     "text": "Fill the glasses with ice. Add lime juice, tomato juice, hot sauce and Worcestershire to each.",
+     "min": 4
+    },
+    {
+     "text": "Top slowly with cold lager, stir once and serve with a lime wedge.",
+     "min": 2
+    }
+   ],
+   "veg": false,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Wooderson's red beer (alcohol-free)",
+     "prep_min": 10,
+     "cook_min": 0,
+     "make_ahead": "Mix the chilli salt for the rims up to 1 week ahead; build over ice and top with the cold alcohol-free lager to serve",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "salt",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "chilli powder",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "limes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 120,
+       "u": "ml",
+       "item": "tomato juice",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 12,
+       "u": "",
+       "item": "dashes hot sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 8,
+       "u": "",
+       "item": "dashes Worcestershire sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1.32,
+       "u": "l",
+       "item": "cold alcohol-free lager (4 x 330ml)",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 4,
+       "u": "cup",
+       "item": "ice",
+       "aisle": "Frozen"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Mix the salt with the chilli powder on a saucer. Rub the glass rims with lime and dip in the salt.",
+       "min": 4
+      },
+      {
+       "text": "Fill the glasses with ice. Add lime juice, tomato juice, hot sauce and Worcestershire to each.",
+       "min": 4
+      },
+      {
+       "text": "Top slowly with the cold alcohol-free lager, stir once and serve with a lime wedge.",
+       "min": 2
+      }
+     ]
+    },
+    "veg": {
+     "n": "Wooderson's red beer (vegetarian)",
+     "prep_min": 10,
+     "cook_min": 0,
+     "make_ahead": "Mix the chilli salt for the rims up to 1 week ahead in a jar; add the lager last so it stays fizzy",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "salt",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "chilli powder",
+       "aisle": "Spices"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "limes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 120,
+       "u": "ml",
+       "item": "tomato juice",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 12,
+       "u": "",
+       "item": "dashes hot sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1.32,
+       "u": "l",
+       "item": "cold lager (4 x 330ml)",
+       "aisle": "Bottle shop"
+      },
+      {
+       "q": 4,
+       "u": "cup",
+       "item": "ice",
+       "aisle": "Frozen"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Mix the salt with the chilli powder on a saucer. Rub the glass rims with lime and dip in the salt.",
+       "min": 4
+      },
+      {
+       "text": "Fill the glasses with ice. Add lime juice, tomato juice, hot sauce and soy sauce to each.",
+       "min": 4
+      },
+      {
+       "text": "Top slowly with cold lager, stir once and serve with a lime wedge.",
+       "min": 2
+      }
+     ],
+     "af": false
+    },
+    "veg_af": {
+     "n": "Wooderson's red beer (vegetarian, alcohol-free)",
+     "prep_min": 10,
+     "cook_min": 0,
+     "make_ahead": "Mix the chilli salt for the rims up to 1 week ahead in a jar; add the alcohol-free lager last so it stays fizzy",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "salt",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "chilli powder",
+       "aisle": "Spices"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "limes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 120,
+       "u": "ml",
+       "item": "tomato juice",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 12,
+       "u": "",
+       "item": "dashes hot sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1.32,
+       "u": "l",
+       "item": "cold alcohol-free lager (4 x 330ml)",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 4,
+       "u": "cup",
+       "item": "ice",
+       "aisle": "Frozen"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Mix the salt with the chilli powder on a saucer. Rub the glass rims with lime and dip in the salt.",
+       "min": 4
+      },
+      {
+       "text": "Fill the glasses with ice. Add lime juice, tomato juice, hot sauce and soy sauce to each.",
+       "min": 4
+      },
+      {
+       "text": "Top slowly with cold alcohol-free lager, stir once and serve with a lime wedge.",
+       "min": 2
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

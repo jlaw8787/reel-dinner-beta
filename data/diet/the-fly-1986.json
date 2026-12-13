@@ -1,0 +1,18 @@
+{
+  "notes": {
+    "Teleported steak bites": {
+      "veg": "Seared garlic butter king oyster mushroom bites with a horseradish sour cream dip."
+    },
+    "Sticky glazed pork belly": {
+      "veg": "Roast eggplant glazed with soy, honey and ginger, rice and greens."
+    }
+  },
+  "text": {
+    "veg": [
+      [
+        "Serve the steak when Seth teleports one and it tastes wrong.",
+        "Serve the mains when Seth teleports a steak and it tastes wrong."
+      ]
+    ]
+  }
+}

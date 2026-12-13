@@ -1,0 +1,743 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Bodega beef patties",
+   "course": "s",
+   "prep_min": 30,
+   "cook_min": 45,
+   "make_ahead": "Fill and fold up to 1 day ahead, keep chilled; bake on the night",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "",
+     "item": "brown onion, finely diced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 400,
+     "u": "g",
+     "item": "beef mince",
+     "aisle": "Meat"
+    },
+    {
+     "q": 2,
+     "u": "tsp",
+     "item": "mild curry powder",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "dried thyme",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "salt",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 125,
+     "u": "ml",
+     "item": "beef stock",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 30,
+     "u": "g",
+     "item": "dry breadcrumbs",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "sheets frozen shortcrust pastry",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "ground turmeric",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "egg, beaten",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bottle hot sauce",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Soften the onion in the oil, then brown the mince with the curry powder, thyme and salt.",
+     "min": 10
+    },
+    {
+     "text": "Add the stock and simmer until almost dry, then stir in the breadcrumbs and cool.",
+     "min": 10
+    },
+    {
+     "text": "Heat the oven to 200C. Brush the pastry sheets with turmeric mixed into the beaten egg and cut two 12cm rounds from each.",
+     "min": 8
+    },
+    {
+     "text": "Spoon the filling onto half of each round, fold over and crimp with a fork. Brush the tops with the rest of the egg.",
+     "min": 10
+    },
+    {
+     "text": "Bake on lined trays until golden and flaky, about 25 minutes. Serve hot with hot sauce.",
+     "min": 25
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Bodega bean patties",
+     "prep_min": 30,
+     "cook_min": 40,
+     "make_ahead": "Fill and fold up to 1 day ahead, keep chilled; bake on the night",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "",
+       "item": "brown onion, finely diced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 400,
+       "u": "g",
+       "item": "tin black beans, drained",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "carrot, grated",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tsp",
+       "item": "mild curry powder",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "dried thyme",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "salt",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 30,
+       "u": "g",
+       "item": "dry breadcrumbs",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "sheets frozen shortcrust pastry",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "ground turmeric",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "egg, beaten",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bottle hot sauce",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Soften the onion and carrot in the oil with the curry powder, thyme and salt.",
+       "min": 8
+      },
+      {
+       "text": "Add the beans, crush them roughly and stir in the breadcrumbs. Cool.",
+       "min": 7
+      },
+      {
+       "text": "Heat the oven to 200C. Brush the pastry sheets with turmeric mixed into the beaten egg and cut two 12cm rounds from each.",
+       "min": 8
+      },
+      {
+       "text": "Spoon the filling onto half of each round, fold over and crimp with a fork. Brush the tops with the rest of the egg.",
+       "min": 10
+      },
+      {
+       "text": "Bake on lined trays until golden and flaky, about 25 minutes. Serve hot with hot sauce.",
+       "min": 25
+      }
+     ]
+    }
+   }
+  },
+  {
+   "n": "Bacon egg and cheese on a roll",
+   "course": "s",
+   "prep_min": 5,
+   "cook_min": 12,
+   "make_ahead": "Best eaten straight away",
+   "ingredients": [
+    {
+     "q": 8,
+     "u": "",
+     "item": "rashers bacon",
+     "aisle": "Meat"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "slices American cheese",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "kaiser rolls",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 20,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "tomato sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "salt and pepper, to taste",
+     "aisle": "Spices"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Fry the bacon until crisp.",
+     "min": 8
+    },
+    {
+     "text": "Fry the eggs in the same pan, breaking the yolks, and lay a slice of cheese on each to melt.",
+     "min": 4
+    },
+    {
+     "text": "Split, butter and toast the rolls. Fill with bacon and egg, season and add tomato sauce.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Smoky mushroom, egg and cheese on a roll",
+     "prep_min": 5,
+     "cook_min": 10,
+     "make_ahead": "Best eaten straight away",
+     "ingredients": [
+      {
+       "q": 300,
+       "u": "g",
+       "item": "mushrooms, sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "smoked paprika",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "eggs",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "slices American cheese",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "kaiser rolls",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 20,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "tomato sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "salt and pepper, to taste",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Fry the mushrooms in the olive oil over high heat until browned and crisp at the edges, then stir through the smoked paprika.",
+       "min": 8
+      },
+      {
+       "text": "Fry the eggs in the same pan, breaking the yolks, and lay a slice of cheese on each to melt.",
+       "min": 4
+      },
+      {
+       "text": "Split, butter and toast the rolls. Fill with the mushrooms and egg, season with salt and pepper and add tomato sauce.",
+       "min": 3
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Harlem chicken and waffles",
+   "course": "m",
+   "prep_min": 25,
+   "cook_min": 140,
+   "make_ahead": "Chicken soaks up to 1 day ahead",
+   "ingredients": [
+    {
+     "q": 600,
+     "u": "g",
+     "item": "boneless chicken thighs",
+     "aisle": "Meat"
+    },
+    {
+     "q": 300,
+     "u": "ml",
+     "item": "buttermilk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "salt",
+     "aisle": "Spices"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "sweet paprika",
+     "aisle": "Spices"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "waffle mix",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "ml",
+     "item": "honey",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tsp",
+     "item": "hot sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "l",
+     "item": "vegetable oil, for frying",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Soak the chicken in the buttermilk and salt.",
+     "min": 5
+    },
+    {
+     "text": "Soak in the fridge.",
+     "min": 120
+    },
+    {
+     "text": "Dredge in the flour mixed with paprika and make the waffle batter.",
+     "min": 10
+    },
+    {
+     "text": "Fry the chicken in oil at 175C in batches until at least 74C inside.",
+     "min": 12
+    },
+    {
+     "text": "Cook the waffles in a waffle iron. Warm the honey with the hot sauce and drizzle over the chicken on the waffles.",
+     "min": 8
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Harlem fried oyster mushrooms and waffles",
+     "prep_min": 40,
+     "cook_min": 20,
+     "make_ahead": "Mushrooms soak up to 2 hours ahead",
+     "ingredients": [
+      {
+       "q": 600,
+       "u": "g",
+       "item": "oyster mushrooms, in large clusters",
+       "aisle": "Produce"
+      },
+      {
+       "q": 300,
+       "u": "ml",
+       "item": "buttermilk",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "salt",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 200,
+       "u": "g",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "sweet paprika",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 300,
+       "u": "g",
+       "item": "waffle mix",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 100,
+       "u": "ml",
+       "item": "honey",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tsp",
+       "item": "hot sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "l",
+       "item": "vegetable oil, for frying",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Soak the mushroom clusters in the buttermilk and salt for 30 minutes.",
+       "min": 30
+      },
+      {
+       "text": "Dredge in the flour mixed with paprika and make the waffle batter.",
+       "min": 10
+      },
+      {
+       "text": "Fry the mushrooms in oil at 175C in batches for about 4 minutes, until deep golden and crisp, then drain.",
+       "min": 12
+      },
+      {
+       "text": "Cook the waffles in a waffle iron. Warm the honey with the hot sauce and drizzle over the mushrooms on the waffles.",
+       "min": 8
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Zeus's salted peanut caramel slab",
+   "course": "w",
+   "prep_min": 15,
+   "cook_min": 160,
+   "make_ahead": "Up to 1 week, keep chilled",
+   "ingredients": [
+    {
+     "q": 200,
+     "u": "g",
+     "item": "brown sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 150,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "golden syrup",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "roasted salted peanuts",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "milk chocolate",
+     "aisle": "Pantry"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "flaky sea salt, to taste",
+     "aisle": "Spices"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Line a 20cm square tin. Heat the sugar, butter, cream and golden syrup, stirring, then boil to 118C.",
+     "min": 7
+    },
+    {
+     "text": "Stir in the peanuts and pour into the tin.",
+     "min": 2
+    },
+    {
+     "text": "Cool.",
+     "min": 30
+    },
+    {
+     "text": "Spread with melted chocolate and sprinkle with flaky salt.",
+     "min": 6
+    },
+    {
+     "text": "Chill, then cut into squares.",
+     "min": 120
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Crumb cake",
+   "course": "w",
+   "prep_min": 20,
+   "cook_min": 40,
+   "make_ahead": "Up to 2 days, keep covered",
+   "ingredients": [
+    {
+     "q": 100,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "brown sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "ground cinnamon",
+     "aisle": "Spices"
+    },
+    {
+     "q": 205,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 125,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "self-raising flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "ml",
+     "item": "full cream milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "icing sugar",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rub the plain flour, brown sugar, cinnamon and cold butter into big crumbs.",
+     "min": 8
+    },
+    {
+     "text": "Beat more butter with the caster sugar, add the eggs and fold in the self-raising flour and milk.",
+     "min": 10
+    },
+    {
+     "text": "Spread in a lined 20cm tin and cover with the crumble.",
+     "min": 2
+    },
+    {
+     "text": "Bake at 180C. Dust with icing sugar.",
+     "min": 40
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Water jug lemonade",
+   "course": "d",
+   "prep_min": 15,
+   "cook_min": 30,
+   "make_ahead": "Up to 2 days, keep chilled",
+   "ingredients": [
+    {
+     "q": 300,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 300,
+     "u": "ml",
+     "item": "hot water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 400,
+     "u": "ml",
+     "item": "lemon juice",
+     "aisle": "Produce"
+    },
+    {
+     "q": 3.4,
+     "u": "l",
+     "item": "cold water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Dissolve the sugar in the hot water and cool.",
+     "min": 5
+    },
+    {
+     "text": "Juice about 10 lemons.",
+     "min": 10
+    },
+    {
+     "text": "Chill the syrup, add the lemon juice and top up with cold water to exactly 4 litres. Serve over ice.",
+     "min": 30
+    }
+   ],
+   "veg": true,
+   "af": true
+  }
+ ]
+}

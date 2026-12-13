@@ -1,0 +1,62 @@
+{
+ "text": {
+  "veg": [
+   [
+    "Toasted bagels, cream cheese, sliced Nova, capers, red onion cut thin and fresh dill.",
+    "Toasted bagels, cream cheese, carrot lox, capers, red onion cut thin and fresh dill."
+   ],
+   [
+    "Chicken Kung Pao",
+    "Tofu Kung Pao"
+   ],
+   [
+    "Diced dark meat stir-fried hot with dried red peppers, soy, rice wine and black vinegar. Roasted peanuts, scallions and rice.",
+    "Diced tofu stir-fried hot with dried red peppers, soy, rice wine and black vinegar. Roasted peanuts, spring onions and rice."
+   ],
+   [
+    "Shrimp cocktail",
+    "Celery Victor"
+   ],
+   [
+    "Jumbo shrimp, poached and well chilled, with a sharp horseradish sauce and lemon.",
+    "Celery hearts, poached and well chilled, with a sharp vinaigrette and lemon."
+   ],
+   [
+    "Linguine, white clam",
+    "Linguine, artichoke"
+   ],
+   [
+    "Littlenecks opened in garlic, oil and white wine, with parsley and red pepper.",
+    "Artichoke hearts in garlic, oil and white wine, with parsley and red pepper."
+   ],
+   [
+    "Veal piccata",
+    "Eggplant"
+   ],
+   [
+    "Thin scallops",
+    "Eggplant slices"
+   ]
+  ],
+  "af": [
+   [
+    "Diced dark meat stir-fried hot with dried red peppers, soy, rice wine and black vinegar. Roasted peanuts, scallions and rice.",
+    "Diced dark meat stir-fried hot with dried red peppers, soy and black vinegar. Roasted peanuts, spring onions and rice."
+   ],
+   [
+    "Rye, sweet vermouth and bitters, stirred cold, with a cherry.",
+    "Spiced black tea, red grape juice and maple, stirred cold, with a cherry."
+   ],
+   [
+    "Manhattan",
+    "Midtown"
+   ]
+  ],
+  "veg_af": [
+   [
+    "Diced dark meat stir-fried hot with dried red peppers, soy, rice wine and black vinegar. Roasted peanuts, scallions and rice.",
+    "Diced tofu stir-fried hot with dried red peppers, soy and black vinegar. Roasted peanuts, spring onions and rice."
+   ]
+  ]
+ }
+}

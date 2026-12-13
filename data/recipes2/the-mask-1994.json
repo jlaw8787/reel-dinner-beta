@@ -1,0 +1,660 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Cuban Pete coconut shrimp and plantain chips",
+   "course": "s",
+   "prep_min": 30,
+   "cook_min": 20,
+   "make_ahead": "Crumb the prawns up to 2 hours ahead, chilled; slice and fry the plantains and prawns just before serving",
+   "ingredients": [
+    {
+     "q": 400,
+     "u": "g",
+     "item": "green prawns, peeled",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "egg, beaten",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "shredded coconut",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "dried breadcrumbs",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "green plantains",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "l",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "ml",
+     "item": "sweet chilli sauce",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the coconut and breadcrumbs. Dip the prawns in flour, egg, then the crumb mix.",
+     "min": 12
+    },
+    {
+     "text": "Peel the plantains and slice thin.",
+     "min": 8
+    },
+    {
+     "text": "Fry the prawns in the oil at 180C in batches.",
+     "min": 8
+    },
+    {
+     "text": "Fry the plantain slices until crisp.",
+     "min": 8
+    },
+    {
+     "text": "Serve both with sweet chilli.",
+     "min": 2
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Coconut cauliflower and plantain chips",
+     "prep_min": 30,
+     "cook_min": 18,
+     "make_ahead": "Steam the cauliflower and crumb it up to 2 hours ahead, chilled; slice and fry the plantains and cauliflower just before serving",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "",
+       "item": "small cauliflower",
+       "aisle": "Produce"
+      },
+      {
+       "q": 80,
+       "u": "g",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "egg, beaten",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 60,
+       "u": "g",
+       "item": "shredded coconut",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 60,
+       "u": "g",
+       "item": "dried breadcrumbs",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "green plantains",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "l",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 100,
+       "u": "ml",
+       "item": "sweet chilli sauce",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Cut the cauliflower into bite-sized florets, steam for 4 minutes until just tender and pat dry.",
+       "min": 8
+      },
+      {
+       "text": "Mix the coconut and breadcrumbs. Dip the florets in flour, egg, then the crumb mix.",
+       "min": 12
+      },
+      {
+       "text": "Peel the plantains and slice thin.",
+       "min": 8
+      },
+      {
+       "text": "Fry the cauliflower in the oil at 180C in batches until golden.",
+       "min": 10
+      },
+      {
+       "text": "Fry the plantain slices until crisp.",
+       "min": 8
+      },
+      {
+       "text": "Serve both with sweet chilli.",
+       "min": 2
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Green cheese puffs",
+   "course": "s",
+   "prep_min": 25,
+   "cook_min": 30,
+   "make_ahead": "Up to 1 day airtight, crisp in the oven to serve",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "",
+     "item": "small bunch basil",
+     "aisle": "Produce"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "spinach",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "water, for the puree",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 125,
+     "u": "ml",
+     "item": "water, for the dough",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 75,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "Gruyère, grated",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Blitz the basil and spinach with the water for the puree.",
+     "min": 5
+    },
+    {
+     "text": "Boil the water for the dough with the butter, beat in the flour and cook a minute. Cool.",
+     "min": 8
+    },
+    {
+     "text": "Beat in the eggs, green puree and Gruyère.",
+     "min": 7
+    },
+    {
+     "text": "Pipe onto trays and bake at 200C.",
+     "min": 25
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Milo's steak",
+   "course": "m",
+   "prep_min": 15,
+   "cook_min": 45,
+   "make_ahead": "Mash the garlic butter up to 3 days ahead, chilled; fry the chips the first time up to 2 hours ahead, then finish the chips and sear the steaks on the night",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "potatoes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "l",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "rump steaks",
+     "aisle": "Meat"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "butter, softened",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "garlic cloves, crushed",
+     "aisle": "Produce"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "salt and pepper, to taste",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cut the potatoes into chips. Mash the butter with the garlic.",
+     "min": 12
+    },
+    {
+     "text": "Fry the chips in the oil at 140C until soft and pale.",
+     "min": 12
+    },
+    {
+     "text": "Fry again at 185C until crisp.",
+     "min": 8
+    },
+    {
+     "text": "Season the steaks and sear hard, then rest.",
+     "min": 12
+    },
+    {
+     "text": "Top each with a slice of garlic butter. Save the trimmings for the dog.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Milo's cauliflower steak",
+     "prep_min": 15,
+     "cook_min": 35,
+     "make_ahead": "Mash the garlic butter up to 3 days ahead, chilled; fry the chips the first time up to 2 hours ahead, then finish the chips and sear the cauliflower on the night",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "potatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "l",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "large heads cauliflower",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 60,
+       "u": "g",
+       "item": "butter, softened",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "garlic cloves, crushed",
+       "aisle": "Produce"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "salt and pepper, to taste",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Cut the potatoes into chips. Mash the butter with the garlic.",
+       "min": 12
+      },
+      {
+       "text": "Fry the chips in the vegetable oil at 140C until soft and pale.",
+       "min": 12
+      },
+      {
+       "text": "Fry again at 185C until crisp.",
+       "min": 8
+      },
+      {
+       "text": "Cut two thick steaks from the middle of each cauliflower, season and sear hard in the olive oil, then cover and cook until tender.",
+       "min": 15
+      },
+      {
+       "text": "Top each with a slice of garlic butter.",
+       "min": 3
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Sweet tooth bananas Foster",
+   "course": "w",
+   "prep_min": 5,
+   "cook_min": 7,
+   "make_ahead": "Flamed rum, stand back and keep hair tied",
+   "ingredients": [
+    {
+     "q": 60,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "brown sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "ground cinnamon",
+     "aisle": "Spices"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "bananas",
+     "aisle": "Produce"
+    },
+    {
+     "q": 60,
+     "u": "ml",
+     "item": "dark rum",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 1,
+     "u": "l",
+     "item": "vanilla ice cream",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 40,
+     "u": "g",
+     "item": "pecans, toasted",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Melt the butter, sugar and cinnamon in a wide pan until bubbling.",
+     "min": 4
+    },
+    {
+     "text": "Halve the bananas lengthways and cook, spooning the sauce over.",
+     "min": 2
+    },
+    {
+     "text": "Pour in the rum and carefully light it with a long match, standing back.",
+     "min": 2
+    },
+    {
+     "text": "When the flames die down, spoon over bowls of ice cream and scatter with pecans.",
+     "min": 4
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Sweet tooth bananas Foster",
+     "prep_min": 5,
+     "cook_min": 7,
+     "make_ahead": "Make to serve, the sauce is best hot",
+     "ingredients": [
+      {
+       "q": 60,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "brown sugar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "ground cinnamon",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "bananas",
+       "aisle": "Produce"
+      },
+      {
+       "q": 60,
+       "u": "ml",
+       "item": "orange juice",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "vanilla extract",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "l",
+       "item": "vanilla ice cream",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 40,
+       "u": "g",
+       "item": "pecans, toasted",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Melt the butter, sugar and cinnamon in a wide pan until bubbling.",
+       "min": 4
+      },
+      {
+       "text": "Halve the bananas lengthways and cook, spooning the sauce over.",
+       "min": 2
+      },
+      {
+       "text": "Pour in the orange juice and vanilla and let it bubble into a glossy sauce.",
+       "min": 2
+      },
+      {
+       "text": "Spoon over bowls of ice cream and scatter with pecans.",
+       "min": 4
+      }
+     ]
+    }
+   }
+  },
+  {
+   "n": "Smokin' Bongo cocktail",
+   "course": "d",
+   "prep_min": 5,
+   "cook_min": 0,
+   "make_ahead": "Mix the melon liqueur, vodka and lime juice in a jug up to 1 day ahead, chilled; add ice and lemonade just before serving",
+   "ingredients": [
+    {
+     "q": 120,
+     "u": "ml",
+     "item": "melon liqueur",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 120,
+     "u": "ml",
+     "item": "vodka",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "limes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 500,
+     "u": "ml",
+     "item": "lemonade",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "cocktail umbrellas",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "cup",
+     "item": "ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Fill four tall glasses with ice.",
+     "min": 1
+    },
+    {
+     "text": "Add melon liqueur, vodka and a squeeze of lime to each.",
+     "min": 2
+    },
+    {
+     "text": "Top with lemonade, stir and add an umbrella.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Coco Bongo cocktail (alcohol-free)",
+     "prep_min": 5,
+     "cook_min": 0,
+     "make_ahead": "Mix the melon syrup and lime juice in a jug up to 1 day ahead, chilled; add ice, soda water and lemonade just before serving",
+     "ingredients": [
+      {
+       "q": 80,
+       "u": "ml",
+       "item": "melon syrup",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 120,
+       "u": "ml",
+       "item": "soda water",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "limes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 500,
+       "u": "ml",
+       "item": "lemonade",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "cocktail umbrellas",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "cup",
+       "item": "ice",
+       "aisle": "Frozen"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Fill four tall glasses with ice.",
+       "min": 1
+      },
+      {
+       "text": "Add melon syrup, a splash of soda water and a squeeze of lime to each.",
+       "min": 2
+      },
+      {
+       "text": "Top with lemonade, stir and add an umbrella.",
+       "min": 2
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

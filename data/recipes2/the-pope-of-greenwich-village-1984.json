@@ -1,0 +1,833 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Bed Bug Eddie's clams oreganata",
+   "course": "s",
+   "prep_min": 15,
+   "cook_min": 0,
+   "make_ahead": "Top up to 3 hours ahead, keep chilled; grill to serve",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "clams",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "breadcrumbs",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "garlic cloves, crushed",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "dried oregano",
+     "aisle": "Spices"
+    },
+    {
+     "q": 30,
+     "u": "g",
+     "item": "parmesan, grated",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "olive oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "water",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Steam the clams with a splash of water in a covered pan until they open, about 4 minutes. Discard any that stay closed.",
+     "min": 6
+    },
+    {
+     "text": "Remove the top shells.",
+     "min": 3
+    },
+    {
+     "text": "Mix the breadcrumbs, garlic, oregano, parmesan and olive oil and top each clam.",
+     "min": 3
+    },
+    {
+     "text": "Grill for 3 minutes until golden.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Bed Bug Eddie's mushrooms oreganata",
+     "prep_min": 6,
+     "cook_min": 10,
+     "make_ahead": "Top up to 3 hours ahead, keep chilled; grill to serve",
+     "ingredients": [
+      {
+       "q": 16,
+       "u": "",
+       "item": "cup mushrooms, stalks removed",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "water",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 60,
+       "u": "g",
+       "item": "breadcrumbs",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "garlic cloves, crushed",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "dried oregano",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 30,
+       "u": "g",
+       "item": "vegetarian parmesan-style cheese, grated",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Sit the mushrooms gill side up in a baking dish with the water and bake at 200C for 8 minutes.",
+       "min": 8
+      },
+      {
+       "text": "Mix the breadcrumbs, garlic, oregano, cheese and olive oil and top each mushroom.",
+       "min": 5
+      },
+      {
+       "text": "Grill for 3 minutes until golden.",
+       "min": 3
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Waiter's antipasto",
+   "course": "s",
+   "prep_min": 15,
+   "cook_min": 0,
+   "make_ahead": "Up to 2 hours, keep chilled",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "",
+     "item": "rockmelon",
+     "aisle": "Produce"
+    },
+    {
+     "q": 120,
+     "u": "g",
+     "item": "prosciutto",
+     "aisle": "Deli"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch basil",
+     "aisle": "Produce"
+    },
+    {
+     "q": 80,
+     "u": "ml",
+     "item": "olive oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "pinch salt",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 220,
+     "u": "g",
+     "item": "bocconcini",
+     "aisle": "Dairy"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "cracked black pepper, to taste",
+     "aisle": "Spices"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cut the rockmelon into 12 skinless wedges and drape with prosciutto.",
+     "min": 8
+    },
+    {
+     "text": "Blitz the basil with olive oil and salt.",
+     "min": 3
+    },
+    {
+     "text": "Drain the bocconcini, dress with the basil oil and pepper, and serve beside the melon.",
+     "min": 4
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Waiter's antipasto (vegetarian)",
+     "prep_min": 15,
+     "cook_min": 0,
+     "make_ahead": "Up to 2 hours, keep chilled",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "",
+       "item": "rockmelon",
+       "aisle": "Produce"
+      },
+      {
+       "q": 120,
+       "u": "g",
+       "item": "chargrilled eggplant in oil, drained",
+       "aisle": "Deli"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bunch basil",
+       "aisle": "Produce"
+      },
+      {
+       "q": 80,
+       "u": "ml",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "pinch salt",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 220,
+       "u": "g",
+       "item": "bocconcini",
+       "aisle": "Dairy"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "cracked black pepper, to taste",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Cut the rockmelon into 12 skinless wedges and drape with the chargrilled eggplant.",
+       "min": 8
+      },
+      {
+       "text": "Blitz the basil with olive oil and salt.",
+       "min": 3
+      },
+      {
+       "text": "Drain the bocconcini, dress with the basil oil and pepper, and serve beside the melon.",
+       "min": 4
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Veal marsala",
+   "course": "m",
+   "prep_min": 15,
+   "cook_min": 4,
+   "make_ahead": "Slice the mushrooms up to 1 day ahead in the fridge; sear the veal and finish the sauce just before serving",
+   "ingredients": [
+    {
+     "q": 600,
+     "u": "g",
+     "item": "veal escalopes",
+     "aisle": "Meat"
+    },
+    {
+     "q": 40,
+     "u": "g",
+     "item": "seasoned plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "butter, for searing",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "olive oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "button mushrooms, sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 150,
+     "u": "ml",
+     "item": "marsala",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 150,
+     "u": "ml",
+     "item": "beef stock",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 40,
+     "u": "g",
+     "item": "cold butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "loaf crusty bread",
+     "aisle": "Bakery"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Dust the veal in the seasoned flour and sear in butter and oil for 1 minute a side, then set aside.",
+     "min": 7
+    },
+    {
+     "text": "Brown the mushrooms in the same pan, add the marsala and stock and reduce by half.",
+     "min": 8
+    },
+    {
+     "text": "Whisk in the cold butter, return the veal and warm through for a minute.",
+     "min": 3
+    },
+    {
+     "text": "Serve with crusty bread.",
+     "min": 1
+    }
+   ],
+   "veg": false,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Veal and mushrooms",
+     "prep_min": 15,
+     "cook_min": 4,
+     "make_ahead": "Slice the mushrooms up to 1 day ahead in the fridge; the veal and the grape juice sauce are cooked on the night",
+     "ingredients": [
+      {
+       "q": 600,
+       "u": "g",
+       "item": "veal escalopes",
+       "aisle": "Meat"
+      },
+      {
+       "q": 40,
+       "u": "g",
+       "item": "seasoned plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "butter, for searing",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 250,
+       "u": "g",
+       "item": "button mushrooms, sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 100,
+       "u": "ml",
+       "item": "red grape juice",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "balsamic vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 150,
+       "u": "ml",
+       "item": "beef stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 40,
+       "u": "g",
+       "item": "cold butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "loaf crusty bread",
+       "aisle": "Bakery"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Dust the veal in the seasoned flour and sear in butter and oil for 1 minute a side, then set aside.",
+       "min": 7
+      },
+      {
+       "text": "Brown the mushrooms in the same pan, add the grape juice, balsamic vinegar and stock and reduce by half.",
+       "min": 8
+      },
+      {
+       "text": "Whisk in the cold butter, return the veal and warm through for a minute.",
+       "min": 3
+      },
+      {
+       "text": "Serve with crusty bread.",
+       "min": 1
+      }
+     ]
+    },
+    "veg": {
+     "n": "Charlie's mushroom marsala",
+     "prep_min": 8,
+     "cook_min": 12,
+     "make_ahead": "Slice both lots of mushrooms up to 1 day ahead in the fridge; sear and finish the marsala sauce just before serving",
+     "ingredients": [
+      {
+       "q": 4,
+       "u": "",
+       "item": "large portobello mushrooms, thickly sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 40,
+       "u": "g",
+       "item": "seasoned plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "butter, for searing",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 250,
+       "u": "g",
+       "item": "button mushrooms, sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 150,
+       "u": "ml",
+       "item": "marsala",
+       "aisle": "Bottle shop"
+      },
+      {
+       "q": 150,
+       "u": "ml",
+       "item": "mushroom stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 40,
+       "u": "g",
+       "item": "cold butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "loaf crusty bread",
+       "aisle": "Bakery"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Dust the portobello slices in the seasoned flour and sear in the butter and oil until golden, then set aside.",
+       "min": 8
+      },
+      {
+       "text": "Brown the button mushrooms in the same pan, add the marsala and stock and reduce by half.",
+       "min": 8
+      },
+      {
+       "text": "Whisk in the cold butter, return the portobellos and warm through for a minute.",
+       "min": 3
+      },
+      {
+       "text": "Serve with crusty bread.",
+       "min": 1
+      }
+     ],
+     "af": false
+    },
+    "veg_af": {
+     "n": "Charlie's balsamic mushrooms",
+     "prep_min": 8,
+     "cook_min": 12,
+     "make_ahead": "Slice both lots of mushrooms up to 1 day ahead in the fridge; the balsamic and grape juice sauce is made in the pan on the night",
+     "ingredients": [
+      {
+       "q": 4,
+       "u": "",
+       "item": "large portobello mushrooms, thickly sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 40,
+       "u": "g",
+       "item": "seasoned plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "butter, for searing",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 250,
+       "u": "g",
+       "item": "button mushrooms, sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 150,
+       "u": "ml",
+       "item": "red grape juice",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "balsamic vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 150,
+       "u": "ml",
+       "item": "mushroom stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 40,
+       "u": "g",
+       "item": "cold butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "loaf crusty bread",
+       "aisle": "Bakery"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Dust the portobello slices in the seasoned flour and sear in the butter and oil until golden, then set aside.",
+       "min": 8
+      },
+      {
+       "text": "Brown the button mushrooms in the same pan, add the grape juice, balsamic vinegar and stock and reduce by half.",
+       "min": 8
+      },
+      {
+       "text": "Whisk in the cold butter, return the portobellos and warm through for a minute.",
+       "min": 3
+      },
+      {
+       "text": "Serve with crusty bread.",
+       "min": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "n": "Zabaglione",
+   "course": "w",
+   "prep_min": 10,
+   "cook_min": 3,
+   "make_ahead": "Serve straight away",
+   "ingredients": [
+    {
+     "q": 4,
+     "u": "",
+     "item": "egg yolks",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 80,
+     "u": "ml",
+     "item": "marsala",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "strawberries, halved",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Whisk the yolks, sugar and marsala in a heatproof bowl over simmering water for 6 to 8 minutes until thick, pale and tripled in volume.",
+     "min": 8
+    },
+    {
+     "text": "Halve the strawberries into four glasses.",
+     "min": 3
+    },
+    {
+     "text": "Spoon the warm zabaglione over and serve straight away.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Zabaglione",
+     "prep_min": 10,
+     "cook_min": 3,
+     "make_ahead": "Serve straight away",
+     "ingredients": [
+      {
+       "q": 4,
+       "u": "",
+       "item": "egg yolks",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 60,
+       "u": "g",
+       "item": "caster sugar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 80,
+       "u": "ml",
+       "item": "white grape juice",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "vanilla extract",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 250,
+       "u": "g",
+       "item": "strawberries, halved",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Whisk the yolks, sugar, grape juice and vanilla in a heatproof bowl over simmering water for 6 to 8 minutes until thick, pale and tripled in volume.",
+       "min": 8
+      },
+      {
+       "text": "Halve the strawberries into four glasses.",
+       "min": 3
+      },
+      {
+       "text": "Spoon the warm zabaglione over and serve straight away.",
+       "min": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "n": "Charlie's Americano on Paulie's tab",
+   "course": "d",
+   "prep_min": 5,
+   "cook_min": 0,
+   "make_ahead": "Mix the aperitivo and vermouth in a jug up to 1 day ahead in the fridge; pour over ice and top with soda to serve",
+   "ingredients": [
+    {
+     "q": 160,
+     "u": "ml",
+     "item": "bitter red aperitivo",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 160,
+     "u": "ml",
+     "item": "sweet vermouth",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 320,
+     "u": "ml",
+     "item": "soda water, chilled",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "orange",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bag ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Fill four tumblers with ice.",
+     "min": 1
+    },
+    {
+     "text": "Pour aperitivo and vermouth into each glass and stir for 10 seconds.",
+     "min": 1
+    },
+    {
+     "text": "Top with soda, stir once and tuck a half-moon of orange into each glass.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Charlie's Americano on Paulie's tab (alcohol-free)",
+     "prep_min": 5,
+     "cook_min": 0,
+     "make_ahead": "Mix the aperitivo, grape juice and cooled tea in a jug up to 1 day ahead in the fridge; pour over ice and top with soda to serve",
+     "ingredients": [
+      {
+       "q": 160,
+       "u": "ml",
+       "item": "non-alcoholic bitter red aperitivo",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 120,
+       "u": "ml",
+       "item": "red grape juice",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 40,
+       "u": "ml",
+       "item": "strong black tea, cooled",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 320,
+       "u": "ml",
+       "item": "soda water, chilled",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "orange",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bag ice",
+       "aisle": "Frozen"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Fill four tumblers with ice.",
+       "min": 1
+      },
+      {
+       "text": "Pour the aperitivo, grape juice and tea into each glass and stir for 10 seconds.",
+       "min": 1
+      },
+      {
+       "text": "Top with soda, stir once and tuck a half-moon of orange into each glass.",
+       "min": 3
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

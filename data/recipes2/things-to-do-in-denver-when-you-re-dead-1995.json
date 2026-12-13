@@ -1,0 +1,501 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Afterlife Advice devilled eggs",
+   "course": "s",
+   "prep_min": 15,
+   "cook_min": 10,
+   "make_ahead": "Up to 1 day, keep chilled",
+   "ingredients": [
+    {
+     "q": 6,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "mayonnaise",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "Dijon mustard",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "pickle juice",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "smoked paprika",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch chives",
+     "aisle": "Produce"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "salt and pepper, to taste",
+     "aisle": "Spices"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Boil the eggs hard in a pot of simmering water.",
+     "min": 10
+    },
+    {
+     "text": "Cool the eggs in iced water, then peel and halve them.",
+     "min": 5
+    },
+    {
+     "text": "Mash the yolks with the mayonnaise, Dijon, pickle juice, salt and pepper until smooth.",
+     "min": 5
+    },
+    {
+     "text": "Pipe or spoon the yolk mix back into the whites. Finish with smoked paprika and chopped chives.",
+     "min": 5
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Green chile queso",
+   "course": "s",
+   "prep_min": 5,
+   "cook_min": 8,
+   "make_ahead": "Best served straight away",
+   "ingredients": [
+    {
+     "q": 250,
+     "u": "g",
+     "item": "white American cheese",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 125,
+     "u": "ml",
+     "item": "milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 120,
+     "u": "g",
+     "item": "roasted green chiles, chopped",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "garlic clove",
+     "aisle": "Produce"
+    },
+    {
+     "q": 0.5,
+     "u": "tsp",
+     "item": "ground cumin",
+     "aisle": "Spices"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "corn chips",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Crush the garlic and drain the green chiles.",
+     "min": 5
+    },
+    {
+     "text": "Melt the cheese with the milk over low heat, stirring until smooth.",
+     "min": 5
+    },
+    {
+     "text": "Stir in the chiles, garlic and cumin and simmer, then pour into a warm bowl. Serve straight away with the corn chips.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Patty melt",
+   "course": "m",
+   "prep_min": 20,
+   "cook_min": 40,
+   "make_ahead": "Onions can be cooked 1 day ahead, keep chilled",
+   "ingredients": [
+    {
+     "q": 2,
+     "u": "",
+     "item": "brown onions, sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 600,
+     "u": "g",
+     "item": "beef mince",
+     "aisle": "Meat"
+    },
+    {
+     "q": 8,
+     "u": "",
+     "item": "slices rye bread",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 8,
+     "u": "",
+     "item": "slices Swiss cheese",
+     "aisle": "Dairy"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "salt and pepper, to taste",
+     "aisle": "Spices"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cook the onions in a little of the butter over low heat until soft and golden.",
+     "min": 25
+    },
+    {
+     "text": "Shape the mince into 4 thin oval patties, season, and sear in a hot pan until browned on both sides.",
+     "min": 5
+    },
+    {
+     "text": "Butter the bread on the outside. Build each sandwich with a patty, onions and two slices of Swiss cheese.",
+     "min": 5
+    },
+    {
+     "text": "Griddle the sandwiches in a pan over medium heat, turning once, until crisp and the cheese has melted.",
+     "min": 10
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Patty melt (vegetarian)",
+     "prep_min": 20,
+     "cook_min": 25,
+     "make_ahead": "Onions can be cooked 1 day ahead, keep chilled",
+     "ingredients": [
+      {
+       "q": 2,
+       "u": "",
+       "item": "brown onions, sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 60,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 600,
+       "u": "g",
+       "item": "plant-based mince",
+       "aisle": "Produce"
+      },
+      {
+       "q": 8,
+       "u": "",
+       "item": "slices rye bread",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 8,
+       "u": "",
+       "item": "slices Swiss cheese",
+       "aisle": "Dairy"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "salt and pepper, to taste",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Cook the onions in a little of the butter over low heat until soft and golden.",
+       "min": 25
+      },
+      {
+       "text": "Shape the plant-based mince into 4 thin oval patties, season, and sear in a hot pan until browned on both sides.",
+       "min": 5
+      },
+      {
+       "text": "Butter the bread on the outside. Build each sandwich with a patty, onions and two slices of Swiss cheese.",
+       "min": 5
+      },
+      {
+       "text": "Griddle the sandwiches in a pan over medium heat, turning once, until crisp and the cheese has melted.",
+       "min": 10
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Mile-high sopapillas",
+   "course": "w",
+   "prep_min": 20,
+   "cook_min": 40,
+   "make_ahead": "Best eaten warm, same day",
+   "ingredients": [
+    {
+     "q": 250,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tsp",
+     "item": "baking powder",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "salt",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 30,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 180,
+     "u": "ml",
+     "item": "warm water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "l",
+     "item": "vegetable oil, for frying",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 120,
+     "u": "g",
+     "item": "honey",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "ground cinnamon",
+     "aisle": "Spices"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the flour, baking powder and salt. Rub in the butter, then add the warm water and mix to a soft dough.",
+     "min": 10
+    },
+    {
+     "text": "Rest the dough, covered, so it relaxes.",
+     "min": 20
+    },
+    {
+     "text": "Roll the dough out 3mm thick and cut into 16 squares.",
+     "min": 10
+    },
+    {
+     "text": "Fry in batches in oil heated to 180C for about a minute a side, until puffed and golden. Drain on paper towel.",
+     "min": 10
+    },
+    {
+     "text": "Drizzle with honey and dust with cinnamon.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Jimmy's crew piña coladas",
+   "course": "d",
+   "prep_min": 15,
+   "cook_min": 5,
+   "make_ahead": "Toast the coconut up to 1 day ahead",
+   "ingredients": [
+    {
+     "q": 30,
+     "u": "g",
+     "item": "desiccated coconut",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 200,
+     "u": "ml",
+     "item": "white rum",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 240,
+     "u": "ml",
+     "item": "pineapple juice",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 160,
+     "u": "ml",
+     "item": "coconut cream",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "limes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "small pineapple",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "cocktail umbrellas",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "cup",
+     "item": "ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Toast the coconut in a dry pan until golden, then cool on a plate.",
+     "min": 2
+    },
+    {
+     "text": "Wet the rims of 4 glasses with a lime wedge and dip in the toasted coconut. Juice the limes and cut the pineapple into wedges.",
+     "min": 5
+    },
+    {
+     "text": "Blend the rum, pineapple juice, coconut cream, lime juice and ice until thick and smooth.",
+     "min": 3
+    },
+    {
+     "text": "Pour into the glasses and finish with a pineapple wedge and a cocktail umbrella.",
+     "min": 5
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Jimmy's crew piña coladas (alcohol-free)",
+     "prep_min": 15,
+     "cook_min": 0,
+     "make_ahead": "Toast the coconut up to 1 day ahead",
+     "ingredients": [
+      {
+       "q": 30,
+       "u": "g",
+       "item": "desiccated coconut",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 120,
+       "u": "ml",
+       "item": "coconut water",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 240,
+       "u": "ml",
+       "item": "pineapple juice",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 160,
+       "u": "ml",
+       "item": "coconut cream",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "limes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "small pineapple",
+       "aisle": "Produce"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "cocktail umbrellas",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "cup",
+       "item": "ice",
+       "aisle": "Frozen"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Toast the coconut in a dry pan until golden, then cool on a plate.",
+       "min": 2
+      },
+      {
+       "text": "Wet the rims of 4 glasses with a lime wedge and dip in the toasted coconut. Juice the limes and cut the pineapple into wedges.",
+       "min": 5
+      },
+      {
+       "text": "Blend the coconut water, pineapple juice, coconut cream, lime juice and ice until thick and smooth.",
+       "min": 3
+      },
+      {
+       "text": "Pour into the glasses and finish with a pineapple wedge and a cocktail umbrella.",
+       "min": 5
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,1046 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Georgia's Joint crab cakes, lemon aioli",
+   "course": "s",
+   "prep_min": 28,
+   "cook_min": 36,
+   "make_ahead": "Shape up to 1 day ahead, fry fresh",
+   "ingredients": [
+    {
+     "q": 400,
+     "u": "g",
+     "item": "crab meat",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 7,
+     "u": "tbsp",
+     "item": "mayonnaise",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "egg",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "spring onions",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "Dijon mustard",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 120,
+     "u": "g",
+     "item": "panko breadcrumbs",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "garlic clove",
+     "aisle": "Produce"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "rocket",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch of parsley",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the crab with mayonnaise, egg, spring onions, lemon zest, Dijon and panko.",
+     "min": 10
+    },
+    {
+     "text": "Shape into small cakes.",
+     "min": 8
+    },
+    {
+     "text": "Chill for 30 minutes.",
+     "min": 30
+    },
+    {
+     "text": "Roll in more panko.",
+     "min": 3
+    },
+    {
+     "text": "Fry in oil over medium heat until golden each side.",
+     "min": 6
+    },
+    {
+     "text": "Mix the mayonnaise with crushed garlic and lemon juice.",
+     "min": 4
+    },
+    {
+     "text": "Serve with the aioli and a few dressed rocket and parsley leaves.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Georgia's hearts of palm cakes with lemon aioli",
+     "prep_min": 60,
+     "cook_min": 6,
+     "make_ahead": "Shape up to 1 day ahead, fry fresh",
+     "ingredients": [
+      {
+       "q": 2,
+       "u": "",
+       "item": "tins hearts of palm (400g each), drained",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "sheet nori, finely crumbled",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 7,
+       "u": "tbsp",
+       "item": "mayonnaise",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "egg",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "spring onions",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "lemon",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "Dijon mustard",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 120,
+       "u": "g",
+       "item": "panko breadcrumbs",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "garlic clove",
+       "aisle": "Produce"
+      },
+      {
+       "q": 50,
+       "u": "g",
+       "item": "rocket",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bunch of parsley",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Shred the hearts of palm with a fork and pat dry. Mix with the nori, 3 tbsp mayonnaise, egg, spring onions, lemon zest, Dijon and half the panko.",
+       "min": 12
+      },
+      {
+       "text": "Shape into small cakes and chill for 30 minutes.",
+       "min": 38
+      },
+      {
+       "text": "Roll in the rest of the panko.",
+       "min": 3
+      },
+      {
+       "text": "Fry in oil over medium heat until golden each side.",
+       "min": 6
+      },
+      {
+       "text": "Mix the remaining mayonnaise with crushed garlic and lemon juice.",
+       "min": 4
+      },
+      {
+       "text": "Serve with the aioli and a few dressed rocket and parsley leaves.",
+       "min": 3
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Karlovy Vary mushroom and gruyère tarts",
+   "course": "s",
+   "prep_min": 20,
+   "cook_min": 21,
+   "make_ahead": "Assemble up to 4 hours ahead, bake fresh",
+   "ingredients": [
+    {
+     "q": 2,
+     "u": "",
+     "item": "sheets puff pastry",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "mixed mushrooms",
+     "aisle": "Produce"
+    },
+    {
+     "q": 30,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "garlic cloves",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch of thyme",
+     "aisle": "Produce"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "gruyère",
+     "aisle": "Deli"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "egg",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bottle of truffle oil",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cut the pastry into squares, score a border on each and prick the middle.",
+     "min": 12
+    },
+    {
+     "text": "Fry the mushrooms in butter with garlic and thyme until golden.",
+     "min": 6
+    },
+    {
+     "text": "Spoon onto the pastry centres and top with grated gruyère.",
+     "min": 5
+    },
+    {
+     "text": "Brush the borders with egg.",
+     "min": 2
+    },
+    {
+     "text": "Bake at 200C until puffed and golden.",
+     "min": 15
+    },
+    {
+     "text": "Drizzle with a few drops of truffle oil.",
+     "min": 1
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Chef Didier's duck with orange sauce",
+   "course": "m",
+   "prep_min": 10,
+   "cook_min": 46,
+   "make_ahead": "Serve straight away",
+   "ingredients": [
+    {
+     "q": 4,
+     "u": "",
+     "item": "duck breasts",
+     "aisle": "Meat"
+    },
+    {
+     "q": 800,
+     "u": "g",
+     "item": "potatoes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "oranges",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "honey",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 30,
+     "u": "ml",
+     "item": "orange liqueur",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 200,
+     "u": "ml",
+     "item": "chicken stock",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 20,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "green beans",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Score the duck skin and season.",
+     "min": 8
+    },
+    {
+     "text": "Place skin-side down in a cold pan and cook over medium heat to render the fat.",
+     "min": 10
+    },
+    {
+     "text": "Flip and roast at 200C.",
+     "min": 6
+    },
+    {
+     "text": "Rest the duck.",
+     "min": 5
+    },
+    {
+     "text": "Fry the par-boiled potatoes in some of the duck fat until crisp.",
+     "min": 12
+    },
+    {
+     "text": "Pour off the rest of the fat, add orange juice, honey, orange liqueur and stock and reduce until glossy.",
+     "min": 8
+    },
+    {
+     "text": "Whisk in the butter.",
+     "min": 2
+    },
+    {
+     "text": "Steam the green beans and serve alongside.",
+     "min": 5
+    }
+   ],
+   "veg": false,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Chef Didier's duck with orange sauce",
+     "prep_min": 10,
+     "cook_min": 46,
+     "make_ahead": "Serve straight away",
+     "ingredients": [
+      {
+       "q": 4,
+       "u": "",
+       "item": "duck breasts",
+       "aisle": "Meat"
+      },
+      {
+       "q": 800,
+       "u": "g",
+       "item": "potatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "oranges",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "honey",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "white vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 200,
+       "u": "ml",
+       "item": "chicken stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 20,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 300,
+       "u": "g",
+       "item": "green beans",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Score the duck skin and season. Par-boil the potatoes.",
+       "min": 8
+      },
+      {
+       "text": "Place the duck skin-side down in a cold pan and cook over medium heat to render the fat.",
+       "min": 10
+      },
+      {
+       "text": "Flip and roast at 200C for 6 minutes, then rest.",
+       "min": 11
+      },
+      {
+       "text": "Fry the potatoes in some of the duck fat until crisp.",
+       "min": 12
+      },
+      {
+       "text": "Pour off the rest of the fat, add the zest and juice of the oranges, honey, vinegar and stock and reduce until glossy, then whisk in the butter.",
+       "min": 10
+      },
+      {
+       "text": "Steam the green beans and serve alongside.",
+       "min": 5
+      }
+     ]
+    },
+    "veg": {
+     "n": "Chef Didier's haloumi with orange sauce",
+     "prep_min": 15,
+     "cook_min": 35,
+     "make_ahead": "Serve straight away",
+     "ingredients": [
+      {
+       "q": 500,
+       "u": "g",
+       "item": "haloumi",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 800,
+       "u": "g",
+       "item": "potatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "oranges",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "honey",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 30,
+       "u": "ml",
+       "item": "orange liqueur",
+       "aisle": "Bottle shop"
+      },
+      {
+       "q": 200,
+       "u": "ml",
+       "item": "vegetable stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 20,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 300,
+       "u": "g",
+       "item": "green beans",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Par-boil the potatoes and cut into chunks. Cut the haloumi into 8 thick slabs and juice the oranges.",
+       "min": 15
+      },
+      {
+       "text": "Fry the potatoes in 2 tbsp of the olive oil until crisp, then keep warm.",
+       "min": 15
+      },
+      {
+       "text": "Sear the haloumi in the remaining oil for 2 minutes a side until golden, then set aside.",
+       "min": 5
+      },
+      {
+       "text": "Add the orange juice, honey, orange liqueur and stock to the pan and reduce until glossy.",
+       "min": 8
+      },
+      {
+       "text": "Whisk in the butter.",
+       "min": 2
+      },
+      {
+       "text": "Steam the green beans and serve alongside.",
+       "min": 5
+      }
+     ],
+     "af": false
+    },
+    "veg_af": {
+     "n": "Chef Didier's haloumi with orange sauce (alcohol-free)",
+     "prep_min": 15,
+     "cook_min": 35,
+     "make_ahead": "Serve straight away",
+     "ingredients": [
+      {
+       "q": 500,
+       "u": "g",
+       "item": "haloumi",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 800,
+       "u": "g",
+       "item": "potatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "oranges",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "honey",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "extra orange, zested and juiced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 200,
+       "u": "ml",
+       "item": "vegetable stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 20,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 300,
+       "u": "g",
+       "item": "green beans",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Par-boil the potatoes and cut into chunks. Cut the haloumi into 8 thick slabs, juice all the oranges and zest the extra one.",
+       "min": 15
+      },
+      {
+       "text": "Fry the potatoes in 2 tbsp of the olive oil until crisp, then keep warm.",
+       "min": 15
+      },
+      {
+       "text": "Sear the haloumi in the remaining oil for 2 minutes a side until golden, then set aside.",
+       "min": 5
+      },
+      {
+       "text": "Add the orange juice and zest, honey and stock to the pan and reduce until glossy.",
+       "min": 8
+      },
+      {
+       "text": "Whisk in the butter.",
+       "min": 2
+      },
+      {
+       "text": "Steam the green beans and serve alongside.",
+       "min": 5
+      }
+     ]
+    }
+   }
+  },
+  {
+   "n": "Grandhotel Pupp beef goulash",
+   "course": "m",
+   "prep_min": 20,
+   "cook_min": 150,
+   "make_ahead": "Cook the goulash up to 2 days ahead, it gets better; boil the noodles on the night",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "beef chuck, in large cubes",
+     "aisle": "Meat"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "onions, sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "garlic cloves, crushed",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "sweet paprika",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "caraway seeds",
+     "aisle": "Spices"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "tomato paste",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 750,
+     "u": "ml",
+     "item": "beef stock",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "wide egg noodles",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 30,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "sour cream",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Brown the beef in the oil in batches. Lift out.",
+     "min": 15
+    },
+    {
+     "text": "Cook the onions slowly in the same pot until soft and golden, then add the garlic, paprika, caraway and tomato paste.",
+     "min": 15
+    },
+    {
+     "text": "Return the beef, add the stock, cover and simmer gently until the beef falls apart.",
+     "min": 120
+    },
+    {
+     "text": "Boil the noodles, toss with the butter and serve under the goulash with sour cream.",
+     "min": 10
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Grandhotel Pupp mushroom goulash",
+     "prep_min": 15,
+     "cook_min": 45,
+     "make_ahead": "Cook up to 2 days ahead; boil the noodles on the night",
+     "ingredients": [
+      {
+       "q": 800,
+       "u": "g",
+       "item": "mixed mushrooms, thickly sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "onions, sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "garlic cloves, crushed",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "sweet paprika",
+       "aisle": "Spices"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "caraway seeds",
+       "aisle": "Spices"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "tomato paste",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 500,
+       "u": "ml",
+       "item": "vegetable stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 300,
+       "u": "g",
+       "item": "wide egg noodles",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 30,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "sour cream",
+       "aisle": "Dairy"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Brown the mushrooms in the oil in batches. Lift out.",
+       "min": 12
+      },
+      {
+       "text": "Cook the onions slowly until golden, then add the garlic, paprika, caraway and tomato paste.",
+       "min": 15
+      },
+      {
+       "text": "Return the mushrooms, add the stock and simmer until thick.",
+       "min": 20
+      },
+      {
+       "text": "Boil the noodles, toss with butter and serve under the goulash with sour cream.",
+       "min": 10
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Dessert trolley chocolate mousse",
+   "course": "w",
+   "prep_min": 29,
+   "cook_min": 180,
+   "make_ahead": "Up to 1 day, keep chilled",
+   "ingredients": [
+    {
+     "q": 200,
+     "u": "g",
+     "item": "dark chocolate",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 30,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 300,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 40,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 125,
+     "u": "g",
+     "item": "raspberries",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "thin wafer biscuits",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Melt the chocolate with butter and cool slightly.",
+     "min": 8
+    },
+    {
+     "text": "Whisk in the egg yolks one at a time.",
+     "min": 5
+    },
+    {
+     "text": "Whip the cream to soft peaks and fold in.",
+     "min": 5
+    },
+    {
+     "text": "Whisk the egg whites with sugar to soft peaks and fold through gently in two batches.",
+     "min": 5
+    },
+    {
+     "text": "Spoon into glasses.",
+     "min": 3
+    },
+    {
+     "text": "Chill for 3 hours.",
+     "min": 180
+    },
+    {
+     "text": "Top with whipped cream, raspberries and a thin wafer biscuit.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Grandhotel champagne cocktail",
+   "course": "d",
+   "prep_min": 9,
+   "cook_min": 0,
+   "make_ahead": "Assemble just before serving",
+   "ingredients": [
+    {
+     "q": 4,
+     "u": "",
+     "item": "sugar cubes",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bottle of aromatic bitters",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 60,
+     "u": "ml",
+     "item": "brandy",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 750,
+     "u": "ml",
+     "item": "champagne",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "orange",
+     "aisle": "Produce"
+    },
+    {
+     "q": 750,
+     "u": "ml",
+     "item": "sparkling apple juice",
+     "aisle": "Drinks"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Place a sugar cube in each flute and soak with bitters.",
+     "min": 3
+    },
+    {
+     "text": "Add brandy to each glass.",
+     "min": 2
+    },
+    {
+     "text": "Slowly top with chilled champagne or sparkling wine.",
+     "min": 2
+    },
+    {
+     "text": "Twist a strip of orange peel over each glass and drop it in.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Grandhotel sparkling apple cocktail",
+     "prep_min": 7,
+     "cook_min": 0,
+     "make_ahead": "Assemble just before serving",
+     "ingredients": [
+      {
+       "q": 4,
+       "u": "",
+       "item": "sugar cubes",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 0.5,
+       "u": "tsp",
+       "item": "vanilla extract",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "orange",
+       "aisle": "Produce"
+      },
+      {
+       "q": 750,
+       "u": "ml",
+       "item": "chilled sparkling apple juice",
+       "aisle": "Drinks"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Place a sugar cube in each flute and soak it with a few drops of vanilla and a squeeze of orange juice.",
+       "min": 3
+      },
+      {
+       "text": "Slowly top with the chilled sparkling apple juice.",
+       "min": 2
+      },
+      {
+       "text": "Twist a strip of orange peel over each glass and drop it in.",
+       "min": 2
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

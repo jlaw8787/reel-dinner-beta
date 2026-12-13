@@ -1,0 +1,529 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Studio lot almond croissants",
+   "course": "w",
+   "prep_min": 20,
+   "cook_min": 15,
+   "make_ahead": "Best served warm",
+   "ingredients": [
+    {
+     "q": 60,
+     "u": "g",
+     "item": "butter, softened",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "almond meal",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "egg",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "day old croissants",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "flaked almonds",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "icing sugar",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 180C. Beat the butter, sugar, almond meal and egg into almond cream.",
+     "min": 7
+    },
+    {
+     "text": "Split the croissants and fill with the cream.",
+     "min": 6
+    },
+    {
+     "text": "Top with flaked almonds.",
+     "min": 2
+    },
+    {
+     "text": "Bake.",
+     "min": 15
+    },
+    {
+     "text": "Dust with icing sugar.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Warm olives, almonds and parmesan crisps",
+   "course": "s",
+   "prep_min": 12,
+   "cook_min": 15,
+   "make_ahead": "Best served warm",
+   "ingredients": [
+    {
+     "q": 250,
+     "u": "g",
+     "item": "olives",
+     "aisle": "Deli"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "olive oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "strip of orange peel",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "fennel seeds",
+     "aisle": "Spices"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "almonds",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "sprig of rosemary",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "salt",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "parmesan, grated",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Warm the olives in the oil with orange peel and fennel seeds.",
+     "min": 8
+    },
+    {
+     "text": "Roast the almonds at 170C with rosemary and salt.",
+     "min": 10
+    },
+    {
+     "text": "Bake small rounds of parmesan at 190C.",
+     "min": 6
+    },
+    {
+     "text": "Serve in little bowls.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Paris bistro chicken",
+   "course": "m",
+   "prep_min": 25,
+   "cook_min": 95,
+   "make_ahead": "Rest 15 minutes before carving",
+   "ingredients": [
+    {
+     "q": 60,
+     "u": "g",
+     "item": "butter, softened, for the chicken",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "fresh tarragon, chopped",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1.8,
+     "u": "kg",
+     "item": "whole chicken",
+     "aisle": "Meat"
+    },
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "potatoes, peeled",
+     "aisle": "Produce"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "butter, for the mash",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bag of salad leaves",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "olive oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "Dijon mustard",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "white wine vinegar",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the softened butter with the tarragon and push under the chicken skin.",
+     "min": 10
+    },
+    {
+     "text": "Roast at 220C, then drop to 180C.",
+     "min": 70
+    },
+    {
+     "text": "Rest and carve.",
+     "min": 15
+    },
+    {
+     "text": "Boil the potatoes and mash with the butter for the mash until silky.",
+     "min": 25
+    },
+    {
+     "text": "Whisk the oil, mustard and vinegar and toss through the leaves.",
+     "min": 5
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Paris bistro roast celeriac",
+     "prep_min": 25,
+     "cook_min": 105,
+     "make_ahead": "Rest 10 minutes before carving",
+     "ingredients": [
+      {
+       "q": 60,
+       "u": "g",
+       "item": "butter, softened, for the celeriac",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "fresh tarragon, chopped",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "large celeriac (about 1kg)",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "olive oil, for the celeriac",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "salt",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "potatoes, peeled",
+       "aisle": "Produce"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "butter, for the mash",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bag of salad leaves",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "olive oil, for the dressing",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "Dijon mustard",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "white wine vinegar",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Peel the celeriac, rub with the oil and salt, then spread with the softened butter mixed with the tarragon.",
+       "min": 10
+      },
+      {
+       "text": "Roast at 220C for 20 minutes, then drop to 180C and roast until tender, basting with the tarragon butter.",
+       "min": 80
+      },
+      {
+       "text": "Rest and carve into thick slices.",
+       "min": 10
+      },
+      {
+       "text": "Boil the potatoes and mash with the butter for the mash until silky.",
+       "min": 25
+      },
+      {
+       "text": "Whisk the dressing oil, mustard and vinegar and toss through the leaves.",
+       "min": 5
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Griffith Observatory starry chocolate tart",
+   "course": "w",
+   "prep_min": 30,
+   "cook_min": 210,
+   "make_ahead": "Up to 2 days, keep chilled",
+   "ingredients": [
+    {
+     "q": 2,
+     "u": "",
+     "item": "sheets of sweet shortcrust pastry",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "dark chocolate",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 250,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "pinch of flaky salt",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "edible gold stars",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 180C. Line a tart tin with the sweet shortcrust pastry and blind bake.",
+     "min": 25
+    },
+    {
+     "text": "Melt the chocolate into the cream until smooth.",
+     "min": 8
+    },
+    {
+     "text": "Pour into the case and set.",
+     "min": 180
+    },
+    {
+     "text": "Finish with flaky salt and gold stars.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Jazz club old fashioned",
+   "course": "d",
+   "prep_min": 5,
+   "cook_min": 0,
+   "make_ahead": "Cut the orange peel up to 1 day ahead, wrapped; stir and strain to order",
+   "ingredients": [
+    {
+     "q": 240,
+     "u": "ml",
+     "item": "bourbon",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "sugar cubes",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 8,
+     "u": "",
+     "item": "dashes aromatic bitters",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 2,
+     "u": "cup",
+     "item": "ice",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "orange, peel only",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Muddle the sugar cubes with the bitters in a mixing glass.",
+     "min": 2
+    },
+    {
+     "text": "Add the bourbon and ice and stir.",
+     "min": 2
+    },
+    {
+     "text": "Strain over a big cube in each glass.",
+     "min": 1
+    },
+    {
+     "text": "Twist orange peel over the top.",
+     "min": 1
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Jazz club old fashioned (alcohol-free)",
+     "prep_min": 6,
+     "cook_min": 15,
+     "make_ahead": "Brew and cool the tea up to 2 days ahead and keep chilled; muddle and stir to order",
+     "ingredients": [
+      {
+       "q": 3,
+       "u": "",
+       "item": "smoky black tea bags",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 300,
+       "u": "ml",
+       "item": "boiling water",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "sugar cubes",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 0.5,
+       "u": "tsp",
+       "item": "vanilla extract",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "cup",
+       "item": "ice",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "orange, peel only",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Brew the tea bags in the boiling water for 5 minutes, remove them and cool the tea.",
+       "min": 15
+      },
+      {
+       "text": "Muddle the sugar cubes with a splash of the tea, a strip of orange zest and the vanilla in a mixing glass.",
+       "min": 2
+      },
+      {
+       "text": "Add 240ml of the tea and ice and stir.",
+       "min": 2
+      },
+      {
+       "text": "Strain over a big cube in each glass.",
+       "min": 1
+      },
+      {
+       "text": "Twist orange peel over the top.",
+       "min": 1
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

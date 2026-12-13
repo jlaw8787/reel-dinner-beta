@@ -1,0 +1,666 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Seoul street chicken",
+   "course": "s",
+   "prep_min": 5,
+   "cook_min": 35,
+   "make_ahead": "Pat the wings dry and leave them uncovered in the fridge up to 1 day ahead; fry and glaze just before serving",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "chicken wings",
+     "aisle": "Meat"
+    },
+    {
+     "q": 1,
+     "u": "l",
+     "item": "vegetable oil for frying",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "gochujang",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "honey",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "garlic cloves, crushed",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "soy sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "sesame seeds",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Pat the wings very dry.",
+     "min": 10
+    },
+    {
+     "text": "Fry in the vegetable oil at 160C in batches until cooked, then rest on a rack.",
+     "min": 15
+    },
+    {
+     "text": "Fry again at 190C until crackly and golden.",
+     "min": 8
+    },
+    {
+     "text": "Warm the gochujang with the honey, garlic and soy until glossy.",
+     "min": 5
+    },
+    {
+     "text": "Toss the wings through the glaze and scatter with sesame seeds.",
+     "min": 2
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Seoul street fried cauliflower",
+     "prep_min": 10,
+     "cook_min": 27,
+     "make_ahead": "Cut the cauliflower into florets up to 1 day ahead and keep covered in the fridge; make the glaze up to 2 days ahead. Batter and fry on the night",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "",
+       "item": "large cauliflower",
+       "aisle": "Produce"
+      },
+      {
+       "q": 0.5,
+       "u": "cup",
+       "item": "cornflour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 0.5,
+       "u": "cup",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 200,
+       "u": "ml",
+       "item": "cold water",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "l",
+       "item": "vegetable oil for frying",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "gochujang",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "honey",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "garlic cloves, crushed",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "sesame seeds",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Cut the cauliflower into florets and whisk the cornflour and plain flour with the water into a thin batter.",
+       "min": 10
+      },
+      {
+       "text": "Dip the florets in batter and fry in the oil at 170C in batches until pale golden, then rest on a rack.",
+       "min": 12
+      },
+      {
+       "text": "Fry again at 190C until crackly and golden.",
+       "min": 8
+      },
+      {
+       "text": "Warm the gochujang with the honey, garlic and soy until glossy.",
+       "min": 5
+      },
+      {
+       "text": "Toss the cauliflower through the glaze and scatter with sesame seeds.",
+       "min": 2
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Sokovia pierogi",
+   "course": "s",
+   "prep_min": 35,
+   "cook_min": 20,
+   "make_ahead": "Up to 1 day, uncooked and chilled",
+   "ingredients": [
+    {
+     "q": 600,
+     "u": "g",
+     "item": "potatoes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "cheddar, grated",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 30,
+     "u": "",
+     "item": "dumpling wrappers",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "brown onions, sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 150,
+     "u": "ml",
+     "item": "sour cream",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Boil the potatoes until tender, then mash with the cheddar and cool.",
+     "min": 20
+    },
+    {
+     "text": "Fill the wrappers with the potato mixture and pinch closed.",
+     "min": 20
+    },
+    {
+     "text": "Boil in batches until they float, then drain.",
+     "min": 3
+    },
+    {
+     "text": "Fry in butter with the onion until golden on both sides.",
+     "min": 12
+    },
+    {
+     "text": "Serve with sour cream.",
+     "min": 0
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Farmhouse roast chicken and vegetables",
+   "course": "m",
+   "prep_min": 10,
+   "cook_min": 100,
+   "make_ahead": "Rub the chickens with lemon, thyme, oil and salt up to 1 day ahead and keep covered in the fridge; roast on the night",
+   "ingredients": [
+    {
+     "q": 2,
+     "u": "",
+     "item": "whole chickens",
+     "aisle": "Meat"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "lemons",
+     "aisle": "Produce"
+    },
+    {
+     "q": 6,
+     "u": "",
+     "item": "thyme sprigs",
+     "aisle": "Produce"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "olive oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tsp",
+     "item": "salt",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1.5,
+     "u": "kg",
+     "item": "potatoes, cut into chunks",
+     "aisle": "Produce"
+    },
+    {
+     "q": 6,
+     "u": "",
+     "item": "carrots, cut into chunks",
+     "aisle": "Produce"
+    },
+    {
+     "q": 500,
+     "u": "ml",
+     "item": "chicken stock",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rub the chickens with lemon, thyme, oil and salt and set in a large roasting tray with the potatoes and carrots.",
+     "min": 15
+    },
+    {
+     "text": "Roast at 200C until the chicken is golden and cooked through and the vegetables are tender.",
+     "min": 75
+    },
+    {
+     "text": "Rest the chickens on a board.",
+     "min": 10
+    },
+    {
+     "text": "Make gravy in the tray with the flour, juices and stock.",
+     "min": 10
+    },
+    {
+     "text": "Carve and serve at a big farmhouse table.",
+     "min": 0
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Farmhouse roast cauliflower and vegetables",
+     "prep_min": 10,
+     "cook_min": 100,
+     "make_ahead": "Cut the potatoes and carrots up to 1 day ahead and keep in cold water in the fridge, drained well before roasting; rub the cauliflowers on the night",
+     "ingredients": [
+      {
+       "q": 2,
+       "u": "",
+       "item": "whole cauliflowers",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "lemons",
+       "aisle": "Produce"
+      },
+      {
+       "q": 6,
+       "u": "",
+       "item": "thyme sprigs",
+       "aisle": "Produce"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tsp",
+       "item": "salt",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1.5,
+       "u": "kg",
+       "item": "potatoes, cut into chunks",
+       "aisle": "Produce"
+      },
+      {
+       "q": 6,
+       "u": "",
+       "item": "carrots, cut into chunks",
+       "aisle": "Produce"
+      },
+      {
+       "q": 500,
+       "u": "ml",
+       "item": "vegetable stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Rub the cauliflowers with lemon, thyme, oil and salt and set in a large roasting tray with the potatoes and carrots.",
+       "min": 15
+      },
+      {
+       "text": "Roast at 200C until the cauliflowers are golden and tender right through.",
+       "min": 75
+      },
+      {
+       "text": "Rest the cauliflowers on a board.",
+       "min": 5
+      },
+      {
+       "text": "Make gravy in the tray with the flour, juices, stock and soy sauce.",
+       "min": 10
+      },
+      {
+       "text": "Cut the cauliflowers into wedges and serve at a big farmhouse table.",
+       "min": 5
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Floating city meringue",
+   "course": "w",
+   "prep_min": 20,
+   "cook_min": 100,
+   "make_ahead": "Meringue up to 1 day, keep airtight; top just before serving",
+   "ingredients": [
+    {
+     "q": 4,
+     "u": "",
+     "item": "egg whites",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 220,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 300,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "strawberries",
+     "aisle": "Produce"
+    },
+    {
+     "q": 125,
+     "u": "g",
+     "item": "blueberries",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Whisk the egg whites to stiff peaks.",
+     "min": 10
+    },
+    {
+     "text": "Add the sugar a spoon at a time until thick and glossy.",
+     "min": 10
+    },
+    {
+     "text": "Shape into a round on a lined tray.",
+     "min": 5
+    },
+    {
+     "text": "Bake at 120C, then switch the oven off and cool the meringue inside.",
+     "min": 90
+    },
+    {
+     "text": "Whip the cream, spread over the meringue and top with the strawberries and blueberries.",
+     "min": 5
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Asgardian mead punch, not for mortal men",
+   "course": "d",
+   "prep_min": 5,
+   "cook_min": 5,
+   "make_ahead": "Syrup up to 3 days, keep chilled",
+   "ingredients": [
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "honey",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "cinnamon stick",
+     "aisle": "Spices"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "cloves",
+     "aisle": "Spices"
+    },
+    {
+     "q": 500,
+     "u": "ml",
+     "item": "mead",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon",
+     "aisle": "Produce"
+    },
+    {
+     "q": 500,
+     "u": "ml",
+     "item": "ginger beer",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "orange, sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bag ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Warm the honey with the water, cinnamon and cloves until the honey melts.",
+     "min": 5
+    },
+    {
+     "text": "Cool and strain the syrup.",
+     "min": 5
+    },
+    {
+     "text": "In a jug, mix the mead, honey syrup and lemon juice.",
+     "min": 0
+    },
+    {
+     "text": "Add plenty of ice, top with ginger beer and pour into glasses with orange slices.",
+     "min": 0
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Asgardian honey and grape punch",
+     "prep_min": 7,
+     "cook_min": 17,
+     "make_ahead": "Syrup up to 3 days, keep chilled",
+     "ingredients": [
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "honey",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "water",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "cinnamon stick",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "cloves",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "chamomile tea bags",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 250,
+       "u": "ml",
+       "item": "boiling water",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 250,
+       "u": "ml",
+       "item": "white grape juice",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "lemon",
+       "aisle": "Produce"
+      },
+      {
+       "q": 500,
+       "u": "ml",
+       "item": "ginger beer",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "orange, sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bag ice",
+       "aisle": "Frozen"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Steep the chamomile tea bags in the boiling water for 5 minutes, remove and cool.",
+       "min": 10
+      },
+      {
+       "text": "Warm the honey with the water, cinnamon and cloves until the honey melts.",
+       "min": 5
+      },
+      {
+       "text": "Cool and strain the syrup.",
+       "min": 5
+      },
+      {
+       "text": "In a jug, mix the grape juice, chamomile tea, honey syrup and lemon juice.",
+       "min": 2
+      },
+      {
+       "text": "Add plenty of ice, top with ginger beer and pour into glasses with orange slices.",
+       "min": 2
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,785 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Chinatown dumplings",
+   "course": "s",
+   "prep_min": 6,
+   "cook_min": 9,
+   "make_ahead": "Best eaten straight away",
+   "ingredients": [
+    {
+     "q": 12,
+     "u": "",
+     "item": "frozen pork and chive dumplings",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "neutral oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 80,
+     "u": "ml",
+     "item": "water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "black vinegar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "soy sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "chilli oil",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the black vinegar, soy sauce and chilli oil for dipping.",
+     "min": 3
+    },
+    {
+     "text": "Heat the oil in a non-stick pan over medium-high heat and pan-fry the dumplings until the bottoms crisp.",
+     "min": 3
+    },
+    {
+     "text": "Add the water, cover immediately and steam until cooked through (or the packet time), then remove the lid and let the water evaporate.",
+     "min": 9
+    },
+    {
+     "text": "Serve with the dipping sauce.",
+     "min": 0
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Chinatown dumplings (vegetarian)",
+     "prep_min": 6,
+     "cook_min": 10,
+     "make_ahead": "Best eaten straight away",
+     "ingredients": [
+      {
+       "q": 12,
+       "u": "",
+       "item": "frozen vegetable dumplings",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "neutral oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 80,
+       "u": "ml",
+       "item": "water",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "black vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "chilli oil",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Mix the black vinegar, soy sauce and chilli oil for dipping.",
+       "min": 3
+      },
+      {
+       "text": "Heat the oil in a non-stick pan over medium-high heat and pan-fry the dumplings until the bottoms crisp.",
+       "min": 3
+      },
+      {
+       "text": "Add the water, cover straight away and steam until cooked through (or the packet time), then remove the lid and let the water evaporate.",
+       "min": 9
+      },
+      {
+       "text": "Serve with the dipping sauce.",
+       "min": 1
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Hotel suite shrimp cocktail",
+   "course": "s",
+   "prep_min": 12,
+   "cook_min": 8,
+   "make_ahead": "Prawns and sauce up to 1 day ahead, keep chilled",
+   "ingredients": [
+    {
+     "q": 500,
+     "u": "g",
+     "item": "green prawns",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 125,
+     "u": "ml",
+     "item": "tomato sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tsp",
+     "item": "horseradish",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "iceberg lettuce",
+     "aisle": "Produce"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "Worcestershire sauce, a dash",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Poach the prawns in simmering salted water.",
+     "min": 2
+    },
+    {
+     "text": "Plunge into iced water, peel and chill.",
+     "min": 5
+    },
+    {
+     "text": "Mix the tomato sauce, horseradish, juice of half the lemon and a dash of Worcestershire.",
+     "min": 5
+    },
+    {
+     "text": "Fill 4 glasses with shredded iceberg, hang the prawns over the rims and spoon the sauce in the middle.",
+     "min": 8
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Plaza Hotel hearts of palm cocktail",
+     "prep_min": 19,
+     "cook_min": 0,
+     "make_ahead": "Hearts of palm and sauce up to 1 day ahead, keep chilled",
+     "ingredients": [
+      {
+       "q": 800,
+       "u": "g",
+       "item": "tinned hearts of palm, drained",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 125,
+       "u": "ml",
+       "item": "tomato sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tsp",
+       "item": "horseradish",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "lemon",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "iceberg lettuce",
+       "aisle": "Produce"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "soy sauce, a dash",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Cut the hearts of palm into thick rounds, toss with the juice of half the lemon and chill.",
+       "min": 6
+      },
+      {
+       "text": "Mix the tomato sauce, horseradish, juice of the other half lemon and a dash of soy.",
+       "min": 5
+      },
+      {
+       "text": "Fill 4 glasses with shredded iceberg, pile the hearts of palm on top and spoon the sauce in the middle.",
+       "min": 8
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Frank's suite steak dinner",
+   "course": "m",
+   "prep_min": 20,
+   "cook_min": 30,
+   "make_ahead": "Best eaten straight away",
+   "ingredients": [
+    {
+     "q": 800,
+     "u": "g",
+     "item": "potatoes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 800,
+     "u": "g",
+     "item": "rib eye steak, in four pieces",
+     "aisle": "Meat"
+    },
+    {
+     "q": 1,
+     "u": "l",
+     "item": "neutral oil, for frying",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "cracked black peppercorns",
+     "aisle": "Spices"
+    },
+    {
+     "q": 40,
+     "u": "ml",
+     "item": "brandy",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 150,
+     "u": "ml",
+     "item": "beef stock",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "salt, to taste",
+     "aisle": "Spices"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cut the potatoes into thin frites, rinse and dry thoroughly.",
+     "min": 10
+    },
+    {
+     "text": "Fry the frites in oil at 140C, then drain and cool.",
+     "min": 5
+    },
+    {
+     "text": "Fry again at 185C until crisp. Season with salt.",
+     "min": 3
+    },
+    {
+     "text": "Pat the steaks dry and season. Sear in a heavy pan on both sides, then rest.",
+     "min": 6
+    },
+    {
+     "text": "Add the cracked black peppercorns to the pan, then carefully add the brandy away from the flame. Add the stock and reduce.",
+     "min": 6
+    },
+    {
+     "text": "Add the cream and simmer. Serve the steaks with the sauce and frites.",
+     "min": 10
+    }
+   ],
+   "veg": false,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Frank's suite steak dinner",
+     "prep_min": 20,
+     "cook_min": 20,
+     "make_ahead": "Best eaten straight away",
+     "ingredients": [
+      {
+       "q": 800,
+       "u": "g",
+       "item": "potatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 800,
+       "u": "g",
+       "item": "rib eye steak, in four pieces",
+       "aisle": "Meat"
+      },
+      {
+       "q": 1,
+       "u": "l",
+       "item": "neutral oil, for frying",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "cracked black peppercorns",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "Worcestershire sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 190,
+       "u": "ml",
+       "item": "beef stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 100,
+       "u": "ml",
+       "item": "thickened cream",
+       "aisle": "Dairy"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "salt, to taste",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Cut the potatoes into thin frites, rinse and dry thoroughly.",
+       "min": 10
+      },
+      {
+       "text": "Fry the frites in oil at 140C, then drain and cool.",
+       "min": 5
+      },
+      {
+       "text": "Fry again at 185C until crisp. Season with salt.",
+       "min": 3
+      },
+      {
+       "text": "Pat the steaks dry and season. Sear in a heavy pan on both sides, then rest.",
+       "min": 6
+      },
+      {
+       "text": "Add the cracked black peppercorns and Worcestershire to the pan, then the stock, and reduce.",
+       "min": 6
+      },
+      {
+       "text": "Add the cream and simmer. Serve the steaks with the sauce and frites.",
+       "min": 10
+      }
+     ]
+    },
+    "veg": {
+     "n": "Frank's Plaza cauliflower steak dinner",
+     "prep_min": 20,
+     "cook_min": 38,
+     "make_ahead": "Best eaten straight away",
+     "ingredients": [
+      {
+       "q": 800,
+       "u": "g",
+       "item": "potatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "large cauliflowers",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "l",
+       "item": "neutral oil, for frying",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "cracked black peppercorns",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 40,
+       "u": "ml",
+       "item": "brandy",
+       "aisle": "Bottle shop"
+      },
+      {
+       "q": 150,
+       "u": "ml",
+       "item": "vegetable stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 100,
+       "u": "ml",
+       "item": "thickened cream",
+       "aisle": "Dairy"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "salt, to taste",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Cut the potatoes into thin frites, rinse and dry thoroughly.",
+       "min": 10
+      },
+      {
+       "text": "Cut two thick steaks from the middle of each cauliflower, brush with the olive oil and season. Sear in a heavy ovenproof pan on both sides, then roast at 200C for 20 minutes until tender.",
+       "min": 25
+      },
+      {
+       "text": "Fry the frites in the neutral oil at 140C, then drain and cool.",
+       "min": 8
+      },
+      {
+       "text": "Fry again at 185C until crisp. Season with salt.",
+       "min": 5
+      },
+      {
+       "text": "Add the cracked black peppercorns to the cauliflower pan, then carefully add the brandy away from the flame. Add the stock and reduce.",
+       "min": 5
+      },
+      {
+       "text": "Add the cream and simmer until thick. Serve the cauliflower steaks with the sauce and frites.",
+       "min": 5
+      }
+     ],
+     "af": false
+    },
+    "veg_af": {
+     "n": "Frank's Plaza cauliflower steak dinner (alcohol free)",
+     "prep_min": 20,
+     "cook_min": 38,
+     "make_ahead": "Best eaten straight away",
+     "ingredients": [
+      {
+       "q": 800,
+       "u": "g",
+       "item": "potatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "large cauliflowers",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "l",
+       "item": "neutral oil, for frying",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "cracked black peppercorns",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tsp",
+       "item": "cider vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 150,
+       "u": "ml",
+       "item": "vegetable stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 100,
+       "u": "ml",
+       "item": "thickened cream",
+       "aisle": "Dairy"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "salt, to taste",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Cut the potatoes into thin frites, rinse and dry thoroughly.",
+       "min": 10
+      },
+      {
+       "text": "Cut two thick steaks from the middle of each cauliflower, brush with the olive oil and season. Sear in a heavy ovenproof pan on both sides, then roast at 200C for 20 minutes until tender.",
+       "min": 25
+      },
+      {
+       "text": "Fry the frites in the neutral oil at 140C, then drain and cool.",
+       "min": 8
+      },
+      {
+       "text": "Fry again at 185C until crisp. Season with salt.",
+       "min": 5
+      },
+      {
+       "text": "Add the cracked black peppercorns to the cauliflower pan, then add the cider vinegar. Add the stock and reduce.",
+       "min": 5
+      },
+      {
+       "text": "Add the cream and simmer until thick. Serve the cauliflower steaks with the sauce and frites.",
+       "min": 5
+      }
+     ]
+    }
+   }
+  },
+  {
+   "n": "New York cheesecake",
+   "course": "w",
+   "prep_min": 25,
+   "cook_min": 780,
+   "make_ahead": "Make the day before, keep chilled",
+   "ingredients": [
+    {
+     "q": 120,
+     "u": "g",
+     "item": "digestive biscuits",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 450,
+     "u": "g",
+     "item": "cream cheese",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "sour cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Line a 16cm springform tin and wrap the outside in two layers of foil. Crush the biscuits, mix with melted butter and press into the base.",
+     "min": 10
+    },
+    {
+     "text": "Beat the cream cheese with the sugar, then beat in the sour cream, eggs and lemon zest. Pour into the tin.",
+     "min": 10
+    },
+    {
+     "text": "Set the tin in a roasting pan with hot water halfway up its sides. Bake at 150C until the edges are set and the centre gently wobbles.",
+     "min": 70
+    },
+    {
+     "text": "Turn off the oven, leave the door ajar and cool inside.",
+     "min": 60
+    },
+    {
+     "text": "Refrigerate overnight, then cut into generous slices.",
+     "min": 630
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Frank's suite champagne cocktails",
+   "course": "d",
+   "prep_min": 5,
+   "cook_min": 0,
+   "make_ahead": "Best made fresh",
+   "ingredients": [
+    {
+     "q": 4,
+     "u": "",
+     "item": "sugar cubes",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bottle aromatic bitters",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 60,
+     "u": "ml",
+     "item": "cognac",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bottle brut champagne, chilled",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Put a sugar cube in each flute and shake bitters onto each. Add cognac, top slowly with chilled champagne and twist a strip of lemon peel over each glass.",
+     "min": 5
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Plaza suite sparkling cocktails",
+     "prep_min": 5,
+     "cook_min": 10,
+     "make_ahead": "Best made fresh",
+     "ingredients": [
+      {
+       "q": 4,
+       "u": "",
+       "item": "sugar cubes",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 60,
+       "u": "ml",
+       "item": "strong black tea",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 0.5,
+       "u": "tsp",
+       "item": "vanilla extract",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 60,
+       "u": "ml",
+       "item": "cloudy apple juice",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bottle alcohol-free sparkling wine, chilled",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "lemon",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Brew a small cup of strong black tea and cool it in the fridge.",
+       "min": 10
+      },
+      {
+       "text": "Put a sugar cube in each flute and soak with a teaspoon of the tea and a drop of vanilla. Add the apple juice, top slowly with the chilled alcohol-free sparkling wine and twist a strip of lemon peel over each glass.",
+       "min": 5
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

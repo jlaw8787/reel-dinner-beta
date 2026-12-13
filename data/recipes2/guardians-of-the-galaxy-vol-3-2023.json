@@ -1,0 +1,632 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Knowhere market dumplings",
+   "course": "s",
+   "prep_min": 15,
+   "cook_min": 20,
+   "make_ahead": "Up to 1 day, uncooked and chilled",
+   "ingredients": [
+    {
+     "q": 400,
+     "u": "g",
+     "item": "pork mince",
+     "aisle": "Meat"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "wombok, finely shredded",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "grated ginger",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "salt",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 30,
+     "u": "",
+     "item": "dumpling wrappers",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "ml",
+     "item": "water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "chilli oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "soy sauce",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the pork with the wombok, ginger and salt.",
+     "min": 10
+    },
+    {
+     "text": "Fill the wrappers and pleat closed.",
+     "min": 15
+    },
+    {
+     "text": "Fry in oil until crisp underneath.",
+     "min": 5
+    },
+    {
+     "text": "Add a splash of water, cover and steam until cooked through.",
+     "min": 5
+    },
+    {
+     "text": "Serve with chilli oil and soy sauce.",
+     "min": 0
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Knowhere market dumplings (vegetarian)",
+     "prep_min": 15,
+     "cook_min": 20,
+     "make_ahead": "Up to 1 day, uncooked and chilled",
+     "ingredients": [
+      {
+       "q": 400,
+       "u": "g",
+       "item": "firm tofu",
+       "aisle": "Produce"
+      },
+      {
+       "q": 200,
+       "u": "g",
+       "item": "wombok, finely shredded",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "grated ginger",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "salt",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 30,
+       "u": "",
+       "item": "dumpling wrappers",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 100,
+       "u": "ml",
+       "item": "water",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "chilli oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Toss the wombok with the salt, leave a few minutes and squeeze out the water. Crumble in the tofu and mix with the ginger.",
+       "min": 10
+      },
+      {
+       "text": "Fill the wrappers and pleat closed.",
+       "min": 15
+      },
+      {
+       "text": "Fry in oil until crisp underneath.",
+       "min": 5
+      },
+      {
+       "text": "Add the water, cover and steam until hot through.",
+       "min": 5
+      },
+      {
+       "text": "Serve with chilli oil and soy sauce.",
+       "min": 0
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Knowhere smoky roasted chickpeas and nuts",
+   "course": "s",
+   "prep_min": 10,
+   "cook_min": 30,
+   "make_ahead": "Roast up to 5 days ahead, cool completely and keep airtight",
+   "ingredients": [
+    {
+     "q": 2,
+     "u": "",
+     "item": "cans chickpeas",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "peanuts",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "olive oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tsp",
+     "item": "smoked paprika",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "garlic powder",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "salt",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Drain and dry the chickpeas very well.",
+     "min": 10
+    },
+    {
+     "text": "Toss with the peanuts, oil, smoked paprika, garlic powder and salt and roast at 200C, shaking the tray now and then, until crunchy.",
+     "min": 30
+    },
+    {
+     "text": "Cool and pile into a bowl.",
+     "min": 0
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Orgocorp crackling pork belly with mash",
+   "course": "m",
+   "prep_min": 50,
+   "cook_min": 195,
+   "make_ahead": "Pork can be salted a day ahead",
+   "ingredients": [
+    {
+     "q": 1.5,
+     "u": "kg",
+     "item": "pork belly",
+     "aisle": "Meat"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "salt flakes",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "potatoes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "green apples, peeled and chopped",
+     "aisle": "Produce"
+    },
+    {
+     "q": 100,
+     "u": "ml",
+     "item": "water",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Score the skin and rub with salt, then dry in the fridge overnight if you can.",
+     "min": 10
+    },
+    {
+     "text": "Roast at 160C until tender.",
+     "min": 180
+    },
+    {
+     "text": "Blast at 240C until the crackling bubbles.",
+     "min": 20
+    },
+    {
+     "text": "Meanwhile boil the potatoes and mash with butter.",
+     "min": 15
+    },
+    {
+     "text": "Simmer the apples with water into a sauce.",
+     "min": 15
+    },
+    {
+     "text": "Slice the pork and serve over the mash with apple sauce.",
+     "min": 5
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Orgocorp crackling tofu with mash",
+     "prep_min": 30,
+     "cook_min": 70,
+     "make_ahead": "Tofu can be pressed and marinated a day ahead",
+     "ingredients": [
+      {
+       "q": 900,
+       "u": "g",
+       "item": "extra firm tofu, cut into 4 slabs",
+       "aisle": "Produce"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "smoked paprika",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 8,
+       "u": "",
+       "item": "rice paper sheets",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tsp",
+       "item": "salt flakes",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "potatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "green apples, peeled and chopped",
+       "aisle": "Produce"
+      },
+      {
+       "q": 100,
+       "u": "ml",
+       "item": "water",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Press the tofu dry and marinate in the soy and smoked paprika.",
+       "min": 20
+      },
+      {
+       "text": "Dip the rice paper in water, wrap two sheets around each tofu slab and brush with the oil.",
+       "min": 10
+      },
+      {
+       "text": "Roast at 230C, turning once, until the rice paper puffs and blisters like crackling. Sprinkle with the salt flakes.",
+       "min": 30
+      },
+      {
+       "text": "Meanwhile boil the potatoes and mash with butter.",
+       "min": 20
+      },
+      {
+       "text": "Simmer the apples with the water into a sauce.",
+       "min": 15
+      },
+      {
+       "text": "Slice the tofu and serve over the mash with apple sauce.",
+       "min": 5
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Captain Rocket's chocolate fudge cake",
+   "course": "w",
+   "prep_min": 20,
+   "cook_min": 40,
+   "make_ahead": "Up to 1 day, keep airtight",
+   "ingredients": [
+    {
+     "q": 200,
+     "u": "g",
+     "item": "butter, softened",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "self-raising flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "cocoa",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 250,
+     "u": "ml",
+     "item": "milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "icing sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "sprinkles",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Beat the butter with the sugar, then the eggs.",
+     "min": 10
+    },
+    {
+     "text": "Fold in the flour, cocoa and milk and pour into a lined tin.",
+     "min": 5
+    },
+    {
+     "text": "Bake at 175C and cool completely.",
+     "min": 35
+    },
+    {
+     "text": "Beat a fudge icing from extra butter, icing sugar and cocoa and spread over the cake.",
+     "min": 10
+    },
+    {
+     "text": "Top with sprinkles and one little candle.",
+     "min": 0
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Kraglin's rum and ginger grog",
+   "course": "d",
+   "prep_min": 5,
+   "cook_min": 0,
+   "make_ahead": "Best built to order; squeeze the lime juice up to 1 day ahead and keep it in the fridge",
+   "ingredients": [
+    {
+     "q": 4,
+     "u": "",
+     "item": "limes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "dashes bitters",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 750,
+     "u": "ml",
+     "item": "ginger beer",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 180,
+     "u": "ml",
+     "item": "dark rum",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "pieces crystallised ginger",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bag ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Fill tall glasses with ice and squeeze lime juice into each.",
+     "min": 5
+    },
+    {
+     "text": "Add a dash of bitters and ginger beer to each glass.",
+     "min": 0
+    },
+    {
+     "text": "Float dark rum over the top so it clouds down through the glass.",
+     "min": 0
+    },
+    {
+     "text": "Garnish with a lime wedge and crystallised ginger.",
+     "min": 0
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Kraglin's dark and stormy ginger",
+     "prep_min": 5,
+     "cook_min": 15,
+     "make_ahead": "Steep, sweeten and chill the dark tea up to 2 days ahead; build the glasses to order",
+     "ingredients": [
+      {
+       "q": 2,
+       "u": "",
+       "item": "black tea bags",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 200,
+       "u": "ml",
+       "item": "boiling water",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "molasses",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 0.5,
+       "u": "tsp",
+       "item": "vanilla extract",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "limes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 750,
+       "u": "ml",
+       "item": "ginger beer",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "pieces crystallised ginger",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bag ice",
+       "aisle": "Frozen"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Steep the tea bags in the boiling water for 5 minutes, lift out, stir in the molasses and vanilla and chill.",
+       "min": 15
+      },
+      {
+       "text": "Fill tall glasses with ice, squeeze lime juice into each and top with ginger beer.",
+       "min": 4
+      },
+      {
+       "text": "Float 45ml of the dark tea over the top so it clouds down through the glass.",
+       "min": 1
+      },
+      {
+       "text": "Garnish with a lime wedge and crystallised ginger.",
+       "min": 1
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

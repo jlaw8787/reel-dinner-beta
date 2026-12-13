@@ -1,0 +1,574 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Nedry's smoked chicken finger sandwiches",
+   "course": "s",
+   "prep_min": 25,
+   "cook_min": 0,
+   "make_ahead": "Make up to 4 hours ahead, covered and chilled",
+   "ingredients": [
+    {
+     "q": 150,
+     "u": "g",
+     "item": "cream cheese, softened",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch chives, snipped",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "ripe avocado",
+     "aisle": "Produce"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "smoked chicken, sliced",
+     "aisle": "Deli"
+    },
+    {
+     "q": 8,
+     "u": "",
+     "item": "slices soft white bread",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "pinch salt",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the cream cheese with the chives and the lemon zest.",
+     "min": 3
+    },
+    {
+     "text": "Mash the avocado with a squeeze of the lemon and the salt.",
+     "min": 3
+    },
+    {
+     "text": "Spread all the bread with the cream cheese. Top four slices with avocado and chicken and close with the rest.",
+     "min": 8
+    },
+    {
+     "text": "Press lightly, cut off the crusts and cut each into three fingers.",
+     "min": 5
+    },
+    {
+     "text": "Stack in a tin, cover and chill until serving.",
+     "min": 20
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Nedry's cucumber finger sandwiches",
+     "prep_min": 20,
+     "cook_min": 0,
+     "make_ahead": "Make up to 4 hours ahead, covered and chilled",
+     "ingredients": [
+      {
+       "q": 150,
+       "u": "g",
+       "item": "cream cheese, softened",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bunch chives, snipped",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "lemon",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "ripe avocado",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "telegraph cucumber, thinly sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 8,
+       "u": "",
+       "item": "slices soft white bread",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "pinch salt",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Mix the cream cheese with the chives and the lemon zest.",
+       "min": 3
+      },
+      {
+       "text": "Mash the avocado with a squeeze of the lemon and the salt.",
+       "min": 3
+      },
+      {
+       "text": "Spread all the bread with the cream cheese. Top four slices with avocado and cucumber and close with the rest.",
+       "min": 8
+      },
+      {
+       "text": "Press lightly, cut off the crusts and cut each into three fingers.",
+       "min": 5
+      },
+      {
+       "text": "Stack in a tin, cover and chill until serving.",
+       "min": 20
+      }
+     ]
+    }
+   }
+  },
+  {
+   "n": "Raptor claw crisps",
+   "course": "s",
+   "prep_min": 20,
+   "cook_min": 8,
+   "make_ahead": "Crisps up to 1 day, guacamole on the day",
+   "ingredients": [
+    {
+     "q": 6,
+     "u": "",
+     "item": "flour tortillas",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "salt",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "smoked paprika",
+     "aisle": "Spices"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "avocados",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "limes, juiced",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cut the tortillas into curved claw shapes.",
+     "min": 8
+    },
+    {
+     "text": "Brush with oil and sprinkle with half the salt and the smoked paprika.",
+     "min": 3
+    },
+    {
+     "text": "Bake at 200C on lined trays until crisp.",
+     "min": 8
+    },
+    {
+     "text": "Mash the avocados with the lime juice and remaining salt for the guacamole. Serve with the crisps.",
+     "min": 9
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Lunch upstairs",
+   "course": "m",
+   "prep_min": 25,
+   "cook_min": 35,
+   "make_ahead": "Crumb the lamb up to 4 hours ahead, keep chilled",
+   "ingredients": [
+    {
+     "q": 2,
+     "u": "",
+     "item": "lamb racks",
+     "aisle": "Meat"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "Dijon mustard",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch parsley, chopped",
+     "aisle": "Produce"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "breadcrumbs",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "frozen peas",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "small bunch mint",
+     "aisle": "Produce"
+    },
+    {
+     "q": 30,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 800,
+     "u": "g",
+     "item": "baby potatoes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "olive oil",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Brush the lamb racks with Dijon, then press on the parsley and breadcrumbs.",
+     "min": 10
+    },
+    {
+     "text": "Toss the potatoes in oil and salt and put on a tray in a 220C oven.",
+     "min": 5
+    },
+    {
+     "text": "Roast the lamb alongside the potatoes until 55C inside, about 20 minutes.",
+     "min": 20
+    },
+    {
+     "text": "Rest the lamb 10 minutes while you boil the peas with the mint, drain and blitz with the butter. Slice the lamb and plate neatly.",
+     "min": 10
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Visitor centre lunch (vegetarian)",
+     "prep_min": 25,
+     "cook_min": 30,
+     "make_ahead": "Crumb the eggplant up to 4 hours ahead, keep chilled",
+     "ingredients": [
+      {
+       "q": 2,
+       "u": "",
+       "item": "large eggplants, halved lengthways",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "Dijon mustard",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bunch parsley, chopped",
+       "aisle": "Produce"
+      },
+      {
+       "q": 50,
+       "u": "g",
+       "item": "breadcrumbs",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 30,
+       "u": "g",
+       "item": "vegetarian parmesan-style cheese, grated",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 300,
+       "u": "g",
+       "item": "frozen peas",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "small bunch mint",
+       "aisle": "Produce"
+      },
+      {
+       "q": 30,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 800,
+       "u": "g",
+       "item": "baby potatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 4,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Score the eggplant flesh, brush with half the oil and roast cut side up at 220C for 20 minutes.",
+       "min": 20
+      },
+      {
+       "text": "Toss the potatoes in the rest of the oil and salt and put in the oven alongside.",
+       "min": 5
+      },
+      {
+       "text": "Brush the eggplant with Dijon, press on the parsley, breadcrumbs and parmesan and roast until golden.",
+       "min": 20
+      },
+      {
+       "text": "Boil the peas with the mint, drain and blitz with the butter. Plate the eggplant neatly with the potatoes and peas.",
+       "min": 10
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Hammond's melting sundae",
+   "course": "w",
+   "prep_min": 15,
+   "cook_min": 10,
+   "make_ahead": "Fudge up to 2 days, reheat gently",
+   "ingredients": [
+    {
+     "q": 100,
+     "u": "g",
+     "item": "dark chocolate",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "l",
+     "item": "vanilla ice cream",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "honeycomb, crushed",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Melt the chocolate with the cream over low heat for hot fudge, stirring until smooth.",
+     "min": 5
+    },
+    {
+     "text": "Leave the ice cream out for 10 minutes so it softens a little too much.",
+     "min": 10
+    },
+    {
+     "text": "Scoop three each into chilled coupes, pour over the fudge and scatter with crushed honeycomb.",
+     "min": 5
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Dino egg cookies",
+   "course": "w",
+   "prep_min": 25,
+   "cook_min": 15,
+   "make_ahead": "Up to 3 days, airtight tin",
+   "ingredients": [
+    {
+     "q": 125,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "brown sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "egg",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 225,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 12,
+     "u": "",
+     "item": "small chocolate eggs",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "cocoa powder",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Brown the butter in a small pan and cool for 10 minutes until just warm.",
+     "min": 10
+    },
+    {
+     "text": "Beat the butter with the sugar and egg, then mix in the flour to a soft dough.",
+     "min": 5
+    },
+    {
+     "text": "Wrap the dough around each chocolate egg, shape into ovals and place on a lined tray.",
+     "min": 10
+    },
+    {
+     "text": "Bake at 175C until set and lightly golden, then cool.",
+     "min": 12
+    },
+    {
+     "text": "Mix the cocoa with a little water and flick over the cookies with a brush for speckles.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Ripple glass lime and mint iced tea",
+   "course": "d",
+   "prep_min": 10,
+   "cook_min": 135,
+   "make_ahead": "Up to 1 day, keep chilled",
+   "ingredients": [
+    {
+     "q": 4,
+     "u": "",
+     "item": "black tea bags",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "l",
+     "item": "boiling water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "tbsp",
+     "item": "honey",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 12,
+     "u": "",
+     "item": "mint leaves, plus extra to serve",
+     "aisle": "Produce"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "limes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bag ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Brew the tea bags in boiling water for 5 minutes, remove and stir in the honey.",
+     "min": 5
+    },
+    {
+     "text": "Cool, then chill for 2 hours.",
+     "min": 120
+    },
+    {
+     "text": "Muddle the mint with the juice of 2 limes in a jug, add the tea and stir.",
+     "min": 5
+    },
+    {
+     "text": "Fill tall clear glasses with ice, pour in the tea and garnish with lime wheels and mint.",
+     "min": 5
+    }
+   ],
+   "veg": true,
+   "af": true
+  }
+ ]
+}

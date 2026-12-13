@@ -1,0 +1,562 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Sobel wedding fried calamari",
+   "course": "s",
+   "prep_min": 15,
+   "cook_min": 35,
+   "make_ahead": "Soak up to 2 hours ahead; fry just before serving",
+   "ingredients": [
+    {
+     "q": 500,
+     "u": "g",
+     "item": "squid tubes",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 250,
+     "u": "ml",
+     "item": "buttermilk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "fine semolina",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "salt",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 500,
+     "u": "ml",
+     "item": "neutral oil, for frying",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "lemons, cut in wedges",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Slice the squid into rings and soak in the buttermilk for 30 minutes.",
+     "min": 30
+    },
+    {
+     "text": "Mix the semolina, flour and plenty of salt.",
+     "min": 3
+    },
+    {
+     "text": "Drain the squid and toss through the flour mix.",
+     "min": 4
+    },
+    {
+     "text": "Fry in the neutral oil at 190C in batches for 90 seconds each.",
+     "min": 8
+    },
+    {
+     "text": "Salt and serve with lemon wedges.",
+     "min": 2
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Sobel wedding fried mushroom calamari (vegetarian)",
+     "prep_min": 15,
+     "cook_min": 32,
+     "make_ahead": "Soak up to 2 hours ahead; fry just before serving",
+     "ingredients": [
+      {
+       "q": 500,
+       "u": "g",
+       "item": "king oyster mushrooms",
+       "aisle": "Produce"
+      },
+      {
+       "q": 250,
+       "u": "ml",
+       "item": "buttermilk",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "fine semolina",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "salt",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 500,
+       "u": "ml",
+       "item": "neutral oil, for frying",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "lemons, cut in wedges",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Slice the mushroom stems into thick rings and the caps into strips, then soak in the buttermilk for 30 minutes.",
+       "min": 30
+      },
+      {
+       "text": "Mix the semolina, flour and plenty of salt.",
+       "min": 3
+      },
+      {
+       "text": "Drain the mushrooms and toss through the flour mix.",
+       "min": 4
+      },
+      {
+       "text": "Fry in 190C oil in batches for 90 seconds each until pale gold.",
+       "min": 8
+      },
+      {
+       "text": "Salt and serve with lemon wedges.",
+       "min": 2
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Mozzarella in carrozza",
+   "course": "s",
+   "prep_min": 15,
+   "cook_min": 8,
+   "make_ahead": "Assemble up to 2 hours ahead, keep chilled",
+   "ingredients": [
+    {
+     "q": 8,
+     "u": "",
+     "item": "slices white bread",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "mozzarella, sliced",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "breadcrumbs",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 250,
+     "u": "ml",
+     "item": "neutral oil, for frying",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cut the crusts off the bread and make 4 sandwiches with the mozzarella. Cut each into triangles.",
+     "min": 8
+    },
+    {
+     "text": "Dip in the eggs beaten with milk, then press into breadcrumbs.",
+     "min": 7
+    },
+    {
+     "text": "Shallow-fry in 1cm of oil for 2 minutes a side until golden and the cheese melts.",
+     "min": 8
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Paul Vitti's veal parm",
+   "course": "m",
+   "prep_min": 18,
+   "cook_min": 13,
+   "make_ahead": "Crumb up to 3 hours ahead, keep chilled",
+   "ingredients": [
+    {
+     "q": 600,
+     "u": "g",
+     "item": "veal escalopes",
+     "aisle": "Meat"
+    },
+    {
+     "q": 40,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "eggs, beaten",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 120,
+     "u": "g",
+     "item": "breadcrumbs",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 250,
+     "u": "ml",
+     "item": "neutral oil, for frying",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 700,
+     "u": "ml",
+     "item": "passata",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "mozzarella, sliced",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 30,
+     "u": "g",
+     "item": "parmesan, grated",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 400,
+     "u": "g",
+     "item": "spaghetti",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Dust the veal in flour, dip in egg and coat in breadcrumbs.",
+     "min": 3
+    },
+    {
+     "text": "Shallow-fry in the neutral oil, 2 minutes a side, until golden.",
+     "min": 8
+    },
+    {
+     "text": "Warm about half the passata, top each cutlet with sauce, mozzarella and parmesan and grill until bubbling.",
+     "min": 8
+    },
+    {
+     "text": "Cook the spaghetti and toss in the rest of the passata, heated.",
+     "min": 12
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Paul Vitti's eggplant parm",
+     "prep_min": 30,
+     "cook_min": 18,
+     "make_ahead": "Crumb up to 3 hours ahead, keep chilled",
+     "ingredients": [
+      {
+       "q": 2,
+       "u": "",
+       "item": "large eggplants",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "salt",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 40,
+       "u": "g",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "eggs, beaten",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 120,
+       "u": "g",
+       "item": "breadcrumbs",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 250,
+       "u": "ml",
+       "item": "neutral oil, for frying",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 700,
+       "u": "ml",
+       "item": "passata",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 200,
+       "u": "g",
+       "item": "mozzarella, sliced",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 30,
+       "u": "g",
+       "item": "vegetarian parmesan-style cheese, grated",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 400,
+       "u": "g",
+       "item": "spaghetti",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Slice the eggplants lengthways 1 cm thick, salt and leave 10 minutes, then pat dry. Dust in the flour, dip in the egg and coat in the breadcrumbs.",
+       "min": 18
+      },
+      {
+       "text": "Shallow-fry in the oil for 2 to 3 minutes a side until golden.",
+       "min": 10
+      },
+      {
+       "text": "Warm about half the passata, top each cutlet with sauce, mozzarella and parmesan and grill until bubbling.",
+       "min": 8
+      },
+      {
+       "text": "Cook the spaghetti and toss in the rest of the passata, heated.",
+       "min": 12
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Vitti's ricotta cannoli",
+   "course": "w",
+   "prep_min": 20,
+   "cook_min": 125,
+   "make_ahead": "Filling up to 1 day ahead; pipe just before serving",
+   "ingredients": [
+    {
+     "q": 500,
+     "u": "g",
+     "item": "fresh ricotta",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "icing sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "orange, zested",
+     "aisle": "Produce"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "dark chocolate",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 8,
+     "u": "",
+     "item": "cannoli shells",
+     "aisle": "Bakery"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Drain the ricotta for 2 hours, then beat with icing sugar and orange zest.",
+     "min": 122
+    },
+    {
+     "text": "Melt the chocolate and dip the ends of the shells, then let set.",
+     "min": 8
+    },
+    {
+     "text": "Pipe the filling in just before serving.",
+     "min": 5
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Dr Sobel's calming Negroni",
+   "course": "d",
+   "prep_min": 3,
+   "cook_min": 0,
+   "make_ahead": "Batch the gin, aperitif and vermouth in a bottle up to 1 week ahead; stir over ice and strain to serve",
+   "ingredients": [
+    {
+     "q": 120,
+     "u": "ml",
+     "item": "gin",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 120,
+     "u": "ml",
+     "item": "bitter red aperitif",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 120,
+     "u": "ml",
+     "item": "sweet vermouth",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "large ice cubes",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bag ice",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "orange",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "For each drink, stir equal parts gin, aperitif and vermouth over ice for 20 seconds.",
+     "min": 3
+    },
+    {
+     "text": "Strain over a big ice cube in a tumbler and add a slice of orange.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Dr Sobel's calming bitter orange",
+     "prep_min": 5,
+     "cook_min": 0,
+     "make_ahead": "Mix the non-alcoholic gin, aperitif, grape juice and balsamic up to 1 day ahead in the fridge; stir over ice to serve",
+     "ingredients": [
+      {
+       "q": 120,
+       "u": "ml",
+       "item": "non-alcoholic gin",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 120,
+       "u": "ml",
+       "item": "non-alcoholic bitter red aperitif",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 100,
+       "u": "ml",
+       "item": "red grape juice",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "balsamic vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "large ice cubes",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bag ice",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "orange",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "For each drink, stir equal parts non-alcoholic gin, aperitif and grape juice with a drop of balsamic over ice for 20 seconds.",
+       "min": 3
+      },
+      {
+       "text": "Strain over a big ice cube in a tumbler and add a slice of orange.",
+       "min": 2
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

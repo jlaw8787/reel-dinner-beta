@@ -1,0 +1,564 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Cinnamon sugar French toast soldiers",
+   "course": "s",
+   "prep_min": 15,
+   "cook_min": 20,
+   "make_ahead": "Mix the cinnamon sugar up to 1 week ahead and the egg custard up to 1 day ahead in the fridge; fry the fingers just before serving",
+   "ingredients": [
+    {
+     "q": 3,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 200,
+     "u": "ml",
+     "item": "milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "vanilla extract",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "pinch salt",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 6,
+     "u": "",
+     "item": "thick slices white bread",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 40,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tsp",
+     "item": "ground cinnamon",
+     "aisle": "Spices"
+    },
+    {
+     "q": 125,
+     "u": "ml",
+     "item": "maple syrup, warm",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Whisk the eggs with the milk, vanilla and salt.",
+     "min": 4
+    },
+    {
+     "text": "Cut the bread into fingers.",
+     "min": 4
+    },
+    {
+     "text": "Soak each finger briefly and fry in batches in butter until golden on both sides.",
+     "min": 18
+    },
+    {
+     "text": "Roll straight away in the sugar mixed with cinnamon.",
+     "min": 4
+    },
+    {
+     "text": "Serve with warm maple syrup for dipping.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Party cocktail franks",
+   "course": "s",
+   "prep_min": 5,
+   "cook_min": 12,
+   "make_ahead": "Simmer up to 1 day ahead and reheat gently with a splash of water; pile into a warm bowl to serve",
+   "ingredients": [
+    {
+     "q": 500,
+     "u": "g",
+     "item": "cocktail frankfurts",
+     "aisle": "Deli"
+    },
+    {
+     "q": 125,
+     "u": "ml",
+     "item": "tomato sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "brown sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "yellow mustard",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "water",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Simmer the franks in the sauce, sugar, mustard and water, stirring until sticky and glossy.",
+     "min": 10
+    },
+    {
+     "text": "Pile into a warm bowl with toothpicks for picking.",
+     "min": 2
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Party cocktail franks (vegetarian)",
+     "prep_min": 4,
+     "cook_min": 10,
+     "make_ahead": "Simmer the sauce with the vegetarian franks up to 1 day ahead in the fridge; reheat gently with a splash of water before serving",
+     "ingredients": [
+      {
+       "q": 500,
+       "u": "g",
+       "item": "vegetarian cocktail frankfurts",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 125,
+       "u": "ml",
+       "item": "tomato sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "brown sugar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "yellow mustard",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "water",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Simmer the vegetarian frankfurts in the tomato sauce, sugar, mustard and water, stirring until sticky and glossy.",
+       "min": 12
+      },
+      {
+       "text": "Pile into a warm bowl with toothpicks for picking.",
+       "min": 2
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Frank's dinner party meatloaf",
+   "course": "m",
+   "prep_min": 20,
+   "cook_min": 60,
+   "make_ahead": "Mix and shape the loaf up to 1 day ahead, covered in the fridge; glaze and bake on the night",
+   "ingredients": [
+    {
+     "q": 80,
+     "u": "g",
+     "item": "breadcrumbs",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "ml",
+     "item": "full cream milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 500,
+     "u": "g",
+     "item": "beef mince",
+     "aisle": "Meat"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "pork mince",
+     "aisle": "Meat"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "onion, grated",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "egg",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "Worcestershire sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "tbsp",
+     "item": "tomato sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "brown sugar",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Soak the breadcrumbs in the milk.",
+     "min": 5
+    },
+    {
+     "text": "Mix lightly with the minces, onion, egg and Worcestershire.",
+     "min": 8
+    },
+    {
+     "text": "Shape in a loaf tin.",
+     "min": 4
+    },
+    {
+     "text": "Glaze with the tomato sauce and brown sugar.",
+     "min": 3
+    },
+    {
+     "text": "Bake at 180C.",
+     "min": 60
+    },
+    {
+     "text": "Rest before slicing.",
+     "min": 10
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Frank's dinner party lentil loaf",
+     "prep_min": 25,
+     "cook_min": 65,
+     "make_ahead": "Bake the loaf until firm up to 1 day ahead, cool and keep wrapped in the fridge; reheat slices at 160C for 15 minutes",
+     "ingredients": [
+      {
+       "q": 80,
+       "u": "g",
+       "item": "breadcrumbs",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 100,
+       "u": "ml",
+       "item": "full cream milk",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 800,
+       "u": "g",
+       "item": "canned brown lentils, drained",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 250,
+       "u": "g",
+       "item": "mushrooms, finely chopped",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "onion, grated",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "eggs",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "tbsp",
+       "item": "tomato sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "brown sugar",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Soak the breadcrumbs in the milk.",
+       "min": 5
+      },
+      {
+       "text": "Fry the mushrooms and onion in the oil until dry and browned.",
+       "min": 10
+      },
+      {
+       "text": "Mash half the lentils, then mix in the rest with the mushrooms, soaked crumbs, eggs and soy sauce.",
+       "min": 8
+      },
+      {
+       "text": "Press into a lined loaf tin and glaze with the tomato sauce and brown sugar.",
+       "min": 7
+      },
+      {
+       "text": "Bake at 180C until firm.",
+       "min": 50
+      },
+      {
+       "text": "Rest before slicing.",
+       "min": 10
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Rocky's birthday cake",
+   "course": "w",
+   "prep_min": 45,
+   "cook_min": 85,
+   "make_ahead": "Frost on the day",
+   "ingredients": [
+    {
+     "q": 400,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "self-raising flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 0.5,
+     "u": "cup",
+     "item": "strawberry jam",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 200,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 350,
+     "u": "g",
+     "item": "icing sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "edible gold dust",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Beat half the butter with the sugar, add the eggs, then fold in the flour.",
+     "min": 15
+    },
+    {
+     "text": "Bake in two tins at 175C.",
+     "min": 25
+    },
+    {
+     "text": "Cool completely.",
+     "min": 35
+    },
+    {
+     "text": "Fill with jam and whipped cream.",
+     "min": 10
+    },
+    {
+     "text": "Beat the remaining butter with the icing sugar and cover the cake.",
+     "min": 10
+    },
+    {
+     "text": "Brush with edible gold and add candles.",
+     "min": 5
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Red lips cranberry Cape Codder",
+   "course": "d",
+   "prep_min": 4,
+   "cook_min": 0,
+   "make_ahead": "",
+   "ingredients": [
+    {
+     "q": 180,
+     "u": "ml",
+     "item": "vodka",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 500,
+     "u": "ml",
+     "item": "cranberry juice",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "limes, cut into wedges",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "bag",
+     "item": "ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Fill 4 highball glasses with ice.",
+     "min": 3
+    },
+    {
+     "text": "Pour 45ml vodka into each and top with the cranberry juice.",
+     "min": 3
+    },
+    {
+     "text": "Squeeze in a lime wedge and drop it in.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Red lips cranberry Cape Codder (alcohol-free)",
+     "prep_min": 4,
+     "cook_min": 0,
+     "make_ahead": "",
+     "ingredients": [
+      {
+       "q": 500,
+       "u": "ml",
+       "item": "cranberry juice",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 200,
+       "u": "ml",
+       "item": "white grape juice",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "limes, cut into wedges",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "bag",
+       "item": "ice",
+       "aisle": "Frozen"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Fill 4 highball glasses with ice.",
+       "min": 3
+      },
+      {
+       "text": "Pour in the cranberry juice and top with the white grape juice.",
+       "min": 3
+      },
+      {
+       "text": "Squeeze in a lime wedge and drop it in.",
+       "min": 3
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

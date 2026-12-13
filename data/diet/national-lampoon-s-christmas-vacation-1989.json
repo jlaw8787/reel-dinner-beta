@@ -1,0 +1,24 @@
+{
+ "notes": {
+  "Eggnog in moose mugs": {
+   "af": "Cooked custard eggnog with fresh nutmeg, chilled overnight."
+  },
+  "Cousin Eddie's RV sausages": {
+   "veg": "Charred smoky veggie sausages with slow cooked onions and wholegrain mustard on toothpicks."
+  },
+  "Juicy roast turkey": {
+   "veg": "Salted whole cauliflower with thyme butter, stuffing and gravy, nothing like Clark's."
+  },
+  "Sledding hot chocolate": {
+   "veg": "Hot milk whisked with dark chocolate, topped with marshmallows."
+  }
+ },
+ "text": {
+  "veg": [
+   [
+    "Serve the turkey when Clark carves his and it collapses.",
+    "Serve the mains when Clark carves the turkey and it collapses."
+   ]
+  ]
+ }
+}

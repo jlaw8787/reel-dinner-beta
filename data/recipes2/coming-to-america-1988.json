@@ -1,0 +1,654 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Golden fries",
+   "course": "s",
+   "prep_min": 15,
+   "cook_min": 42,
+   "make_ahead": "Soak the cut potatoes in cold water up to 1 day ahead in the fridge, or do the first fry up to 2 hours ahead; finish fresh at 190C",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "russet potatoes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "l",
+     "item": "vegetable oil for frying",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "fine salt",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cut the potatoes into thin chips and soak in cold water.",
+     "min": 30
+    },
+    {
+     "text": "Dry well.",
+     "min": 5
+    },
+    {
+     "text": "Heat the oil to 140C and fry the potatoes, then rest.",
+     "min": 12
+    },
+    {
+     "text": "Fry again at 190C until golden and crisp.",
+     "min": 8
+    },
+    {
+     "text": "Salt straight away and serve hot.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "My-T-Sharp boxing rings",
+   "course": "s",
+   "prep_min": 18,
+   "cook_min": 25,
+   "make_ahead": "Make the house sauce up to 2 days ahead and keep it chilled; batter and fry at the last minute",
+   "ingredients": [
+    {
+     "q": 3,
+     "u": "",
+     "item": "large brown onions",
+     "aisle": "Produce"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "baking powder",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "salt",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 250,
+     "u": "ml",
+     "item": "cold lager",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 2,
+     "u": "l",
+     "item": "vegetable oil, for frying",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 125,
+     "u": "g",
+     "item": "mayonnaise",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "sweet pickle relish",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "American mustard",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 0.5,
+     "u": "tsp",
+     "item": "paprika",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "white vinegar",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oil to 180C in a deep pot.",
+     "min": 10
+    },
+    {
+     "text": "Slice the onions 1.5cm thick, separate the rings and toss them in 50g of the flour.",
+     "min": 8
+    },
+    {
+     "text": "Whisk the rest of the flour, the baking powder and salt with the cold lager until smooth.",
+     "min": 4
+    },
+    {
+     "text": "Dip the rings in the batter and fry in batches until golden and crisp, 3 minutes a batch. Drain and salt.",
+     "min": 15
+    },
+    {
+     "text": "Stir the mayonnaise, relish, mustard, paprika and vinegar into the house sauce.",
+     "min": 3
+    },
+    {
+     "text": "Stack the rings high and serve with the sauce.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "My-T-Sharp boxing rings",
+     "prep_min": 18,
+     "cook_min": 25,
+     "make_ahead": "Make the house sauce up to 2 days ahead and keep it chilled; batter and fry at the last minute",
+     "ingredients": [
+      {
+       "q": 3,
+       "u": "",
+       "item": "large brown onions",
+       "aisle": "Produce"
+      },
+      {
+       "q": 200,
+       "u": "g",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "baking powder",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "salt",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 250,
+       "u": "ml",
+       "item": "cold soda water",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 2,
+       "u": "l",
+       "item": "vegetable oil, for frying",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 125,
+       "u": "g",
+       "item": "mayonnaise",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "sweet pickle relish",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "American mustard",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 0.5,
+       "u": "tsp",
+       "item": "paprika",
+       "aisle": "Spices"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "white vinegar",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Heat the oil to 180C in a deep pot.",
+       "min": 10
+      },
+      {
+       "text": "Slice the onions 1.5cm thick, separate the rings and toss them in 50g of the flour.",
+       "min": 8
+      },
+      {
+       "text": "Whisk the rest of the flour, the baking powder and salt with the cold soda water until smooth.",
+       "min": 4
+      },
+      {
+       "text": "Dip the rings in the batter and fry in batches until golden and crisp, 3 minutes a batch. Drain and salt.",
+       "min": 15
+      },
+      {
+       "text": "Stir the mayonnaise, relish, mustard, paprika and vinegar into the house sauce.",
+       "min": 3
+      },
+      {
+       "text": "Stack the rings high and serve with the sauce.",
+       "min": 3
+      }
+     ],
+     "veg": true,
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Big Mick burger",
+   "course": "m",
+   "prep_min": 25,
+   "cook_min": 15,
+   "make_ahead": "Make the sauce up to 3 days ahead in the fridge and shape the patties up to 1 day ahead; cook and build fresh",
+   "ingredients": [
+    {
+     "q": 100,
+     "u": "g",
+     "item": "mayonnaise",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "sweet relish",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "yellow mustard",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 0.5,
+     "u": "tsp",
+     "item": "paprika",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "vinegar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 800,
+     "u": "g",
+     "item": "beef mince",
+     "aisle": "Meat"
+    },
+    {
+     "q": 8,
+     "u": "",
+     "item": "slices American cheese",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 6,
+     "u": "",
+     "item": "plain seedless three-piece burger buns",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 0.5,
+     "u": "",
+     "item": "iceberg lettuce, shredded",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "brown onion, diced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 12,
+     "u": "",
+     "item": "dill pickle slices",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the mayonnaise, relish, mustard, paprika and vinegar for the sauce.",
+     "min": 5
+    },
+    {
+     "text": "Shape the mince into 8 thin patties.",
+     "min": 8
+    },
+    {
+     "text": "Smash the patties in a hot pan and add the cheese.",
+     "min": 10
+    },
+    {
+     "text": "Toast the buns.",
+     "min": 3
+    },
+    {
+     "text": "Build each with sauce, lettuce, onion, pickles and patties in the three-piece bun.",
+     "min": 14
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Big Mick burger (vegetarian)",
+     "prep_min": 25,
+     "cook_min": 15,
+     "make_ahead": "Make the sauce up to 3 days ahead in the fridge and shape the plant-based patties up to 4 hours ahead; cook and build fresh",
+     "ingredients": [
+      {
+       "q": 100,
+       "u": "g",
+       "item": "mayonnaise",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "sweet relish",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "yellow mustard",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 0.5,
+       "u": "tsp",
+       "item": "paprika",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 800,
+       "u": "g",
+       "item": "plant-based mince",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 8,
+       "u": "",
+       "item": "slices American cheese",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 6,
+       "u": "",
+       "item": "plain seedless three-piece burger buns",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 0.5,
+       "u": "",
+       "item": "iceberg lettuce, shredded",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "brown onion, diced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 12,
+       "u": "",
+       "item": "dill pickle slices",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Mix the mayonnaise, relish, mustard, paprika and vinegar for the sauce.",
+       "min": 5
+      },
+      {
+       "text": "Shape the plant-based mince into 8 thin patties.",
+       "min": 8
+      },
+      {
+       "text": "Smash the patties in a hot pan with the oil and add the cheese.",
+       "min": 10
+      },
+      {
+       "text": "Toast the buns.",
+       "min": 3
+      },
+      {
+       "text": "Build each with sauce, lettuce, onion, pickles and patties in the three-piece bun.",
+       "min": 14
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Apple pye",
+   "course": "w",
+   "prep_min": 25,
+   "cook_min": 32,
+   "make_ahead": "Make the filling up to 2 days ahead; bake on the night so the pastry stays crisp",
+   "ingredients": [
+    {
+     "q": 3,
+     "u": "",
+     "item": "Granny Smith apples, diced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 30,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 40,
+     "u": "g",
+     "item": "brown sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "ground cinnamon",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "lemon juice",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "cornflour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "sheets frozen shortcrust pastry",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "egg, beaten",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "raw sugar",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cook the apples with the butter, brown sugar, cinnamon and lemon juice until just soft.",
+     "min": 8
+    },
+    {
+     "text": "Stir in the cornflour mixed with a splash of water and cook until thick.",
+     "min": 2
+    },
+    {
+     "text": "Cool the filling.",
+     "min": 15
+    },
+    {
+     "text": "Heat the oven to 200C. Cut each pastry sheet into 4 rectangles, fill one half, fold over, crimp with a fork and cut two slits on top.",
+     "min": 12
+    },
+    {
+     "text": "Brush with the egg, sprinkle with raw sugar and bake until crisp and golden.",
+     "min": 22
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Rose petal sugar crisps",
+   "course": "w",
+   "prep_min": 20,
+   "cook_min": 25,
+   "make_ahead": "Up to 3 days, airtight",
+   "ingredients": [
+    {
+     "q": 125,
+     "u": "g",
+     "item": "butter, softened",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "rose water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "dried rose petals, crushed",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Beat the butter with the sugar and rose water, then mix in the flour.",
+     "min": 8
+    },
+    {
+     "text": "Roll thin and cut into rounds.",
+     "min": 8
+    },
+    {
+     "text": "Press crushed rose petals on top.",
+     "min": 4
+    },
+    {
+     "text": "Bake at 170C until just crisp at the edges.",
+     "min": 9
+    },
+    {
+     "text": "Cool on the tray.",
+     "min": 5
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Vanilla thick shake",
+   "course": "d",
+   "prep_min": 10,
+   "cook_min": 0,
+   "make_ahead": "Chill the glasses in the freezer up to 1 day ahead; blend to order, one shake at a time",
+   "ingredients": [
+    {
+     "q": 1.5,
+     "u": "l",
+     "item": "vanilla ice cream",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 600,
+     "u": "ml",
+     "item": "cold full cream milk",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Chill four tall glasses.",
+     "min": 5
+    },
+    {
+     "text": "Blend three scoops of ice cream with some of the milk until thick and smooth, one shake at a time.",
+     "min": 3
+    },
+    {
+     "text": "Pour into a chilled glass and serve with a wide straw.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  }
+ ]
+}

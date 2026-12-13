@@ -1,0 +1,1059 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Bronx corner-store Reuben bites",
+   "course": "s",
+   "prep_min": 25,
+   "cook_min": 0,
+   "make_ahead": "Mix the dressing up to 3 days ahead in the fridge; toast, top and bake the bites just before serving",
+   "ingredients": [
+    {
+     "q": 6,
+     "u": "",
+     "item": "slices rye bread",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "sliced pastrami",
+     "aisle": "Deli"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "sauerkraut, drained",
+     "aisle": "Deli"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "Swiss cheese",
+     "aisle": "Deli"
+    },
+    {
+     "q": 4,
+     "u": "tbsp",
+     "item": "mayonnaise",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "tomato sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "horseradish",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "jar dill pickles, some chopped, some sliced",
+     "aisle": "Deli"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cut the rye into quarters and toast lightly at 200C.",
+     "min": 8
+    },
+    {
+     "text": "Top each with folded pastrami, sauerkraut and a square of Swiss cheese.",
+     "min": 5
+    },
+    {
+     "text": "Bake until melted.",
+     "min": 5
+    },
+    {
+     "text": "Mix the mayonnaise with tomato sauce, horseradish and chopped pickle.",
+     "min": 4
+    },
+    {
+     "text": "Dab on each bite and spear with a slice of dill pickle.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Elaine's supermarket Reuben bites (vegetarian)",
+     "prep_min": 25,
+     "cook_min": 0,
+     "make_ahead": "Slice the smoked tofu and mix the dressing up to 2 days ahead in the fridge; toast, top and bake just before serving",
+     "ingredients": [
+      {
+       "q": 6,
+       "u": "",
+       "item": "slices rye bread",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 250,
+       "u": "g",
+       "item": "smoked tofu, thinly sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "sauerkraut, drained",
+       "aisle": "Deli"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "Swiss cheese",
+       "aisle": "Deli"
+      },
+      {
+       "q": 4,
+       "u": "tbsp",
+       "item": "mayonnaise",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "tomato sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "horseradish",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "jar dill pickles, some chopped, some sliced",
+       "aisle": "Deli"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Cut the rye into quarters and toast lightly at 200C.",
+       "min": 8
+      },
+      {
+       "text": "Top each with smoked tofu, sauerkraut and a square of Swiss cheese.",
+       "min": 5
+      },
+      {
+       "text": "Bake until melted.",
+       "min": 5
+      },
+      {
+       "text": "Mix the mayonnaise with tomato sauce, horseradish and chopped pickle.",
+       "min": 4
+      },
+      {
+       "text": "Dab on each bite and spear with a piece of the sliced dill pickle.",
+       "min": 3
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Pork and chive dumplings",
+   "course": "s",
+   "prep_min": 35,
+   "cook_min": 4,
+   "make_ahead": "Fill and pleat up to 1 day ahead on a floured tray, covered in the fridge; fry and steam to serve",
+   "ingredients": [
+    {
+     "q": 400,
+     "u": "g",
+     "item": "pork mince",
+     "aisle": "Meat"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch garlic chives, chopped",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "grated ginger",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "sesame oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 30,
+     "u": "",
+     "item": "dumpling wrappers",
+     "aisle": "Deli"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "Chinkiang vinegar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "oil",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the pork with chives, ginger and sesame oil.",
+     "min": 10
+    },
+    {
+     "text": "Fill the wrappers and pleat.",
+     "min": 20
+    },
+    {
+     "text": "Fry until crisp underneath.",
+     "min": 4
+    },
+    {
+     "text": "Add water and steam under a lid.",
+     "min": 4
+    },
+    {
+     "text": "Serve with black vinegar.",
+     "min": 1
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Egg, tofu and chive dumplings",
+     "prep_min": 33,
+     "cook_min": 9,
+     "make_ahead": "Make the egg, tofu and chive filling up to 1 day ahead in the fridge; fill, pleat, fry and steam on the night",
+     "ingredients": [
+      {
+       "q": 3,
+       "u": "",
+       "item": "eggs",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 200,
+       "u": "g",
+       "item": "firm tofu, crumbled",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bunch garlic chives, chopped",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "grated ginger",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "sesame oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 30,
+       "u": "",
+       "item": "dumpling wrappers",
+       "aisle": "Deli"
+      },
+      {
+       "q": 125,
+       "u": "ml",
+       "item": "water",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "Chinkiang vinegar",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Scramble the eggs in a little of the oil until just set, then chop finely.",
+       "min": 5
+      },
+      {
+       "text": "Mix with the tofu, chives, ginger, sesame oil and soy.",
+       "min": 8
+      },
+      {
+       "text": "Fill the wrappers and pleat.",
+       "min": 20
+      },
+      {
+       "text": "Fry in the rest of the oil until crisp underneath.",
+       "min": 4
+      },
+      {
+       "text": "Add the water and steam under a lid.",
+       "min": 4
+      },
+      {
+       "text": "Serve with black vinegar.",
+       "min": 1
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Danny's diamond cushion bao",
+   "course": "s",
+   "prep_min": 30,
+   "cook_min": 20,
+   "make_ahead": "Fill and freeze up to 1 week ahead; steam from frozen with 5 extra minutes",
+   "ingredients": [
+    {
+     "q": 400,
+     "u": "g",
+     "item": "chicken mince",
+     "aisle": "Meat"
+    },
+    {
+     "q": 6,
+     "u": "",
+     "item": "dried shiitake mushrooms, soaked and chopped",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "spring onions, sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 10,
+     "u": "g",
+     "item": "ginger, grated",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "oyster sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "soy sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "sesame oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 12,
+     "u": "",
+     "item": "frozen plain bao buns",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the chicken, shiitake, spring onion, ginger, oyster sauce, soy and sesame oil.",
+     "min": 8
+    },
+    {
+     "text": "Stir-fry the filling until cooked and sticky.",
+     "min": 8
+    },
+    {
+     "text": "Open the bao and spoon in the filling.",
+     "min": 10
+    },
+    {
+     "text": "Steam until hot through.",
+     "min": 12
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Danny's shiitake and cabbage bao",
+     "prep_min": 30,
+     "cook_min": 20,
+     "make_ahead": "Fill and freeze up to 1 week ahead; steam from frozen with 5 extra minutes",
+     "ingredients": [
+      {
+       "q": 8,
+       "u": "",
+       "item": "dried shiitake mushrooms, soaked and chopped",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 250,
+       "u": "g",
+       "item": "wombok, finely shredded",
+       "aisle": "Produce"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "spring onions, sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 10,
+       "u": "g",
+       "item": "ginger, grated",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "hoisin sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "sesame oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 12,
+       "u": "",
+       "item": "frozen plain bao buns",
+       "aisle": "Frozen"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Stir-fry the shiitake, wombok, spring onion and ginger in the oil until soft.",
+       "min": 8
+      },
+      {
+       "text": "Add the hoisin, soy and sesame oil and cook until sticky.",
+       "min": 3
+      },
+      {
+       "text": "Open the bao and spoon in the filling.",
+       "min": 10
+      },
+      {
+       "text": "Steam until hot through.",
+       "min": 12
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Hovercraft sweet and sour pork",
+   "course": "m",
+   "prep_min": 35,
+   "cook_min": 12,
+   "make_ahead": "Cut the pineapple and capsicum up to 1 day ahead in the fridge; fry the pork just before serving so it stays crisp",
+   "ingredients": [
+    {
+     "q": 700,
+     "u": "g",
+     "item": "pork shoulder, diced",
+     "aisle": "Meat"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "egg",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "cornflour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "l",
+     "item": "vegetable oil, for frying",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 0.5,
+     "u": "",
+     "item": "pineapple",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "red capsicum",
+     "aisle": "Produce"
+    },
+    {
+     "q": 80,
+     "u": "ml",
+     "item": "white vinegar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 80,
+     "u": "ml",
+     "item": "tomato sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "jasmine rice",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cut the pineapple and capsicum into chunks and toss the pork in egg and cornflour.",
+     "min": 10
+    },
+    {
+     "text": "Cook the rice.",
+     "min": 15
+    },
+    {
+     "text": "Fry the pork in batches in the oil at 180C until crisp.",
+     "min": 12
+    },
+    {
+     "text": "Simmer the pineapple and capsicum with vinegar, sugar and tomato sauce, then thicken.",
+     "min": 8
+    },
+    {
+     "text": "Toss the pork through and serve with the rice.",
+     "min": 2
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Hovercraft sweet and sour tofu",
+     "prep_min": 35,
+     "cook_min": 12,
+     "make_ahead": "Cut the pineapple and capsicum and cube the tofu up to 1 day ahead in the fridge; coat and fry the tofu just before serving so it stays crisp",
+     "ingredients": [
+      {
+       "q": 700,
+       "u": "g",
+       "item": "extra firm tofu, cubed",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "egg",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "cornflour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "l",
+       "item": "vegetable oil, for frying",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 0.5,
+       "u": "",
+       "item": "pineapple",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "red capsicum",
+       "aisle": "Produce"
+      },
+      {
+       "q": 80,
+       "u": "ml",
+       "item": "white vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 80,
+       "u": "g",
+       "item": "caster sugar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 80,
+       "u": "ml",
+       "item": "tomato sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 300,
+       "u": "g",
+       "item": "jasmine rice",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Cut the pineapple and capsicum into chunks. Pat the tofu dry and toss in the beaten egg, then the cornflour.",
+       "min": 10
+      },
+      {
+       "text": "Cook the rice.",
+       "min": 15
+      },
+      {
+       "text": "Fry the tofu in batches in the oil at 180C until crisp.",
+       "min": 12
+      },
+      {
+       "text": "Simmer the pineapple and capsicum with the vinegar, sugar and tomato sauce, then thicken with a spoon of the leftover cornflour mixed with water.",
+       "min": 8
+      },
+      {
+       "text": "Toss the tofu through and serve with the rice.",
+       "min": 2
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Ginger and scallion lobster noodles",
+   "course": "m",
+   "prep_min": 20,
+   "cook_min": 15,
+   "make_ahead": "Slice the ginger and spring onion up to 1 day ahead in the fridge; cook the lobster and noodles just before serving",
+   "ingredients": [
+    {
+     "q": 4,
+     "u": "",
+     "item": "lobster tails (or 800g king prawns)",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "cornflour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 400,
+     "u": "g",
+     "item": "fresh egg noodles",
+     "aisle": "Produce"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "ginger, thinly sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 6,
+     "u": "",
+     "item": "spring onions, cut into lengths",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "oyster sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "Shaoxing wine",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "ml",
+     "item": "chicken stock",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "tbsp",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cut the lobster tails through the shell into chunks and dust in cornflour.",
+     "min": 10
+    },
+    {
+     "text": "Boil the egg noodles, drain well, then pan-fry in oil until crisp underneath.",
+     "min": 10
+    },
+    {
+     "text": "Fry the lobster in a hot wok for 2 minutes, then set aside.",
+     "min": 3
+    },
+    {
+     "text": "Stir-fry the ginger and spring onion, then add the lobster, oyster sauce, Shaoxing wine and stock and toss for 2 minutes.",
+     "min": 4
+    },
+    {
+     "text": "Pour over the noodles and serve.",
+     "min": 1
+    }
+   ],
+   "veg": false,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Ginger and scallion lobster noodles",
+     "prep_min": 20,
+     "cook_min": 15,
+     "make_ahead": "Slice the ginger and spring onion up to 1 day ahead in the fridge; cook the lobster and noodles just before serving",
+     "ingredients": [
+      {
+       "q": 4,
+       "u": "",
+       "item": "lobster tails (or 800g king prawns)",
+       "aisle": "Seafood"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "cornflour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 400,
+       "u": "g",
+       "item": "fresh egg noodles",
+       "aisle": "Produce"
+      },
+      {
+       "q": 50,
+       "u": "g",
+       "item": "ginger, thinly sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 6,
+       "u": "",
+       "item": "spring onions, cut into lengths",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "oyster sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 165,
+       "u": "ml",
+       "item": "chicken stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Cut the lobster tails through the shell into chunks and dust in cornflour.",
+       "min": 10
+      },
+      {
+       "text": "Boil the egg noodles, drain well, then pan-fry in oil until crisp underneath.",
+       "min": 10
+      },
+      {
+       "text": "Fry the lobster in a hot wok for 2 minutes, then set aside.",
+       "min": 3
+      },
+      {
+       "text": "Stir-fry the ginger and spring onion, then add the lobster, oyster sauce and stock and toss for 2 minutes.",
+       "min": 4
+      },
+      {
+       "text": "Pour over the noodles and serve.",
+       "min": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "n": "Golf course almond jelly",
+   "course": "w",
+   "prep_min": 18,
+   "cook_min": 180,
+   "make_ahead": "Make the day before, keep chilled",
+   "ingredients": [
+    {
+     "q": 4,
+     "u": "",
+     "item": "gelatine leaves",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 500,
+     "u": "ml",
+     "item": "full cream milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "almond extract",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 425,
+     "u": "g",
+     "item": "tin lychees",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "mandarins",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Soak the gelatine leaves in cold water.",
+     "min": 5
+    },
+    {
+     "text": "Warm the milk with the sugar, then stir in the gelatine and almond extract.",
+     "min": 5
+    },
+    {
+     "text": "Set in a tray for 3 hours.",
+     "min": 180
+    },
+    {
+     "text": "Cut into cubes.",
+     "min": 5
+    },
+    {
+     "text": "Serve in bowls with lychees in their syrup and fresh mandarin segments.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Almond jelly with fruit (vegetarian)",
+     "prep_min": 14,
+     "cook_min": 63,
+     "make_ahead": "Make the day before, keep chilled",
+     "ingredients": [
+      {
+       "q": 1.5,
+       "u": "tsp",
+       "item": "agar powder",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 100,
+       "u": "ml",
+       "item": "water",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 500,
+       "u": "ml",
+       "item": "full cream milk",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 60,
+       "u": "g",
+       "item": "caster sugar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "almond extract",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 425,
+       "u": "g",
+       "item": "tin lychees",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "mandarins",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Whisk the agar into the water, milk and sugar and simmer for 2 minutes, stirring.",
+       "min": 8
+      },
+      {
+       "text": "Take off the heat and stir in the almond extract.",
+       "min": 1
+      },
+      {
+       "text": "Set in a tray in the fridge.",
+       "min": 60
+      },
+      {
+       "text": "Cut into cubes.",
+       "min": 5
+      },
+      {
+       "text": "Serve in bowls with lychees in their syrup and fresh mandarin segments.",
+       "min": 3
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Uncle Bill's wedding iced jasmine tea",
+   "course": "d",
+   "prep_min": 10,
+   "cook_min": 63,
+   "make_ahead": "Up to 1 day chilled",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "l",
+     "item": "water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 5,
+     "u": "tsp",
+     "item": "jasmine tea",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 565,
+     "u": "g",
+     "item": "tin lychees",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lime",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bag ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the water to just off the boil and steep the jasmine tea.",
+     "min": 4
+    },
+    {
+     "text": "Strain and cool, and drain the lychees keeping the syrup.",
+     "min": 4
+    },
+    {
+     "text": "Stir some of the lychee syrup and lime juice into the tea.",
+     "min": 3
+    },
+    {
+     "text": "Chill for an hour.",
+     "min": 60
+    },
+    {
+     "text": "Fill four tall glasses with ice and a few lychees, pour in the tea and finish with a twist of lime peel.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  }
+ ]
+}

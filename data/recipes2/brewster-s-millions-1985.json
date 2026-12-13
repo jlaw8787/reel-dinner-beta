@@ -1,0 +1,826 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Shrimp cocktail for the whole hotel",
+   "course": "s",
+   "prep_min": 13,
+   "cook_min": 5,
+   "make_ahead": "Up to 4 hours, keep chilled",
+   "ingredients": [
+    {
+     "q": 500,
+     "u": "g",
+     "item": "green prawns",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon, halved",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bay leaf",
+     "aisle": "Spices"
+    },
+    {
+     "q": 4,
+     "u": "tbsp",
+     "item": "mayonnaise",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "tomato sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 0.5,
+     "u": "",
+     "item": "iceberg lettuce, shredded",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "smoked paprika",
+     "aisle": "Spices"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Poach the prawns in salted water with the lemon and bay leaf, then plunge into iced water and peel.",
+     "min": 12
+    },
+    {
+     "text": "Mix the mayonnaise, tomato sauce and a squeeze of lemon.",
+     "min": 3
+    },
+    {
+     "text": "Serve on shredded iceberg in glasses, with sauce and a dusting of paprika.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Halloumi cocktail for the whole hotel",
+     "prep_min": 8,
+     "cook_min": 8,
+     "make_ahead": "Sauce up to 1 day ahead; fry the haloumi up to 2 hours ahead and keep chilled",
+     "ingredients": [
+      {
+       "q": 400,
+       "u": "g",
+       "item": "haloumi, cut into bite-sized cubes",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "lemon, halved",
+       "aisle": "Produce"
+      },
+      {
+       "q": 4,
+       "u": "tbsp",
+       "item": "mayonnaise",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "tomato sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 0.5,
+       "u": "",
+       "item": "iceberg lettuce, shredded",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "smoked paprika",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Fry the haloumi in the oil over medium-high heat until golden on all sides, squeeze over half the lemon, then cool.",
+       "min": 10
+      },
+      {
+       "text": "Mix the mayonnaise, tomato sauce and a squeeze from the other lemon half.",
+       "min": 3
+      },
+      {
+       "text": "Serve on shredded iceberg in glasses, with sauce and a dusting of paprika.",
+       "min": 3
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Caviar blini",
+   "course": "s",
+   "prep_min": 10,
+   "cook_min": 5,
+   "make_ahead": "Assemble just before serving",
+   "ingredients": [
+    {
+     "q": 16,
+     "u": "",
+     "item": "buckwheat blini",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 150,
+     "u": "ml",
+     "item": "crème fraîche",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "salmon roe",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch chives, snipped",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Warm the blini on a tray at 180C.",
+     "min": 5
+    },
+    {
+     "text": "Top each with crème fraîche, then salmon roe and chives.",
+     "min": 8
+    },
+    {
+     "text": "Serve straight away while warm.",
+     "min": 2
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Lentil caviar blini",
+     "prep_min": 15,
+     "cook_min": 25,
+     "make_ahead": "Lentils up to 2 days ahead; assemble just before serving",
+     "ingredients": [
+      {
+       "q": 80,
+       "u": "g",
+       "item": "black lentils",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "lemon juice",
+       "aisle": "Produce"
+      },
+      {
+       "q": 16,
+       "u": "",
+       "item": "buckwheat blini",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 150,
+       "u": "ml",
+       "item": "crème fraîche",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bunch chives, snipped",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Simmer the lentils in plenty of water for 20 minutes until just tender, drain, cool and dress with the soy, olive oil and lemon juice.",
+       "min": 25
+      },
+      {
+       "text": "Warm the blini on a tray at 180C.",
+       "min": 5
+      },
+      {
+       "text": "Top each with crème fraîche, then a spoon of the lentils and chives.",
+       "min": 8
+      },
+      {
+       "text": "Serve straight away while warm.",
+       "min": 2
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Surf and turf",
+   "course": "m",
+   "prep_min": 25,
+   "cook_min": 25,
+   "make_ahead": "Sauce best made just before serving",
+   "ingredients": [
+    {
+     "q": 60,
+     "u": "ml",
+     "item": "white wine vinegar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch tarragon",
+     "aisle": "Produce"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "egg yolks",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "butter, clarified and kept warm",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "eye fillet steaks",
+     "aisle": "Meat"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "lobster tails",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "garlic cloves, crushed",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Reduce the vinegar with the tarragon to a few spoonfuls.",
+     "min": 6
+    },
+    {
+     "text": "Whisk with the yolks over low heat and drizzle in 200g of the warm clarified butter for the béarnaise.",
+     "min": 10
+    },
+    {
+     "text": "Sear the steaks to medium rare, then rest.",
+     "min": 12
+    },
+    {
+     "text": "Split the lobster tails and brush with garlic butter made from the remaining butter.",
+     "min": 5
+    },
+    {
+     "text": "Grill the lobster until cooked through.",
+     "min": 6
+    },
+    {
+     "text": "Plate the steak with lobster and sauce.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Surf and turf (vegetarian)",
+     "prep_min": 25,
+     "cook_min": 17,
+     "make_ahead": "Sauce best made just before serving",
+     "ingredients": [
+      {
+       "q": 60,
+       "u": "ml",
+       "item": "white wine vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bunch tarragon",
+       "aisle": "Produce"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "egg yolks",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 250,
+       "u": "g",
+       "item": "butter, clarified and kept warm",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "large portobello mushrooms",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 250,
+       "u": "g",
+       "item": "haloumi, in 4 slabs",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "garlic cloves, crushed",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Reduce the vinegar with the tarragon to a few spoonfuls.",
+       "min": 6
+      },
+      {
+       "text": "Whisk with the yolks over low heat and drizzle in 200g of the warm clarified butter for the béarnaise.",
+       "min": 10
+      },
+      {
+       "text": "Brush the mushrooms with the oil, sear 4 minutes a side, then rest.",
+       "min": 12
+      },
+      {
+       "text": "Brush the haloumi with garlic butter made from the garlic and the remaining butter.",
+       "min": 5
+      },
+      {
+       "text": "Grill the haloumi until golden on both sides.",
+       "min": 6
+      },
+      {
+       "text": "Plate the mushroom steak with the haloumi and sauce.",
+       "min": 3
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Rare stamp shortbread",
+   "course": "w",
+   "prep_min": 30,
+   "cook_min": 65,
+   "make_ahead": "Up to 4 days, airtight",
+   "ingredients": [
+    {
+     "q": 250,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "icing sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "rice flour",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Beat the butter with half the icing sugar, then mix in the flours.",
+     "min": 12
+    },
+    {
+     "text": "Roll to 6mm and cut into rectangles with a pinking cutter.",
+     "min": 15
+    },
+    {
+     "text": "Bake at 160C until pale.",
+     "min": 20
+    },
+    {
+     "text": "Cool completely.",
+     "min": 15
+    },
+    {
+     "text": "Mix the rest of the icing sugar with a drop of water and pipe a little stamp design on each.",
+     "min": 5
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Monty's champagne cocktails for the bar",
+   "course": "d",
+   "prep_min": 5,
+   "cook_min": 0,
+   "make_ahead": "Chill the champagne and flutes up to 1 day ahead; build each glass just before serving",
+   "ingredients": [
+    {
+     "q": 4,
+     "u": "",
+     "item": "sugar cubes",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 8,
+     "u": "",
+     "item": "dashes aromatic bitters",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 60,
+     "u": "ml",
+     "item": "orange liqueur",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 480,
+     "u": "ml",
+     "item": "chilled brut champagne",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "orange, for peel",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Drop a sugar cube into each of 4 flutes and shake bitters onto each.",
+     "min": 2
+    },
+    {
+     "text": "Add orange liqueur to each glass.",
+     "min": 1
+    },
+    {
+     "text": "Top slowly with champagne.",
+     "min": 1
+    },
+    {
+     "text": "Twist a strip of orange peel over each glass and drop it in.",
+     "min": 1
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Monty's sparkling cocktails for the bar",
+     "prep_min": 5,
+     "cook_min": 0,
+     "make_ahead": "Chill the juices and flutes up to 1 day ahead; build each glass at the last minute so the fizz stays lively",
+     "ingredients": [
+      {
+       "q": 4,
+       "u": "",
+       "item": "sugar cubes",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 0.5,
+       "u": "tsp",
+       "item": "vanilla extract",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 60,
+       "u": "ml",
+       "item": "orange juice",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 480,
+       "u": "ml",
+       "item": "chilled sparkling white grape juice",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "orange, for peel",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Drop a sugar cube into each of 4 flutes and wet each with a few drops of vanilla.",
+       "min": 2
+      },
+      {
+       "text": "Add orange juice to each glass.",
+       "min": 1
+      },
+      {
+       "text": "Top slowly with the sparkling white grape juice.",
+       "min": 1
+      },
+      {
+       "text": "Twist a strip of orange peel over each glass and drop it in.",
+       "min": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "n": "Gold leaf fried chicken",
+   "course": "m",
+   "prep_min": 25,
+   "cook_min": 75,
+   "make_ahead": "Soak the chicken in buttermilk the night before; fry on the night",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "boneless chicken thighs",
+     "aisle": "Meat"
+    },
+    {
+     "q": 500,
+     "u": "ml",
+     "item": "buttermilk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 2,
+     "u": "tsp",
+     "item": "salt",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tsp",
+     "item": "smoked paprika",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "garlic powder",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "L",
+     "item": "vegetable oil, for frying",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 80,
+     "u": "ml",
+     "item": "honey",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "hot sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "floury potatoes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 100,
+     "u": "ml",
+     "item": "milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "pack edible gold leaf",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Soak the chicken in the buttermilk with half the salt, covered in the fridge, overnight.",
+     "min": 480
+    },
+    {
+     "text": "Peel and boil the potatoes until soft, then mash with half the butter, the milk and a pinch of salt. Keep warm.",
+     "min": 25
+    },
+    {
+     "text": "Mix the flour, paprika, garlic powder and the rest of the salt. Lift the chicken from the buttermilk and toss it in the flour until thickly coated.",
+     "min": 10
+    },
+    {
+     "text": "Fry in batches at 170C until deep gold and cooked through, about 7 minutes a batch. Drain on a rack.",
+     "min": 30
+    },
+    {
+     "text": "Melt the rest of the butter with the honey and hot sauce and brush over the hot chicken.",
+     "min": 3
+    },
+    {
+     "text": "Lay a little gold leaf on each piece with dry tweezers and serve on the mash.",
+     "min": 5
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Gold leaf fried cauliflower",
+     "prep_min": 25,
+     "cook_min": 60,
+     "make_ahead": "Soak the cauliflower in buttermilk up to 4 hours ahead; fry on the night",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "",
+       "item": "large cauliflower, in big florets",
+       "aisle": "Produce"
+      },
+      {
+       "q": 500,
+       "u": "ml",
+       "item": "buttermilk",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 2,
+       "u": "tsp",
+       "item": "salt",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 250,
+       "u": "g",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tsp",
+       "item": "smoked paprika",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "garlic powder",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "L",
+       "item": "vegetable oil, for frying",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 80,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 80,
+       "u": "ml",
+       "item": "honey",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "hot sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "floury potatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 100,
+       "u": "ml",
+       "item": "milk",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "pack edible gold leaf",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Soak the cauliflower in the buttermilk with half the salt for at least 1 hour.",
+       "min": 60
+      },
+      {
+       "text": "Peel and boil the potatoes until soft, then mash with half the butter, the milk and a pinch of salt. Keep warm.",
+       "min": 25
+      },
+      {
+       "text": "Mix the flour, paprika, garlic powder and the rest of the salt. Toss the cauliflower through until thickly coated.",
+       "min": 10
+      },
+      {
+       "text": "Fry in batches at 170C until deep gold and tender, about 5 minutes a batch. Drain on a rack.",
+       "min": 20
+      },
+      {
+       "text": "Melt the rest of the butter with the honey and hot sauce and brush over the hot cauliflower.",
+       "min": 3
+      },
+      {
+       "text": "Lay a little gold leaf on each piece with dry tweezers and serve on the mash.",
+       "min": 5
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

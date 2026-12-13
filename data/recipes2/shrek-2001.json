@@ -1,0 +1,479 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Shrek's onion rings",
+   "course": "s",
+   "prep_min": 22,
+   "cook_min": 40,
+   "make_ahead": "Soak the onion rings in the buttermilk up to 4 hours ahead in the fridge; crumb and fry just before serving, they are best straight away",
+   "ingredients": [
+    {
+     "q": 3,
+     "u": "",
+     "item": "brown onions",
+     "aisle": "Produce"
+    },
+    {
+     "q": 300,
+     "u": "ml",
+     "item": "buttermilk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "panko breadcrumbs",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "l",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "mayonnaise",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "barbecue sauce",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cut the onions into thick rings and soak in the buttermilk.",
+     "min": 8
+    },
+    {
+     "text": "Soak.",
+     "min": 30
+    },
+    {
+     "text": "Dredge in flour, dip in beaten egg and press into panko.",
+     "min": 12
+    },
+    {
+     "text": "Fry in the oil at 180C in batches until deep golden.",
+     "min": 10
+    },
+    {
+     "text": "Mix the mayonnaise and barbecue sauce to dip.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Onion dip",
+   "course": "s",
+   "prep_min": 10,
+   "cook_min": 40,
+   "make_ahead": "Make the dip up to 2 days ahead, covered in the fridge; warm gently to serve",
+   "ingredients": [
+    {
+     "q": 3,
+     "u": "",
+     "item": "brown onions",
+     "aisle": "Produce"
+    },
+    {
+     "q": 40,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "sour cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 125,
+     "u": "g",
+     "item": "cream cheese",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "Dijon mustard",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bag corn chips",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Slice the onions thinly.",
+     "min": 5
+    },
+    {
+     "text": "Cook the onions slowly in the butter with a pinch of salt until deep golden.",
+     "min": 35
+    },
+    {
+     "text": "Stir the onions into the sour cream and cream cheese with the mustard and black pepper.",
+     "min": 3
+    },
+    {
+     "text": "Warm through gently and serve with corn chips.",
+     "min": 5
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Swamp stew",
+   "course": "m",
+   "prep_min": 15,
+   "cook_min": 203,
+   "make_ahead": "Up to 3 days",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "beef chuck",
+     "aisle": "Meat"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "brown onions",
+     "aisle": "Produce"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "garlic cloves",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "celery sticks",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "tomato paste",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "Worcestershire sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 750,
+     "u": "ml",
+     "item": "beef stock",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "frozen peas",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "spinach",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "crusty loaf",
+     "aisle": "Bakery"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Dice the beef, onions, garlic and celery.",
+     "min": 15
+    },
+    {
+     "text": "Brown the beef in batches, then soften the vegetables.",
+     "min": 18
+    },
+    {
+     "text": "Add the tomato paste, Worcestershire sauce and stock, return the beef, cover and braise at 160C.",
+     "min": 180
+    },
+    {
+     "text": "Stir in the peas and spinach for the last 5 minutes so it turns green. Serve with crusty bread.",
+     "min": 5
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Swamp stew (vegetarian)",
+     "prep_min": 15,
+     "cook_min": 57,
+     "make_ahead": "Up to 3 days",
+     "ingredients": [
+      {
+       "q": 600,
+       "u": "g",
+       "item": "field mushrooms, chunked",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "brown onions",
+       "aisle": "Produce"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "garlic cloves",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "celery sticks",
+       "aisle": "Produce"
+      },
+      {
+       "q": 400,
+       "u": "g",
+       "item": "can brown lentils, drained",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "tomato paste",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 750,
+       "u": "ml",
+       "item": "vegetable stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 200,
+       "u": "g",
+       "item": "frozen peas",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "spinach",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "crusty loaf",
+       "aisle": "Bakery"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Dice the onions, garlic and celery.",
+       "min": 12
+      },
+      {
+       "text": "Brown the mushrooms in the oil in batches, then soften the vegetables.",
+       "min": 15
+      },
+      {
+       "text": "Add the tomato paste, soy sauce, stock and lentils, return the mushrooms, cover and simmer.",
+       "min": 40
+      },
+      {
+       "text": "Stir in the peas and spinach for the last 5 minutes so it turns green. Serve with crusty bread.",
+       "min": 5
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Donkey's waffles",
+   "course": "w",
+   "prep_min": 20,
+   "cook_min": 15,
+   "make_ahead": "Batter up to 2 hours ahead",
+   "ingredients": [
+    {
+     "q": 250,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tsp",
+     "item": "baking powder",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 400,
+     "u": "ml",
+     "item": "buttermilk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 300,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "strawberries",
+     "aisle": "Produce"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "maple syrup, to serve",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Separate the eggs. Whisk the flour, baking powder, buttermilk, egg yolks and melted butter.",
+     "min": 8
+    },
+    {
+     "text": "Whip the whites to soft peaks and fold through.",
+     "min": 5
+    },
+    {
+     "text": "Cook in a hot waffle iron until crisp, in batches.",
+     "min": 15
+    },
+    {
+     "text": "Whip the cream, slice the strawberries and serve with maple syrup.",
+     "min": 7
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Green bog juice",
+   "course": "d",
+   "prep_min": 10,
+   "cook_min": 3,
+   "make_ahead": "Juice the limes up to 1 day ahead in the fridge; chop the apples and blitz everything with the ice just before serving, as the apples brown",
+   "ingredients": [
+    {
+     "q": 3,
+     "u": "",
+     "item": "green apples",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "Lebanese cucumber",
+     "aisle": "Produce"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "limes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch mint",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "honey",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "cup",
+     "item": "ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Core and chop the apples and cucumber.",
+     "min": 8
+    },
+    {
+     "text": "Blitz with the lime juice, mint, honey and ice until slushy.",
+     "min": 3
+    },
+    {
+     "text": "Pour into four glasses and serve straight away with a mint sprig.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  }
+ ]
+}

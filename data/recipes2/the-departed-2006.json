@@ -1,0 +1,1062 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Boston clam chowder cups",
+   "course": "s",
+   "prep_min": 10,
+   "cook_min": 23,
+   "make_ahead": "Up to 2 days, keep chilled; reheat gently",
+   "ingredients": [
+    {
+     "q": 150,
+     "u": "g",
+     "item": "bacon, diced",
+     "aisle": "Meat"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "brown onion, diced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "celery sticks, diced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 400,
+     "u": "g",
+     "item": "potatoes, diced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 500,
+     "u": "ml",
+     "item": "clam juice or fish stock",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "sprigs thyme",
+     "aisle": "Produce"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "chopped clam meat",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 200,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "oyster crackers",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Dice the bacon, onion, celery and potatoes.",
+     "min": 8
+    },
+    {
+     "text": "Fry the bacon until crisp, then sweat the onion and celery in the fat until soft.",
+     "min": 7
+    },
+    {
+     "text": "Add the potatoes, clam juice and thyme and simmer until the potato is tender.",
+     "min": 15
+    },
+    {
+     "text": "Stir in the clam meat and cream and warm through. Serve in cups with oyster crackers.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Boston chowder cups with oyster mushrooms (vegetarian)",
+     "prep_min": 10,
+     "cook_min": 25,
+     "make_ahead": "Up to 2 days, keep chilled; reheat gently",
+     "ingredients": [
+      {
+       "q": 150,
+       "u": "g",
+       "item": "smoked tofu, diced",
+       "aisle": "Deli"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "brown onion, diced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "celery sticks, diced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 400,
+       "u": "g",
+       "item": "potatoes, diced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 500,
+       "u": "ml",
+       "item": "vegetable stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "piece kombu, about 10cm",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "sprigs thyme",
+       "aisle": "Produce"
+      },
+      {
+       "q": 250,
+       "u": "g",
+       "item": "oyster mushrooms, torn",
+       "aisle": "Produce"
+      },
+      {
+       "q": 200,
+       "u": "ml",
+       "item": "thickened cream",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "small salted crackers",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Dice the smoked tofu, onion, celery and potatoes.",
+       "min": 8
+      },
+      {
+       "text": "Fry the smoked tofu in the oil until crisp, then sweat the onion and celery in the same pan until soft.",
+       "min": 7
+      },
+      {
+       "text": "Add the potatoes, vegetable stock, kombu and thyme and simmer until the potato is tender, then lift out the kombu.",
+       "min": 15
+      },
+      {
+       "text": "Stir in the mushrooms and simmer for 3 minutes, then add the cream and warm through. Serve in cups with the crackers.",
+       "min": 5
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Irish soda bread and butter",
+   "course": "s",
+   "prep_min": 10,
+   "cook_min": 45,
+   "make_ahead": "Best the day it is baked",
+   "ingredients": [
+    {
+     "q": 250,
+     "u": "g",
+     "item": "wholemeal flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "bicarbonate of soda",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "salt",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 450,
+     "u": "ml",
+     "item": "buttermilk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "salted butter",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the flours, bicarb and salt, then stir in the buttermilk to a soft dough. Shape into a round and cut a deep cross on top.",
+     "min": 10
+    },
+    {
+     "text": "Bake at 220C until golden and it sounds hollow when tapped underneath.",
+     "min": 35
+    },
+    {
+     "text": "Rest the loaf, then slice thick and serve with the salted butter.",
+     "min": 10
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Southie fish and chips",
+   "course": "m",
+   "prep_min": 10,
+   "cook_min": 33,
+   "make_ahead": "Best eaten straight away",
+   "ingredients": [
+    {
+     "q": 200,
+     "u": "g",
+     "item": "plain flour, for batter",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "cornflour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 330,
+     "u": "ml",
+     "item": "ice-cold lager",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 800,
+     "u": "g",
+     "item": "flathead fillets",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "plain flour, for dusting",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "potatoes, cut into chips",
+     "aisle": "Produce"
+    },
+    {
+     "q": 400,
+     "u": "g",
+     "item": "frozen peas",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 20,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch mint",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "l",
+     "item": "vegetable oil, for frying",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "malt vinegar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "salt, to taste",
+     "aisle": "Spices"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cut the potatoes into chips, rinse and dry well. Whisk the batter flour, cornflour and cold lager together.",
+     "min": 10
+    },
+    {
+     "text": "Fry the chips in oil at 140C until pale and soft, then drain.",
+     "min": 15
+    },
+    {
+     "text": "Cook the peas, then crush with the butter and chopped mint and keep warm.",
+     "min": 8
+    },
+    {
+     "text": "Dust the fish in flour, dip in batter and fry at 180C in batches until golden and crisp.",
+     "min": 6
+    },
+    {
+     "text": "Fry the chips again at 185C until crisp. Salt well and serve with the fish, peas and malt vinegar.",
+     "min": 4
+    }
+   ],
+   "veg": false,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Southie fish and chips",
+     "prep_min": 10,
+     "cook_min": 33,
+     "make_ahead": "Best eaten straight away",
+     "ingredients": [
+      {
+       "q": 200,
+       "u": "g",
+       "item": "plain flour, for batter",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 50,
+       "u": "g",
+       "item": "cornflour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 330,
+       "u": "ml",
+       "item": "ice-cold alcohol-free lager",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 800,
+       "u": "g",
+       "item": "flathead fillets",
+       "aisle": "Seafood"
+      },
+      {
+       "q": 50,
+       "u": "g",
+       "item": "plain flour, for dusting",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "potatoes, cut into chips",
+       "aisle": "Produce"
+      },
+      {
+       "q": 400,
+       "u": "g",
+       "item": "frozen peas",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 20,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bunch mint",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "l",
+       "item": "vegetable oil, for frying",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "malt vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "salt, to taste",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Cut the potatoes into chips, rinse and dry well. Whisk the batter flour, cornflour and cold alcohol-free lager together.",
+       "min": 10
+      },
+      {
+       "text": "Fry the chips in oil at 140C until pale and soft, then drain.",
+       "min": 15
+      },
+      {
+       "text": "Cook the peas, then crush with the butter and chopped mint and keep warm.",
+       "min": 8
+      },
+      {
+       "text": "Dust the fish in flour, dip in batter and fry at 180C in batches until golden and crisp.",
+       "min": 6
+      },
+      {
+       "text": "Fry the chips again at 185C until crisp. Salt well and serve with the fish, peas and malt vinegar.",
+       "min": 4
+      }
+     ]
+    },
+    "veg": {
+     "n": "Southie halloumi and chips",
+     "prep_min": 10,
+     "cook_min": 33,
+     "make_ahead": "Best eaten straight away",
+     "ingredients": [
+      {
+       "q": 200,
+       "u": "g",
+       "item": "plain flour, for batter",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 50,
+       "u": "g",
+       "item": "cornflour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 330,
+       "u": "ml",
+       "item": "ice-cold lager",
+       "aisle": "Bottle shop"
+      },
+      {
+       "q": 600,
+       "u": "g",
+       "item": "haloumi, cut into thick fingers",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 50,
+       "u": "g",
+       "item": "plain flour, for dusting",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "potatoes, cut into chips",
+       "aisle": "Produce"
+      },
+      {
+       "q": 400,
+       "u": "g",
+       "item": "frozen peas",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 20,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bunch mint",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "l",
+       "item": "vegetable oil, for frying",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "malt vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "salt, to taste",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Cut the potatoes into chips, rinse and dry well. Whisk the batter flour, cornflour and cold lager together.",
+       "min": 10
+      },
+      {
+       "text": "Fry the chips in oil at 140C until pale and soft, then drain.",
+       "min": 15
+      },
+      {
+       "text": "Cook the peas, then crush with the butter and chopped mint and keep warm.",
+       "min": 8
+      },
+      {
+       "text": "Dust the haloumi in flour, dip in batter and fry at 180C in batches until golden and crisp.",
+       "min": 6
+      },
+      {
+       "text": "Fry the chips again at 185C until crisp. Salt well and serve with the haloumi, peas and malt vinegar.",
+       "min": 4
+      }
+     ],
+     "af": false
+    },
+    "veg_af": {
+     "n": "Southie halloumi and chips (alcohol free)",
+     "prep_min": 10,
+     "cook_min": 33,
+     "make_ahead": "Best eaten straight away",
+     "ingredients": [
+      {
+       "q": 200,
+       "u": "g",
+       "item": "plain flour, for batter",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 50,
+       "u": "g",
+       "item": "cornflour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 330,
+       "u": "ml",
+       "item": "ice-cold soda water",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 600,
+       "u": "g",
+       "item": "haloumi, cut into thick fingers",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 50,
+       "u": "g",
+       "item": "plain flour, for dusting",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "potatoes, cut into chips",
+       "aisle": "Produce"
+      },
+      {
+       "q": 400,
+       "u": "g",
+       "item": "frozen peas",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 20,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bunch mint",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "l",
+       "item": "vegetable oil, for frying",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "malt vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "salt, to taste",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Cut the potatoes into chips, rinse and dry well. Whisk the batter flour, cornflour and cold soda water together.",
+       "min": 10
+      },
+      {
+       "text": "Fry the chips in oil at 140C until pale and soft, then drain.",
+       "min": 15
+      },
+      {
+       "text": "Cook the peas, then crush with the butter and chopped mint and keep warm.",
+       "min": 8
+      },
+      {
+       "text": "Dust the haloumi in flour, dip in batter and fry at 180C in batches until golden and crisp.",
+       "min": 6
+      },
+      {
+       "text": "Fry the chips again at 185C until crisp. Salt well and serve with the haloumi, peas and malt vinegar.",
+       "min": 4
+      }
+     ]
+    }
+   }
+  },
+  {
+   "n": "Boston cream pie",
+   "course": "w",
+   "prep_min": 30,
+   "cook_min": 43,
+   "make_ahead": "Up to 1 day, keep chilled",
+   "ingredients": [
+    {
+     "q": 7,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 180,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 120,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 300,
+     "u": "ml",
+     "item": "full cream milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 25,
+     "u": "g",
+     "item": "cornflour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "dark chocolate",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Whisk 4 of the eggs with half the sugar until thick and pale. Fold in the flour and divide between two lined 20cm tins.",
+     "min": 10
+    },
+    {
+     "text": "Bake at 180C until springy, then turn out and cool completely.",
+     "min": 18
+    },
+    {
+     "text": "Heat the milk. Whisk 3 yolks with the remaining sugar and cornflour, whisk in the hot milk, return to the pan and stir until thick.",
+     "min": 10
+    },
+    {
+     "text": "Chill the custard until cold and set.",
+     "min": 30
+    },
+    {
+     "text": "Sandwich the sponges with custard. Melt the chocolate with the cream and pour over the top.",
+     "min": 5
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Costigan's cranberry lime crush",
+   "course": "d",
+   "prep_min": 10,
+   "cook_min": 0,
+   "make_ahead": "Mix the base up to 1 day ahead, keep chilled",
+   "ingredients": [
+    {
+     "q": 400,
+     "u": "ml",
+     "item": "cranberry juice",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 60,
+     "u": "ml",
+     "item": "lime juice",
+     "aisle": "Produce"
+    },
+    {
+     "q": 60,
+     "u": "ml",
+     "item": "orange juice",
+     "aisle": "Produce"
+    },
+    {
+     "q": 20,
+     "u": "ml",
+     "item": "sugar syrup",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 200,
+     "u": "ml",
+     "item": "soda water",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 4,
+     "u": "cup",
+     "item": "crushed ice",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "lime wedges",
+     "aisle": "Produce"
+    },
+    {
+     "q": 120,
+     "u": "ml",
+     "item": "vodka, optional (30ml per glass)",
+     "aisle": "Bottle shop"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Juice the limes and orange.",
+     "min": 5
+    },
+    {
+     "text": "Shake the cranberry juice, lime juice, orange juice and syrup with ice, then strain into 4 short glasses of crushed ice. Top with soda and a lime wedge. Add vodka first for the grown-up version.",
+     "min": 5
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Costigan's cranberry lime crush",
+     "prep_min": 10,
+     "cook_min": 0,
+     "make_ahead": "Mix the base up to 1 day ahead, keep chilled",
+     "ingredients": [
+      {
+       "q": 400,
+       "u": "ml",
+       "item": "cranberry juice",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 60,
+       "u": "ml",
+       "item": "lime juice",
+       "aisle": "Produce"
+      },
+      {
+       "q": 60,
+       "u": "ml",
+       "item": "orange juice",
+       "aisle": "Produce"
+      },
+      {
+       "q": 20,
+       "u": "ml",
+       "item": "sugar syrup",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 200,
+       "u": "ml",
+       "item": "soda water",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 4,
+       "u": "cup",
+       "item": "crushed ice",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "lime wedges",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Juice the limes and orange.",
+       "min": 5
+      },
+      {
+       "text": "Shake the cranberry juice, lime juice, orange juice and syrup with ice, then strain into 4 short glasses of crushed ice. Top with soda and a lime wedge.",
+       "min": 5
+      }
+     ]
+    }
+   }
+  },
+  {
+   "n": "Staties' steak tips",
+   "course": "m",
+   "prep_min": 25,
+   "cook_min": 75,
+   "make_ahead": "Marinate the beef up to 1 day ahead in the fridge",
+   "ingredients": [
+    {
+     "q": 800,
+     "u": "g",
+     "item": "beef sirloin",
+     "aisle": "Meat"
+    },
+    {
+     "q": 80,
+     "u": "ml",
+     "item": "soy sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "Worcestershire sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "brown sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "garlic cloves",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "olive oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "large potatoes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "onions",
+     "aisle": "Produce"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 120,
+     "u": "g",
+     "item": "sour cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch chives",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cut the sirloin into big 5cm chunks. Mix the soy, Worcestershire, sugar, crushed garlic and half the oil, and marinate the beef in it for at least 2 hours.",
+     "min": 10
+    },
+    {
+     "text": "Prick the potatoes, rub with salt and bake at 200C for an hour until the skins are crisp.",
+     "min": 60
+    },
+    {
+     "text": "Slice the onions into thick rings and cook slowly in the butter until soft and brown.",
+     "min": 20
+    },
+    {
+     "text": "Thread the beef onto skewers or leave loose and grill over high heat for 6 to 8 minutes, turning, until charred outside and pink in the middle. Rest for 5 minutes.",
+     "min": 13
+    },
+    {
+     "text": "Split the potatoes, fill with sour cream and chives, and serve with the steak tips under the onions.",
+     "min": 5
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Staties' portobello tips",
+     "prep_min": 25,
+     "cook_min": 70,
+     "make_ahead": "Marinate the mushrooms up to 4 hours ahead",
+     "ingredients": [
+      {
+       "q": 800,
+       "u": "g",
+       "item": "portobello mushrooms",
+       "aisle": "Produce"
+      },
+      {
+       "q": 80,
+       "u": "ml",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "vegetarian Worcestershire sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "brown sugar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "garlic cloves",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "large potatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "onions",
+       "aisle": "Produce"
+      },
+      {
+       "q": 60,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 120,
+       "u": "g",
+       "item": "sour cream",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bunch chives",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Cut the mushrooms into thick chunks. Mix the soy, Worcestershire, sugar, crushed garlic and half the oil, and marinate the mushrooms in it for 30 minutes.",
+       "min": 10
+      },
+      {
+       "text": "Prick the potatoes, rub with salt and bake at 200C for an hour until the skins are crisp.",
+       "min": 60
+      },
+      {
+       "text": "Slice the onions into thick rings and cook slowly in the butter until soft and brown.",
+       "min": 20
+      },
+      {
+       "text": "Grill the mushrooms over high heat for 6 to 8 minutes, turning, until charred and juicy.",
+       "min": 8
+      },
+      {
+       "text": "Split the potatoes, fill with sour cream and chives, and serve with the mushrooms under the onions.",
+       "min": 5
+      }
+     ],
+     "af": true
+    }
+   }
+  }
+ ]
+}

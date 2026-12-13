@@ -1,0 +1,350 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Canteen grilled cheese with tomato soup",
+   "course": "s",
+   "prep_min": 5,
+   "cook_min": 13,
+   "make_ahead": "Best made just before serving",
+   "ingredients": [
+    {
+     "q": 8,
+     "u": "",
+     "item": "slices white bread",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "cheddar, sliced",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 40,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "tins tomato soup",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Butter the bread on the outside and fill with the cheddar.",
+     "min": 5
+    },
+    {
+     "text": "Griddle in a hot pan until golden on both sides and melted inside.",
+     "min": 8
+    },
+    {
+     "text": "Heat the soup.",
+     "min": 5
+    },
+    {
+     "text": "Cut the sandwiches in half and serve with cups of soup.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Castor's peach slices",
+   "course": "s",
+   "prep_min": 10,
+   "cook_min": 3,
+   "make_ahead": "Best cut just before serving so the peaches stay firm; mix the honey and lime juice up to 1 day ahead",
+   "ingredients": [
+    {
+     "q": 4,
+     "u": "",
+     "item": "ripe peaches",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "honey",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lime",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "small bunch mint",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "pinch flaky salt",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cut the peaches into wedges and arrange on a plate.",
+     "min": 6
+    },
+    {
+     "text": "Warm the honey with lime juice and drizzle over.",
+     "min": 3
+    },
+    {
+     "text": "Scatter with torn mint and a pinch of flaky salt.",
+     "min": 4
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Erewhon canteen sloppy joes",
+   "course": "m",
+   "prep_min": 10,
+   "cook_min": 18,
+   "make_ahead": "Make the filling up to 2 days ahead",
+   "ingredients": [
+    {
+     "q": 600,
+     "u": "g",
+     "item": "beef mince",
+     "aisle": "Meat"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "brown onion, diced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "green capsicum, diced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 250,
+     "u": "ml",
+     "item": "tomato sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "brown sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "Worcestershire sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "yellow mustard",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 6,
+     "u": "",
+     "item": "soft burger buns",
+     "aisle": "Bakery"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Brown the mince with the onion and capsicum.",
+     "min": 10
+    },
+    {
+     "text": "Stir in the tomato sauce, sugar, Worcestershire and mustard and simmer until thick. Season.",
+     "min": 15
+    },
+    {
+     "text": "Toast the buns lightly and pile the beef in.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": true
+  },
+  {
+   "n": "Peach cobbler",
+   "course": "w",
+   "prep_min": 20,
+   "cook_min": 35,
+   "make_ahead": "Toss the peaches in the dish and rub the butter into the flour up to 4 hours ahead, covered in the fridge; add the buttermilk, top and bake on the night",
+   "ingredients": [
+    {
+     "q": 6,
+     "u": "",
+     "item": "peaches",
+     "aisle": "Produce"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "lemon juice",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "ground cinnamon",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "butter, cold",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "self-raising flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "ml",
+     "item": "buttermilk",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 190C. Toss the sliced peaches with the sugar, lemon juice and cinnamon in a baking dish.",
+     "min": 12
+    },
+    {
+     "text": "Rub the butter into the flour and stir in the buttermilk.",
+     "min": 8
+    },
+    {
+     "text": "Drop spoonfuls over the fruit and bake.",
+     "min": 35
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Peach Bellini",
+   "course": "d",
+   "prep_min": 10,
+   "cook_min": 0,
+   "make_ahead": "Blend and strain the peach puree up to 1 day ahead in the fridge; top with chilled prosecco just before serving",
+   "ingredients": [
+    {
+     "q": 3,
+     "u": "",
+     "item": "ripe peaches",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "lemon juice",
+     "aisle": "Produce"
+    },
+    {
+     "q": 350,
+     "u": "ml",
+     "item": "prosecco, chilled",
+     "aisle": "Bottle shop"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Blend the peaches with the sugar and lemon juice until smooth and strain.",
+     "min": 7
+    },
+    {
+     "text": "Put purée in each flute.",
+     "min": 1
+    },
+    {
+     "text": "Top slowly with prosecco and stir once.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Peach sparkler",
+     "prep_min": 10,
+     "cook_min": 0,
+     "make_ahead": "Blend and strain the peach puree up to 1 day ahead in the fridge; top with the chilled sparkling wine at the table",
+     "ingredients": [
+      {
+       "q": 3,
+       "u": "",
+       "item": "ripe peaches",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "caster sugar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "lemon juice",
+       "aisle": "Produce"
+      },
+      {
+       "q": 350,
+       "u": "ml",
+       "item": "alcohol-free sparkling wine, chilled",
+       "aisle": "Drinks"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Blend the peaches with the sugar and lemon juice until smooth and strain.",
+       "min": 7
+      },
+      {
+       "text": "Put purée in each flute.",
+       "min": 1
+      },
+      {
+       "text": "Top slowly with the sparkling wine and stir once.",
+       "min": 2
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

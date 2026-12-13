@@ -1,0 +1,582 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Deetz dinner shrimp cocktail",
+   "course": "s",
+   "prep_min": 20,
+   "cook_min": 0,
+   "make_ahead": "Sauce up to 2 days, prawns poached up to 1 day ahead",
+   "ingredients": [
+    {
+     "q": 500,
+     "u": "g",
+     "item": "peeled green prawns",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "iceberg lettuce",
+     "aisle": "Produce"
+    },
+    {
+     "q": 120,
+     "u": "g",
+     "item": "mayonnaise",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "tomato sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "horseradish",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon, squeezed",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "hot sauce",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Poach the prawns in salted simmering water for 2 minutes until just cooked.",
+     "min": 3
+    },
+    {
+     "text": "Chill in iced water, then drain well.",
+     "min": 5
+    },
+    {
+     "text": "Mix the mayonnaise, tomato sauce, horseradish, lemon and hot sauce.",
+     "min": 5
+    },
+    {
+     "text": "Shred half the lettuce into four glasses, pile in the prawns and spoon the sauce over.",
+     "min": 7
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Banana Boat hearts of palm cocktail",
+     "prep_min": 20,
+     "cook_min": 0,
+     "make_ahead": "Sauce up to 2 days ahead",
+     "ingredients": [
+      {
+       "q": 800,
+       "u": "g",
+       "item": "tinned hearts of palm (2 tins)",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "iceberg lettuce",
+       "aisle": "Produce"
+      },
+      {
+       "q": 120,
+       "u": "g",
+       "item": "mayonnaise",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "tomato sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "horseradish",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "lemon, squeezed",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "hot sauce",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Drain the hearts of palm and cut into thick chunks.",
+       "min": 3
+      },
+      {
+       "text": "Chill in iced water, then drain well.",
+       "min": 5
+      },
+      {
+       "text": "Mix the mayonnaise, tomato sauce, horseradish, lemon and hot sauce.",
+       "min": 5
+      },
+      {
+       "text": "Shred half the lettuce into four glasses, pile in the hearts of palm and spoon the sauce over.",
+       "min": 7
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Model town cheese bites",
+   "course": "s",
+   "prep_min": 25,
+   "cook_min": 0,
+   "make_ahead": "Up to 4 hours ahead, covered in the fridge",
+   "ingredients": [
+    {
+     "q": 120,
+     "u": "g",
+     "item": "cheddar",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 120,
+     "u": "g",
+     "item": "gouda",
+     "aisle": "Deli"
+    },
+    {
+     "q": 120,
+     "u": "g",
+     "item": "pepper jack",
+     "aisle": "Deli"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "cherry tomatoes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "cornichons",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cut the cheddar, gouda and pepper jack into cubes.",
+     "min": 10
+    },
+    {
+     "text": "Stack the cubes into tiny houses on a long board.",
+     "min": 10
+    },
+    {
+     "text": "Thread the tomatoes and cornichons onto toothpicks as trees and stand them between the houses, like Adam's model town.",
+     "min": 5
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Dinner party lobster",
+   "course": "m",
+   "prep_min": 30,
+   "cook_min": 10,
+   "make_ahead": "Butter up to 2 days ahead",
+   "ingredients": [
+    {
+     "q": 4,
+     "u": "",
+     "item": "lobster tails",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "soft butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "garlic cloves, crushed",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon, zested and juiced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "small bunch parsley, chopped",
+     "aisle": "Produce"
+    },
+    {
+     "q": 800,
+     "u": "g",
+     "item": "potatoes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1.5,
+     "u": "l",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "salad leaves",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Split the lobster tails lengthways. Mash the butter with the garlic, lemon zest and parsley and brush over the flesh.",
+     "min": 10
+    },
+    {
+     "text": "Cut the potatoes into shoestrings, rinse and dry well.",
+     "min": 10
+    },
+    {
+     "text": "Fry the potatoes in the vegetable oil in batches at 180C until crisp, drain and salt.",
+     "min": 10
+    },
+    {
+     "text": "Grill the lobster flesh side up until just opaque.",
+     "min": 6
+    },
+    {
+     "text": "Dress the salad leaves in lemon juice and serve with the lobster and chips.",
+     "min": 4
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Dinner party king oyster mushrooms",
+     "prep_min": 30,
+     "cook_min": 12,
+     "make_ahead": "Butter up to 2 days ahead",
+     "ingredients": [
+      {
+       "q": 600,
+       "u": "g",
+       "item": "king oyster mushrooms, halved lengthways",
+       "aisle": "Produce"
+      },
+      {
+       "q": 80,
+       "u": "g",
+       "item": "soft butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "garlic cloves, crushed",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "lemon, zested and juiced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "small bunch parsley, chopped",
+       "aisle": "Produce"
+      },
+      {
+       "q": 800,
+       "u": "g",
+       "item": "potatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1.5,
+       "u": "l",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "salad leaves",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Score the cut side of the mushrooms. Mash the butter with the garlic, lemon zest and parsley and brush over them.",
+       "min": 10
+      },
+      {
+       "text": "Cut the potatoes into shoestrings, rinse and dry well.",
+       "min": 10
+      },
+      {
+       "text": "Fry the potatoes in the oil in batches at 180C until crisp, drain and salt.",
+       "min": 10
+      },
+      {
+       "text": "Grill the mushrooms for about 4 minutes a side until golden and tender.",
+       "min": 8
+      },
+      {
+       "text": "Dress the salad leaves in lemon juice and serve with the mushrooms and chips.",
+       "min": 4
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Striped suit cake",
+   "course": "w",
+   "prep_min": 35,
+   "cook_min": 80,
+   "make_ahead": "Up to 2 days, airtight tin",
+   "ingredients": [
+    {
+     "q": 200,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "self-raising flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 80,
+     "u": "ml",
+     "item": "full cream milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "cocoa powder",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "white chocolate",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 60,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "dark chocolate",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Beat the butter and sugar until pale, add the eggs one at a time and fold in the flour and milk.",
+     "min": 15
+    },
+    {
+     "text": "Stir the cocoa into half the batter.",
+     "min": 5
+    },
+    {
+     "text": "Pipe or spoon alternating stripes into a lined loaf tin.",
+     "min": 5
+    },
+    {
+     "text": "Bake at 170C until a skewer comes out clean.",
+     "min": 50
+    },
+    {
+     "text": "Cool the cake in the tin.",
+     "min": 20
+    },
+    {
+     "text": "Melt the white chocolate with the cream and pour over the cake. Pipe stripes with the melted dark chocolate.",
+     "min": 5
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Banana daiquiri",
+   "course": "d",
+   "prep_min": 10,
+   "cook_min": 15,
+   "make_ahead": "Syrup up to 1 week ahead",
+   "ingredients": [
+    {
+     "q": 60,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 60,
+     "u": "ml",
+     "item": "hot water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 180,
+     "u": "ml",
+     "item": "white rum",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "limes, juiced to give 80ml",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "ripe bananas",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Dissolve the sugar in the hot water.",
+     "min": 5
+    },
+    {
+     "text": "Cool the syrup for 10 minutes.",
+     "min": 10
+    },
+    {
+     "text": "Blend the rum, lime juice, syrup, bananas and ice until smooth and pour into chilled glasses.",
+     "min": 5
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Banana and lime slush",
+     "prep_min": 10,
+     "cook_min": 10,
+     "make_ahead": "Syrup up to 1 week ahead",
+     "ingredients": [
+      {
+       "q": 60,
+       "u": "g",
+       "item": "caster sugar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 60,
+       "u": "ml",
+       "item": "hot water",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 120,
+       "u": "ml",
+       "item": "coconut water",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "limes, juiced to give 80ml",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "ripe bananas",
+       "aisle": "Produce"
+      },
+      {
+       "q": 0.25,
+       "u": "tsp",
+       "item": "vanilla extract",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "ice",
+       "aisle": "Frozen"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Dissolve the sugar in the hot water.",
+       "min": 5
+      },
+      {
+       "text": "Cool the syrup for 10 minutes.",
+       "min": 10
+      },
+      {
+       "text": "Blend the coconut water, lime juice, syrup, bananas, vanilla and ice until smooth and pour into chilled glasses.",
+       "min": 5
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

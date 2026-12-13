@@ -1,0 +1,515 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Palmera City street corn",
+   "course": "s",
+   "prep_min": 10,
+   "cook_min": 15,
+   "make_ahead": "Mix the lime mayonnaise and crumble the feta up to 1 day ahead, keep chilled; grill the corn on the night",
+   "ingredients": [
+    {
+     "q": 4,
+     "u": "",
+     "item": "corn cobs",
+     "aisle": "Produce"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "mayonnaise",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "limes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "feta",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "chilli flakes",
+     "aisle": "Spices"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the mayonnaise with some lime juice and crumble the feta.",
+     "min": 5
+    },
+    {
+     "text": "Grill the corn over high heat until charred all over.",
+     "min": 15
+    },
+    {
+     "text": "Brush with the lime mayonnaise, roll in feta and sprinkle with chilli flakes.",
+     "min": 4
+    },
+    {
+     "text": "Serve hot with lime wedges.",
+     "min": 1
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Milagro's chunky guacamole and totopos",
+   "course": "s",
+   "prep_min": 15,
+   "cook_min": 12,
+   "make_ahead": "Bake the totopos up to 1 day ahead and keep them airtight; make the guacamole just before serving",
+   "ingredients": [
+    {
+     "q": 4,
+     "u": "",
+     "item": "ripe avocados",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "limes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 0.5,
+     "u": "",
+     "item": "white onion, finely diced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "tomatoes, diced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "jalapeño, finely chopped",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch coriander",
+     "aisle": "Produce"
+    },
+    {
+     "q": 12,
+     "u": "",
+     "item": "corn tortillas",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "Tajín or chilli salt",
+     "aisle": "Spices"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 200°C. Cut the tortillas into wedges, toss in the oil and bake 10 to 12 minutes until crisp. Dust with the Tajín.",
+     "min": 14
+    },
+    {
+     "text": "Roughly mash the avocados with the lime juice and a pinch of salt, leaving big chunks.",
+     "min": 4
+    },
+    {
+     "text": "Fold through the onion, tomato, jalapeño and chopped coriander.",
+     "min": 4
+    },
+    {
+     "text": "Pile into a bowl and serve with the warm totopos.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Reyes family pozole rojo",
+   "course": "m",
+   "prep_min": 18,
+   "cook_min": 150,
+   "make_ahead": "Make the pozole up to 3 days ahead, keep chilled and reheat; shred the cabbage and slice the radishes on the night",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "pork shoulder, cut into pieces",
+     "aisle": "Meat"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "brown onion",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "garlic cloves",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "l",
+     "item": "water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "dried guajillo chillies",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 800,
+     "u": "g",
+     "item": "tinned hominy",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 0.25,
+     "u": "",
+     "item": "cabbage",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "radishes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "dried oregano",
+     "aisle": "Spices"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "limes",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Soak the chillies in hot water. Halve the onion and peel the garlic.",
+     "min": 8
+    },
+    {
+     "text": "Simmer the pork with onion and garlic in the water.",
+     "min": 120
+    },
+    {
+     "text": "Blend the chillies with garlic, stir in with the hominy and simmer.",
+     "min": 30
+    },
+    {
+     "text": "Shred the cabbage and slice the radishes.",
+     "min": 8
+    },
+    {
+     "text": "Serve topped with cabbage, radish, oregano and lime.",
+     "min": 2
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Nana's pozole rojo with mushrooms",
+     "prep_min": 18,
+     "cook_min": 65,
+     "make_ahead": "Make the mushroom pozole up to 3 days ahead, keep chilled and reheat; shred the cabbage and slice the radishes on the night",
+     "ingredients": [
+      {
+       "q": 500,
+       "u": "g",
+       "item": "oyster mushrooms, torn",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "brown onion",
+       "aisle": "Produce"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "garlic cloves",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1.5,
+       "u": "l",
+       "item": "vegetable stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "dried guajillo chillies",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 800,
+       "u": "g",
+       "item": "tinned hominy",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 0.25,
+       "u": "",
+       "item": "cabbage",
+       "aisle": "Produce"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "radishes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "dried oregano",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "limes",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Soak the chillies in hot water. Halve the onion and peel the garlic.",
+       "min": 8
+      },
+      {
+       "text": "Simmer the stock with the onion and half the garlic.",
+       "min": 25
+      },
+      {
+       "text": "Fry the mushrooms in the oil until browned at the edges.",
+       "min": 10
+      },
+      {
+       "text": "Blend the chillies with the rest of the garlic, stir into the pot with the mushrooms and hominy and simmer.",
+       "min": 30
+      },
+      {
+       "text": "Shred the cabbage and slice the radishes.",
+       "min": 8
+      },
+      {
+       "text": "Serve topped with cabbage, radish, oregano and lime.",
+       "min": 2
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Pan dulce sweet buns",
+   "course": "w",
+   "prep_min": 35,
+   "cook_min": 110,
+   "make_ahead": "Up to 2 days, airtight",
+   "ingredients": [
+    {
+     "q": 500,
+     "u": "g",
+     "item": "plain flour, for the dough",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 7,
+     "u": "g",
+     "item": "dried yeast",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "caster sugar, for the dough",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "butter, for the dough",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 200,
+     "u": "ml",
+     "item": "warm milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "butter, for the topping",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "plain flour, for the topping",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "caster sugar, for the topping",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "cocoa",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the flour, yeast, sugar, eggs, butter and warm milk for the dough and knead until soft.",
+     "min": 15
+    },
+    {
+     "text": "Prove the dough.",
+     "min": 60
+    },
+    {
+     "text": "Shape into buns.",
+     "min": 10
+    },
+    {
+     "text": "Mix the butter, flour and sugar for the topping with the cocoa into a paste, press a round on each bun and score the top.",
+     "min": 10
+    },
+    {
+     "text": "Prove the buns again.",
+     "min": 30
+    },
+    {
+     "text": "Bake at 180C.",
+     "min": 20
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Cinnamon rice horchata",
+   "course": "d",
+   "prep_min": 13,
+   "cook_min": 600,
+   "make_ahead": "Up to 2 days, keep chilled",
+   "ingredients": [
+    {
+     "q": 200,
+     "u": "g",
+     "item": "long grain rice",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "cinnamon sticks",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "l",
+     "item": "water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 250,
+     "u": "ml",
+     "item": "full cream milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "pinch ground cinnamon",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bag ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Soak the rice and cinnamon sticks in the water overnight.",
+     "min": 480
+    },
+    {
+     "text": "Soak.",
+     "min": 480
+    },
+    {
+     "text": "Blend until smooth and strain through a fine cloth.",
+     "min": 8
+    },
+    {
+     "text": "Stir in the sugar and milk and chill.",
+     "min": 120
+    },
+    {
+     "text": "Pour over ice and top with ground cinnamon.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  }
+ ]
+}

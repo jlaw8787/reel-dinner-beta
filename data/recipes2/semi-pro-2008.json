@@ -1,0 +1,817 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Flint coney dogs",
+   "course": "s",
+   "prep_min": 8,
+   "cook_min": 20,
+   "make_ahead": "Cook the coney sauce up to 3 days ahead in the fridge; reheat it, grill the frankfurts and fill the buns to serve",
+   "ingredients": [
+    {
+     "q": 300,
+     "u": "g",
+     "item": "beef mince",
+     "aisle": "Meat"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "jar chilli powder",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "jar ground cumin",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "jar smoked paprika",
+     "aisle": "Spices"
+    },
+    {
+     "q": 8,
+     "u": "",
+     "item": "frankfurts",
+     "aisle": "Deli"
+    },
+    {
+     "q": 8,
+     "u": "",
+     "item": "hot dog buns",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "jar American mustard",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "onion",
+     "aisle": "Produce"
+    },
+    {
+     "q": 60,
+     "u": "ml",
+     "item": "water",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Brown the beef mince until very fine and dry, then add the chilli powder, the cumin, the paprika and the water and cook 10 minutes.",
+     "min": 15
+    },
+    {
+     "text": "Grill the frankfurts and put in the hot dog buns with mustard, the coney sauce and diced onion.",
+     "min": 13
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Flint coney dogs (vegetarian)",
+     "prep_min": 8,
+     "cook_min": 20,
+     "make_ahead": "Cook the plant-based coney sauce up to 3 days ahead in the fridge; reheat it, grill the frankfurts and fill the buns to serve",
+     "ingredients": [
+      {
+       "q": 300,
+       "u": "g",
+       "item": "plant-based mince",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "jar chilli powder",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "jar ground cumin",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "jar smoked paprika",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 8,
+       "u": "",
+       "item": "vegetarian frankfurts",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 8,
+       "u": "",
+       "item": "hot dog buns",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "jar American mustard",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "onion",
+       "aisle": "Produce"
+      },
+      {
+       "q": 60,
+       "u": "ml",
+       "item": "water",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Brown the plant-based mince, breaking it up very fine, then add 1 teaspoon each of the chilli powder, cumin and paprika and the water and cook 10 minutes.",
+       "min": 15
+      },
+      {
+       "text": "Grill the vegetarian frankfurts and put in the hot dog buns with mustard, the coney sauce and diced onion.",
+       "min": 13
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Coconut shrimp",
+   "course": "s",
+   "prep_min": 21,
+   "cook_min": 10,
+   "make_ahead": "Make the mango sauce up to 2 days ahead in the fridge and crumb the prawns up to 4 hours ahead; fry to serve",
+   "ingredients": [
+    {
+     "q": 600,
+     "u": "g",
+     "item": "green king prawns",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "desiccated coconut",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "panko crumbs",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "l",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "mango",
+     "aisle": "Produce"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "sweet chilli sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lime",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "red chilli",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Peel the green king prawns, leaving tails on.",
+     "min": 7
+    },
+    {
+     "text": "Dust in the plain flour, dip in the beaten eggs, then press into the desiccated coconut mixed with the panko.",
+     "min": 7
+    },
+    {
+     "text": "Fry in oil at 180C for 2 minutes until golden and drain.",
+     "min": 7
+    },
+    {
+     "text": "Simmer the flesh of the mango with the sweet chilli sauce, the juice of the lime and the chopped red chilli for 3 minutes, then blitz smooth.",
+     "min": 9
+    },
+    {
+     "text": "Serve the prawns hot with the sauce.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Flint Tropics coconut cauliflower bites",
+     "prep_min": 23,
+     "cook_min": 12,
+     "make_ahead": "Make the mango sauce up to 2 days ahead in the fridge and crumb the cauliflower up to 4 hours ahead; fry to serve",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "",
+       "item": "medium cauliflower",
+       "aisle": "Produce"
+      },
+      {
+       "q": 50,
+       "u": "g",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "eggs",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 60,
+       "u": "g",
+       "item": "desiccated coconut",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 60,
+       "u": "g",
+       "item": "panko crumbs",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "l",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "mango",
+       "aisle": "Produce"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "sweet chilli sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "lime",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "red chilli",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Cut the cauliflower into bite-size florets.",
+       "min": 6
+      },
+      {
+       "text": "Dust in the plain flour, dip in the beaten eggs, then press into the desiccated coconut mixed with the panko.",
+       "min": 7
+      },
+      {
+       "text": "Fry in the oil at 180C for 4 minutes until golden and tender, then drain.",
+       "min": 9
+      },
+      {
+       "text": "Simmer the flesh of the mango with the sweet chilli sauce, the juice of the lime and the chopped red chilli for 3 minutes, then blitz smooth.",
+       "min": 9
+      },
+      {
+       "text": "Serve the cauliflower hot with the sauce.",
+       "min": 4
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Jackie Moon's barbecue pork ribs",
+   "course": "m",
+   "prep_min": 15,
+   "cook_min": 130,
+   "make_ahead": "Rub and wrap the ribs up to 1 day ahead in the fridge; bake low and slow, then glaze and grill to serve",
+   "ingredients": [
+    {
+     "q": 1.5,
+     "u": "kg",
+     "item": "pork ribs",
+     "aisle": "Meat"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "jar smoked paprika",
+     "aisle": "Spices"
+    },
+    {
+     "q": 250,
+     "u": "ml",
+     "item": "barbecue sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "corn cobs",
+     "aisle": "Produce"
+    },
+    {
+     "q": 30,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bag coleslaw mix",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "tbsp",
+     "item": "mayonnaise",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rub the pork ribs with salt, pepper and smoked paprika, wrap in foil and bake at 160C for 2 hours.",
+     "min": 135
+    },
+    {
+     "text": "Unwrap, brush with the barbecue sauce and grill until sticky.",
+     "min": 5
+    },
+    {
+     "text": "Boil the corn cobs and toss in the butter. Serve with the ribs and the coleslaw mixed with mayonnaise.",
+     "min": 10
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Jackie Moon's barbecue mushroom ribs",
+     "prep_min": 15,
+     "cook_min": 43,
+     "make_ahead": "Rub the mushrooms with the oil and spices up to 4 hours ahead in the fridge; roast, glaze and grill to serve",
+     "ingredients": [
+      {
+       "q": 800,
+       "u": "g",
+       "item": "king oyster mushrooms",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "smoked paprika",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 250,
+       "u": "ml",
+       "item": "barbecue sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "corn cobs",
+       "aisle": "Produce"
+      },
+      {
+       "q": 30,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bag coleslaw mix",
+       "aisle": "Produce"
+      },
+      {
+       "q": 4,
+       "u": "tbsp",
+       "item": "mayonnaise",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Halve the king oyster mushrooms lengthways and score the cut sides. Rub with the oil, salt, pepper and smoked paprika.",
+       "min": 10
+      },
+      {
+       "text": "Roast at 200C until browned and tender.",
+       "min": 25
+      },
+      {
+       "text": "Brush with the barbecue sauce and grill until sticky.",
+       "min": 8
+      },
+      {
+       "text": "Boil the corn cobs and toss in the butter.",
+       "min": 10
+      },
+      {
+       "text": "Serve with the buttered corn and the coleslaw mixed with mayonnaise.",
+       "min": 5
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Let's get Tropical teriyaki chicken skewers",
+   "course": "m",
+   "prep_min": 25,
+   "cook_min": 15,
+   "make_ahead": "Thread and marinate the skewers up to 1 day ahead in the fridge; grill on the night",
+   "ingredients": [
+    {
+     "q": 700,
+     "u": "g",
+     "item": "chicken thigh fillets, cubed",
+     "aisle": "Meat"
+    },
+    {
+     "q": 0.5,
+     "u": "",
+     "item": "pineapple, cut in chunks",
+     "aisle": "Produce"
+    },
+    {
+     "q": 100,
+     "u": "ml",
+     "item": "teriyaki sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "sesame seeds",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "spring onions, sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "jasmine rice",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 8,
+     "u": "",
+     "item": "skewers",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Thread the chicken and pineapple onto skewers and coat in half the teriyaki.",
+     "min": 15
+    },
+    {
+     "text": "Rinse the rice and simmer it, covered, until the water is gone. Rest it with the lid on.",
+     "min": 15
+    },
+    {
+     "text": "Grill the skewers, turning and brushing with the rest of the teriyaki, until charred and cooked through.",
+     "min": 12
+    },
+    {
+     "text": "Serve on the rice with sesame and spring onion.",
+     "min": 2
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Let's get Tropical teriyaki halloumi skewers",
+     "prep_min": 20,
+     "cook_min": 10,
+     "make_ahead": "Thread the skewers up to 1 day ahead; grill on the night",
+     "ingredients": [
+      {
+       "q": 500,
+       "u": "g",
+       "item": "haloumi, cubed",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 0.5,
+       "u": "",
+       "item": "pineapple, cut in chunks",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "red capsicum, cut in squares",
+       "aisle": "Produce"
+      },
+      {
+       "q": 100,
+       "u": "ml",
+       "item": "teriyaki sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "sesame seeds",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "spring onions, sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 300,
+       "u": "g",
+       "item": "jasmine rice",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 8,
+       "u": "",
+       "item": "skewers",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Thread the haloumi, pineapple and capsicum onto skewers.",
+       "min": 12
+      },
+      {
+       "text": "Rinse the rice and simmer it, covered, until the water is gone.",
+       "min": 15
+      },
+      {
+       "text": "Grill the skewers, brushing with teriyaki, until charred. Serve on the rice with sesame and spring onion.",
+       "min": 8
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Seventies orange and cream cake",
+   "course": "w",
+   "prep_min": 40,
+   "cook_min": 55,
+   "make_ahead": "Bake and cool the cakes up to 1 day ahead, airtight; whip the mascarpone cream and fill and top on the day",
+   "ingredients": [
+    {
+     "q": 200,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "oranges",
+     "aisle": "Produce"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "self-raising flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "mascarpone",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 200,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 120,
+     "u": "g",
+     "item": "icing sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "vanilla extract, to taste",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 180C.",
+     "min": 8
+    },
+    {
+     "text": "Beat the butter and the caster sugar, add the eggs one at a time and the zest of the oranges, then fold in the self-raising flour and the orange juice.",
+     "min": 8
+    },
+    {
+     "text": "Divide between two lined 20cm tins and bake 25 minutes.",
+     "min": 63
+    },
+    {
+     "text": "Cool.",
+     "min": 1
+    },
+    {
+     "text": "Whip the mascarpone, the cream, the icing sugar and the vanilla.",
+     "min": 8
+    },
+    {
+     "text": "Sandwich and top the cakes with the cream and drizzle over the icing sugar mixed with the orange juice.",
+     "min": 8
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Coffee Black's White Russian",
+   "course": "d",
+   "prep_min": 5,
+   "cook_min": 0,
+   "make_ahead": "Chill the vodka and coffee liqueur up to 1 day ahead; pour to order",
+   "ingredients": [
+    {
+     "q": 160,
+     "u": "ml",
+     "item": "vodka",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 80,
+     "u": "ml",
+     "item": "coffee liqueur",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 120,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "tray ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Fill short glasses with ice.",
+     "min": 1
+    },
+    {
+     "text": "Pour in the vodka and coffee liqueur.",
+     "min": 1
+    },
+    {
+     "text": "Float the cream on top and stir gently.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Tropics iced coffee and cream",
+     "prep_min": 5,
+     "cook_min": 25,
+     "make_ahead": "Brew and chill the coffee up to 1 day ahead; pour to order",
+     "ingredients": [
+      {
+       "q": 400,
+       "u": "ml",
+       "item": "strong black coffee, chilled",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 40,
+       "u": "ml",
+       "item": "sugar syrup",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 120,
+       "u": "ml",
+       "item": "thickened cream",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "tray ice",
+       "aisle": "Frozen"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Brew strong coffee and chill.",
+       "min": 10
+      },
+      {
+       "text": "Pour over ice with sugar syrup and float cream on top.",
+       "min": 2
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

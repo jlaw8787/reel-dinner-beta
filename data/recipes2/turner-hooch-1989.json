@@ -1,0 +1,401 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Factory stakeout cheese crisps",
+   "course": "s",
+   "prep_min": 15,
+   "cook_min": 12,
+   "make_ahead": "Grate the cheese up to 2 days ahead and keep chilled; bake just before serving so the crisps stay crisp",
+   "ingredients": [
+    {
+     "q": 250,
+     "u": "g",
+     "item": "Monterey Jack cheese, grated",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "pinch chilli flakes",
+     "aisle": "Spices"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "salsa",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 200C and line two trays.",
+     "min": 5
+    },
+    {
+     "text": "Make small piles of cheese on the trays and sprinkle with chilli flakes.",
+     "min": 8
+    },
+    {
+     "text": "Bake until lacy and golden.",
+     "min": 7
+    },
+    {
+     "text": "Cool on the tray until crisp and serve with salsa.",
+     "min": 5
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Dog bone crackers",
+   "course": "s",
+   "prep_min": 25,
+   "cook_min": 27,
+   "make_ahead": "Up to 3 days, airtight",
+   "ingredients": [
+    {
+     "q": 80,
+     "u": "g",
+     "item": "cold butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "parmesan, grated",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "egg",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rub the butter into the flour, then mix in the parmesan and egg into a dough.",
+     "min": 8
+    },
+    {
+     "text": "Roll thin and cut into bone shapes.",
+     "min": 15
+    },
+    {
+     "text": "Bake at 180C until golden.",
+     "min": 12
+    },
+    {
+     "text": "Cool on a rack.",
+     "min": 15
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Steak, and the bone for Hooch",
+   "course": "m",
+   "prep_min": 20,
+   "cook_min": 55,
+   "make_ahead": "Mash the garlic butter up to 3 days ahead and keep chilled; roast the potatoes and cook the steaks on the night",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "potatoes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "olive oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "T-bone steaks",
+     "aisle": "Meat"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "butter, softened",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "garlic cloves",
+     "aisle": "Produce"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "green beans",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Halve the potatoes, toss in oil and roast at 220C.",
+     "min": 50
+    },
+    {
+     "text": "Mash the butter with crushed garlic.",
+     "min": 3
+    },
+    {
+     "text": "Sear the T-bones hard in a hot pan.",
+     "min": 8
+    },
+    {
+     "text": "Finish in a 200C oven, then rest.",
+     "min": 6
+    },
+    {
+     "text": "Steam the beans, top the steaks with garlic butter and save a bone for the dog.",
+     "min": 8
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Turner's garlic butter cauliflower steak",
+     "prep_min": 20,
+     "cook_min": 64,
+     "make_ahead": "Cut the cauliflower steaks and mash the garlic butter up to 1 day ahead and keep chilled; roast, sear and steam on the night",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "potatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "large cauliflowers",
+       "aisle": "Produce"
+      },
+      {
+       "q": 60,
+       "u": "g",
+       "item": "butter, softened",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "garlic cloves",
+       "aisle": "Produce"
+      },
+      {
+       "q": 300,
+       "u": "g",
+       "item": "green beans",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Halve the potatoes, toss in most of the oil and roast at 220C.",
+       "min": 50
+      },
+      {
+       "text": "Mash the butter with crushed garlic.",
+       "min": 3
+      },
+      {
+       "text": "Cut two thick steaks from the middle of each cauliflower and sear hard in the rest of the oil.",
+       "min": 8
+      },
+      {
+       "text": "Finish the cauliflower in the oven with the potatoes until tender.",
+       "min": 15
+      },
+      {
+       "text": "Steam the beans and top the cauliflower steaks with garlic butter.",
+       "min": 8
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Caramel shortbread sundaes",
+   "course": "w",
+   "prep_min": 10,
+   "cook_min": 30,
+   "make_ahead": "Caramel up to 1 week, chilled",
+   "ingredients": [
+    {
+     "q": 100,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "ml",
+     "item": "cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "pinch salt",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 8,
+     "u": "",
+     "item": "scoops vanilla ice cream",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 200,
+     "u": "ml",
+     "item": "thickened cream, whipped",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "pieces shortbread",
+     "aisle": "Bakery"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cook the sugar to amber.",
+     "min": 8
+    },
+    {
+     "text": "Whisk in the cream and salt, then cool.",
+     "min": 20
+    },
+    {
+     "text": "Whip the thickened cream.",
+     "min": 4
+    },
+    {
+     "text": "Scoop ice cream into cups and top with whipped cream, crushed shortbread and a drizzle of caramel.",
+     "min": 6
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Turner's tidy blood orange fizz",
+   "course": "d",
+   "prep_min": 10,
+   "cook_min": 30,
+   "make_ahead": "Squeeze and chill the juice up to 1 day ahead; pour and top with sparkling apple juice just before serving",
+   "ingredients": [
+    {
+     "q": 4,
+     "u": "",
+     "item": "blood oranges",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "oranges",
+     "aisle": "Produce"
+    },
+    {
+     "q": 360,
+     "u": "ml",
+     "item": "sparkling apple juice, cold",
+     "aisle": "Bottle shop"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Squeeze the oranges and strain the juice into a jug.",
+     "min": 8
+    },
+    {
+     "text": "Chill the juice.",
+     "min": 30
+    },
+    {
+     "text": "Pour juice into chilled flutes, tilting the glass, then top slowly with sparkling apple juice.",
+     "min": 3
+    },
+    {
+     "text": "Garnish with a thin twist of orange peel.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Turner's tidy blood orange fizz",
+     "prep_min": 13,
+     "cook_min": 30,
+     "make_ahead": "Squeeze and chill the juice up to 1 day ahead; pour and top with sparkling apple juice just before serving",
+     "ingredients": [
+      {
+       "q": 4,
+       "u": "",
+       "item": "blood oranges",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "oranges",
+       "aisle": "Produce"
+      },
+      {
+       "q": 360,
+       "u": "ml",
+       "item": "sparkling apple juice, cold",
+       "aisle": "Drinks"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Squeeze the oranges and strain the juice into a jug.",
+       "min": 8
+      },
+      {
+       "text": "Chill the juice.",
+       "min": 30
+      },
+      {
+       "text": "Pour juice into chilled flutes, tilting the glass, then top slowly with sparkling apple juice.",
+       "min": 3
+      },
+      {
+       "text": "Garnish with a thin twist of orange peel.",
+       "min": 2
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

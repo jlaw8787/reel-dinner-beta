@@ -1,0 +1,785 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Mansion ploughman's board",
+   "course": "s",
+   "prep_min": 3,
+   "cook_min": 0,
+   "make_ahead": "Lay out the cheddar, ham, pickled onions and chutney up to 4 hours ahead, covered in the fridge; slice the apple and add the bread just before serving",
+   "ingredients": [
+    {
+     "q": 250,
+     "u": "g",
+     "item": "aged cheddar",
+     "aisle": "Deli"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "leg ham, sliced",
+     "aisle": "Meat"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "jar of pickled onions",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "tbsp",
+     "item": "tomato chutney",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "green apple, sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "crusty loaf",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Lay out the cheddar, ham, pickled onions, chutney and apple on a board.",
+     "min": 3
+    },
+    {
+     "text": "Add thick slices of crusty bread and a dish of butter.",
+     "min": 0
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Oxford pub ploughman's (vegetarian)",
+     "prep_min": 3,
+     "cook_min": 12,
+     "make_ahead": "Boil, peel and halve the eggs up to 1 day ahead in the fridge; lay out the board up to 4 hours ahead and slice the apple and add the bread just before serving",
+     "ingredients": [
+      {
+       "q": 250,
+       "u": "g",
+       "item": "aged cheddar",
+       "aisle": "Deli"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "eggs",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "jar of pickled onions",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "tbsp",
+       "item": "tomato chutney",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "green apple, sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "crusty loaf",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 50,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Boil the eggs for 9 minutes, cool in cold water, peel and halve.",
+       "min": 12
+      },
+      {
+       "text": "Lay out the cheddar, eggs, pickled onions, chutney and apple on a board.",
+       "min": 3
+      },
+      {
+       "text": "Add thick slices of crusty bread and a dish of butter.",
+       "min": 0
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Ham and béchamel croquettes",
+   "course": "s",
+   "prep_min": 123,
+   "cook_min": 30,
+   "make_ahead": "Up to 1 day uncrumbed, chilled",
+   "ingredients": [
+    {
+     "q": 60,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 500,
+     "u": "ml",
+     "item": "full cream milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "leg ham, chopped",
+     "aisle": "Meat"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "eggs, beaten",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "panko breadcrumbs",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "l",
+     "item": "vegetable oil for frying",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Melt the butter, stir in the flour and whisk in the milk until very thick.",
+     "min": 10
+    },
+    {
+     "text": "Add the ham and spread out to cool.",
+     "min": 5
+    },
+    {
+     "text": "Chill overnight or at least a few hours until firm.",
+     "min": 480
+    },
+    {
+     "text": "Shape into logs and crumb in egg and panko.",
+     "min": 10
+    },
+    {
+     "text": "Fry in the oil until golden.",
+     "min": 8
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Mushroom and béchamel croquettes",
+     "prep_min": 125,
+     "cook_min": 36,
+     "make_ahead": "Up to 1 day uncrumbed, chilled",
+     "ingredients": [
+      {
+       "q": 250,
+       "u": "g",
+       "item": "mushrooms, finely chopped",
+       "aisle": "Produce"
+      },
+      {
+       "q": 80,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 0.5,
+       "u": "tsp",
+       "item": "salt",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 80,
+       "u": "g",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 500,
+       "u": "ml",
+       "item": "full cream milk",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "eggs, beaten",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "panko breadcrumbs",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "l",
+       "item": "vegetable oil for frying",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Fry the mushrooms in 20g of the butter with the salt until dry and browned.",
+       "min": 8
+      },
+      {
+       "text": "Melt the rest of the butter, stir in the flour and whisk in the milk until very thick.",
+       "min": 10
+      },
+      {
+       "text": "Add the mushrooms and spread out to cool.",
+       "min": 5
+      },
+      {
+       "text": "Chill overnight or at least a few hours until firm.",
+       "min": 480
+      },
+      {
+       "text": "Shape into logs and crumb in egg and panko.",
+       "min": 10
+      },
+      {
+       "text": "Fry in the oil until golden.",
+       "min": 8
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Mansion pepper steak",
+   "course": "m",
+   "prep_min": 15,
+   "cook_min": 70,
+   "make_ahead": "Parboil the potatoes up to 1 day ahead and chill; roast them, sear the steaks and make the sauce on the night",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "potatoes, cut into chunks",
+     "aisle": "Produce"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "rib eye steaks, about 500g each",
+     "aisle": "Meat"
+    },
+    {
+     "q": 40,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "crushed peppercorns",
+     "aisle": "Spices"
+    },
+    {
+     "q": 60,
+     "u": "ml",
+     "item": "brandy",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 200,
+     "u": "ml",
+     "item": "cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 100,
+     "u": "ml",
+     "item": "beef stock",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Parboil the potatoes, then shake to rough up.",
+     "min": 17
+    },
+    {
+     "text": "Roast in hot oil at 220C until crisp.",
+     "min": 45
+    },
+    {
+     "text": "Season the steaks and sear in a very hot pan, basting with butter for the last minute.",
+     "min": 8
+    },
+    {
+     "text": "Rest the steaks.",
+     "min": 5
+    },
+    {
+     "text": "In the same pan add the peppercorns and brandy, then cream and stock, and simmer until thick.",
+     "min": 8
+    },
+    {
+     "text": "Slice and spoon the sauce over.",
+     "min": 2
+    }
+   ],
+   "veg": false,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Mansion pepper steak",
+     "prep_min": 15,
+     "cook_min": 70,
+     "make_ahead": "Parboil the potatoes up to 1 day ahead and chill; roast them, sear the steaks and make the sauce on the night",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "potatoes, cut into chunks",
+       "aisle": "Produce"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "rib eye steaks, about 500g each",
+       "aisle": "Meat"
+      },
+      {
+       "q": 40,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "crushed peppercorns",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "Worcestershire sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 200,
+       "u": "ml",
+       "item": "cream",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 100,
+       "u": "ml",
+       "item": "beef stock",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Parboil the potatoes, then shake to rough up.",
+       "min": 17
+      },
+      {
+       "text": "Roast in hot oil at 220C until crisp.",
+       "min": 45
+      },
+      {
+       "text": "Season the steaks and sear in a very hot pan, basting with butter for the last minute.",
+       "min": 8
+      },
+      {
+       "text": "Rest the steaks.",
+       "min": 5
+      },
+      {
+       "text": "In the same pan add the peppercorns and Worcestershire, then cream and stock, and simmer until thick.",
+       "min": 8
+      },
+      {
+       "text": "Slice and spoon the sauce over.",
+       "min": 2
+      }
+     ]
+    },
+    "veg": {
+     "n": "Hellfire Club pepper cauliflower steak",
+     "prep_min": 15,
+     "cook_min": 68,
+     "make_ahead": "Parboil the potatoes and cut the cauliflower steaks up to 1 day ahead in the fridge; roast, sear and make the sauce on the night",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "potatoes, cut into chunks",
+       "aisle": "Produce"
+      },
+      {
+       "q": 4,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "large cauliflowers",
+       "aisle": "Produce"
+      },
+      {
+       "q": 40,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "crushed peppercorns",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 60,
+       "u": "ml",
+       "item": "brandy",
+       "aisle": "Bottle shop"
+      },
+      {
+       "q": 200,
+       "u": "ml",
+       "item": "cream",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 100,
+       "u": "ml",
+       "item": "vegetable stock",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Parboil the potatoes, then shake to rough up.",
+       "min": 17
+      },
+      {
+       "text": "Roast in 3 tbsp of hot oil at 220C until crisp.",
+       "min": 45
+      },
+      {
+       "text": "Cut 2 thick steaks from the centre of each cauliflower, brush with the rest of the oil, season and roast on a second tray for 25 minutes.",
+       "min": 5
+      },
+      {
+       "text": "Sear the cauliflower steaks in a very hot pan, basting with butter, until charred.",
+       "min": 6
+      },
+      {
+       "text": "In the same pan add the peppercorns and brandy, then cream and stock, and simmer until thick.",
+       "min": 8
+      },
+      {
+       "text": "Spoon the sauce over the steaks.",
+       "min": 2
+      }
+     ],
+     "af": false
+    },
+    "veg_af": {
+     "n": "Hellfire Club pepper cauliflower steak (alcohol free)",
+     "prep_min": 15,
+     "cook_min": 68,
+     "make_ahead": "Parboil the potatoes and cut the cauliflower steaks up to 1 day ahead in the fridge; roast, sear and make the sauce on the night",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "potatoes, cut into chunks",
+       "aisle": "Produce"
+      },
+      {
+       "q": 4,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "large cauliflowers",
+       "aisle": "Produce"
+      },
+      {
+       "q": 40,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "crushed peppercorns",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 60,
+       "u": "ml",
+       "item": "apple juice",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "cider vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 200,
+       "u": "ml",
+       "item": "cream",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 100,
+       "u": "ml",
+       "item": "vegetable stock",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Parboil the potatoes, then shake to rough up.",
+       "min": 17
+      },
+      {
+       "text": "Roast in 3 tbsp of hot oil at 220C until crisp.",
+       "min": 45
+      },
+      {
+       "text": "Cut 2 thick steaks from the centre of each cauliflower, brush with the rest of the oil, season and roast on a second tray for 25 minutes.",
+       "min": 5
+      },
+      {
+       "text": "Sear the cauliflower steaks in a very hot pan, basting with butter, until charred.",
+       "min": 6
+      },
+      {
+       "text": "In the same pan add the peppercorns, apple juice and cider vinegar, then cream and stock, and simmer until thick.",
+       "min": 8
+      },
+      {
+       "text": "Spoon the sauce over the steaks.",
+       "min": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "n": "Chess game chocolate squares",
+   "course": "w",
+   "prep_min": 15,
+   "cook_min": 130,
+   "make_ahead": "Up to 3 days, keep chilled",
+   "ingredients": [
+    {
+     "q": 200,
+     "u": "g",
+     "item": "dark chocolate",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "white chocolate",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 395,
+     "u": "g",
+     "item": "condensed milk",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 40,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Melt the dark chocolate with half the condensed milk and half the butter and set in a lined tray.",
+     "min": 10
+    },
+    {
+     "text": "Repeat with the white chocolate and the rest in another tray.",
+     "min": 10
+    },
+    {
+     "text": "Set in the fridge.",
+     "min": 120
+    },
+    {
+     "text": "Cut into squares and arrange like a chess board.",
+     "min": 5
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Sixties gin martini with olives",
+   "course": "d",
+   "prep_min": 5,
+   "cook_min": 26,
+   "make_ahead": "Put the martini glasses in the freezer up to 1 day ahead; stir the gin and vermouth with ice and strain to order",
+   "ingredients": [
+    {
+     "q": 240,
+     "u": "ml",
+     "item": "gin",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 40,
+     "u": "ml",
+     "item": "dry vermouth",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 8,
+     "u": "",
+     "item": "green olives",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bag ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Put the martini glasses in the freezer.",
+     "min": 30
+    },
+    {
+     "text": "Fill a jug with ice, add gin and vermouth and stir steadily until very cold.",
+     "min": 1
+    },
+    {
+     "text": "Strain into the frozen glasses and add a toothpick with two olives to each.",
+     "min": 0
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Sixties dry verjuice with olives",
+     "prep_min": 5,
+     "cook_min": 26,
+     "make_ahead": "Put the martini glasses in the freezer up to 1 day ahead; stir the non-alcoholic gin and verjuice with ice and strain to order",
+     "ingredients": [
+      {
+       "q": 240,
+       "u": "ml",
+       "item": "non-alcoholic gin",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 30,
+       "u": "ml",
+       "item": "verjuice",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 8,
+       "u": "",
+       "item": "green olives",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bag ice",
+       "aisle": "Frozen"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Put the martini glasses in the freezer.",
+       "min": 30
+      },
+      {
+       "text": "Fill a jug with ice, add the non-alcoholic gin and verjuice and stir steadily until very cold.",
+       "min": 1
+      },
+      {
+       "text": "Strain into the frozen glasses and add a toothpick with two olives to each.",
+       "min": 0
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

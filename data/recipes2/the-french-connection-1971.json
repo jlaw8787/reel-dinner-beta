@@ -1,0 +1,706 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Frog One's bistro pâté",
+   "course": "s",
+   "prep_min": 20,
+   "cook_min": 240,
+   "make_ahead": "Up to 3 days, keep chilled",
+   "ingredients": [
+    {
+     "q": 400,
+     "u": "g",
+     "item": "chicken livers, trimmed",
+     "aisle": "Meat"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 30,
+     "u": "ml",
+     "item": "cognac",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "shallot, diced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "small bunch thyme",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "jar cornichons",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "baguette",
+     "aisle": "Bakery"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Soften the shallot in a little butter, then sear the livers until just pink.",
+     "min": 12
+    },
+    {
+     "text": "Add the cognac and flame it off carefully.",
+     "min": 2
+    },
+    {
+     "text": "Blitz the livers, shallot and thyme with soft butter until smooth, then pack into a dish.",
+     "min": 6
+    },
+    {
+     "text": "Pour melted butter over the top and chill until set.",
+     "min": 240
+    },
+    {
+     "text": "Serve with cornichons and warm baguette.",
+     "min": 5
+    }
+   ],
+   "veg": false,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Frog One's bistro pâté",
+     "prep_min": 20,
+     "cook_min": 240,
+     "make_ahead": "Up to 3 days, keep chilled",
+     "ingredients": [
+      {
+       "q": 400,
+       "u": "g",
+       "item": "chicken livers, trimmed",
+       "aisle": "Meat"
+      },
+      {
+       "q": 200,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 30,
+       "u": "ml",
+       "item": "apple juice",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "shallot, diced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "small bunch thyme",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "jar cornichons",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "baguette",
+       "aisle": "Bakery"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Soften the shallot in a little butter, then sear the livers until just pink.",
+       "min": 12
+      },
+      {
+       "text": "Add the apple juice and let it bubble away.",
+       "min": 2
+      },
+      {
+       "text": "Blitz the livers, shallot and thyme with soft butter until smooth, then pack into a dish.",
+       "min": 6
+      },
+      {
+       "text": "Pour melted butter over the top and chill until set.",
+       "min": 240
+      },
+      {
+       "text": "Serve with cornichons and warm baguette.",
+       "min": 5
+      }
+     ]
+    },
+    "veg": {
+     "n": "Frog One's bistro mushroom pâté",
+     "prep_min": 20,
+     "cook_min": 245,
+     "make_ahead": "Up to 3 days, keep chilled",
+     "ingredients": [
+      {
+       "q": 400,
+       "u": "g",
+       "item": "brown mushrooms, chopped",
+       "aisle": "Produce"
+      },
+      {
+       "q": 200,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "shallot, diced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 30,
+       "u": "ml",
+       "item": "cognac",
+       "aisle": "Bottle shop"
+      },
+      {
+       "q": 50,
+       "u": "g",
+       "item": "walnuts",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "small bunch thyme",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "jar cornichons",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "baguette",
+       "aisle": "Bakery"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Soften the shallot in a little butter, then fry the mushrooms over high heat until dry and browned.",
+       "min": 12
+      },
+      {
+       "text": "Add the cognac and flame it off carefully.",
+       "min": 2
+      },
+      {
+       "text": "Blitz the mushrooms, shallot, walnuts and thyme leaves with most of the remaining butter, softened, until smooth, then pack into a dish.",
+       "min": 6
+      },
+      {
+       "text": "Melt the last of the butter, pour it over the top and chill until set.",
+       "min": 240
+      },
+      {
+       "text": "Serve with cornichons and warm baguette.",
+       "min": 5
+      }
+     ],
+     "af": false
+    },
+    "veg_af": {
+     "n": "Frog One's bistro mushroom pâté (alcohol-free)",
+     "prep_min": 20,
+     "cook_min": 245,
+     "make_ahead": "Up to 3 days, keep chilled",
+     "ingredients": [
+      {
+       "q": 400,
+       "u": "g",
+       "item": "brown mushrooms, chopped",
+       "aisle": "Produce"
+      },
+      {
+       "q": 200,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "shallot, diced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "verjuice",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 50,
+       "u": "g",
+       "item": "walnuts",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "small bunch thyme",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "jar cornichons",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "baguette",
+       "aisle": "Bakery"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Soften the shallot in a little butter, then fry the mushrooms over high heat until dry and browned.",
+       "min": 12
+      },
+      {
+       "text": "Add the verjuice and let it bubble off.",
+       "min": 2
+      },
+      {
+       "text": "Blitz the mushrooms, shallot, walnuts and thyme leaves with most of the remaining butter, softened, until smooth, then pack into a dish.",
+       "min": 6
+      },
+      {
+       "text": "Melt the last of the butter, pour it over the top and chill until set.",
+       "min": 240
+      },
+      {
+       "text": "Serve with cornichons and warm baguette.",
+       "min": 5
+      }
+     ]
+    }
+   }
+  },
+  {
+   "n": "Santa suit coffee and doughnuts",
+   "course": "s",
+   "prep_min": 5,
+   "cook_min": 8,
+   "make_ahead": "Best eaten straight away",
+   "ingredients": [
+    {
+     "q": 8,
+     "u": "",
+     "item": "cake doughnuts",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tsp",
+     "item": "ground cinnamon",
+     "aisle": "Spices"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "ground coffee",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "l",
+     "item": "water",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Warm the doughnuts in a 160C oven.",
+     "min": 5
+    },
+    {
+     "text": "Toss in the sugar mixed with the cinnamon.",
+     "min": 3
+    },
+    {
+     "text": "Brew the coffee with the water and pour into paper cups.",
+     "min": 5
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Charnier's steak frites",
+   "course": "m",
+   "prep_min": 20,
+   "cook_min": 25,
+   "make_ahead": "Sauce best made just before serving",
+   "ingredients": [
+    {
+     "q": 60,
+     "u": "ml",
+     "item": "white wine vinegar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "small bunch tarragon",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "shallot",
+     "aisle": "Produce"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "egg yolks",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "butter, clarified and warm",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "potatoes, cut into chips",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "sirloin steaks",
+     "aisle": "Meat"
+    },
+    {
+     "q": 2,
+     "u": "l",
+     "item": "vegetable oil, for frying",
+     "aisle": "Pantry"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "salt and pepper, to taste",
+     "aisle": "Spices"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Reduce the vinegar with tarragon and shallot until almost dry. Cut the potatoes into chips and dry them.",
+     "min": 10
+    },
+    {
+     "text": "Fry the chips in the oil at 140C, then drain.",
+     "min": 10
+    },
+    {
+     "text": "Whisk the yolks with the reduction over low heat until thick, then drizzle in the warm butter to make the sauce.",
+     "min": 8
+    },
+    {
+     "text": "Season the steaks with salt and pepper, sear hard, then rest.",
+     "min": 12
+    },
+    {
+     "text": "Fry the chips again until crisp and serve with the steaks and sauce.",
+     "min": 5
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Charnier's portobello steak frites",
+     "prep_min": 20,
+     "cook_min": 25,
+     "make_ahead": "Sauce best made just before serving",
+     "ingredients": [
+      {
+       "q": 60,
+       "u": "ml",
+       "item": "white wine vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "small bunch tarragon",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "shallot",
+       "aisle": "Produce"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "egg yolks",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 200,
+       "u": "g",
+       "item": "butter, clarified and warm",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "potatoes, cut into chips",
+       "aisle": "Produce"
+      },
+      {
+       "q": 8,
+       "u": "",
+       "item": "large portobello mushrooms",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "garlic clove, crushed",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "l",
+       "item": "vegetable oil, for frying",
+       "aisle": "Pantry"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "salt and pepper, to taste",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Reduce the vinegar with half the tarragon and the chopped shallot until almost dry. Cut the potatoes into chips and dry them.",
+       "min": 10
+      },
+      {
+       "text": "Fry the chips in the vegetable oil at 140C, then drain.",
+       "min": 10
+      },
+      {
+       "text": "Whisk the yolks with the strained reduction over low heat until thick, then drizzle in the warm butter and stir through the rest of the tarragon, chopped.",
+       "min": 8
+      },
+      {
+       "text": "Brush the mushrooms with the olive oil and garlic, season with salt and pepper and sear in a hot heavy pan, pressed under a weight, for 5 minutes a side until tender.",
+       "min": 12
+      },
+      {
+       "text": "Fry the chips again until crisp and serve with the mushrooms and sauce.",
+       "min": 5
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Crème caramel",
+   "course": "w",
+   "prep_min": 20,
+   "cook_min": 585,
+   "make_ahead": "Make the day before, keep chilled",
+   "ingredients": [
+    {
+     "q": 250,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 6,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 500,
+     "u": "ml",
+     "item": "full cream milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "vanilla bean",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Melt part of the sugar to an amber caramel and pour into 4 ramekins.",
+     "min": 10
+    },
+    {
+     "text": "Whisk the eggs and yolks with the remaining sugar, milk and the seeds of the vanilla bean, then pour over the caramel.",
+     "min": 10
+    },
+    {
+     "text": "Bake in a water bath at 150C until just set.",
+     "min": 40
+    },
+    {
+     "text": "Chill overnight, then run a knife around the edge and turn out.",
+     "min": 520
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Marseille mauresque",
+   "course": "d",
+   "prep_min": 5,
+   "cook_min": 0,
+   "make_ahead": "Best made fresh",
+   "ingredients": [
+    {
+     "q": 120,
+     "u": "ml",
+     "item": "pastis",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 60,
+     "u": "ml",
+     "item": "orgeat syrup",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 12,
+     "u": "",
+     "item": "ice cubes",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 600,
+     "u": "ml",
+     "item": "chilled water",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Put pastis and orgeat in each of 4 tall glasses, add ice, then pour in chilled water slowly and watch it cloud. Stir once and serve a jug of cold water on the side.",
+     "min": 5
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Marseille mauresque (alcohol-free)",
+     "prep_min": 5,
+     "cook_min": 30,
+     "make_ahead": "Anise tea up to 2 days ahead, keep chilled",
+     "ingredients": [
+      {
+       "q": 4,
+       "u": "",
+       "item": "star anise",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "fennel seeds",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 200,
+       "u": "ml",
+       "item": "boiling water",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 60,
+       "u": "ml",
+       "item": "orgeat syrup",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 12,
+       "u": "",
+       "item": "ice cubes",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 400,
+       "u": "ml",
+       "item": "chilled water",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Pour the boiling water over the star anise and fennel seeds, steep for 10 minutes and strain.",
+       "min": 10
+      },
+      {
+       "text": "Chill the anise tea until cold.",
+       "min": 20
+      },
+      {
+       "text": "Put anise tea and orgeat in each of 4 tall glasses, add ice, then pour in chilled water slowly so the orgeat clouds it. Stir once and serve a jug of cold water on the side.",
+       "min": 5
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

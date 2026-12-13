@@ -1,0 +1,459 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Sumac and sesame flatbreads with hummus and labneh",
+   "course": "s",
+   "prep_min": 9,
+   "cook_min": 6,
+   "make_ahead": "Best grilled just before serving; brush with oil and sprinkle with sumac and sesame up to 2 hours ahead",
+   "ingredients": [
+    {
+     "q": 4,
+     "u": "",
+     "item": "flatbreads",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 5,
+     "u": "tbsp",
+     "item": "olive oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "sumac and sesame",
+     "aisle": "Spices"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "hummus",
+     "aisle": "Deli"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "labneh",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Brush the flatbreads with oil and sprinkle generously with sumac and sesame.",
+     "min": 5
+    },
+    {
+     "text": "Grill until blistered.",
+     "min": 6
+    },
+    {
+     "text": "Tear into pieces and serve with hummus and labneh drizzled with more oil.",
+     "min": 4
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Almond butter stuffed dates",
+   "course": "s",
+   "prep_min": 24,
+   "cook_min": 34,
+   "make_ahead": "Up to 3 days, keep chilled",
+   "ingredients": [
+    {
+     "q": 16,
+     "u": "",
+     "item": "medjool dates",
+     "aisle": "Produce"
+    },
+    {
+     "q": 5,
+     "u": "tbsp",
+     "item": "almond butter",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "dark chocolate",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "pistachios, crushed",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Slit the dates and remove the stones.",
+     "min": 8
+    },
+    {
+     "text": "Fill each with almond butter and press closed.",
+     "min": 6
+    },
+    {
+     "text": "Melt the chocolate gently.",
+     "min": 4
+    },
+    {
+     "text": "Dip the dates halfway in chocolate and roll the end in crushed pistachios.",
+     "min": 10
+    },
+    {
+     "text": "Set in the fridge.",
+     "min": 30
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Prince Ali's parade lamb",
+   "course": "m",
+   "prep_min": 23,
+   "cook_min": 325,
+   "make_ahead": "Roast the lamb up to 1 day ahead, keep covered in the fridge and reheat; cook the rice and toast the almonds on the night",
+   "ingredients": [
+    {
+     "q": 2,
+     "u": "kg",
+     "item": "lamb shoulder",
+     "aisle": "Meat"
+    },
+    {
+     "q": 6,
+     "u": "",
+     "item": "garlic cloves, crushed",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "tsp",
+     "item": "ground cumin",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "ground cinnamon",
+     "aisle": "Spices"
+    },
+    {
+     "q": 2,
+     "u": "tsp",
+     "item": "salt",
+     "aisle": "Spices"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "olive oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 400,
+     "u": "g",
+     "item": "basmati rice",
+     "aisle": "Pantry"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "pinch of saffron",
+     "aisle": "Spices"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "almonds",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rub the lamb with garlic, cumin, cinnamon, salt and oil.",
+     "min": 10
+    },
+    {
+     "text": "Roast covered at 150C until it pulls apart.",
+     "min": 300
+    },
+    {
+     "text": "Rest the lamb.",
+     "min": 15
+    },
+    {
+     "text": "Toast the almonds in a dry pan.",
+     "min": 5
+    },
+    {
+     "text": "Cook the basmati with the saffron.",
+     "min": 15
+    },
+    {
+     "text": "Pile the lamb over the rice and scatter with almonds.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Prince Ali's parade roast cauliflower",
+     "prep_min": 20,
+     "cook_min": 80,
+     "make_ahead": "Boil the cauliflowers and mix the spice rub up to 1 day ahead, keep chilled; rub and roast on the night",
+     "ingredients": [
+      {
+       "q": 2,
+       "u": "",
+       "item": "whole cauliflowers, leaves trimmed",
+       "aisle": "Produce"
+      },
+      {
+       "q": 6,
+       "u": "",
+       "item": "garlic cloves, crushed",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tsp",
+       "item": "ground cumin",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "ground cinnamon",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tsp",
+       "item": "salt",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 400,
+       "u": "ml",
+       "item": "vegetable stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 400,
+       "u": "g",
+       "item": "basmati rice",
+       "aisle": "Pantry"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "pinch of saffron",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "almonds",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 200,
+       "u": "g",
+       "item": "Greek yoghurt",
+       "aisle": "Dairy"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Boil the whole cauliflowers in salted water for 8 minutes, then drain well.",
+       "min": 15
+      },
+      {
+       "text": "Mix the garlic, cumin, cinnamon, salt and oil and rub all over the cauliflowers.",
+       "min": 5
+      },
+      {
+       "text": "Sit them in a deep dish with the stock and roast at 200C, basting twice, until charred and tender to a knife.",
+       "min": 55
+      },
+      {
+       "text": "Toast the almonds in a dry pan.",
+       "min": 5
+      },
+      {
+       "text": "Cook the basmati with the saffron.",
+       "min": 15
+      },
+      {
+       "text": "Cut the cauliflowers into thick wedges, pile over the rice with the pan juices, scatter with almonds and serve with the yoghurt.",
+       "min": 5
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Magic carpet baklava",
+   "course": "w",
+   "prep_min": 38,
+   "cook_min": 228,
+   "make_ahead": "Up to 3 days, keep covered",
+   "ingredients": [
+    {
+     "q": 375,
+     "u": "g",
+     "item": "filo pastry, thawed",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "butter, melted",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "pistachios, chopped",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "walnuts, chopped",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "ground cardamom",
+     "aisle": "Spices"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "honey",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "ml",
+     "item": "water",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Chop the pistachios and walnuts and mix with the cardamom.",
+     "min": 8
+    },
+    {
+     "text": "Layer filo sheets brushed with melted butter in a tin with the nut mix between every few layers.",
+     "min": 25
+    },
+    {
+     "text": "Cut into diamonds.",
+     "min": 5
+    },
+    {
+     "text": "Bake at 180C until golden.",
+     "min": 40
+    },
+    {
+     "text": "Warm the honey with the water for the syrup and pour it over the hot baklava.",
+     "min": 8
+    },
+    {
+     "text": "Leave to soak.",
+     "min": 180
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Genie's blue mint iced tea",
+   "course": "d",
+   "prep_min": 9,
+   "cook_min": 130,
+   "make_ahead": "Steep, sweeten and chill the tea up to 2 days ahead in the fridge; add the ice and fresh mint to serve",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "l",
+     "item": "boiling water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "dried butterfly pea flowers",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 0.75,
+     "u": "cup",
+     "item": "mint leaves",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "tbsp",
+     "item": "honey",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "lemons",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "cup",
+     "item": "ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Pour the boiling water over the butterfly pea flowers and some mint, steep, then strain.",
+     "min": 10
+    },
+    {
+     "text": "Stir in the honey.",
+     "min": 2
+    },
+    {
+     "text": "Chill the tea.",
+     "min": 120
+    },
+    {
+     "text": "Fill glasses with ice and fresh mint.",
+     "min": 4
+    },
+    {
+     "text": "Pour in the blue tea and serve with lemon wedges to squeeze in and change the colour.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": true
+  }
+ ]
+}

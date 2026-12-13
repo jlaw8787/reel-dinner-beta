@@ -1,0 +1,18 @@
+{
+  "notes": {
+    "Wall-E's stuffed pressed round loaf": {
+      "veg": "Hollowed round loaf filled with pesto, eggplant, mozzarella and roasted peppers, pressed and sliced."
+    },
+    "Trash cube puffed rice bars": {
+      "veg": "Marshmallow puffed rice cubes, stacked into trash towers."
+    }
+  },
+  "text": {
+    "veg": [
+      [
+        "Hollowed loaf filled with ham, roast pepper, pesto, mozzarella and spinach, pressed and sliced.",
+        "Hollowed round loaf filled with eggplant, roast bell pepper, pesto, mozzarella and spinach, pressed and sliced."
+      ]
+    ]
+  }
+}

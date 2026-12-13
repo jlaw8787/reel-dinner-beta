@@ -1,0 +1,439 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Island platter of halloumi, feta and figs",
+   "course": "s",
+   "prep_min": 11,
+   "cook_min": 5,
+   "make_ahead": "Best served warm",
+   "ingredients": [
+    {
+     "q": 250,
+     "u": "g",
+     "item": "haloumi, sliced",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon",
+     "aisle": "Produce"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "feta",
+     "aisle": "Deli"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "honey",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "fresh thyme",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "cup",
+     "item": "olives",
+     "aisle": "Deli"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "figs, halved",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "pita breads",
+     "aisle": "Bakery"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Griddle the haloumi until golden and squeeze lemon over.",
+     "min": 8
+    },
+    {
+     "text": "Drizzle the feta with honey and thyme.",
+     "min": 2
+    },
+    {
+     "text": "Warm the pitas.",
+     "min": 3
+    },
+    {
+     "text": "Arrange everything on a big platter with the olives and figs.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Amazon spinach and leek filo pie",
+   "course": "s",
+   "prep_min": 25,
+   "cook_min": 40,
+   "make_ahead": "Bake up to 1 day ahead and warm through to serve",
+   "ingredients": [
+    {
+     "q": 500,
+     "u": "g",
+     "item": "spinach",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "leeks, sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "olive oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch dill, chopped",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "parmesan, grated",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 12,
+     "u": "",
+     "item": "sheets filo pastry",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "butter, melted",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Wilt the spinach, cool and squeeze dry.",
+     "min": 6
+    },
+    {
+     "text": "Soften the leeks in the oil.",
+     "min": 8
+    },
+    {
+     "text": "Mix the spinach, leeks, dill, eggs and parmesan.",
+     "min": 4
+    },
+    {
+     "text": "Layer 6 buttered filo sheets in a tin, spread the filling and top with 6 more buttered sheets, then score into squares.",
+     "min": 10
+    },
+    {
+     "text": "Bake at 190°C until golden and crisp.",
+     "min": 40
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Hippolyta's lamb kleftiko",
+   "course": "m",
+   "prep_min": 15,
+   "cook_min": 230,
+   "make_ahead": "Rub the lamb the night before and keep it covered in the fridge",
+   "ingredients": [
+    {
+     "q": 1.5,
+     "u": "kg",
+     "item": "lamb shoulder, bone in",
+     "aisle": "Meat"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "garlic cloves, crushed",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon, juiced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "tsp",
+     "item": "dried oregano",
+     "aisle": "Spices"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "olive oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "salt",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 800,
+     "u": "g",
+     "item": "potatoes, halved",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "onions, sliced",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 160C. Rub the lamb with the garlic, lemon juice, oregano, oil and salt.",
+     "min": 8
+    },
+    {
+     "text": "Sit it on the potatoes and onions, wrap tight in baking paper and foil.",
+     "min": 6
+    },
+    {
+     "text": "Bake low until the lamb falls apart.",
+     "min": 210
+    },
+    {
+     "text": "Open the parcel, raise the oven to 200C and brown.",
+     "min": 20
+    },
+    {
+     "text": "Pull the lamb into pieces and serve with the potatoes and juices.",
+     "min": 4
+    }
+   ],
+   "veg": false,
+   "af": true
+  },
+  {
+   "n": "Diana's raspberry ripple ice cream cones",
+   "course": "w",
+   "prep_min": 40,
+   "cook_min": 290,
+   "make_ahead": "Make the ice cream a day ahead",
+   "ingredients": [
+    {
+     "q": 300,
+     "u": "ml",
+     "item": "milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 300,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "vanilla bean",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 5,
+     "u": "",
+     "item": "egg yolks",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 120,
+     "u": "g",
+     "item": "caster sugar, for the ice cream",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "frozen raspberries",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "caster sugar, for the sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 8,
+     "u": "",
+     "item": "ice cream cones",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the milk and cream with the split vanilla bean.",
+     "min": 8
+    },
+    {
+     "text": "Whisk the yolks and the ice cream sugar, whisk in the hot milk and cook to 82C, stirring.",
+     "min": 10
+    },
+    {
+     "text": "Strain and chill overnight, then churn.",
+     "min": 480
+    },
+    {
+     "text": "Simmer the raspberries with the sugar for the sauce, sieve and cool.",
+     "min": 12
+    },
+    {
+     "text": "Layer the ice cream and sauce, swirl once with a knife and freeze.",
+     "min": 240
+    },
+    {
+     "text": "Scoop into cones.",
+     "min": 5
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Honeyed white wine with orange",
+   "course": "d",
+   "prep_min": 8,
+   "cook_min": 3,
+   "make_ahead": "Make the honey syrup a day ahead and keep it chilled",
+   "ingredients": [
+    {
+     "q": 750,
+     "u": "ml",
+     "item": "dry white wine, chilled",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "honey",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "oranges",
+     "aisle": "Produce"
+    },
+    {
+     "q": 60,
+     "u": "ml",
+     "item": "water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "cup",
+     "item": "ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Warm the honey, the peel of one orange and the water until runny.",
+     "min": 3
+    },
+    {
+     "text": "Cool the syrup, then stir it into the chilled wine.",
+     "min": 10
+    },
+    {
+     "text": "Pour over ice with a twist of the other orange.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Honeyed white grape with orange",
+     "prep_min": 8,
+     "cook_min": 3,
+     "ingredients": [
+      {
+       "q": 750,
+       "u": "ml",
+       "item": "white grape juice, chilled",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 250,
+       "u": "ml",
+       "item": "soda water",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 40,
+       "u": "g",
+       "item": "honey",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "oranges",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "cup",
+       "item": "ice",
+       "aisle": "Frozen"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Warm the honey with the peel of one orange until runny.",
+       "min": 3
+      },
+      {
+       "text": "Cool, then stir into the grape juice and soda water.",
+       "min": 10
+      },
+      {
+       "text": "Pour over ice with a twist of the other orange.",
+       "min": 3
+      }
+     ],
+     "veg": true,
+     "af": true
+    }
+   }
+  }
+ ]
+}

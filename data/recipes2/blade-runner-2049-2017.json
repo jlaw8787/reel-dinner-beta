@@ -1,0 +1,827 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Protein farm grub-free skewers",
+   "course": "s",
+   "prep_min": 20,
+   "cook_min": 61,
+   "make_ahead": "Marinate the chicken up to 1 day ahead in the fridge; mix the dip up to 2 days ahead; thread and grill on the night",
+   "ingredients": [
+    {
+     "q": 600,
+     "u": "g",
+     "item": "chicken thighs, diced",
+     "aisle": "Meat"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "white miso",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "cloves garlic",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "soy sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "sesame oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "spring onions",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the miso with crushed garlic and coat the chicken.",
+     "min": 5
+    },
+    {
+     "text": "Marinate for an hour.",
+     "min": 60
+    },
+    {
+     "text": "Thread onto skewers.",
+     "min": 4
+    },
+    {
+     "text": "Grill until charred.",
+     "min": 10
+    },
+    {
+     "text": "Mix soy, sesame oil and sliced spring onion for dipping.",
+     "min": 2
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Protein farm grub-free skewers (vegetarian)",
+     "prep_min": 21,
+     "cook_min": 30,
+     "make_ahead": "Marinate the tofu up to 1 day ahead in the fridge; mix the dip up to 2 days ahead; thread and grill on the night",
+     "ingredients": [
+      {
+       "q": 600,
+       "u": "g",
+       "item": "firm tofu, cubed",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "white miso",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "cloves garlic",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "sesame oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "spring onions",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Mix the miso with crushed garlic and the vegetable oil and coat the tofu.",
+       "min": 5
+      },
+      {
+       "text": "Marinate for 30 minutes.",
+       "min": 30
+      },
+      {
+       "text": "Thread onto skewers.",
+       "min": 4
+      },
+      {
+       "text": "Grill until charred.",
+       "min": 10
+      },
+      {
+       "text": "Mix soy, sesame oil and sliced spring onion for dipping.",
+       "min": 2
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Rainy LA street mushroom gyoza",
+   "course": "s",
+   "prep_min": 40,
+   "cook_min": 5,
+   "make_ahead": "Fill and pleat up to 1 day ahead and keep chilled in a single layer, or freeze up to 1 month; fry and steam on the night",
+   "ingredients": [
+    {
+     "q": 250,
+     "u": "g",
+     "item": "mushrooms, finely chopped",
+     "aisle": "Produce"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "firm tofu",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "cups shredded wombok",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "salt",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 30,
+     "u": "",
+     "item": "dumpling wrappers",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "soy sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "black vinegar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "chilli oil",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Salt the wombok, then squeeze it dry and mix with the mushrooms, crumbled tofu and a splash of the soy.",
+     "min": 15
+    },
+    {
+     "text": "Fill the wrappers and pleat.",
+     "min": 20
+    },
+    {
+     "text": "Fry in the oil until crisp underneath.",
+     "min": 4
+    },
+    {
+     "text": "Add water and steam.",
+     "min": 4
+    },
+    {
+     "text": "Serve with the rest of the soy, black vinegar and chilli oil.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Joi's rib eye, mashed potatoes and red wine jus",
+   "course": "m",
+   "prep_min": 30,
+   "cook_min": 30,
+   "make_ahead": "Mash the potatoes up to 1 day ahead and reheat; make the jus up to 2 days ahead, keep chilled; sear and rest the steaks on the night",
+   "ingredients": [
+    {
+     "q": 2,
+     "u": "",
+     "item": "rib eye steaks",
+     "aisle": "Meat"
+    },
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "potatoes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "green beans",
+     "aisle": "Produce"
+    },
+    {
+     "q": 150,
+     "u": "ml",
+     "item": "red wine",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 250,
+     "u": "ml",
+     "item": "beef stock",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Boil the potatoes and mash with butter.",
+     "min": 20
+    },
+    {
+     "text": "Reduce the red wine with stock into a jus.",
+     "min": 15
+    },
+    {
+     "text": "Sear the steaks hard.",
+     "min": 8
+    },
+    {
+     "text": "Rest and slice the steaks.",
+     "min": 8
+    },
+    {
+     "text": "Steam the green beans.",
+     "min": 6
+    },
+    {
+     "text": "Plate it like a proper dinner and pour the jus over.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Joi's rib eye, mash and balsamic jus",
+     "prep_min": 30,
+     "cook_min": 30,
+     "make_ahead": "Mash the potatoes up to 1 day ahead and reheat; make the grape juice jus up to 2 days ahead, keep chilled; sear and rest the steaks on the night",
+     "ingredients": [
+      {
+       "q": 2,
+       "u": "",
+       "item": "rib eye steaks",
+       "aisle": "Meat"
+      },
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "potatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 60,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 300,
+       "u": "g",
+       "item": "green beans",
+       "aisle": "Produce"
+      },
+      {
+       "q": 80,
+       "u": "ml",
+       "item": "red grape juice",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "balsamic vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 250,
+       "u": "ml",
+       "item": "beef stock",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Boil the potatoes and mash with butter.",
+       "min": 20
+      },
+      {
+       "text": "Reduce the grape juice and balsamic with the stock into a jus.",
+       "min": 15
+      },
+      {
+       "text": "Sear the steaks hard.",
+       "min": 8
+      },
+      {
+       "text": "Rest and slice the steaks.",
+       "min": 8
+      },
+      {
+       "text": "Steam the green beans.",
+       "min": 6
+      },
+      {
+       "text": "Plate it like a proper dinner and pour the jus over.",
+       "min": 3
+      }
+     ]
+    },
+    "veg": {
+     "n": "Joi's cauliflower steak, mash and red wine jus",
+     "prep_min": 30,
+     "cook_min": 34,
+     "make_ahead": "Mash the potatoes up to 1 day ahead and reheat; make the jus up to 2 days ahead, keep chilled; sear and roast the cauliflower on the night",
+     "ingredients": [
+      {
+       "q": 2,
+       "u": "",
+       "item": "large cauliflowers",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "potatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 60,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 300,
+       "u": "g",
+       "item": "green beans",
+       "aisle": "Produce"
+      },
+      {
+       "q": 150,
+       "u": "ml",
+       "item": "red wine",
+       "aisle": "Bottle shop"
+      },
+      {
+       "q": 250,
+       "u": "ml",
+       "item": "vegetable stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Boil the potatoes and mash with most of the butter.",
+       "min": 20
+      },
+      {
+       "text": "Reduce the red wine with the stock and soy sauce into a jus, then whisk in the rest of the butter.",
+       "min": 15
+      },
+      {
+       "text": "Cut two thick steaks from each cauliflower, sear hard in the oil, then roast at 200C until tender.",
+       "min": 20
+      },
+      {
+       "text": "Steam the green beans.",
+       "min": 6
+      },
+      {
+       "text": "Plate it like a proper dinner and pour the jus over.",
+       "min": 3
+      }
+     ],
+     "af": false
+    },
+    "veg_af": {
+     "n": "Joi's cauliflower steak, mash and red grape jus",
+     "prep_min": 30,
+     "cook_min": 34,
+     "make_ahead": "Mash the potatoes up to 1 day ahead and reheat; make the grape juice jus up to 2 days ahead, keep chilled; sear and roast the cauliflower on the night",
+     "ingredients": [
+      {
+       "q": 2,
+       "u": "",
+       "item": "large cauliflowers",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "potatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 60,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 300,
+       "u": "g",
+       "item": "green beans",
+       "aisle": "Produce"
+      },
+      {
+       "q": 120,
+       "u": "ml",
+       "item": "red grape juice",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "red wine vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 250,
+       "u": "ml",
+       "item": "vegetable stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Boil the potatoes and mash with most of the butter.",
+       "min": 20
+      },
+      {
+       "text": "Reduce the grape juice and red wine vinegar with the stock and soy sauce into a jus, then whisk in the rest of the butter.",
+       "min": 15
+      },
+      {
+       "text": "Cut two thick steaks from each cauliflower, sear hard in the oil, then roast at 200C until tender.",
+       "min": 20
+      },
+      {
+       "text": "Steam the green beans.",
+       "min": 6
+      },
+      {
+       "text": "Plate it like a proper dinner and pour the jus over.",
+       "min": 3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "n": "Snowfall panna cotta",
+   "course": "w",
+   "prep_min": 20,
+   "cook_min": 478,
+   "make_ahead": "Make the day before, keep chilled",
+   "ingredients": [
+    {
+     "q": 3,
+     "u": "",
+     "item": "gelatine sheets",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 400,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 200,
+     "u": "ml",
+     "item": "full cream milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "vanilla bean",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "meringue nests",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Soak the gelatine sheets in cold water.",
+     "min": 5
+    },
+    {
+     "text": "Warm the cream, milk, sugar and split vanilla bean.",
+     "min": 8
+    },
+    {
+     "text": "Stir in the squeezed gelatine and pour into glasses.",
+     "min": 3
+    },
+    {
+     "text": "Set in the fridge overnight.",
+     "min": 480
+    },
+    {
+     "text": "Crush the meringue nests over the top like falling snow.",
+     "min": 2
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Snowfall panna cotta (vegetarian)",
+     "prep_min": 18,
+     "cook_min": 480,
+     "make_ahead": "Make the day before, keep chilled",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "agar powder",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 400,
+       "u": "ml",
+       "item": "thickened cream",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 200,
+       "u": "ml",
+       "item": "full cream milk",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 80,
+       "u": "g",
+       "item": "caster sugar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "vanilla bean",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "meringue nests",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Warm the cream, milk, sugar and split vanilla bean and leave to infuse.",
+       "min": 8
+      },
+      {
+       "text": "Whisk in the agar, bring to the boil and simmer for 2 minutes, stirring.",
+       "min": 5
+      },
+      {
+       "text": "Lift out the vanilla pod and pour into glasses.",
+       "min": 3
+      },
+      {
+       "text": "Set in the fridge overnight.",
+       "min": 480
+      },
+      {
+       "text": "Crush the meringue nests over the top like falling snow.",
+       "min": 2
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Deckard's Scotch and honey highball",
+   "course": "d",
+   "prep_min": 8,
+   "cook_min": 0,
+   "make_ahead": "Make the honey syrup up to 1 week ahead and keep chilled; build over ice just before serving",
+   "ingredients": [
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "honey",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "hot water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 180,
+     "u": "ml",
+     "item": "Scotch whisky",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon",
+     "aisle": "Produce"
+    },
+    {
+     "q": 480,
+     "u": "ml",
+     "item": "cold ginger ale",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bag ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Stir the honey into hot water to loosen and cool.",
+     "min": 3
+    },
+    {
+     "text": "Fill four tall glasses with ice and add Scotch, honey syrup and lemon juice, then stir.",
+     "min": 2
+    },
+    {
+     "text": "Top each with ginger ale and stir once more.",
+     "min": 2
+    },
+    {
+     "text": "Twist a strip of lemon peel over the top and drop it in.",
+     "min": 1
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Deckard's smoky honey and ginger",
+     "prep_min": 9,
+     "cook_min": 19,
+     "make_ahead": "Tea up to 1 day ahead, keep chilled",
+     "ingredients": [
+      {
+       "q": 2,
+       "u": "tsp",
+       "item": "smoky black tea leaves, such as lapsang souchong",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 250,
+       "u": "ml",
+       "item": "boiling water",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "honey",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "hot water",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "lemon",
+       "aisle": "Produce"
+      },
+      {
+       "q": 480,
+       "u": "ml",
+       "item": "cold ginger ale",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bag ice",
+       "aisle": "Frozen"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Steep the tea leaves in the boiling water for 4 minutes, strain and chill until cold.",
+       "min": 20
+      },
+      {
+       "text": "Stir the honey into the hot water to loosen and cool.",
+       "min": 3
+      },
+      {
+       "text": "Fill four tall glasses with ice and add the smoky tea, honey syrup and lemon juice, then stir.",
+       "min": 2
+      },
+      {
+       "text": "Top each with ginger ale and stir once more.",
+       "min": 2
+      },
+      {
+       "text": "Twist a strip of lemon peel over the top and drop it in.",
+       "min": 1
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

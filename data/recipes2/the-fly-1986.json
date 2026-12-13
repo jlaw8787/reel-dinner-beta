@@ -1,0 +1,526 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Teleported steak bites",
+   "course": "s",
+   "prep_min": 15,
+   "cook_min": 12,
+   "make_ahead": "Cube the steak up to 4 hours ahead and keep it in the fridge, and mix the horseradish cream up to 2 days ahead; season and sear to order",
+   "ingredients": [
+    {
+     "q": 600,
+     "u": "g",
+     "item": "sirloin steak",
+     "aisle": "Meat"
+    },
+    {
+     "q": 40,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "garlic cloves, crushed",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "thyme sprigs",
+     "aisle": "Produce"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "sour cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "horseradish",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "salt",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cut the steak into cubes and season well.",
+     "min": 8
+    },
+    {
+     "text": "Sear in a smoking pan in batches.",
+     "min": 6
+    },
+    {
+     "text": "Baste with the butter, garlic and thyme.",
+     "min": 2
+    },
+    {
+     "text": "Rest.",
+     "min": 3
+    },
+    {
+     "text": "Mix the sour cream with the horseradish and serve with the steak on toothpicks.",
+     "min": 4
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Teleported king oyster mushroom bites",
+     "prep_min": 13,
+     "cook_min": 12,
+     "make_ahead": "Cut and score the mushrooms up to 1 day ahead and keep them in the fridge, and mix the horseradish cream up to 2 days ahead; season and sear to order",
+     "ingredients": [
+      {
+       "q": 600,
+       "u": "g",
+       "item": "king oyster mushrooms",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 40,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "garlic cloves, crushed",
+       "aisle": "Produce"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "thyme sprigs",
+       "aisle": "Produce"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "sour cream",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "horseradish",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "salt",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Cut the mushrooms into thick coins, score the cut faces and season with the salt.",
+       "min": 8
+      },
+      {
+       "text": "Sear in the oil in a smoking pan in batches until well browned.",
+       "min": 8
+      },
+      {
+       "text": "Baste with the butter, garlic and thyme.",
+       "min": 3
+      },
+      {
+       "text": "Mix the sour cream with the horseradish and serve with the mushrooms on toothpicks.",
+       "min": 4
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Vomit drop doughnuts",
+   "course": "w",
+   "prep_min": 35,
+   "cook_min": 110,
+   "make_ahead": "Best fried just before serving; mix the dough and rest it in the fridge up to 1 day ahead",
+   "ingredients": [
+    {
+     "q": 350,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 7,
+     "u": "g",
+     "item": "dried yeast",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 40,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "egg",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 130,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 180,
+     "u": "ml",
+     "item": "warm water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "l",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the flour, yeast, butter, egg, a little of the sugar and the warm water into a dough and rest.",
+     "min": 60
+    },
+    {
+     "text": "Roll out and cut rounds.",
+     "min": 10
+    },
+    {
+     "text": "Prove.",
+     "min": 30
+    },
+    {
+     "text": "Heat the oil to 175C.",
+     "min": 10
+    },
+    {
+     "text": "Fry a few at a time, 90 seconds a side.",
+     "min": 10
+    },
+    {
+     "text": "Toss in caster sugar while warm.",
+     "min": 5
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Sticky glazed pork belly",
+   "course": "m",
+   "prep_min": 20,
+   "cook_min": 150,
+   "make_ahead": "Roast the pork belly and make the glaze up to 2 days ahead and keep both in the fridge; slice, brush and grill on the night",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "pork belly",
+     "aisle": "Meat"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "soy sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "honey",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "brown sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "ginger, grated",
+     "aisle": "Produce"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "jasmine rice",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch bok choy",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Roast the pork belly at 150C.",
+     "min": 120
+    },
+    {
+     "text": "Simmer the soy, honey, sugar and ginger until syrupy.",
+     "min": 10
+    },
+    {
+     "text": "Slice the pork and brush with glaze.",
+     "min": 7
+    },
+    {
+     "text": "Grill until sticky.",
+     "min": 8
+    },
+    {
+     "text": "Steam the rice and cook the bok choy.",
+     "min": 18
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Sticky glazed eggplant",
+     "prep_min": 20,
+     "cook_min": 48,
+     "make_ahead": "Roast the eggplant and make the glaze up to 1 day ahead and keep both in the fridge; brush and grill on the night",
+     "ingredients": [
+      {
+       "q": 3,
+       "u": "",
+       "item": "eggplants, in thick wedges",
+       "aisle": "Produce"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "honey",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "brown sugar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "ginger, grated",
+       "aisle": "Produce"
+      },
+      {
+       "q": 300,
+       "u": "g",
+       "item": "jasmine rice",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bunch bok choy",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Toss the eggplant in the oil and roast at 220C until soft and golden.",
+       "min": 28
+      },
+      {
+       "text": "Simmer the soy, honey, sugar and ginger until syrupy.",
+       "min": 10
+      },
+      {
+       "text": "Brush the eggplant with the glaze.",
+       "min": 4
+      },
+      {
+       "text": "Grill until sticky.",
+       "min": 8
+      },
+      {
+       "text": "Steam the rice and cook the bok choy.",
+       "min": 18
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Brundle's caramel baked pears",
+   "course": "w",
+   "prep_min": 15,
+   "cook_min": 45,
+   "make_ahead": "Bake up to 1 day ahead and keep covered in the fridge; rewarm in a low oven and serve with cold cream",
+   "ingredients": [
+    {
+     "q": 4,
+     "u": "",
+     "item": "pears",
+     "aisle": "Produce"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "brown sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "vanilla bean, split",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "ml",
+     "item": "water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 300,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Halve and core the pears.",
+     "min": 7
+    },
+    {
+     "text": "Lay cut side up in a dish with the butter, sugar, vanilla and water.",
+     "min": 5
+    },
+    {
+     "text": "Bake at 180C, basting.",
+     "min": 40
+    },
+    {
+     "text": "Serve with cream.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Brundle's brown sugar iced coffee",
+   "course": "d",
+   "prep_min": 15,
+   "cook_min": 5,
+   "make_ahead": "Make and cool the syrup up to 1 week ahead, and brew and chill the coffee up to 2 days ahead, both in the fridge; shake and pour to serve",
+   "ingredients": [
+    {
+     "q": 100,
+     "u": "g",
+     "item": "dark brown sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "ml",
+     "item": "water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 250,
+     "u": "ml",
+     "item": "strong coffee",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 600,
+     "u": "ml",
+     "item": "full cream milk, cold",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 100,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 3,
+     "u": "cup",
+     "item": "ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Simmer the sugar with the water for 2 minutes to make a syrup and cool.",
+     "min": 8
+    },
+    {
+     "text": "Brew very strong coffee.",
+     "min": 5
+    },
+    {
+     "text": "Shake each coffee with syrup and ice.",
+     "min": 3
+    },
+    {
+     "text": "Fill tall glasses with ice and milk and pour over the coffee.",
+     "min": 3
+    },
+    {
+     "text": "Top with lightly whipped cream.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": true
+  }
+ ]
+}

@@ -1,0 +1,704 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Rock Ridge welcome pie",
+   "course": "w",
+   "prep_min": 20,
+   "cook_min": 40,
+   "make_ahead": "Up to 1 day",
+   "ingredients": [
+    {
+     "q": 3,
+     "u": "",
+     "item": "Granny Smith apples",
+     "aisle": "Produce"
+    },
+    {
+     "q": 30,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "cinnamon",
+     "aisle": "Spices"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "sheets shortcrust pastry",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "egg",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Dice the apples and cook with the butter, sugar and cinnamon until soft. Cool.",
+     "min": 20
+    },
+    {
+     "text": "Cut rounds from the pastry, line a 12-hole tin, fill and lid with rounds from the third sheet.",
+     "min": 20
+    },
+    {
+     "text": "Egg wash and bake at 200C.",
+     "min": 20
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Waco Kid's whiskey nuts",
+   "course": "s",
+   "prep_min": 7,
+   "cook_min": 35,
+   "make_ahead": "Up to 5 days in a tin",
+   "ingredients": [
+    {
+     "q": 40,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "brown sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "smoked paprika",
+     "aisle": "Spices"
+    },
+    {
+     "q": 30,
+     "u": "ml",
+     "item": "bourbon",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "peanuts",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "pecans",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Melt the butter with the sugar, paprika and bourbon.",
+     "min": 4
+    },
+    {
+     "text": "Toss with the peanuts and pecans on a tray.",
+     "min": 3
+    },
+    {
+     "text": "Roast at 160C, stirring once.",
+     "min": 20
+    },
+    {
+     "text": "Cool on the tray.",
+     "min": 15
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Waco Kid's smoky candied nuts",
+     "prep_min": 7,
+     "cook_min": 35,
+     "make_ahead": "Up to 5 days in a tin",
+     "ingredients": [
+      {
+       "q": 40,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "brown sugar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "smoked paprika",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tsp",
+       "item": "vanilla extract",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 200,
+       "u": "g",
+       "item": "peanuts",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "pecans",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Melt the butter with the sugar, paprika and vanilla.",
+       "min": 4
+      },
+      {
+       "text": "Toss with the peanuts and pecans on a tray.",
+       "min": 3
+      },
+      {
+       "text": "Roast at 160C, stirring once.",
+       "min": 20
+      },
+      {
+       "text": "Cool on the tray.",
+       "min": 15
+      }
+     ]
+    }
+   }
+  },
+  {
+   "n": "Rock Ridge pan cornbread",
+   "course": "s",
+   "prep_min": 12,
+   "cook_min": 22,
+   "make_ahead": "Mix the chilli butter up to 3 days ahead; the cornbread is best baked on the day",
+   "ingredients": [
+    {
+     "q": 200,
+     "u": "g",
+     "item": "fine polenta",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tsp",
+     "item": "baking powder",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "salt",
+     "aisle": "Spices"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 375,
+     "u": "ml",
+     "item": "buttermilk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "long red chilli, finely chopped",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 210C with a 25cm cast iron pan inside.",
+     "min": 10
+    },
+    {
+     "text": "Mix the polenta, flour, baking powder and salt. Whisk the eggs into the buttermilk with 60g of the butter, melted, then stir into the dry mix.",
+     "min": 6
+    },
+    {
+     "text": "Take out the hot pan, swirl in a knob of butter and pour in the batter.",
+     "min": 2
+    },
+    {
+     "text": "Bake 20 to 22 minutes until golden and a skewer comes out clean.",
+     "min": 22
+    },
+    {
+     "text": "Mash the rest of the butter with the chilli and a pinch of salt, and serve the cornbread in wedges with it.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Campfire smoky bacon baked beans",
+   "course": "m",
+   "prep_min": 16,
+   "cook_min": 70,
+   "make_ahead": "Make the beans up to 3 days ahead, keep chilled and reheat; bake the cornbread on the night",
+   "ingredients": [
+    {
+     "q": 200,
+     "u": "g",
+     "item": "bacon",
+     "aisle": "Deli"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "brown onion",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "tins pinto beans",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 400,
+     "u": "g",
+     "item": "crushed tomatoes",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "molasses",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "American mustard",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "smoked paprika",
+     "aisle": "Spices"
+    },
+    {
+     "q": 250,
+     "u": "ml",
+     "item": "water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "cornmeal",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tsp",
+     "item": "baking powder",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 250,
+     "u": "ml",
+     "item": "buttermilk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "egg",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Dice the bacon and onion. Drain the beans.",
+     "min": 8
+    },
+    {
+     "text": "Fry the bacon and onion in a heavy pot until golden.",
+     "min": 10
+    },
+    {
+     "text": "Add the beans, tomatoes, molasses, mustard, paprika and water and simmer until thick.",
+     "min": 40
+    },
+    {
+     "text": "For the cornbread, mix the cornmeal, flour, baking powder, buttermilk, egg and melted butter.",
+     "min": 8
+    },
+    {
+     "text": "Pour into a hot buttered pan and bake at 220C.",
+     "min": 20
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Campfire smoky baked beans (vegetarian)",
+     "prep_min": 16,
+     "cook_min": 70,
+     "make_ahead": "Make the mushroom beans up to 3 days ahead, keep chilled and reheat; bake the cornbread on the night",
+     "ingredients": [
+      {
+       "q": 250,
+       "u": "g",
+       "item": "field mushrooms, diced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "brown onion",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "tins pinto beans",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 400,
+       "u": "g",
+       "item": "crushed tomatoes",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "molasses",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "American mustard",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tsp",
+       "item": "smoked paprika",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 250,
+       "u": "ml",
+       "item": "water",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "cornmeal",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tsp",
+       "item": "baking powder",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 250,
+       "u": "ml",
+       "item": "buttermilk",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "egg",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 80,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Dice the mushrooms and onion. Drain the beans.",
+       "min": 8
+      },
+      {
+       "text": "Fry the mushrooms and onion in the oil in a heavy pot until dark golden, then stir in the soy sauce.",
+       "min": 10
+      },
+      {
+       "text": "Add the beans, tomatoes, molasses, mustard, paprika and water and simmer until thick.",
+       "min": 40
+      },
+      {
+       "text": "For the cornbread, mix the cornmeal, flour, baking powder, buttermilk, egg and melted butter.",
+       "min": 8
+      },
+      {
+       "text": "Pour into a hot buttered pan and bake at 220C.",
+       "min": 20
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Frontier cobbler",
+   "course": "w",
+   "prep_min": 20,
+   "cook_min": 40,
+   "make_ahead": "Best the day it is baked",
+   "ingredients": [
+    {
+     "q": 4,
+     "u": "",
+     "item": "peaches",
+     "aisle": "Produce"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "blackberries",
+     "aisle": "Produce"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "cornflour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "self-raising flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "ml",
+     "item": "full cream milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "raw sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 300,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Slice the peaches and toss with the blackberries, sugar and cornflour in a dish.",
+     "min": 10
+    },
+    {
+     "text": "Rub the butter into the flour, add the milk and drop over the fruit.",
+     "min": 8
+    },
+    {
+     "text": "Sprinkle with raw sugar and bake at 190C.",
+     "min": 40
+    },
+    {
+     "text": "Serve with cream.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Saloon sarsaparilla float",
+   "course": "d",
+   "prep_min": 8,
+   "cook_min": 30,
+   "make_ahead": "Chill the sarsaparilla up to 1 day ahead in the fridge; scoop, add the bitters and pour just before serving",
+   "ingredients": [
+    {
+     "q": 4,
+     "u": "",
+     "item": "x 375ml cans sarsaparilla",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "big scoops vanilla ice cream",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 8,
+     "u": "",
+     "item": "dashes aromatic bitters",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 120,
+     "u": "ml",
+     "item": "bourbon",
+     "aisle": "Bottle shop"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Chill the sarsaparilla.",
+     "min": 30
+    },
+    {
+     "text": "Put a big scoop of ice cream into each of four tall glasses.",
+     "min": 3
+    },
+    {
+     "text": "Pour the sarsaparilla slowly down the side so it foams up over the ice cream.",
+     "min": 3
+    },
+    {
+     "text": "Add a dash of bitters to each. For the cowboys, add bourbon before pouring. Serve with long spoons and straws.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Saloon sarsaparilla float",
+     "prep_min": 8,
+     "cook_min": 30,
+     "make_ahead": "Chill the sarsaparilla up to 1 day ahead in the fridge; scoop, pour and twist the orange zest just before serving",
+     "ingredients": [
+      {
+       "q": 4,
+       "u": "",
+       "item": "x 375ml cans sarsaparilla",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "big scoops vanilla ice cream",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "orange",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Chill the sarsaparilla.",
+       "min": 30
+      },
+      {
+       "text": "Put a big scoop of ice cream into each of four tall glasses.",
+       "min": 3
+      },
+      {
+       "text": "Pour the sarsaparilla slowly down the side so it foams up over the ice cream.",
+       "min": 3
+      },
+      {
+       "text": "Twist a strip of orange zest over each. Serve with long spoons and straws.",
+       "min": 2
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

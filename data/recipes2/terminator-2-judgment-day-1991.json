@@ -1,0 +1,629 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Border run chicken empanadas",
+   "course": "s",
+   "prep_min": 40,
+   "cook_min": 30,
+   "make_ahead": "Filled and uncooked up to 1 day, keep chilled",
+   "ingredients": [
+    {
+     "q": 400,
+     "u": "g",
+     "item": "chicken thigh mince",
+     "aisle": "Meat"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "onion, diced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "ground cumin",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "sweet paprika",
+     "aisle": "Spices"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "pitted green olives, chopped",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "sheets shortcrust pastry",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Boil two of the eggs until hard, then cool, peel and chop.",
+     "min": 12
+    },
+    {
+     "text": "Fry the chicken mince and onion with the cumin and paprika until browned.",
+     "min": 10
+    },
+    {
+     "text": "Stir in the chopped eggs and olives and cool the filling.",
+     "min": 8
+    },
+    {
+     "text": "Cut the pastry into 12 rounds, fill, fold and crimp the edges.",
+     "min": 12
+    },
+    {
+     "text": "Brush with the remaining beaten egg. Bake at 200C until golden.",
+     "min": 20
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Border run empanadas (vegetarian)",
+     "prep_min": 40,
+     "cook_min": 24,
+     "make_ahead": "Filled and uncooked up to 1 day, keep chilled",
+     "ingredients": [
+      {
+       "q": 250,
+       "u": "g",
+       "item": "mushrooms, finely chopped",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "tin brown lentils (400 g), drained",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "onion, diced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "ground cumin",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "sweet paprika",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "eggs",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 50,
+       "u": "g",
+       "item": "pitted green olives, chopped",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "sheets shortcrust pastry",
+       "aisle": "Frozen"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Boil two of the eggs until hard, then cool, peel and chop.",
+       "min": 12
+      },
+      {
+       "text": "Fry the mushrooms and onion in the oil with the cumin and paprika until browned, then stir in the lentils.",
+       "min": 12
+      },
+      {
+       "text": "Stir in the chopped eggs and olives and cool the filling.",
+       "min": 8
+      },
+      {
+       "text": "Cut the pastry into 12 rounds, fill, fold and crimp the edges.",
+       "min": 12
+      },
+      {
+       "text": "Brush with the remaining beaten egg. Bake at 200C until golden.",
+       "min": 20
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Biker bar bean and cheese quesadillas",
+   "course": "s",
+   "prep_min": 10,
+   "cook_min": 12,
+   "make_ahead": "Fill and fold the quesadillas up to 2 hours ahead, covered in the fridge; toast just before serving",
+   "ingredients": [
+    {
+     "q": 4,
+     "u": "",
+     "item": "large flour tortillas",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 400,
+     "u": "g",
+     "item": "refried beans",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "cheddar, grated",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "jar pickled jalapeños, sliced",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "tomato salsa",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "sour cream",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Spread each tortilla with refried beans over half, scatter with cheddar and jalapeños and fold over.",
+     "min": 6
+    },
+    {
+     "text": "Toast in a dry pan over medium heat, pressing down, until crisp and the cheese melts, turning once.",
+     "min": 6
+    },
+    {
+     "text": "Cut into wedges and serve with the salsa and sour cream.",
+     "min": 4
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Desert camp tacos",
+   "course": "m",
+   "prep_min": 25,
+   "cook_min": 135,
+   "make_ahead": "Marinate up to 1 day, keep chilled",
+   "ingredients": [
+    {
+     "q": 800,
+     "u": "g",
+     "item": "skirt steak",
+     "aisle": "Meat"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "limes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "garlic cloves",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "ground cumin",
+     "aisle": "Spices"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "dried chillies",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "tomato",
+     "aisle": "Produce"
+    },
+    {
+     "q": 16,
+     "u": "",
+     "item": "corn tortillas",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "onion, finely diced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch coriander",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Marinate the steak in lime juice, three of the garlic cloves and the cumin in the fridge.",
+     "min": 120
+    },
+    {
+     "text": "Soak the dried chillies in hot water, then blitz with the tomato and remaining garlic for a salsa roja.",
+     "min": 15
+    },
+    {
+     "text": "Grill the steak on high heat, then rest and slice against the grain.",
+     "min": 12
+    },
+    {
+     "text": "Warm the tortillas and serve with the steak, salsa, onion and coriander.",
+     "min": 8
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Desert camp mushroom tacos",
+     "prep_min": 25,
+     "cook_min": 38,
+     "make_ahead": "Salsa up to 2 days ahead, keep chilled",
+     "ingredients": [
+      {
+       "q": 600,
+       "u": "g",
+       "item": "king oyster mushrooms",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "limes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "garlic cloves",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "ground cumin",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "dried chillies",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "tomato",
+       "aisle": "Produce"
+      },
+      {
+       "q": 16,
+       "u": "",
+       "item": "corn tortillas",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "onion, finely diced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bunch coriander",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Tear the mushrooms into strips and marinate in the oil, lime juice, three of the garlic cloves and the cumin for 30 minutes.",
+       "min": 30
+      },
+      {
+       "text": "Soak the dried chillies in hot water, then blitz with the tomato and remaining garlic for a salsa roja.",
+       "min": 15
+      },
+      {
+       "text": "Sear the mushrooms on a very hot grill until charred at the edges.",
+       "min": 10
+      },
+      {
+       "text": "Warm the tortillas and serve with the mushrooms, salsa, onion and coriander.",
+       "min": 8
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Galleria food court double cheeseburger",
+   "course": "m",
+   "prep_min": 15,
+   "cook_min": 12,
+   "make_ahead": "Roll the mince balls and mix the sauce up to 1 day ahead, keep chilled",
+   "ingredients": [
+    {
+     "q": 800,
+     "u": "g",
+     "item": "beef mince",
+     "aisle": "Meat"
+    },
+    {
+     "q": 8,
+     "u": "",
+     "item": "slices American cheese",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "burger buns",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 4,
+     "u": "tbsp",
+     "item": "mayonnaise",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "tomato relish",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "American mustard",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "iceberg lettuce, shredded",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "jar dill pickles, sliced",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Roll the mince into 8 balls and season well with salt and pepper.",
+     "min": 5
+    },
+    {
+     "text": "Mix the mayonnaise, relish and mustard for the sauce.",
+     "min": 2
+    },
+    {
+     "text": "Heat a griddle or heavy pan until smoking, add the balls and smash flat with a spatula.",
+     "min": 3
+    },
+    {
+     "text": "Cook 2 minutes until crusty, flip and top each patty with a slice of cheese for 1 minute.",
+     "min": 4
+    },
+    {
+     "text": "Toast the buns, then stack two patties on each with sauce, lettuce and pickles. Wrap in baking paper for 2 minutes.",
+     "min": 4
+    }
+   ],
+   "veg": false,
+   "af": true
+  },
+  {
+   "n": "Enrique's camp churros",
+   "course": "w",
+   "prep_min": 25,
+   "cook_min": 20,
+   "make_ahead": "Best eaten within the hour",
+   "ingredients": [
+    {
+     "q": 250,
+     "u": "ml",
+     "item": "water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 30,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "pinch of salt",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "egg",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 2,
+     "u": "l",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tsp",
+     "item": "ground cinnamon",
+     "aisle": "Spices"
+    },
+    {
+     "q": 150,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "dark chocolate, chopped",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Boil the water, butter and salt, then beat in the flour until it forms a ball. Cool, then beat in the egg.",
+     "min": 12
+    },
+    {
+     "text": "Heat the oil to 180C and pipe 12cm lengths with a star nozzle, fry until golden.",
+     "min": 12
+    },
+    {
+     "text": "Roll in the sugar mixed with the cinnamon.",
+     "min": 3
+    },
+    {
+     "text": "Heat the cream and stir in the chocolate until smooth for dipping.",
+     "min": 5
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "T-1000 frozen lime slushie",
+   "course": "d",
+   "prep_min": 8,
+   "cook_min": 0,
+   "make_ahead": "",
+   "ingredients": [
+    {
+     "q": 6,
+     "u": "",
+     "item": "limes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 100,
+     "u": "ml",
+     "item": "sugar syrup",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 200,
+     "u": "ml",
+     "item": "soda water",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "salt flakes",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "cup",
+     "item": "ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rub the rims of 4 glasses with lime and dip in salt.",
+     "min": 3
+    },
+    {
+     "text": "Juice 5 limes and slice the last one into wheels.",
+     "min": 4
+    },
+    {
+     "text": "Blend the lime juice, sugar syrup, soda water and ice for 30 seconds until slushy.",
+     "min": 3
+    },
+    {
+     "text": "Pour into the glasses and add a lime wheel to each.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": true
+  }
+ ]
+}

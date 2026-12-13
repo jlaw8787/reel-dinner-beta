@@ -1,0 +1,642 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Grinch green spinach and herb dip",
+   "course": "s",
+   "prep_min": 18,
+   "cook_min": 0,
+   "make_ahead": "Make the dip up to 2 days ahead and keep it covered in the fridge; bake the pita chips up to 3 days ahead, airtight",
+   "ingredients": [
+    {
+     "q": 100,
+     "u": "g",
+     "item": "baby spinach",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "avocado",
+     "aisle": "Produce"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "Greek yoghurt",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "small bunch basil",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "small bunch parsley",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "small garlic clove",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon, juiced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "pita breads",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "olive oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "Lebanese cucumber, cut into sticks",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Blanch the spinach in boiling water briefly, drain and squeeze dry.",
+     "min": 3
+    },
+    {
+     "text": "Blitz with the avocado, yoghurt, basil, parsley, garlic, lemon juice and salt until smooth and very green.",
+     "min": 4
+    },
+    {
+     "text": "Cut the pita into wedges, brush with oil and bake at 190C until crisp.",
+     "min": 8
+    },
+    {
+     "text": "Serve the dip with the pita chips and cucumber sticks.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Mount Crumpit cheesy garlic pull-apart",
+   "course": "s",
+   "prep_min": 15,
+   "cook_min": 25,
+   "make_ahead": "Stuff and wrap in foil up to 1 day ahead and keep it in the fridge; bake on the night and add 10 minutes",
+   "ingredients": [
+    {
+     "q": 500,
+     "u": "g",
+     "item": "cob loaf",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "garlic cloves, crushed",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "small bunch chives, chopped",
+     "aisle": "Produce"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "mozzarella, grated",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 40,
+     "u": "g",
+     "item": "parmesan, grated",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cut the loaf in a criss-cross pattern without cutting through the base.",
+     "min": 5
+    },
+    {
+     "text": "Melt the butter with the garlic and chives and spoon it into the cuts.",
+     "min": 4
+    },
+    {
+     "text": "Stuff the cuts with mozzarella and parmesan and wrap in foil.",
+     "min": 4
+    },
+    {
+     "text": "Bake at 180C, then unwrap and bake until golden and melted.",
+     "min": 25
+    },
+    {
+     "text": "Pull apart at the table.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Whoville roast beast with crispy potatoes",
+   "course": "m",
+   "prep_min": 30,
+   "cook_min": 60,
+   "make_ahead": "Rub the beef up to 1 day ahead and keep it in the fridge, and parboil the potatoes up to 1 day ahead; roast and make the gravy on the night",
+   "ingredients": [
+    {
+     "q": 1.5,
+     "u": "kg",
+     "item": "beef sirloin roast",
+     "aisle": "Meat"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "garlic cloves, crushed",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "small bunch rosemary, chopped",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "olive oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1.2,
+     "u": "kg",
+     "item": "potatoes, quartered",
+     "aisle": "Produce"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "duck fat",
+     "aisle": "Deli"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "carrots",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "honey",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 400,
+     "u": "ml",
+     "item": "beef stock",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rub the beef with the garlic, rosemary, oil and salt.",
+     "min": 5
+    },
+    {
+     "text": "Parboil the potatoes, drain, rough up and toss in duck fat.",
+     "min": 12
+    },
+    {
+     "text": "Roast the potatoes at 200C and the beef for medium rare, adding the carrots tossed in honey for the last part.",
+     "min": 50
+    },
+    {
+     "text": "Rest the beef.",
+     "min": 15
+    },
+    {
+     "text": "Whisk the flour into the pan juices with the stock and simmer to make gravy.",
+     "min": 8
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Whoville roast beast loaf with crispy potatoes",
+     "prep_min": 30,
+     "cook_min": 65,
+     "make_ahead": "Loaf can be shaped 1 day ahead",
+     "ingredients": [
+      {
+       "q": 500,
+       "u": "g",
+       "item": "mushrooms, finely chopped",
+       "aisle": "Produce"
+      },
+      {
+       "q": 400,
+       "u": "g",
+       "item": "can brown lentils, drained",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "walnuts, chopped",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 80,
+       "u": "g",
+       "item": "breadcrumbs",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "eggs",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "garlic cloves, crushed",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "small bunch rosemary, chopped",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1.2,
+       "u": "kg",
+       "item": "potatoes, quartered",
+       "aisle": "Produce"
+      },
+      {
+       "q": 4,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "carrots",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "honey",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 30,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 400,
+       "u": "ml",
+       "item": "mushroom stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Fry the mushrooms with the garlic and rosemary in the olive oil until dry, then mix with the lentils, walnuts, breadcrumbs and eggs and press into a lined loaf tin.",
+       "min": 15
+      },
+      {
+       "text": "Parboil the potatoes, drain, rough up and toss in the vegetable oil.",
+       "min": 12
+      },
+      {
+       "text": "Roast the potatoes and the loaf at 200C, adding the carrots tossed in honey for the last part.",
+       "min": 50
+      },
+      {
+       "text": "Rest the loaf.",
+       "min": 10
+      },
+      {
+       "text": "Melt the butter, whisk in the flour, then the stock and soy and simmer to make gravy.",
+       "min": 8
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Donna Who's after-night-shift mac and cheese",
+   "course": "m",
+   "prep_min": 20,
+   "cook_min": 35,
+   "make_ahead": "Make the mac and cheese up to 1 day ahead and bake on the night",
+   "ingredients": [
+    {
+     "q": 400,
+     "u": "g",
+     "item": "macaroni",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 750,
+     "u": "ml",
+     "item": "milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "vintage cheddar, grated",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "gruyère, grated",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 30,
+     "u": "g",
+     "item": "parmesan, grated",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "Dijon mustard",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "panko breadcrumbs",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "heads broccoli",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "olive oil",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cook the macaroni for 2 minutes less than the packet says and drain.",
+     "min": 10
+    },
+    {
+     "text": "Melt the butter, stir in the flour for 1 minute, whisk in the milk and simmer until thick. Stir in the cheddar, gruyère and mustard.",
+     "min": 10
+    },
+    {
+     "text": "Fold the macaroni through the sauce and tip into a baking dish. Top with the panko and parmesan.",
+     "min": 3
+    },
+    {
+     "text": "Bake at 200C for 25 minutes until golden, with the broccoli florets tossed in the oil and salt on a second tray.",
+     "min": 25
+    },
+    {
+     "text": "Serve the mac and cheese with the broccoli.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Whoville Christmas pudding with custard",
+   "course": "w",
+   "prep_min": 20,
+   "cook_min": 60,
+   "make_ahead": "Make the custard up to 1 day ahead with cling film pressed on the surface and reheat gently; steam the pudding on the night",
+   "ingredients": [
+    {
+     "q": 800,
+     "u": "g",
+     "item": "Christmas pudding",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 500,
+     "u": "ml",
+     "item": "full cream milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 100,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "eggs (yolks only)",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "cornflour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "vanilla extract",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 500,
+     "u": "ml",
+     "item": "vanilla ice cream",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "jar Christmas sprinkles",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Steam the pudding in its basin over simmering water, or follow the packet.",
+     "min": 60
+    },
+    {
+     "text": "Warm the milk and cream.",
+     "min": 5
+    },
+    {
+     "text": "Whisk the yolks with the sugar and cornflour, pour in the hot milk while whisking, then return to the pan.",
+     "min": 5
+    },
+    {
+     "text": "Stir over low heat until thick, then add the vanilla.",
+     "min": 5
+    },
+    {
+     "text": "Turn out the pudding, cut into wedges and serve with custard, ice cream and sprinkles.",
+     "min": 5
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Max's frothy whipped hot chocolate",
+   "course": "d",
+   "prep_min": 5,
+   "cook_min": 8,
+   "make_ahead": "Whip the cream up to 4 hours ahead and keep it chilled; heat the milk and whisk in the chocolate just before serving",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "l",
+     "item": "full cream milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "milk chocolate, chopped",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "cocoa powder",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "icing sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "jar green sprinkles",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the milk with the sugar until steaming.",
+     "min": 6
+    },
+    {
+     "text": "Whisk in the chocolate and half the cocoa until melted and frothy, or blitz with a stick blender.",
+     "min": 3
+    },
+    {
+     "text": "Pour into mugs.",
+     "min": 1
+    },
+    {
+     "text": "Whip the cream with the icing sugar, spoon on top and finish with green sprinkles and the remaining cocoa dusted over.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": true
+  }
+ ]
+}

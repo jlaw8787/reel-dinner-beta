@@ -1,0 +1,553 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Meatloaf bites",
+   "course": "s",
+   "prep_min": 17,
+   "cook_min": 20,
+   "make_ahead": "Up to 1 day uncooked, keep chilled",
+   "ingredients": [
+    {
+     "q": 40,
+     "u": "g",
+     "item": "breadcrumbs",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 60,
+     "u": "ml",
+     "item": "full cream milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 500,
+     "u": "g",
+     "item": "beef mince",
+     "aisle": "Meat"
+    },
+    {
+     "q": 0.5,
+     "u": "",
+     "item": "brown onion",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "egg",
+     "aisle": "Dairy"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "salt, to taste",
+     "aisle": "Spices"
+    },
+    {
+     "q": 4,
+     "u": "tbsp",
+     "item": "tomato sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "brown sugar",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Soak the breadcrumbs in the milk. Grate the onion.",
+     "min": 5
+    },
+    {
+     "text": "Mix lightly with the mince, egg and salt, then roll into 20 balls.",
+     "min": 12
+    },
+    {
+     "text": "Bake at 200C until cooked through.",
+     "min": 15
+    },
+    {
+     "text": "Mix the tomato sauce with the brown sugar, brush over and bake a few minutes more.",
+     "min": 5
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Meatloaf bites (vegetarian)",
+     "prep_min": 17,
+     "cook_min": 20,
+     "make_ahead": "Up to 1 day uncooked, keep chilled",
+     "ingredients": [
+      {
+       "q": 40,
+       "u": "g",
+       "item": "breadcrumbs",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 60,
+       "u": "ml",
+       "item": "full cream milk",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 500,
+       "u": "g",
+       "item": "plant-based mince",
+       "aisle": "Produce"
+      },
+      {
+       "q": 0.5,
+       "u": "",
+       "item": "brown onion",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "egg",
+       "aisle": "Dairy"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "salt, to taste",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "tbsp",
+       "item": "tomato sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "brown sugar",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Soak the breadcrumbs in the milk. Grate the onion.",
+       "min": 5
+      },
+      {
+       "text": "Mix lightly with the plant-based mince, egg and salt, then roll into 20 balls.",
+       "min": 12
+      },
+      {
+       "text": "Bake at 200C on a lined tray until browned and hot through.",
+       "min": 15
+      },
+      {
+       "text": "Mix the tomato sauce with the brown sugar, brush over and bake a few minutes more.",
+       "min": 5
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Prosciutto wrapped breadsticks and ricotta",
+   "course": "s",
+   "prep_min": 17,
+   "cook_min": 0,
+   "make_ahead": "Up to 2 hours",
+   "ingredients": [
+    {
+     "q": 100,
+     "u": "g",
+     "item": "prosciutto",
+     "aisle": "Deli"
+    },
+    {
+     "q": 16,
+     "u": "",
+     "item": "breadsticks",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "ricotta",
+     "aisle": "Dairy"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "salt and pepper, to taste",
+     "aisle": "Spices"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cut the prosciutto into long thin strips and wind criss-cross around the breadsticks like fishnet.",
+     "min": 12
+    },
+    {
+     "text": "Stand them up in a tall glass.",
+     "min": 1
+    },
+    {
+     "text": "Whip the ricotta with salt and pepper and serve in a small bowl alongside.",
+     "min": 4
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Fishnet zucchini wrapped breadsticks and ricotta",
+     "prep_min": 24,
+     "cook_min": 8,
+     "make_ahead": "Up to 2 hours",
+     "ingredients": [
+      {
+       "q": 2,
+       "u": "",
+       "item": "zucchini",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "smoked paprika",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 16,
+       "u": "",
+       "item": "breadsticks",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 200,
+       "u": "g",
+       "item": "ricotta",
+       "aisle": "Dairy"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "salt and pepper, to taste",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Shave the zucchini into long thin ribbons with a peeler, brush with the oil and dust with the paprika.",
+       "min": 7
+      },
+      {
+       "text": "Chargrill the ribbons for about 1 minute a side until soft and bendy, then cool.",
+       "min": 8
+      },
+      {
+       "text": "Cut the ribbons into thin strips and wind criss-cross around the breadsticks like fishnet.",
+       "min": 12
+      },
+      {
+       "text": "Stand them up in a tall glass.",
+       "min": 1
+      },
+      {
+       "text": "Whip the ricotta with salt and pepper and serve in a small bowl alongside.",
+       "min": 4
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Christmas duck",
+   "course": "m",
+   "prep_min": 12,
+   "cook_min": 693,
+   "make_ahead": "Salt a day ahead",
+   "ingredients": [
+    {
+     "q": 4,
+     "u": "",
+     "item": "duck legs",
+     "aisle": "Meat"
+    },
+    {
+     "q": 2,
+     "u": "tsp",
+     "item": "salt",
+     "aisle": "Spices"
+    },
+    {
+     "q": 20,
+     "u": "",
+     "item": "Chinese pancakes",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "Lebanese cucumber",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "spring onions",
+     "aisle": "Produce"
+    },
+    {
+     "q": 120,
+     "u": "ml",
+     "item": "hoisin sauce",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Salt the duck legs and leave uncovered in the fridge overnight.",
+     "min": 600
+    },
+    {
+     "text": "Roast at 180C until the skin is crisp, then shred the meat.",
+     "min": 90
+    },
+    {
+     "text": "Cut the cucumber and spring onions into matchsticks.",
+     "min": 8
+    },
+    {
+     "text": "Steam the pancakes.",
+     "min": 3
+    },
+    {
+     "text": "Serve the duck with the pancakes, vegetables and hoisin for rolling at the table.",
+     "min": 4
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Christmas crispy mushroom pancakes",
+     "prep_min": 10,
+     "cook_min": 30,
+     "make_ahead": "Cut the cucumber and spring onions up to 1 day ahead, keep chilled; roast the mushrooms just before serving so they stay crisp",
+     "ingredients": [
+      {
+       "q": 500,
+       "u": "g",
+       "item": "oyster mushrooms, torn into strips",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "Chinese five spice",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 0.5,
+       "u": "tsp",
+       "item": "salt",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 20,
+       "u": "",
+       "item": "Chinese pancakes",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "Lebanese cucumber",
+       "aisle": "Produce"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "spring onions",
+       "aisle": "Produce"
+      },
+      {
+       "q": 120,
+       "u": "ml",
+       "item": "hoisin sauce",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Toss the mushrooms with the oil, soy sauce, five spice and salt and roast at 220C, turning once, until crisp at the edges.",
+       "min": 25
+      },
+      {
+       "text": "Cut the cucumber and spring onions into matchsticks.",
+       "min": 8
+      },
+      {
+       "text": "Steam the pancakes.",
+       "min": 3
+      },
+      {
+       "text": "Serve the mushrooms with the pancakes, vegetables and hoisin for rolling at the table.",
+       "min": 4
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Christmas sugar cookies",
+   "course": "w",
+   "prep_min": 39,
+   "cook_min": 38,
+   "make_ahead": "Dough up to 2 days, iced cookies up to 4 days",
+   "ingredients": [
+    {
+     "q": 125,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 120,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "egg",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "vanilla extract",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 280,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "icing sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 0.5,
+     "u": "tsp",
+     "item": "food colouring",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Beat the butter and sugar, add the egg and vanilla, then mix in the flour.",
+     "min": 12
+    },
+    {
+     "text": "Chill the dough.",
+     "min": 30
+    },
+    {
+     "text": "Roll 5mm thick and cut stars and trees.",
+     "min": 12
+    },
+    {
+     "text": "Bake at 180C until just golden.",
+     "min": 8
+    },
+    {
+     "text": "Mix the icing sugar with a little water and colouring and ice the cooled cookies.",
+     "min": 15
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Chocolate malted milk",
+   "course": "d",
+   "prep_min": 4,
+   "cook_min": 2,
+   "make_ahead": "Whisk the malt and cocoa into the milk up to 1 day ahead and keep it chilled; blend with the ice cream to order",
+   "ingredients": [
+    {
+     "q": 4,
+     "u": "tbsp",
+     "item": "malted milk powder",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "cocoa",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 800,
+     "u": "ml",
+     "item": "full cream milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "scoops vanilla ice cream",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Whisk the malt and cocoa into the cold milk.",
+     "min": 3
+    },
+    {
+     "text": "Blend with the ice cream until frothy.",
+     "min": 2
+    },
+    {
+     "text": "Pour into four tall glasses.",
+     "min": 1
+    }
+   ],
+   "veg": true,
+   "af": true
+  }
+ ]
+}

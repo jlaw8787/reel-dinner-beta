@@ -1,0 +1,576 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Club Ritz canapés",
+   "course": "s",
+   "prep_min": 30,
+   "cook_min": 20,
+   "make_ahead": "Up to 4 hours, keep chilled",
+   "ingredients": [
+    {
+     "q": 6,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "mayonnaise",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "Dijon mustard",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "salmon roe",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch asparagus",
+     "aisle": "Produce"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "prosciutto",
+     "aisle": "Deli"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Boil the eggs hard, cool, peel and halve.",
+     "min": 18
+    },
+    {
+     "text": "Mash the yolks with the mayonnaise and Dijon, pipe back into the whites and top with salmon roe.",
+     "min": 10
+    },
+    {
+     "text": "Blanch the asparagus.",
+     "min": 3
+    },
+    {
+     "text": "Wrap each spear in half a slice of prosciutto.",
+     "min": 5
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Club Ritz canapés (vegetarian)",
+     "prep_min": 30,
+     "cook_min": 26,
+     "make_ahead": "Up to 4 hours, keep chilled",
+     "ingredients": [
+      {
+       "q": 6,
+       "u": "",
+       "item": "eggs",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "mayonnaise",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "Dijon mustard",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 50,
+       "u": "g",
+       "item": "dried black lentils",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 0.5,
+       "u": "",
+       "item": "lemon",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bunch asparagus",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "eggplant",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 0.5,
+       "u": "tsp",
+       "item": "smoked paprika",
+       "aisle": "Spices"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Boil the eggs hard and simmer the black lentils in a second pan until just tender.",
+       "min": 20
+      },
+      {
+       "text": "Cool the eggs, peel and halve. Drain the lentils and dress with the soy and a squeeze of lemon.",
+       "min": 8
+      },
+      {
+       "text": "Mash the yolks with the mayonnaise and Dijon, pipe back into the whites and top with the dressed lentils.",
+       "min": 10
+      },
+      {
+       "text": "Slice the eggplant lengthways into thin ribbons, brush with the oil, dust with smoked paprika and grill until soft and charred.",
+       "min": 10
+      },
+      {
+       "text": "Blanch the asparagus.",
+       "min": 3
+      },
+      {
+       "text": "Wrap each spear in a ribbon of smoky eggplant.",
+       "min": 5
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Yellow coat cheese and pineapple sticks",
+   "course": "s",
+   "prep_min": 15,
+   "cook_min": 0,
+   "make_ahead": "Thread up to 4 hours ahead and keep covered in the fridge",
+   "ingredients": [
+    {
+     "q": 250,
+     "u": "g",
+     "item": "sharp cheddar",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "pineapple pieces (440g tin)",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "grapefruit, halved",
+     "aisle": "Produce"
+    },
+    {
+     "q": 24,
+     "u": "",
+     "item": "toothpicks",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cut the cheddar into 2cm cubes and drain the pineapple well.",
+     "min": 6
+    },
+    {
+     "text": "Thread a cube of cheese and a piece of pineapple onto each toothpick.",
+     "min": 8
+    },
+    {
+     "text": "Stand them in the grapefruit half and chill until serving.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Big Boy's spaghetti",
+   "course": "m",
+   "prep_min": 30,
+   "cook_min": 75,
+   "make_ahead": "Sauce and meatballs up to 2 days, keep chilled",
+   "ingredients": [
+    {
+     "q": 600,
+     "u": "g",
+     "item": "pork and beef mince",
+     "aisle": "Meat"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "slices white bread",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 60,
+     "u": "ml",
+     "item": "milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "egg",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "parmesan, grated",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 800,
+     "u": "g",
+     "item": "San Marzano tomatoes (2 tins)",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch basil",
+     "aisle": "Produce"
+    },
+    {
+     "q": 500,
+     "u": "g",
+     "item": "spaghetti",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "olive oil",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Soak the bread in the milk, squeeze and mix with the mince, egg and half the parmesan.",
+     "min": 10
+    },
+    {
+     "text": "Roll into balls and brown in the oil.",
+     "min": 12
+    },
+    {
+     "text": "Simmer in the tomatoes with basil.",
+     "min": 60
+    },
+    {
+     "text": "Cook the spaghetti.",
+     "min": 10
+    },
+    {
+     "text": "Toss with the sauce and serve with the rest of the parmesan.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Big Boy's spaghetti with mushroom and ricotta meatballs",
+     "prep_min": 30,
+     "cook_min": 55,
+     "make_ahead": "Sauce and meatballs up to 2 days, keep chilled",
+     "ingredients": [
+      {
+       "q": 400,
+       "u": "g",
+       "item": "mushrooms, finely chopped",
+       "aisle": "Produce"
+      },
+      {
+       "q": 250,
+       "u": "g",
+       "item": "ricotta",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "slices white bread",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 60,
+       "u": "ml",
+       "item": "milk",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "egg",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 80,
+       "u": "g",
+       "item": "vegetarian parmesan-style cheese, grated",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 800,
+       "u": "g",
+       "item": "San Marzano tomatoes (2 tins)",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bunch basil",
+       "aisle": "Produce"
+      },
+      {
+       "q": 500,
+       "u": "g",
+       "item": "spaghetti",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Cook the mushrooms in 1 tbsp of the oil until dry and cool slightly.",
+       "min": 12
+      },
+      {
+       "text": "Soak the bread in the milk, squeeze and mix with the mushrooms, ricotta, egg and half the parmesan. Roll into balls and chill for 15 minutes.",
+       "min": 20
+      },
+      {
+       "text": "Brown the meatballs gently in the remaining oil.",
+       "min": 10
+      },
+      {
+       "text": "Add the tomatoes and basil and simmer gently.",
+       "min": 30
+      },
+      {
+       "text": "Cook the spaghetti.",
+       "min": 10
+      },
+      {
+       "text": "Toss with the sauce and serve with the rest of the parmesan.",
+       "min": 3
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Lemon meringue pie",
+   "course": "w",
+   "prep_min": 30,
+   "cook_min": 30,
+   "make_ahead": "Up to 1 day, keep chilled",
+   "ingredients": [
+    {
+     "q": 2,
+     "u": "",
+     "item": "sheets sweet shortcrust pastry",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "lemons",
+     "aisle": "Produce"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "cornflour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 250,
+     "u": "ml",
+     "item": "water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Line a tin with the pastry and blind-bake.",
+     "min": 25
+    },
+    {
+     "text": "Cook the lemon juice and zest, half the sugar, cornflour and water until thick.",
+     "min": 10
+    },
+    {
+     "text": "Beat in the egg yolks and butter, then fill the pastry case.",
+     "min": 5
+    },
+    {
+     "text": "Whip the egg whites with the remaining sugar to stiff peaks and pile on top.",
+     "min": 10
+    },
+    {
+     "text": "Torch the meringue until golden.",
+     "min": 5
+    },
+    {
+     "text": "Chill to set.",
+     "min": 5
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Breathless Mahoney's gin gimlet",
+   "course": "d",
+   "prep_min": 5,
+   "cook_min": 15,
+   "make_ahead": "Chill the coupes in the freezer and juice the limes up to 1 day ahead; shake each round to order",
+   "ingredients": [
+    {
+     "q": 200,
+     "u": "ml",
+     "item": "gin",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "limes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 40,
+     "u": "ml",
+     "item": "lime cordial",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bag ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Chill four coupes in the freezer.",
+     "min": 15
+    },
+    {
+     "text": "Shake the gin, fresh lime juice and lime cordial with plenty of ice until the shaker frosts over.",
+     "min": 2
+    },
+    {
+     "text": "Strain into the coupes and float a thin lime wheel on each.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Breathless Mahoney's lime cooler",
+     "prep_min": 5,
+     "cook_min": 15,
+     "make_ahead": "Chill the coupes in the freezer and juice the limes up to 1 day ahead; shake each round with ice to order",
+     "ingredients": [
+      {
+       "q": 200,
+       "u": "ml",
+       "item": "non-alcoholic gin",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "limes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 40,
+       "u": "ml",
+       "item": "lime cordial",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bag ice",
+       "aisle": "Frozen"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Chill four coupes in the freezer.",
+       "min": 15
+      },
+      {
+       "text": "Shake the non-alcoholic gin, fresh lime juice and lime cordial with plenty of ice until the shaker frosts over.",
+       "min": 2
+      },
+      {
+       "text": "Strain into the coupes and float a thin lime wheel on each.",
+       "min": 3
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

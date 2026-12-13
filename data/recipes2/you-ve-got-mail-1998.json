@@ -1,0 +1,466 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Publishing party salmon cucumber bites",
+   "course": "s",
+   "prep_min": 19,
+   "cook_min": 0,
+   "make_ahead": "Up to 2 hours, keep chilled",
+   "ingredients": [
+    {
+     "q": 2,
+     "u": "",
+     "item": "telegraph cucumbers",
+     "aisle": "Produce"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "cream cheese",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "chopped dill, plus sprigs",
+     "aisle": "Produce"
+    },
+    {
+     "q": 0.5,
+     "u": "",
+     "item": "lemon, zested",
+     "aisle": "Produce"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "smoked salmon",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "capers",
+     "aisle": "Pantry"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "cracked black pepper, to taste",
+     "aisle": "Spices"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cut the cucumbers into 1.5cm rounds and pat dry.",
+     "min": 6
+    },
+    {
+     "text": "Beat the cream cheese with the chopped dill and lemon zest.",
+     "min": 4
+    },
+    {
+     "text": "Pipe or spoon onto each round.",
+     "min": 6
+    },
+    {
+     "text": "Top with salmon, capers, a dill sprig and pepper.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Publishing party beetroot cucumber bites",
+     "prep_min": 25,
+     "cook_min": 0,
+     "make_ahead": "Up to 2 hours, keep chilled",
+     "ingredients": [
+      {
+       "q": 2,
+       "u": "",
+       "item": "telegraph cucumbers",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "small cooked beetroot, peeled",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "pinch salt",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "cream cheese",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "chopped dill, plus sprigs",
+       "aisle": "Produce"
+      },
+      {
+       "q": 0.5,
+       "u": "",
+       "item": "lemon, zested and juiced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "capers",
+       "aisle": "Pantry"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "cracked black pepper, to taste",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Cut the cucumbers into 1.5cm rounds and pat dry.",
+       "min": 6
+      },
+      {
+       "text": "Slice the beetroot paper thin and toss with the lemon juice and salt.",
+       "min": 6
+      },
+      {
+       "text": "Beat the cream cheese with the chopped dill and lemon zest.",
+       "min": 4
+      },
+      {
+       "text": "Pipe or spoon onto each round.",
+       "min": 6
+      },
+      {
+       "text": "Top with a fold of beetroot, capers, a dill sprig and pepper.",
+       "min": 3
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Upper West Side bagels",
+   "course": "s",
+   "prep_min": 10,
+   "cook_min": 5,
+   "make_ahead": "Whip the cream cheese with the spring onions and pepper up to 1 day ahead in the fridge; toast the bagels just before serving",
+   "ingredients": [
+    {
+     "q": 4,
+     "u": "",
+     "item": "mini bagels",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 120,
+     "u": "g",
+     "item": "cream cheese",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "spring onions, finely sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 0.25,
+     "u": "tsp",
+     "item": "cracked black pepper",
+     "aisle": "Spices"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Halve the bagels and toast under a medium grill until golden.",
+     "min": 5
+    },
+    {
+     "text": "Whip the cream cheese with the spring onions and pepper.",
+     "min": 4
+    },
+    {
+     "text": "Spread over the eight halves and serve two halves per person.",
+     "min": 1
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Fox Books cafe sandwiches",
+   "course": "m",
+   "prep_min": 10,
+   "cook_min": 10,
+   "make_ahead": "Fill the sandwiches up to 4 hours ahead, wrapped in the fridge; butter the outsides and press them just before serving",
+   "ingredients": [
+    {
+     "q": 8,
+     "u": "",
+     "item": "slices sourdough",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "cranberry sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "sliced cooked turkey",
+     "aisle": "Meat"
+    },
+    {
+     "q": 160,
+     "u": "g",
+     "item": "brie",
+     "aisle": "Deli"
+    },
+    {
+     "q": 30,
+     "u": "g",
+     "item": "butter, softened",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Spread the sourdough with cranberry sauce.",
+     "min": 2
+    },
+    {
+     "text": "Divide the turkey and brie among four slices and close.",
+     "min": 3
+    },
+    {
+     "text": "Butter the outsides.",
+     "min": 2
+    },
+    {
+     "text": "Press in a hot sandwich pan or frying pan weighted with a second pan, turning once, until golden and the brie melts.",
+     "min": 8
+    },
+    {
+     "text": "Cut each sandwich in half.",
+     "min": 1
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Fox Books cafe sandwiches (vegetarian)",
+     "prep_min": 10,
+     "cook_min": 6,
+     "make_ahead": "Fill the sandwiches up to 4 hours ahead, wrapped in the fridge; butter the outsides and press them just before serving",
+     "ingredients": [
+      {
+       "q": 8,
+       "u": "",
+       "item": "slices sourdough",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 60,
+       "u": "g",
+       "item": "cranberry sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 200,
+       "u": "g",
+       "item": "smoked tofu, thinly sliced",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 50,
+       "u": "g",
+       "item": "baby spinach",
+       "aisle": "Produce"
+      },
+      {
+       "q": 160,
+       "u": "g",
+       "item": "brie",
+       "aisle": "Deli"
+      },
+      {
+       "q": 30,
+       "u": "g",
+       "item": "butter, softened",
+       "aisle": "Dairy"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Spread the sourdough with the cranberry sauce.",
+       "min": 2
+      },
+      {
+       "text": "Divide the smoked tofu, spinach and brie among four slices and close.",
+       "min": 3
+      },
+      {
+       "text": "Butter the outsides.",
+       "min": 2
+      },
+      {
+       "text": "Press in a hot sandwich pan or frying pan weighted with a second pan, turning once, until golden and the brie melts.",
+       "min": 8
+      },
+      {
+       "text": "Cut each sandwich in half.",
+       "min": 1
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Cafe cheesecake",
+   "course": "w",
+   "prep_min": 25,
+   "cook_min": 1580,
+   "make_ahead": "Make the day before",
+   "ingredients": [
+    {
+     "q": 180,
+     "u": "g",
+     "item": "digestive biscuits",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 75,
+     "u": "g",
+     "item": "butter, melted",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 600,
+     "u": "g",
+     "item": "cream cheese",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 140,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "sour cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "vanilla extract",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "strawberries, sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 15,
+     "u": "g",
+     "item": "caster sugar for the berries",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Crush the biscuits, mix with the butter and press into a lined tin.",
+     "min": 10
+    },
+    {
+     "text": "Beat the cream cheese with the sugar, sour cream, eggs and vanilla.",
+     "min": 10
+    },
+    {
+     "text": "Pour over the base and bake at 150C until the centre gently wobbles.",
+     "min": 60
+    },
+    {
+     "text": "Cool, then chill overnight.",
+     "min": 1470
+    },
+    {
+     "text": "Toss the strawberries with sugar and leave to macerate.",
+     "min": 20
+    },
+    {
+     "text": "Cut four slices and serve with the strawberries and juices.",
+     "min": 10
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Fox Books cafe cappuccino",
+   "course": "d",
+   "prep_min": 5,
+   "cook_min": 10,
+   "make_ahead": "Grind the beans up to 1 day ahead in an airtight container; brew and steam the milk to order",
+   "ingredients": [
+    {
+     "q": 72,
+     "u": "g",
+     "item": "decaf coffee beans",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 600,
+     "u": "ml",
+     "item": "full cream milk",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Grind the beans and brew four double espressos into warmed tall cups.",
+     "min": 5
+    },
+    {
+     "text": "Steam the milk in batches, with enough air for a deep foam cap.",
+     "min": 5
+    },
+    {
+     "text": "Divide the milk among the cups and spoon the foam on top.",
+     "min": 5
+    }
+   ],
+   "veg": true,
+   "af": true
+  }
+ ]
+}

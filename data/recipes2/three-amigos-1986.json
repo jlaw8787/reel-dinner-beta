@@ -1,0 +1,493 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Santa Poco grilled corn",
+   "course": "s",
+   "prep_min": 10,
+   "cook_min": 12,
+   "make_ahead": "Mix the lime mayonnaise and crumble the feta up to 1 day ahead, chilled; grill the corn and assemble just before serving",
+   "ingredients": [
+    {
+     "q": 4,
+     "u": "",
+     "item": "corn cobs",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "tbsp",
+     "item": "mayonnaise",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "limes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "feta",
+     "aisle": "Deli"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "chilli powder",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch coriander",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Grill the corn on a hot barbecue or grill pan, turning, until charred in spots.",
+     "min": 12
+    },
+    {
+     "text": "Mix the mayonnaise with the lime juice and crumble the feta.",
+     "min": 5
+    },
+    {
+     "text": "Brush the cobs with the mayonnaise, roll in feta and dust with chilli powder and chopped coriander.",
+     "min": 5
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Singing bush salsa",
+   "course": "s",
+   "prep_min": 10,
+   "cook_min": 10,
+   "make_ahead": "Up to 1 day, keep chilled",
+   "ingredients": [
+    {
+     "q": 400,
+     "u": "g",
+     "item": "tomatillos",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "green chillies",
+     "aisle": "Produce"
+    },
+    {
+     "q": 0.5,
+     "u": "",
+     "item": "brown onion",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "garlic clove",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch coriander",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lime",
+     "aisle": "Produce"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "corn chips",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Char the tomatillos and chillies under a hot grill until blistered.",
+     "min": 10
+    },
+    {
+     "text": "Blitz with the onion, garlic, coriander and lime juice until chunky. Season to taste.",
+     "min": 5
+    },
+    {
+     "text": "Serve with warm fried tortillas.",
+     "min": 5
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "El Guapo's birthday tacos",
+   "course": "m",
+   "prep_min": 23,
+   "cook_min": 295,
+   "make_ahead": "Pork can be cooked 1 day ahead",
+   "ingredients": [
+    {
+     "q": 1.2,
+     "u": "kg",
+     "item": "pork shoulder",
+     "aisle": "Meat"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "achiote paste",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "oranges",
+     "aisle": "Produce"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "garlic cloves",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "red onion",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lime",
+     "aisle": "Produce"
+    },
+    {
+     "q": 16,
+     "u": "",
+     "item": "corn tortillas",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "jar habanero salsa",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rub the pork with the achiote paste, orange juice and crushed garlic and marinate in the fridge overnight, or at least an hour if short on time.",
+     "min": 480
+    },
+    {
+     "text": "Wrap the pork tightly in foil and roast at 160C until falling apart.",
+     "min": 240
+    },
+    {
+     "text": "Slice the red onion thin and quick-pickle in lime juice with a pinch of salt.",
+     "min": 10
+    },
+    {
+     "text": "Shred the pork in its juices and warm the tortillas.",
+     "min": 20
+    },
+    {
+     "text": "Serve in tortillas with the pickled onion and habanero salsa.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "El Guapo's birthday jackfruit tacos",
+     "prep_min": 28,
+     "cook_min": 75,
+     "make_ahead": "Jackfruit can be cooked 1 day ahead",
+     "ingredients": [
+      {
+       "q": 2,
+       "u": "",
+       "item": "tins young green jackfruit in brine (400 g each), drained",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 50,
+       "u": "g",
+       "item": "achiote paste",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "oranges",
+       "aisle": "Produce"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "garlic cloves",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "red onion",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "lime",
+       "aisle": "Produce"
+      },
+      {
+       "q": 16,
+       "u": "",
+       "item": "corn tortillas",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "jar habanero salsa",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Pull the jackfruit into shreds and mix with the achiote paste, orange juice, crushed garlic and oil.",
+       "min": 15
+      },
+      {
+       "text": "Wrap tightly in foil and roast at 180C until tender.",
+       "min": 45
+      },
+      {
+       "text": "Slice the red onion thin and quick-pickle in lime juice with a pinch of salt.",
+       "min": 10
+      },
+      {
+       "text": "Unwrap, roast 20 minutes more until crisp at the edges, then warm the tortillas.",
+       "min": 25
+      },
+      {
+       "text": "Serve in tortillas with the pickled onion and habanero salsa.",
+       "min": 3
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "A plethora of churros",
+   "course": "w",
+   "prep_min": 25,
+   "cook_min": 15,
+   "make_ahead": "Dough up to 1 day ahead",
+   "ingredients": [
+    {
+     "q": 250,
+     "u": "ml",
+     "item": "water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 2,
+     "u": "l",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tsp",
+     "item": "ground cinnamon",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "jar dulce de leche",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Boil the water and butter, tip in the flour and beat to a smooth ball. Cool slightly, then beat in the eggs.",
+     "min": 15
+    },
+    {
+     "text": "Pipe the dough with a star nozzle into 180C oil and fry until golden, turning once.",
+     "min": 15
+    },
+    {
+     "text": "Toss in the sugar and cinnamon while hot.",
+     "min": 5
+    },
+    {
+     "text": "Serve with dulce de leche for dipping and a candle in the pile.",
+     "min": 0
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "El Guapo's tequila lime coolers",
+   "course": "d",
+   "prep_min": 10,
+   "cook_min": 0,
+   "make_ahead": "Juice the limes up to 1 day ahead, chilled; shake the drinks to order",
+   "ingredients": [
+    {
+     "q": 180,
+     "u": "ml",
+     "item": "tequila",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 80,
+     "u": "ml",
+     "item": "orange liqueur",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "limes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "box sea salt flakes",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bag ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Juice the limes and rim four glasses with a lime wedge and salt.",
+     "min": 5
+    },
+    {
+     "text": "Shake the tequila, orange liqueur and lime juice with ice in batches, one drink at a time.",
+     "min": 5
+    },
+    {
+     "text": "Strain into the glasses over fresh ice.",
+     "min": 0
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "El Guapo's margaritas (alcohol-free)",
+     "prep_min": 10,
+     "cook_min": 0,
+     "make_ahead": "Juice the limes and mix the lime juice, orange juice and agave up to 1 day ahead in the fridge; shake with ice to order and top with soda water",
+     "ingredients": [
+      {
+       "q": 4,
+       "u": "",
+       "item": "limes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 120,
+       "u": "ml",
+       "item": "fresh orange juice",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 40,
+       "u": "ml",
+       "item": "agave syrup",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 200,
+       "u": "ml",
+       "item": "soda water",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "box sea salt flakes",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bag ice",
+       "aisle": "Frozen"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Juice the limes and rim four glasses with a lime wedge and salt.",
+       "min": 5
+      },
+      {
+       "text": "Shake the lime juice, orange juice and agave syrup with ice in batches, one drink at a time.",
+       "min": 4
+      },
+      {
+       "text": "Strain into the glasses over fresh ice and top with a splash of soda water.",
+       "min": 1
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

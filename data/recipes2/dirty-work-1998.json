@@ -1,0 +1,820 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Dr Farthing's gambling debt wings",
+   "course": "s",
+   "prep_min": 10,
+   "cook_min": 45,
+   "make_ahead": "Toss the wings with the baking powder and salt up to 1 day ahead and leave uncovered in the fridge; bake, sauce and make the dip on the night",
+   "ingredients": [
+    {
+     "q": 1.2,
+     "u": "kg",
+     "item": "chicken wings",
+     "aisle": "Meat"
+    },
+    {
+     "q": 2,
+     "u": "tsp",
+     "item": "baking powder",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "ml",
+     "item": "hot sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "blue cheese",
+     "aisle": "Deli"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "sour cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch celery, cut into sticks",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Toss the wings with the baking powder and salt.",
+     "min": 3
+    },
+    {
+     "text": "Bake at 220C, turning once.",
+     "min": 45
+    },
+    {
+     "text": "Melt the butter with the hot sauce and toss the wings through it.",
+     "min": 3
+    },
+    {
+     "text": "Mash the blue cheese into the sour cream with a squeeze of lemon. Serve the wings hot with the dip and celery.",
+     "min": 4
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Dr Farthing's gambling debt buffalo jackfruit wings",
+     "prep_min": 20,
+     "cook_min": 40,
+     "make_ahead": "Drain, squeeze and pull the jackfruit up to 1 day ahead and keep it chilled; make the blue cheese dip up to 2 days ahead. Bake and toss on the night.",
+     "ingredients": [
+      {
+       "q": 2,
+       "u": "",
+       "item": "tins (400g) young green jackfruit in brine",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "cornflour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "salt",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 50,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 100,
+       "u": "ml",
+       "item": "hot sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "blue cheese",
+       "aisle": "Deli"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "sour cream",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "lemon",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bunch celery, cut into sticks",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Drain the jackfruit from the brine, rinse well and squeeze out as much water as you can.",
+       "min": 5
+      },
+      {
+       "text": "Pull the jackfruit apart into shreds, discarding any tough core, then toss with the cornflour, olive oil and salt.",
+       "min": 8
+      },
+      {
+       "text": "Spread on a lined tray and bake at 220C for 35 minutes, turning once, until crisp at the edges.",
+       "min": 35
+      },
+      {
+       "text": "Melt the butter with the hot sauce and toss the jackfruit through it.",
+       "min": 3
+      },
+      {
+       "text": "Mash the blue cheese into the sour cream with a squeeze of lemon. Serve the jackfruit hot with the dip and celery.",
+       "min": 5
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Mitch's job-a-week pretzel bites",
+   "course": "s",
+   "prep_min": 30,
+   "cook_min": 4,
+   "make_ahead": "Mix the mustard and honey dip up to 3 days ahead; boil, glaze and bake the bites on the day, best served warm",
+   "ingredients": [
+    {
+     "q": 500,
+     "u": "g",
+     "item": "pizza dough",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 2,
+     "u": "l",
+     "item": "water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "bicarbonate of soda",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "egg, beaten",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "sea salt flakes",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "American mustard",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "hot English mustard",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "honey",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cut the dough into small pieces.",
+     "min": 8
+    },
+    {
+     "text": "Simmer the water with the bicarbonate of soda, drop in the pieces briefly in batches and drain.",
+     "min": 8
+    },
+    {
+     "text": "Lay on a lined tray, brush with egg and sprinkle with sea salt.",
+     "min": 4
+    },
+    {
+     "text": "Bake at 220C until deep brown.",
+     "min": 12
+    },
+    {
+     "text": "Stir the mustards and honey together for dipping and serve the bites warm.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Pops's diner patty melt",
+   "course": "m",
+   "prep_min": 15,
+   "cook_min": 25,
+   "make_ahead": "Cook the onions up to 2 days ahead and shape the patties up to 1 day ahead, chilled; cook and fry the sandwiches on the night",
+   "ingredients": [
+    {
+     "q": 3,
+     "u": "",
+     "item": "onions, sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 600,
+     "u": "g",
+     "item": "beef mince",
+     "aisle": "Meat"
+    },
+    {
+     "q": 8,
+     "u": "",
+     "item": "slices rye bread",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 8,
+     "u": "",
+     "item": "slices Swiss cheese",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Slowly fry the onions in some of the butter.",
+     "min": 20
+    },
+    {
+     "text": "Shape the mince into four thin oval patties and cook on both sides.",
+     "min": 8
+    },
+    {
+     "text": "Layer each patty on buttered rye with Swiss cheese and onions.",
+     "min": 4
+    },
+    {
+     "text": "Fry the sandwiches until golden and melted.",
+     "min": 8
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Pops's diner patty melt (vegetarian)",
+     "prep_min": 15,
+     "cook_min": 33,
+     "make_ahead": "Cook the onions up to 2 days ahead and shape the bean patties up to 1 day ahead, chilled; fry the patties and sandwiches on the night",
+     "ingredients": [
+      {
+       "q": 3,
+       "u": "",
+       "item": "onions, sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 60,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 800,
+       "u": "g",
+       "item": "canned black beans, drained",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 60,
+       "u": "g",
+       "item": "breadcrumbs",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "egg",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "smoked paprika",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "ground cumin",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 0.5,
+       "u": "tsp",
+       "item": "salt",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 8,
+       "u": "",
+       "item": "slices rye bread",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 8,
+       "u": "",
+       "item": "slices Swiss cheese",
+       "aisle": "Dairy"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Slowly fry the onions in some of the butter.",
+       "min": 20
+      },
+      {
+       "text": "Mash the black beans with the breadcrumbs, egg, paprika, cumin and salt and shape into four thin oval patties.",
+       "min": 8
+      },
+      {
+       "text": "Fry the patties in the oil for 3 minutes a side until crusted.",
+       "min": 8
+      },
+      {
+       "text": "Layer each patty on buttered rye with Swiss cheese and onions.",
+       "min": 4
+      },
+      {
+       "text": "Fry the sandwiches until golden and melted.",
+       "min": 8
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Sam's barbecue chicken",
+   "course": "m",
+   "prep_min": 20,
+   "cook_min": 25,
+   "make_ahead": "Rub the chicken and make the sauce up to 1 day ahead, both chilled; shred the slaw up to 4 hours ahead and dress it just before serving",
+   "ingredients": [
+    {
+     "q": 8,
+     "u": "",
+     "item": "chicken thigh fillets",
+     "aisle": "Meat"
+    },
+    {
+     "q": 250,
+     "u": "ml",
+     "item": "barbecue sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "apple cider vinegar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "brown sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tsp",
+     "item": "smoked paprika",
+     "aisle": "Spices"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "corn cobs",
+     "aisle": "Produce"
+    },
+    {
+     "q": 40,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 0.25,
+     "u": "",
+     "item": "green cabbage",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "carrot",
+     "aisle": "Produce"
+    },
+    {
+     "q": 0.5,
+     "u": "",
+     "item": "red onion",
+     "aisle": "Produce"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "whole egg mayonnaise",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rub the chicken with the oil, paprika and salt.",
+     "min": 4
+    },
+    {
+     "text": "Simmer the barbecue sauce with the vinegar and sugar for 5 minutes.",
+     "min": 6
+    },
+    {
+     "text": "Grill the chicken over medium heat 6 to 7 minutes a side, brushing with the sauce for the last few minutes until sticky and charred.",
+     "min": 15
+    },
+    {
+     "text": "Grill the corn, turning, until charred, and roll in the butter.",
+     "min": 12
+    },
+    {
+     "text": "Shred the cabbage, carrot and red onion and toss with the mayonnaise, a splash of vinegar and salt.",
+     "min": 8
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Sam's barbecue halloumi",
+     "prep_min": 20,
+     "cook_min": 25,
+     "make_ahead": "Rub the haloumi and make the sauce up to 1 day ahead, both chilled; shred the slaw up to 4 hours ahead and dress it just before serving",
+     "ingredients": [
+      {
+       "q": 500,
+       "u": "g",
+       "item": "haloumi, in thick slices",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "red capsicums, in wide strips",
+       "aisle": "Produce"
+      },
+      {
+       "q": 250,
+       "u": "ml",
+       "item": "barbecue sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "apple cider vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "brown sugar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tsp",
+       "item": "smoked paprika",
+       "aisle": "Spices"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "corn cobs",
+       "aisle": "Produce"
+      },
+      {
+       "q": 40,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 0.25,
+       "u": "",
+       "item": "green cabbage",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "carrot",
+       "aisle": "Produce"
+      },
+      {
+       "q": 0.5,
+       "u": "",
+       "item": "red onion",
+       "aisle": "Produce"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "whole egg mayonnaise",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Toss the capsicum with the oil, paprika and salt.",
+       "min": 3
+      },
+      {
+       "text": "Simmer the barbecue sauce with the vinegar and sugar for 5 minutes.",
+       "min": 6
+      },
+      {
+       "text": "Grill the capsicum until soft and charred, then the haloumi 2 minutes a side, brushing both with the sauce at the end.",
+       "min": 12
+      },
+      {
+       "text": "Grill the corn, turning, until charred, and roll in the butter.",
+       "min": 12
+      },
+      {
+       "text": "Shred the cabbage, carrot and red onion and toss with the mayonnaise, a splash of vinegar and salt.",
+       "min": 8
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Opera night hot fudge peanut sundaes",
+   "course": "w",
+   "prep_min": 15,
+   "cook_min": 0,
+   "make_ahead": "Make the hot fudge sauce up to 5 days ahead, chilled, and reheat gently; whip the cream and scoop to serve",
+   "ingredients": [
+    {
+     "q": 300,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "brown sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 30,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 120,
+     "u": "g",
+     "item": "dark chocolate, chopped",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "salted roasted peanuts",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "l",
+     "item": "vanilla ice cream",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "maraschino cherries",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat some of the cream with the sugar and butter until it bubbles. Off the heat, stir in the chocolate and a pinch of salt until glossy.",
+     "min": 5
+    },
+    {
+     "text": "Roughly chop the peanuts. Whip the remaining cream.",
+     "min": 4
+    },
+    {
+     "text": "Scoop ice cream into sundae glasses and pour over the warm fudge.",
+     "min": 3
+    },
+    {
+     "text": "Top with whipped cream and peanuts and finish each with a cherry.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Pops's rye and ginger highball",
+   "course": "d",
+   "prep_min": 5,
+   "cook_min": 0,
+   "make_ahead": "Squeeze the limes up to 1 day ahead; build over ice and top with ginger ale just before serving to keep the fizz",
+   "ingredients": [
+    {
+     "q": 180,
+     "u": "ml",
+     "item": "rye whiskey",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "limes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bottle aromatic bitters",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 600,
+     "u": "ml",
+     "item": "cold ginger ale",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bag ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Fill tall glasses with ice and pour the rye into each.",
+     "min": 2
+    },
+    {
+     "text": "Add a squeeze of lime and a couple of dashes of bitters.",
+     "min": 1
+    },
+    {
+     "text": "Top with ginger ale, stir once gently and garnish with a lime wedge.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Pops's rye and ginger highball (alcohol-free)",
+     "prep_min": 5,
+     "cook_min": 10,
+     "make_ahead": "Steep and cool the tea up to 2 days ahead in the fridge; build over ice and top with ginger ale to serve",
+     "ingredients": [
+      {
+       "q": 2,
+       "u": "",
+       "item": "black tea bags",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 200,
+       "u": "ml",
+       "item": "boiling water",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "limes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 0.5,
+       "u": "tsp",
+       "item": "vanilla extract",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 600,
+       "u": "ml",
+       "item": "cold ginger ale",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bag ice",
+       "aisle": "Frozen"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Steep the tea bags in the boiling water for 4 minutes, lift out and cool the tea.",
+       "min": 10
+      },
+      {
+       "text": "Fill tall glasses with ice and pour the cold tea into each.",
+       "min": 2
+      },
+      {
+       "text": "Add a squeeze of lime and a drop of vanilla.",
+       "min": 1
+      },
+      {
+       "text": "Top with ginger ale, stir once gently and garnish with a lime wedge.",
+       "min": 2
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

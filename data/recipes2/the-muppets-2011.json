@@ -1,0 +1,664 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Swedish Chef's flying meatballs",
+   "course": "s",
+   "prep_min": 15,
+   "cook_min": 21,
+   "make_ahead": "Roll the meatballs up to 1 day ahead, covered in the fridge; brown them and simmer in the cream just before serving",
+   "ingredients": [
+    {
+     "q": 250,
+     "u": "g",
+     "item": "pork mince",
+     "aisle": "Meat"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "beef mince",
+     "aisle": "Meat"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "brown onion, grated",
+     "aisle": "Produce"
+    },
+    {
+     "q": 0.25,
+     "u": "tsp",
+     "item": "ground allspice",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "olive oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 200,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 100,
+     "u": "ml",
+     "item": "water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 120,
+     "u": "g",
+     "item": "lingonberry jam",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the mince with the onion and allspice, then roll into small balls.",
+     "min": 15
+    },
+    {
+     "text": "Brown the meatballs in the olive oil.",
+     "min": 8
+    },
+    {
+     "text": "Add the cream and a splash of water and simmer.",
+     "min": 10
+    },
+    {
+     "text": "Serve on toothpicks with lingonberry jam.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Swedish Chef meatballs (vegetarian)",
+     "prep_min": 18,
+     "cook_min": 18,
+     "make_ahead": "Mix and roll the balls up to 1 day ahead in the fridge; brown and simmer in the cream on the night",
+     "ingredients": [
+      {
+       "q": 500,
+       "u": "g",
+       "item": "plant-based mince",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "brown onion, grated",
+       "aisle": "Produce"
+      },
+      {
+       "q": 0.25,
+       "u": "tsp",
+       "item": "ground allspice",
+       "aisle": "Spices"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 200,
+       "u": "ml",
+       "item": "thickened cream",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 100,
+       "u": "ml",
+       "item": "water",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 120,
+       "u": "g",
+       "item": "lingonberry jam",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Mix the plant-based mince with the onion and allspice, then roll into small balls.",
+       "min": 15
+      },
+      {
+       "text": "Brown the balls in the oil.",
+       "min": 8
+      },
+      {
+       "text": "Add the cream, a splash of water and the soy sauce and simmer.",
+       "min": 10
+      },
+      {
+       "text": "Serve on toothpicks with lingonberry jam.",
+       "min": 3
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Balcony box popcorn",
+   "course": "s",
+   "prep_min": 3,
+   "cook_min": 8,
+   "make_ahead": "Pop it up to 2 hours ahead and keep it loose in a dry bowl; bag it to serve",
+   "ingredients": [
+    {
+     "q": 150,
+     "u": "g",
+     "item": "popping corn",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "butter, melted",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "fine salt",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 8,
+     "u": "",
+     "item": "paper bags",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oil in a large lidded pot with three kernels until they pop.",
+     "min": 3
+    },
+    {
+     "text": "Add the rest of the kernels, cover and shake over the heat until the popping slows.",
+     "min": 4
+    },
+    {
+     "text": "Toss with the melted butter and salt and fill the paper bags.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Animal's drumstick chicken",
+   "course": "m",
+   "prep_min": 10,
+   "cook_min": 40,
+   "make_ahead": "Coat the drumsticks in the glaze up to 1 day ahead, covered in the fridge; roast just before serving",
+   "ingredients": [
+    {
+     "q": 12,
+     "u": "",
+     "item": "chicken drumsticks",
+     "aisle": "Meat"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "honey",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 60,
+     "u": "ml",
+     "item": "soy sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "garlic cloves, crushed",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "sesame oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "sesame seeds",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "spring onions, sliced",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the honey, soy sauce, garlic and sesame oil and coat the drumsticks.",
+     "min": 8
+    },
+    {
+     "text": "Roast on a lined tray at 200°C, turning and basting twice, until sticky and dark.",
+     "min": 40
+    },
+    {
+     "text": "Scatter with sesame seeds and spring onion and serve with napkins.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Animal's drumstick cauliflower (vegetarian)",
+     "prep_min": 10,
+     "cook_min": 35,
+     "make_ahead": "Cut the cauliflower up to 1 day ahead; glaze and roast on the night",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "",
+       "item": "large cauliflower, cut in big florets",
+       "aisle": "Produce"
+      },
+      {
+       "q": 80,
+       "u": "g",
+       "item": "honey",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 60,
+       "u": "ml",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "garlic cloves, crushed",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "sesame oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "sesame seeds",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "spring onions, sliced",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Mix the honey, soy sauce, garlic and sesame oil and toss the florets in it.",
+       "min": 8
+      },
+      {
+       "text": "Roast on a lined tray at 210°C, turning once, until sticky and charred at the edges.",
+       "min": 35
+      },
+      {
+       "text": "Scatter with sesame seeds and spring onion.",
+       "min": 3
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Kermit's green peppermint slice",
+   "course": "w",
+   "prep_min": 31,
+   "cook_min": 135,
+   "make_ahead": "Up to 5 days, keep chilled",
+   "ingredients": [
+    {
+     "q": 250,
+     "u": "g",
+     "item": "sweet biscuits",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "butter, melted, for the base",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "icing sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "butter, softened, for the icing",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 0.5,
+     "u": "tsp",
+     "item": "peppermint essence",
+     "aisle": "Pantry"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "green food colouring, a few drops",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "dark chocolate",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Crush the biscuits and mix with the melted butter.",
+     "min": 5
+    },
+    {
+     "text": "Press into a lined tin.",
+     "min": 5
+    },
+    {
+     "text": "Chill the base.",
+     "min": 15
+    },
+    {
+     "text": "Beat the icing sugar with the softened butter, peppermint essence and green colouring.",
+     "min": 6
+    },
+    {
+     "text": "Spread over the base.",
+     "min": 4
+    },
+    {
+     "text": "Melt the chocolate and pour on top.",
+     "min": 6
+    },
+    {
+     "text": "Chill until set.",
+     "min": 120
+    },
+    {
+     "text": "Cut into squares.",
+     "min": 5
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Rainbow Connection punch",
+   "course": "d",
+   "prep_min": 12,
+   "cook_min": 0,
+   "make_ahead": "Chill the juices and lemonade up to 1 day ahead; layer the glasses just before serving so the colours stay separate",
+   "ingredients": [
+    {
+     "q": 4,
+     "u": "cup",
+     "item": "ice",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 250,
+     "u": "ml",
+     "item": "cranberry juice",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 250,
+     "u": "ml",
+     "item": "pineapple juice",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 250,
+     "u": "ml",
+     "item": "orange juice",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 500,
+     "u": "ml",
+     "item": "lemonade",
+     "aisle": "Drinks"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Fill tall glasses with ice.",
+     "min": 3
+    },
+    {
+     "text": "Pour in the cranberry juice first.",
+     "min": 2
+    },
+    {
+     "text": "Slowly add the pineapple juice and then the orange juice over the back of a spoon so they layer.",
+     "min": 5
+    },
+    {
+     "text": "Top with lemonade.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Miss Piggy's croque monsieur",
+   "course": "m",
+   "prep_min": 15,
+   "cook_min": 15,
+   "make_ahead": "Make the cheese sauce up to 1 day ahead and keep it chilled; build and grill to serve",
+   "ingredients": [
+    {
+     "q": 8,
+     "u": "",
+     "item": "thick slices white bread",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "sliced ham",
+     "aisle": "Deli"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "gruyère, grated",
+     "aisle": "Deli"
+    },
+    {
+     "q": 40,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 400,
+     "u": "ml",
+     "item": "milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "Dijon mustard",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 0.25,
+     "u": "tsp",
+     "item": "grated nutmeg",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bag mixed salad leaves",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Melt the butter, stir in the flour, whisk in the milk and cook until thick.",
+     "min": 8
+    },
+    {
+     "text": "Stir in half the gruyère, the mustard and nutmeg.",
+     "min": 2
+    },
+    {
+     "text": "Make four sandwiches of bread, ham and a little sauce, top with the rest of the sauce and cheese.",
+     "min": 6
+    },
+    {
+     "text": "Grill at 220°C until bubbling and browned.",
+     "min": 7
+    },
+    {
+     "text": "Serve with the salad leaves.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Miss Piggy's croque fromage (vegetarian)",
+     "prep_min": 15,
+     "cook_min": 15,
+     "make_ahead": "Make the cheese sauce up to 1 day ahead and keep it chilled",
+     "ingredients": [
+      {
+       "q": 8,
+       "u": "",
+       "item": "thick slices white bread",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 200,
+       "u": "g",
+       "item": "gruyère, grated",
+       "aisle": "Deli"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "mushrooms, sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 40,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 400,
+       "u": "ml",
+       "item": "milk",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "Dijon mustard",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 0.25,
+       "u": "tsp",
+       "item": "grated nutmeg",
+       "aisle": "Spices"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bag mixed salad leaves",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Fry the mushrooms in a little of the butter until golden.",
+       "min": 6
+      },
+      {
+       "text": "Melt the rest of the butter, stir in the flour, whisk in the milk and cook until thick, then stir in half the gruyère, the mustard and nutmeg.",
+       "min": 10
+      },
+      {
+       "text": "Make four sandwiches of bread, mushrooms and a little sauce, top with the rest of the sauce and cheese.",
+       "min": 6
+      },
+      {
+       "text": "Grill at 220°C until bubbling and browned.",
+       "min": 7
+      }
+     ],
+     "af": true
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,1015 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Jack's RV ham croquetas",
+   "course": "s",
+   "prep_min": 30,
+   "cook_min": 185,
+   "make_ahead": "Up to 1 day, keep chilled before frying",
+   "ingredients": [
+    {
+     "q": 60,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 120,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 500,
+     "u": "ml",
+     "item": "full cream milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "leg ham, finely chopped",
+     "aisle": "Meat"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "pinch ground nutmeg",
+     "aisle": "Spices"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "eggs, beaten",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 120,
+     "u": "g",
+     "item": "breadcrumbs",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "l",
+     "item": "vegetable oil, for frying",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "mayonnaise",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "garlic clove, crushed",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lime",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Melt the butter, stir in some of the flour for a couple of minutes, then slowly whisk in the milk until very thick.",
+     "min": 10
+    },
+    {
+     "text": "Stir in the ham, nutmeg and pepper. Spread on a tray, cover and chill.",
+     "min": 180
+    },
+    {
+     "text": "Shape into small logs, roll in the remaining flour, dip in egg and coat in breadcrumbs.",
+     "min": 15
+    },
+    {
+     "text": "Fry in the vegetable oil at 180C until golden, working in batches.",
+     "min": 8
+    },
+    {
+     "text": "Mix the mayonnaise with the garlic and a squeeze of lime juice and serve for dipping.",
+     "min": 2
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Circle of trust mushroom croquetas",
+     "prep_min": 197,
+     "cook_min": 26,
+     "make_ahead": "Up to 1 day, keep chilled before frying",
+     "ingredients": [
+      {
+       "q": 80,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 250,
+       "u": "g",
+       "item": "Swiss brown mushrooms, finely chopped",
+       "aisle": "Produce"
+      },
+      {
+       "q": 120,
+       "u": "g",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 500,
+       "u": "ml",
+       "item": "full cream milk",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "pinch ground nutmeg",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "eggs, beaten",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 120,
+       "u": "g",
+       "item": "breadcrumbs",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "l",
+       "item": "vegetable oil, for frying",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "mayonnaise",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "garlic clove, crushed",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "lime",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Fry the mushrooms in a quarter of the butter until all the liquid has cooked off and they are golden.",
+       "min": 8
+      },
+      {
+       "text": "Melt the rest of the butter, stir in some of the flour for a couple of minutes, then slowly whisk in the milk until very thick.",
+       "min": 10
+      },
+      {
+       "text": "Stir in the mushrooms, nutmeg, salt and pepper. Spread on a tray, cover and chill.",
+       "min": 180
+      },
+      {
+       "text": "Shape into small logs, roll in the remaining flour, dip in egg and coat in breadcrumbs.",
+       "min": 15
+      },
+      {
+       "text": "Fry in the oil at 180C until golden, working in batches.",
+       "min": 8
+      },
+      {
+       "text": "Mix the mayonnaise with the garlic and a squeeze of lime juice and serve for dipping.",
+       "min": 2
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Coconut Grove shrimp fritters",
+   "course": "s",
+   "prep_min": 20,
+   "cook_min": 3,
+   "make_ahead": "Chop the prawns and dice the capsicum up to 1 day ahead and keep chilled; mix the dipping sauce up to 2 days ahead. Mix the batter and fry just before serving",
+   "ingredients": [
+    {
+     "q": 400,
+     "u": "g",
+     "item": "peeled green prawns, chopped",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "self-raising flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "egg",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 150,
+     "u": "ml",
+     "item": "soda water",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 0.5,
+     "u": "",
+     "item": "red capsicum, diced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "spring onions, sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 0.5,
+     "u": "tsp",
+     "item": "Cajun seasoning",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "l",
+     "item": "vegetable oil, for frying",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "mayonnaise",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "sweet chilli sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "limes, juiced",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the flour, egg, soda water, capsicum, spring onions, Cajun seasoning and salt into a thick batter, then fold in the prawns.",
+     "min": 8
+    },
+    {
+     "text": "Drop heaped tablespoons into oil at 180C and fry, turning, until golden. Drain.",
+     "min": 12
+    },
+    {
+     "text": "Mix the mayonnaise, sweet chilli sauce and lime juice for the sauce.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Coconut Grove corn and zucchini fritters",
+     "prep_min": 16,
+     "cook_min": 12,
+     "make_ahead": "Squeeze the zucchini and dice the capsicum up to 1 day ahead and keep chilled; mix the dipping sauce up to 2 days ahead. Mix the batter and fry just before serving",
+     "ingredients": [
+      {
+       "q": 300,
+       "u": "g",
+       "item": "corn kernels, fresh or frozen",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "zucchini, grated",
+       "aisle": "Produce"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "self-raising flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "egg",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 150,
+       "u": "ml",
+       "item": "soda water",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 0.5,
+       "u": "",
+       "item": "red capsicum, diced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "spring onions, sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 0.5,
+       "u": "tsp",
+       "item": "Cajun seasoning",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "l",
+       "item": "vegetable oil, for frying",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "mayonnaise",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "sweet chilli sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "limes, juiced",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Squeeze the grated zucchini hard in a clean tea towel to get rid of the water.",
+       "min": 5
+      },
+      {
+       "text": "Mix the flour, egg, soda water, capsicum, spring onions, Cajun seasoning and salt into a thick batter, then fold in the corn and zucchini.",
+       "min": 8
+      },
+      {
+       "text": "Drop heaped tablespoons into the oil at 180C and fry, turning, until golden. Drain.",
+       "min": 12
+      },
+      {
+       "text": "Mix the mayonnaise, sweet chilli sauce and lime juice for the sauce.",
+       "min": 3
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Wall of Gaylord mojo roast pork",
+   "course": "m",
+   "prep_min": 30,
+   "cook_min": 830,
+   "make_ahead": "Marinate overnight in the fridge",
+   "ingredients": [
+    {
+     "q": 8,
+     "u": "",
+     "item": "garlic cloves",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "oranges, juiced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "limes, juiced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 3,
+     "u": "tsp",
+     "item": "ground cumin",
+     "aisle": "Spices"
+    },
+    {
+     "q": 2,
+     "u": "tsp",
+     "item": "dried oregano",
+     "aisle": "Spices"
+    },
+    {
+     "q": 60,
+     "u": "ml",
+     "item": "olive oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1.5,
+     "u": "kg",
+     "item": "boneless pork shoulder",
+     "aisle": "Meat"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "onion, diced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "green capsicum, diced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "tins black beans (400g each), drained",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "long grain rice",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "firm bananas, sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 20,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Blitz the garlic, orange and lime juice, two teaspoons of the cumin, oregano, oil and salt. Rub over the pork.",
+     "min": 10
+    },
+    {
+     "text": "Marinate overnight in the fridge. This step is the day before.",
+     "min": 600
+    },
+    {
+     "text": "Roast covered at 160C, then uncovered at 200C.",
+     "min": 210
+    },
+    {
+     "text": "Fry the onion and capsicum, add the beans and remaining cumin and simmer.",
+     "min": 15
+    },
+    {
+     "text": "Cook the rice. Fry the banana slices in the butter.",
+     "min": 15
+    },
+    {
+     "text": "Rest and shred the pork and serve with beans, rice and bananas.",
+     "min": 10
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Wall of Gaylord mojo roast cauliflower",
+     "prep_min": 30,
+     "cook_min": 210,
+     "make_ahead": "Marinate up to 1 day in the fridge",
+     "ingredients": [
+      {
+       "q": 8,
+       "u": "",
+       "item": "garlic cloves",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "oranges, juiced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "limes, juiced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 3,
+       "u": "tsp",
+       "item": "ground cumin",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tsp",
+       "item": "dried oregano",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 60,
+       "u": "ml",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "salt",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "whole cauliflowers, trimmed",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "onion, diced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "green capsicum, diced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "tins black beans (400g each), drained",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 300,
+       "u": "g",
+       "item": "long grain rice",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "firm bananas, sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 20,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Blitz the garlic, orange and lime juice, two teaspoons of the cumin, the oregano, oil and salt. Sit the cauliflowers in a roasting dish and spoon the mojo over and into the florets.",
+       "min": 15
+      },
+      {
+       "text": "Marinate in the fridge for 2 hours.",
+       "min": 120
+      },
+      {
+       "text": "Roast covered at 200C for 40 minutes, then uncovered for 30 minutes, basting with the juices, until charred and tender.",
+       "min": 70
+      },
+      {
+       "text": "Fry the onion and capsicum, add the beans and remaining cumin and simmer.",
+       "min": 15
+      },
+      {
+       "text": "Cook the rice. Fry the banana slices in the butter.",
+       "min": 15
+      },
+      {
+       "text": "Cut the cauliflowers into thick wedges, spoon over the pan juices and serve with the beans, rice and bananas.",
+       "min": 5
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Bernie's arroz con pollo",
+   "course": "m",
+   "prep_min": 15,
+   "cook_min": 45,
+   "make_ahead": "Cook up to 1 day ahead and reheat covered with a splash of stock",
+   "ingredients": [
+    {
+     "q": 8,
+     "u": "",
+     "item": "chicken thigh cutlets",
+     "aisle": "Meat"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "olive oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "onion, diced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "red capsicum, diced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "garlic cloves, crushed",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "pinch saffron threads",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "sweet paprika",
+     "aisle": "Spices"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "long grain rice",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 700,
+     "u": "ml",
+     "item": "chicken stock",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "frozen peas",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "green olives",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Brown the chicken skin side down in the oil until crisp. Lift out.",
+     "min": 10
+    },
+    {
+     "text": "Soften the onion, capsicum and garlic in the same pot, then stir in the saffron, paprika and rice.",
+     "min": 6
+    },
+    {
+     "text": "Pour in the stock, sit the chicken on top, cover and simmer on low until the rice is tender and the chicken cooked.",
+     "min": 28
+    },
+    {
+     "text": "Scatter over the peas and olives, cover and rest off the heat.",
+     "min": 6
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Bernie's arroz con garbanzos",
+     "prep_min": 10,
+     "cook_min": 30,
+     "make_ahead": "Cook up to 1 day ahead and reheat covered with a splash of stock",
+     "ingredients": [
+      {
+       "q": 400,
+       "u": "g",
+       "item": "can chickpeas, drained",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "onion, diced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "red capsicum, diced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "garlic cloves, crushed",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "pinch saffron threads",
+       "aisle": "Spices"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "sweet paprika",
+       "aisle": "Spices"
+      },
+      {
+       "q": 300,
+       "u": "g",
+       "item": "long grain rice",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 700,
+       "u": "ml",
+       "item": "vegetable stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "frozen peas",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 60,
+       "u": "g",
+       "item": "green olives",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Soften the onion, capsicum and garlic in the oil, then stir in the saffron, paprika, chickpeas and rice.",
+       "min": 8
+      },
+      {
+       "text": "Pour in the stock, cover and simmer on low until the rice is tender.",
+       "min": 20
+      },
+      {
+       "text": "Scatter over the peas and olives, cover and rest off the heat.",
+       "min": 6
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Jinx and Moses key lime pie",
+   "course": "w",
+   "prep_min": 28,
+   "cook_min": 192,
+   "make_ahead": "Up to 1 day, keep chilled",
+   "ingredients": [
+    {
+     "q": 200,
+     "u": "g",
+     "item": "plain sweet biscuits",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "butter, melted",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "egg yolks",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 395,
+     "u": "g",
+     "item": "tin condensed milk",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 7,
+     "u": "",
+     "item": "limes (150ml juice and zest)",
+     "aisle": "Produce"
+    },
+    {
+     "q": 300,
+     "u": "ml",
+     "item": "thickened cream, whipped",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Crush the biscuits, mix with the butter and press into a 23cm pie dish.",
+     "min": 8
+    },
+    {
+     "text": "Bake the base at 180C.",
+     "min": 8
+    },
+    {
+     "text": "Whisk the egg yolks with the condensed milk, then the lime juice and zest of two limes.",
+     "min": 6
+    },
+    {
+     "text": "Pour into the base and bake at 160C until just set.",
+     "min": 15
+    },
+    {
+     "text": "Cool, then chill.",
+     "min": 180
+    },
+    {
+     "text": "Top with whipped cream and more lime zest.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Miami mint mojito",
+   "course": "d",
+   "prep_min": 10,
+   "cook_min": 0,
+   "make_ahead": "Cut the limes and pick the mint up to 4 hours ahead and keep chilled. Muddle and build each glass to order",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch mint",
+     "aisle": "Produce"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "limes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 8,
+     "u": "tsp",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 180,
+     "u": "ml",
+     "item": "white rum",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 500,
+     "u": "ml",
+     "item": "soda water",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bag crushed ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "In each tall glass muddle mint leaves with lime wedges and sugar until the sugar dissolves.",
+     "min": 5
+    },
+    {
+     "text": "Fill with crushed ice and pour in the rum.",
+     "min": 2
+    },
+    {
+     "text": "Top with soda water and stir from the bottom with a long spoon. Garnish with a mint sprig and a lime wheel.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Miami mint crush",
+     "prep_min": 10,
+     "cook_min": 0,
+     "make_ahead": "Cut the limes and pick the mint up to 4 hours ahead and keep chilled; chill the apple juice. Muddle and build each glass to order",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "",
+       "item": "bunch mint",
+       "aisle": "Produce"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "limes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 8,
+       "u": "tsp",
+       "item": "caster sugar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 120,
+       "u": "ml",
+       "item": "cloudy apple juice",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 500,
+       "u": "ml",
+       "item": "soda water",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bag crushed ice",
+       "aisle": "Frozen"
+      }
+     ],
+     "steps": [
+      {
+       "text": "In each tall glass muddle mint leaves with lime wedges and sugar until the sugar dissolves.",
+       "min": 5
+      },
+      {
+       "text": "Fill with crushed ice and pour in 30ml apple juice.",
+       "min": 2
+      },
+      {
+       "text": "Top with soda water and stir from the bottom with a long spoon. Garnish with a mint sprig and a lime wheel.",
+       "min": 3
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

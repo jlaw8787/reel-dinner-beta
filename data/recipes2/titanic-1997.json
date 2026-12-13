@@ -1,0 +1,721 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Oysters on ice",
+   "course": "s",
+   "prep_min": 20,
+   "cook_min": 20,
+   "make_ahead": "Mignonette up to 1 day ahead",
+   "ingredients": [
+    {
+     "q": 2,
+     "u": "",
+     "item": "shallots, finely diced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 80,
+     "u": "ml",
+     "item": "red wine vinegar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "cracked pepper",
+     "aisle": "Spices"
+    },
+    {
+     "q": 24,
+     "u": "",
+     "item": "freshly shucked oysters",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "lemons, cut into wedges",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "cup",
+     "item": "crushed ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the shallots with the vinegar and cracked pepper.",
+     "min": 5
+    },
+    {
+     "text": "Rest the mignonette for 20 minutes.",
+     "min": 20
+    },
+    {
+     "text": "Lay the oysters on crushed ice with lemon wedges and serve with the mignonette.",
+     "min": 15
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "First class oyster mushrooms",
+     "prep_min": 20,
+     "cook_min": 25,
+     "make_ahead": "Mignonette up to 1 day ahead",
+     "ingredients": [
+      {
+       "q": 2,
+       "u": "",
+       "item": "shallots, finely diced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 80,
+       "u": "ml",
+       "item": "red wine vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "cracked pepper",
+       "aisle": "Spices"
+      },
+      {
+       "q": 400,
+       "u": "g",
+       "item": "king oyster mushrooms",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "piece kombu, about 10cm",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "salt",
+       "aisle": "Spices"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "lemons, cut into wedges",
+       "aisle": "Produce"
+      },
+      {
+       "q": 4,
+       "u": "cup",
+       "item": "crushed ice",
+       "aisle": "Frozen"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Mix the shallots with the vinegar and cracked pepper.",
+       "min": 5
+      },
+      {
+       "text": "Rest the mignonette for 20 minutes.",
+       "min": 20
+      },
+      {
+       "text": "Slice the mushroom stems into thick coins, simmer for 2 minutes in a pot of water with the kombu and salt, then drain into iced water.",
+       "min": 10
+      },
+      {
+       "text": "Lay the mushrooms in Chinese soup spoons on crushed ice with lemon wedges and spoon over the mignonette.",
+       "min": 10
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Steerage ham sandwiches",
+   "course": "s",
+   "prep_min": 15,
+   "cook_min": 0,
+   "make_ahead": "Fill the sandwiches up to 2 hours ahead, wrap and chill; open the pickled onions to serve",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "",
+     "item": "crusty Italian loaf",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "leg ham",
+     "aisle": "Deli"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "hot English mustard",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "jar pickled onions",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Butter thick slices of loaf and fill with ham and mustard.",
+     "min": 10
+    },
+    {
+     "text": "Cut in halves and serve with the pickled onions below deck.",
+     "min": 5
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "King of the world cheddar and pickle sandwiches",
+     "prep_min": 15,
+     "cook_min": 0,
+     "make_ahead": "Slice the cheddar ahead and build the sandwiches up to 2 hours before serving",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "",
+       "item": "crusty Italian loaf",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 50,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 250,
+       "u": "g",
+       "item": "vintage cheddar, sliced",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 4,
+       "u": "tbsp",
+       "item": "brown pickle",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "hot English mustard",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "jar pickled onions",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Butter thick slices of loaf and fill with cheddar, pickle and mustard.",
+       "min": 10
+      },
+      {
+       "text": "Cut in halves and serve with the pickled onions below deck.",
+       "min": 5
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Molly Brown's filet mignon",
+   "course": "m",
+   "prep_min": 45,
+   "cook_min": 75,
+   "make_ahead": "Bake the pommes Anna up to 1 day ahead and reheat at 180C; cook the steaks and sauce on the night",
+   "ingredients": [
+    {
+     "q": 800,
+     "u": "g",
+     "item": "potatoes, thinly sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "eye fillet steaks",
+     "aisle": "Meat"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "shallots, finely diced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 200,
+     "u": "ml",
+     "item": "red wine",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 250,
+     "u": "ml",
+     "item": "beef stock",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "green beans",
+     "aisle": "Produce"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "salt and pepper, to taste",
+     "aisle": "Spices"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Layer the potatoes with melted butter in a pan, season and bake at 200C for 50 minutes for pommes Anna.",
+     "min": 60
+    },
+    {
+     "text": "Tie the steaks, sear in butter and roast to 54C.",
+     "min": 20
+    },
+    {
+     "text": "Reduce the shallots, wine and stock to a sauce in the steak pan.",
+     "min": 20
+    },
+    {
+     "text": "Steam the beans and serve everything together.",
+     "min": 20
+    }
+   ],
+   "veg": false,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Molly Brown's filet mignon",
+     "prep_min": 45,
+     "cook_min": 75,
+     "make_ahead": "Layer and bake the pommes Anna up to 1 day ahead and reheat; sear the steaks and reduce the sauce on the night",
+     "ingredients": [
+      {
+       "q": 800,
+       "u": "g",
+       "item": "potatoes, thinly sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 80,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "eye fillet steaks",
+       "aisle": "Meat"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "shallots, finely diced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 100,
+       "u": "ml",
+       "item": "red grape juice",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "balsamic vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 250,
+       "u": "ml",
+       "item": "beef stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 300,
+       "u": "g",
+       "item": "green beans",
+       "aisle": "Produce"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "salt and pepper, to taste",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Layer the potatoes with melted butter in a pan, season and bake at 200C for 50 minutes for pommes Anna.",
+       "min": 60
+      },
+      {
+       "text": "Tie the steaks, sear in butter and roast to 54C.",
+       "min": 20
+      },
+      {
+       "text": "Reduce the shallots, grape juice, balsamic and stock to a sauce in the steak pan.",
+       "min": 20
+      },
+      {
+       "text": "Steam the beans and serve everything together.",
+       "min": 20
+      }
+     ]
+    },
+    "veg": {
+     "n": "Molly Brown's first class celeriac filet",
+     "prep_min": 45,
+     "cook_min": 80,
+     "make_ahead": "Simmer the celeriac rounds up to 1 day ahead and keep chilled; bake the potatoes, sear and roast the celeriac and make the sauce on the night",
+     "ingredients": [
+      {
+       "q": 800,
+       "u": "g",
+       "item": "potatoes, thinly sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 80,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "large celeriac (about 1kg)",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "shallots, finely diced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 200,
+       "u": "ml",
+       "item": "red wine",
+       "aisle": "Bottle shop"
+      },
+      {
+       "q": 250,
+       "u": "ml",
+       "item": "mushroom stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 300,
+       "u": "g",
+       "item": "green beans",
+       "aisle": "Produce"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "salt and pepper, to taste",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Layer the potatoes with most of the butter, melted, season and bake at 200C for 50 minutes for pommes Anna.",
+       "min": 60
+      },
+      {
+       "text": "Peel the celeriac, cut into 4 thick rounds, simmer in salted water for 10 minutes and pat dry.",
+       "min": 15
+      },
+      {
+       "text": "Sear the rounds in the oil and the rest of the butter, then roast alongside the potatoes for 20 minutes.",
+       "min": 22
+      },
+      {
+       "text": "Reduce the shallots, wine and mushroom stock to a sauce in the same pan.",
+       "min": 20
+      },
+      {
+       "text": "Steam the beans and serve everything together.",
+       "min": 8
+      }
+     ],
+     "af": false
+    },
+    "veg_af": {
+     "n": "Molly Brown's first class celeriac filet (alcohol free)",
+     "prep_min": 45,
+     "cook_min": 80,
+     "make_ahead": "Simmer the celeriac up to 1 day ahead and keep chilled; bake the potatoes, sear the rounds and reduce the sauce on the night",
+     "ingredients": [
+      {
+       "q": 800,
+       "u": "g",
+       "item": "potatoes, thinly sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 80,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "large celeriac (about 1kg)",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "shallots, finely diced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 200,
+       "u": "ml",
+       "item": "extra mushroom stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "red wine vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 250,
+       "u": "ml",
+       "item": "mushroom stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 300,
+       "u": "g",
+       "item": "green beans",
+       "aisle": "Produce"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "salt and pepper, to taste",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Layer the potatoes with most of the butter, melted, season and bake at 200C for 50 minutes for pommes Anna.",
+       "min": 60
+      },
+      {
+       "text": "Peel the celeriac, cut into 4 thick rounds, simmer in salted water for 10 minutes and pat dry.",
+       "min": 15
+      },
+      {
+       "text": "Sear the rounds in the oil and the rest of the butter, then roast alongside the potatoes for 20 minutes.",
+       "min": 22
+      },
+      {
+       "text": "Reduce the shallots, all the mushroom stock and the red wine vinegar to a sauce in the same pan.",
+       "min": 20
+      },
+      {
+       "text": "Steam the beans and serve everything together.",
+       "min": 8
+      }
+     ]
+    }
+   }
+  },
+  {
+   "n": "1912 apple pudding",
+   "course": "w",
+   "prep_min": 20,
+   "cook_min": 45,
+   "make_ahead": "Up to 1 day ahead, serve warm or cold",
+   "ingredients": [
+    {
+     "q": 3,
+     "u": "",
+     "item": "apples, diced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 30,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "sultanas",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 500,
+     "u": "ml",
+     "item": "milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 0.5,
+     "u": "tsp",
+     "item": "nutmeg",
+     "aisle": "Spices"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cook the apples in the butter with the sultanas until soft. Tip into a dish.",
+     "min": 10
+    },
+    {
+     "text": "Whisk the eggs, milk and sugar and pour over.",
+     "min": 5
+    },
+    {
+     "text": "Grate nutmeg over the top and set in a water bath.",
+     "min": 5
+    },
+    {
+     "text": "Bake at 160C for 40 minutes.",
+     "min": 40
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Black velvet, stout and sparkling wine",
+   "course": "d",
+   "prep_min": 10,
+   "cook_min": 0,
+   "make_ahead": "Chill drinks 2 hours ahead",
+   "ingredients": [
+    {
+     "q": 750,
+     "u": "ml",
+     "item": "sparkling wine, chilled",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "cans Irish stout, 440ml, chilled",
+     "aisle": "Bottle shop"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Half fill four tall glasses with stout, poured slowly so it settles.",
+     "min": 5
+    },
+    {
+     "text": "Top each slowly with sparkling wine poured over the back of a spoon so it sits on top. Serve straight away.",
+     "min": 5
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Black velvet, dark brew and bubbles",
+     "prep_min": 10,
+     "cook_min": 0,
+     "make_ahead": "Chill drinks 2 hours ahead",
+     "ingredients": [
+      {
+       "q": 750,
+       "u": "ml",
+       "item": "alcohol-free sparkling wine, chilled",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "cans alcohol-free stout, 440ml, chilled",
+       "aisle": "Drinks"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Half fill four tall glasses with the alcohol-free stout, poured slowly so it settles.",
+       "min": 5
+      },
+      {
+       "text": "Top each slowly with the alcohol-free sparkling wine poured over the back of a spoon so it sits on top. Serve straight away.",
+       "min": 5
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,676 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Beverly Hills crudités",
+   "course": "s",
+   "prep_min": 20,
+   "cook_min": 0,
+   "make_ahead": "Dip up to 1 day, keep chilled",
+   "ingredients": [
+    {
+     "q": 100,
+     "u": "g",
+     "item": "mayonnaise",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "sour cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "small bunch parsley",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "tarragon sprigs",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "small bunch chives",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "anchovies",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "lemon juice",
+     "aisle": "Produce"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "baby carrots",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch radishes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "cucumber",
+     "aisle": "Produce"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "sugar snap peas",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "tray ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Blitz the mayonnaise, sour cream, parsley, tarragon, chives, anchovies and lemon juice until green and smooth.",
+     "min": 8
+    },
+    {
+     "text": "Cut the baby carrots, radishes and cucumber into sticks or halves and trim the sugar snap peas.",
+     "min": 10
+    },
+    {
+     "text": "Arrange the vegetables on ice around the bowl of dip.",
+     "min": 2
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Beverly Hills crudités (vegetarian)",
+     "prep_min": 20,
+     "cook_min": 0,
+     "make_ahead": "Dip up to 1 day, keep chilled",
+     "ingredients": [
+      {
+       "q": 100,
+       "u": "g",
+       "item": "mayonnaise",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "sour cream",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "small bunch parsley",
+       "aisle": "Produce"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "tarragon sprigs",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "small bunch chives",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "capers",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "white miso",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "lemon juice",
+       "aisle": "Produce"
+      },
+      {
+       "q": 200,
+       "u": "g",
+       "item": "baby carrots",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bunch radishes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "cucumber",
+       "aisle": "Produce"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "sugar snap peas",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "tray ice",
+       "aisle": "Frozen"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Blitz the mayonnaise, sour cream, parsley, tarragon, chives, capers, miso and lemon juice until green and smooth.",
+       "min": 8
+      },
+      {
+       "text": "Cut the baby carrots, radishes and cucumber into sticks or halves and trim the sugar snap peas.",
+       "min": 10
+      },
+      {
+       "text": "Arrange the vegetables on ice around the bowl of dip.",
+       "min": 2
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Axel's Detroit pierogi",
+   "course": "s",
+   "prep_min": 8,
+   "cook_min": 22,
+   "make_ahead": "Fry the onions up to 2 days ahead, keep chilled and reheat in the pan; boil and fry the pierogi just before serving",
+   "ingredients": [
+    {
+     "q": 750,
+     "u": "g",
+     "item": "frozen potato and cheese pierogi",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "onions",
+     "aisle": "Produce"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "sour cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "small bunch dill",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Slice the onions.",
+     "min": 3
+    },
+    {
+     "text": "Fry the onions in butter until golden.",
+     "min": 10
+    },
+    {
+     "text": "Boil the pierogi, then drain.",
+     "min": 4
+    },
+    {
+     "text": "Add the pierogi to the onions and fry until crisp on each side.",
+     "min": 8
+    },
+    {
+     "text": "Serve with sour cream and chopped dill.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Empyrean Fields rib eye with peppercorn sauce and corn",
+   "course": "m",
+   "prep_min": 20,
+   "cook_min": 35,
+   "make_ahead": "Chimichurri up to 2 days ahead and potato salad up to 1 day ahead, both chilled; grill the steaks and corn on the night",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch parsley",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "dried oregano",
+     "aisle": "Spices"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "garlic cloves",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "chilli",
+     "aisle": "Produce"
+    },
+    {
+     "q": 60,
+     "u": "ml",
+     "item": "red wine vinegar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 125,
+     "u": "ml",
+     "item": "olive oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "potatoes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "mayonnaise",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "spring onions",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "rib eye steaks",
+     "aisle": "Meat"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "corn cobs",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Blitz the parsley, oregano, garlic, chilli, vinegar and oil for the peppercorn sauce.",
+     "min": 10
+    },
+    {
+     "text": "Boil the potatoes until tender and drain.",
+     "min": 20
+    },
+    {
+     "text": "Dress the potatoes with mayonnaise and sliced spring onion.",
+     "min": 5
+    },
+    {
+     "text": "Grill the rib eyes and corn over hot coals.",
+     "min": 15
+    },
+    {
+     "text": "Rest the steaks briefly and serve with peppercorn sauce.",
+     "min": 5
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Grilled cauliflower steak with peppercorn sauce and corn",
+     "prep_min": 20,
+     "cook_min": 35,
+     "make_ahead": "Chimichurri up to 2 days ahead and potato salad up to 1 day ahead, both chilled; grill the cauliflower and corn on the night",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "",
+       "item": "bunch parsley",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "dried oregano",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "garlic cloves",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "chilli",
+       "aisle": "Produce"
+      },
+      {
+       "q": 60,
+       "u": "ml",
+       "item": "red wine vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 125,
+       "u": "ml",
+       "item": "olive oil, for the peppercorn sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "potatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "mayonnaise",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "spring onions",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "large cauliflowers",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "olive oil, for brushing",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "salt",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "corn cobs",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Blitz the parsley, oregano, garlic, chilli, vinegar and 125 ml of the olive oil for the peppercorn sauce.",
+       "min": 10
+      },
+      {
+       "text": "Boil the potatoes until tender and drain.",
+       "min": 20
+      },
+      {
+       "text": "Dress the potatoes with mayonnaise and sliced spring onion.",
+       "min": 5
+      },
+      {
+       "text": "Cut each cauliflower into 2 thick steaks through the stem, brush with the oil for brushing, season with salt and grill with the corn over hot coals until charred and tender.",
+       "min": 18
+      },
+      {
+       "text": "Serve the cauliflower steaks with peppercorn sauce, corn and potato salad.",
+       "min": 2
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Cement truck banana split",
+   "course": "w",
+   "prep_min": 15,
+   "cook_min": 5,
+   "make_ahead": "Make the chocolate sauce up to 2 days ahead, keep chilled and rewarm gently; split the bananas, scoop and whip the cream on the night",
+   "ingredients": [
+    {
+     "q": 4,
+     "u": "",
+     "item": "bananas",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "scoops vanilla ice cream",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "scoops chocolate ice cream",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "scoops strawberry ice cream",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "dark chocolate",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 250,
+     "u": "ml",
+     "item": "cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 30,
+     "u": "g",
+     "item": "chopped nuts",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "cocktail cherries",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Split the bananas lengthways into long dishes and add a scoop of each ice cream.",
+     "min": 5
+    },
+    {
+     "text": "Melt the chocolate with some of the cream and pour over.",
+     "min": 5
+    },
+    {
+     "text": "Whip the rest of the cream.",
+     "min": 3
+    },
+    {
+     "text": "Top with whipped cream, nuts and a cherry.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Dirty Rosewood's tequila sunrise",
+   "course": "d",
+   "prep_min": 8,
+   "cook_min": 0,
+   "make_ahead": "Squeeze and chill the orange juice up to 1 day ahead; build the glasses just before serving so the grenadine sinks",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "",
+     "item": "tray ice",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 180,
+     "u": "ml",
+     "item": "tequila",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 600,
+     "u": "ml",
+     "item": "fresh orange juice",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 60,
+     "u": "ml",
+     "item": "grenadine",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "orange",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "cocktail cherries",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Fill tall glasses with ice. Add tequila and orange juice to each and stir.",
+     "min": 3
+    },
+    {
+     "text": "Slowly pour grenadine down the inside of each glass so it sinks. Do not stir again.",
+     "min": 2
+    },
+    {
+     "text": "Garnish with an orange wheel and a cherry.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Rosewood's orange sunrise",
+     "prep_min": 8,
+     "cook_min": 0,
+     "make_ahead": "Squeeze the orange juice and lime and chill up to 1 day ahead; stir and pour the grenadine just before serving",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "",
+       "item": "tray ice",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 720,
+       "u": "ml",
+       "item": "fresh orange juice",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "lime",
+       "aisle": "Produce"
+      },
+      {
+       "q": 60,
+       "u": "ml",
+       "item": "grenadine",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "orange",
+       "aisle": "Produce"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "cocktail cherries",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Fill tall glasses with ice. Add orange juice and a squeeze of lime to each and stir.",
+       "min": 3
+      },
+      {
+       "text": "Slowly pour grenadine down the inside of each glass so it sinks. Do not stir again.",
+       "min": 2
+      },
+      {
+       "text": "Garnish with an orange wheel and a cherry.",
+       "min": 3
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

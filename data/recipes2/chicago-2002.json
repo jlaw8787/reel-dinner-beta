@@ -1,0 +1,891 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Devils on horseback, bacon-wrapped prunes",
+   "course": "s",
+   "prep_min": 20,
+   "cook_min": 15,
+   "make_ahead": "Best served hot",
+   "ingredients": [
+    {
+     "q": 24,
+     "u": "",
+     "item": "pitted prunes",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "blue cheese",
+     "aisle": "Deli"
+    },
+    {
+     "q": 12,
+     "u": "",
+     "item": "rashers streaky bacon, halved",
+     "aisle": "Meat"
+    },
+    {
+     "q": 24,
+     "u": "",
+     "item": "toothpicks",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 200C. Stuff each prune with a small piece of blue cheese.",
+     "min": 8
+    },
+    {
+     "text": "Wrap each in half a rasher of bacon and secure with a toothpick.",
+     "min": 12
+    },
+    {
+     "text": "Bake until the bacon is crisp.",
+     "min": 15
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Devils on horseback, smoky eggplant-wrapped prunes",
+     "prep_min": 20,
+     "cook_min": 25,
+     "make_ahead": "Best served hot",
+     "ingredients": [
+      {
+       "q": 24,
+       "u": "",
+       "item": "pitted prunes",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "blue cheese",
+       "aisle": "Deli"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "large eggplant, sliced lengthways very thin",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "smoked paprika",
+       "aisle": "Spices"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "maple syrup",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 0.5,
+       "u": "tsp",
+       "item": "salt",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 24,
+       "u": "",
+       "item": "toothpicks",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Heat the oven to 200C. Stuff each prune with a small piece of blue cheese.",
+       "min": 8
+      },
+      {
+       "text": "Cut the eggplant into 24 strips, brush with the oil, paprika, maple syrup and salt and cook in a hot pan until soft.",
+       "min": 10
+      },
+      {
+       "text": "Wrap each prune in a strip of eggplant and secure with a toothpick.",
+       "min": 12
+      },
+      {
+       "text": "Bake until the edges are crisp.",
+       "min": 15
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Speakeasy cheese straws",
+   "course": "s",
+   "prep_min": 15,
+   "cook_min": 12,
+   "make_ahead": "Up to 1 day, airtight",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "",
+     "item": "sheet of puff pastry",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "egg, beaten",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "parmesan, grated",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "pinch of paprika",
+     "aisle": "Spices"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 200C and line a tray. Brush the pastry with egg and cover with parmesan and paprika.",
+     "min": 5
+    },
+    {
+     "text": "Cut into thin strips like cell bars.",
+     "min": 4
+    },
+    {
+     "text": "Twist each a few times and lay on the tray.",
+     "min": 6
+    },
+    {
+     "text": "Bake until puffed and golden.",
+     "min": 12
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Onyx Club oysters Rockefeller",
+   "course": "s",
+   "prep_min": 25,
+   "cook_min": 10,
+   "make_ahead": "Make the spinach butter up to 1 day ahead; top and bake the oysters just before serving",
+   "ingredients": [
+    {
+     "q": 16,
+     "u": "",
+     "item": "oysters, freshly shucked",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "baby spinach",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "bunch",
+     "item": "parsley",
+     "aisle": "Produce"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "spring onions",
+     "aisle": "Produce"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "butter, softened",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 40,
+     "u": "g",
+     "item": "breadcrumbs",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 30,
+     "u": "g",
+     "item": "parmesan, grated",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon",
+     "aisle": "Produce"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "hot sauce, to taste",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 500,
+     "u": "g",
+     "item": "rock salt",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven grill to high.",
+     "min": 5
+    },
+    {
+     "text": "Wilt the spinach in a dry pan, squeeze it out and chop finely with the parsley and spring onions.",
+     "min": 8
+    },
+    {
+     "text": "Mash into the butter with the breadcrumbs, parmesan, a squeeze of lemon and a few drops of hot sauce.",
+     "min": 4
+    },
+    {
+     "text": "Sit the oysters on a tray of rock salt, top each with the spinach butter and grill for 4 minutes until bubbling and golden.",
+     "min": 10
+    },
+    {
+     "text": "Serve with lemon wedges.",
+     "min": 2
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Onyx Club mushrooms Rockefeller",
+     "prep_min": 20,
+     "cook_min": 15,
+     "make_ahead": "Make the spinach butter up to 1 day ahead; fill and bake the mushrooms just before serving",
+     "ingredients": [
+      {
+       "q": 16,
+       "u": "",
+       "item": "button mushrooms",
+       "aisle": "Produce"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "baby spinach",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "bunch",
+       "item": "parsley",
+       "aisle": "Produce"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "spring onions",
+       "aisle": "Produce"
+      },
+      {
+       "q": 80,
+       "u": "g",
+       "item": "butter, softened",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 40,
+       "u": "g",
+       "item": "breadcrumbs",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 30,
+       "u": "g",
+       "item": "parmesan, grated",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "lemon",
+       "aisle": "Produce"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "hot sauce, to taste",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Heat the oven to 200C and pull the stalks from the mushrooms.",
+       "min": 5
+      },
+      {
+       "text": "Wilt the spinach in a dry pan, squeeze it out and chop finely with the parsley, spring onions and mushroom stalks.",
+       "min": 8
+      },
+      {
+       "text": "Mash into the butter with the breadcrumbs, parmesan, a squeeze of lemon and a few drops of hot sauce.",
+       "min": 4
+      },
+      {
+       "text": "Fill the mushroom cups and bake for 12 minutes until bubbling and golden.",
+       "min": 15
+      },
+      {
+       "text": "Serve with lemon wedges.",
+       "min": 2
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Razzle dazzle sausage pie",
+   "course": "m",
+   "prep_min": 25,
+   "cook_min": 60,
+   "make_ahead": "Best served hot",
+   "ingredients": [
+    {
+     "q": 500,
+     "u": "g",
+     "item": "pizza dough",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "butter, melted",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "mozzarella, sliced",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "Italian sausage, crumbled",
+     "aisle": "Meat"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "tin of crushed tomatoes",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "cloves of garlic",
+     "aisle": "Produce"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "parmesan, grated",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Press the dough mixed with butter into a deep greased tin.",
+     "min": 15
+    },
+    {
+     "text": "Simmer the tomatoes with the garlic.",
+     "min": 15
+    },
+    {
+     "text": "Layer the mozzarella, then sausage, then tomato.",
+     "min": 10
+    },
+    {
+     "text": "Finish with parmesan and bake at 220C.",
+     "min": 35
+    },
+    {
+     "text": "Rest before slicing.",
+     "min": 10
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Razzle dazzle pie with fennel mushroom crumble",
+     "prep_min": 25,
+     "cook_min": 68,
+     "make_ahead": "Best served hot",
+     "ingredients": [
+      {
+       "q": 500,
+       "u": "g",
+       "item": "pizza dough",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 50,
+       "u": "g",
+       "item": "butter, melted",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 300,
+       "u": "g",
+       "item": "mozzarella, sliced",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 400,
+       "u": "g",
+       "item": "swiss brown mushrooms, finely chopped",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "fennel seeds",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 0.5,
+       "u": "tsp",
+       "item": "chilli flakes",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "tin of crushed tomatoes",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "cloves of garlic",
+       "aisle": "Produce"
+      },
+      {
+       "q": 60,
+       "u": "g",
+       "item": "vegetarian parmesan-style cheese, grated",
+       "aisle": "Dairy"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Heat the oven to 220C. Press the dough mixed with the butter into a deep greased tin.",
+       "min": 15
+      },
+      {
+       "text": "Simmer the crushed tomatoes with the crushed garlic.",
+       "min": 15
+      },
+      {
+       "text": "Fry the mushrooms in the olive oil with the fennel seeds and chilli flakes over high heat until dry and well browned.",
+       "min": 10
+      },
+      {
+       "text": "Layer the mozzarella, then the mushroom crumble, then the tomato.",
+       "min": 8
+      },
+      {
+       "text": "Finish with the parmesan and bake at 220C.",
+       "min": 35
+      },
+      {
+       "text": "Rest before slicing.",
+       "min": 10
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Champagne gelatin",
+   "course": "w",
+   "prep_min": 20,
+   "cook_min": 250,
+   "make_ahead": "Make the day before",
+   "ingredients": [
+    {
+     "q": 5,
+     "u": "",
+     "item": "gelatine leaves",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "ml",
+     "item": "water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 500,
+     "u": "ml",
+     "item": "cold sparkling wine",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "punnet of raspberries",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Soak the gelatine in cold water.",
+     "min": 5
+    },
+    {
+     "text": "Warm the water with the sugar, squeeze the gelatine and stir in to dissolve.",
+     "min": 8
+    },
+    {
+     "text": "Cool slightly, then gently stir in the sparkling wine.",
+     "min": 5
+    },
+    {
+     "text": "Pour into coupes over raspberries.",
+     "min": 2
+    },
+    {
+     "text": "Chill.",
+     "min": 240
+    }
+   ],
+   "veg": false,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Sparkling grape jelly",
+     "prep_min": 20,
+     "cook_min": 250,
+     "make_ahead": "Make the day before",
+     "ingredients": [
+      {
+       "q": 5,
+       "u": "",
+       "item": "gelatine leaves",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 150,
+       "u": "ml",
+       "item": "water",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 60,
+       "u": "g",
+       "item": "caster sugar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 500,
+       "u": "ml",
+       "item": "cold sparkling white grape juice",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "punnet of raspberries",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Soak the gelatine in cold water.",
+       "min": 5
+      },
+      {
+       "text": "Warm the water with the sugar, squeeze the gelatine and stir in to dissolve.",
+       "min": 8
+      },
+      {
+       "text": "Cool slightly, then gently stir in the sparkling grape juice.",
+       "min": 5
+      },
+      {
+       "text": "Pour into coupes over raspberries.",
+       "min": 2
+      },
+      {
+       "text": "Chill.",
+       "min": 240
+      }
+     ]
+    },
+    "veg": {
+     "n": "Champagne jelly (vegetarian)",
+     "prep_min": 14,
+     "cook_min": 60,
+     "make_ahead": "Up to 1 day ahead, keep chilled",
+     "ingredients": [
+      {
+       "q": 1.5,
+       "u": "tsp",
+       "item": "agar powder",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 150,
+       "u": "ml",
+       "item": "water",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "caster sugar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 500,
+       "u": "ml",
+       "item": "sparkling wine, at room temperature",
+       "aisle": "Bottle shop"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "punnet of raspberries",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Put the raspberries in 4 coupes.",
+       "min": 2
+      },
+      {
+       "text": "Whisk the agar into the water with the sugar, bring to the boil and simmer for 2 minutes, stirring.",
+       "min": 6
+      },
+      {
+       "text": "Take off the heat, cool for 3 minutes, then quickly and gently stir in the sparkling wine.",
+       "min": 4
+      },
+      {
+       "text": "Pour over the raspberries straight away.",
+       "min": 2
+      },
+      {
+       "text": "Chill until set.",
+       "min": 60
+      }
+     ],
+     "af": false
+    },
+    "veg_af": {
+     "n": "Sparkling jelly",
+     "prep_min": 14,
+     "cook_min": 60,
+     "make_ahead": "Up to 1 day ahead, keep chilled",
+     "ingredients": [
+      {
+       "q": 1.5,
+       "u": "tsp",
+       "item": "agar powder",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 150,
+       "u": "ml",
+       "item": "water",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 80,
+       "u": "g",
+       "item": "caster sugar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 500,
+       "u": "ml",
+       "item": "alcohol-free sparkling wine, at room temperature",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "punnet of raspberries",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Put the raspberries in 4 coupes.",
+       "min": 2
+      },
+      {
+       "text": "Whisk the agar into the water with the sugar, bring to the boil and simmer for 2 minutes, stirring.",
+       "min": 6
+      },
+      {
+       "text": "Take off the heat, cool for 3 minutes, then quickly and gently stir in the alcohol-free sparkling wine.",
+       "min": 4
+      },
+      {
+       "text": "Pour over the raspberries straight away.",
+       "min": 2
+      },
+      {
+       "text": "Chill until set.",
+       "min": 60
+      }
+     ]
+    }
+   }
+  },
+  {
+   "n": "Prohibition gin fizz",
+   "course": "d",
+   "prep_min": 5,
+   "cook_min": 0,
+   "make_ahead": "Syrup up to 1 week, chilled",
+   "ingredients": [
+    {
+     "q": 180,
+     "u": "ml",
+     "item": "gin",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 100,
+     "u": "ml",
+     "item": "lemon juice",
+     "aisle": "Produce"
+    },
+    {
+     "q": 60,
+     "u": "ml",
+     "item": "sugar syrup",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "cup",
+     "item": "ice",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 400,
+     "u": "ml",
+     "item": "soda water",
+     "aisle": "Drinks"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Make the syrup ahead by dissolving equal parts sugar and hot water, then cool.",
+     "min": 3
+    },
+    {
+     "text": "Shake the gin, lemon juice and syrup hard with ice.",
+     "min": 3
+    },
+    {
+     "text": "Strain into tall glasses over fresh ice and top with soda water.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Bathtub lemon fizz",
+     "prep_min": 8,
+     "cook_min": 0,
+     "make_ahead": "Syrup up to 1 week, chilled",
+     "ingredients": [
+      {
+       "q": 180,
+       "u": "ml",
+       "item": "non-alcoholic gin",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 100,
+       "u": "ml",
+       "item": "lemon juice",
+       "aisle": "Produce"
+      },
+      {
+       "q": 60,
+       "u": "ml",
+       "item": "sugar syrup",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "cup",
+       "item": "ice",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 400,
+       "u": "ml",
+       "item": "soda water",
+       "aisle": "Drinks"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Make the syrup ahead by dissolving equal parts sugar and hot water, then cool.",
+       "min": 3
+      },
+      {
+       "text": "Shake the non-alcoholic gin, lemon juice and syrup hard with ice.",
+       "min": 3
+      },
+      {
+       "text": "Strain into tall glasses over fresh ice and top with soda water.",
+       "min": 2
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

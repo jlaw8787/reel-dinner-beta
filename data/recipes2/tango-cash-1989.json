@@ -1,0 +1,431 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Cleopatra Club grilled sandwiches",
+   "course": "s",
+   "prep_min": 8,
+   "cook_min": 12,
+   "make_ahead": "Assemble the sandwiches up to 2 hours ahead, wrapped in the fridge; butter the outsides and griddle just before serving",
+   "ingredients": [
+    {
+     "q": 8,
+     "u": "",
+     "item": "slices white bread",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 20,
+     "u": "g",
+     "item": "yellow mustard",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 120,
+     "u": "g",
+     "item": "devon",
+     "aisle": "Meat"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "American-style cheese slices",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 30,
+     "u": "g",
+     "item": "butter, softened",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Spread the bread with mustard and layer devon and cheese between the slices to make sandwiches.",
+     "min": 6
+    },
+    {
+     "text": "Butter the outsides.",
+     "min": 2
+    },
+    {
+     "text": "Griddle under a weighted pan until crisp and the cheese melts, turning once. Work in batches.",
+     "min": 12
+    },
+    {
+     "text": "Cut into fingers to share.",
+     "min": 0
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Prison canteen sandwiches (vegetarian)",
+     "prep_min": 8,
+     "cook_min": 12,
+     "make_ahead": "Assemble the sandwiches up to 2 hours ahead, wrapped in the fridge; butter the outsides and griddle just before serving",
+     "ingredients": [
+      {
+       "q": 8,
+       "u": "",
+       "item": "slices white bread",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 20,
+       "u": "g",
+       "item": "yellow mustard",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 120,
+       "u": "g",
+       "item": "plant-based deli slices",
+       "aisle": "Deli"
+      },
+      {
+       "q": 80,
+       "u": "g",
+       "item": "American-style cheese slices",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 30,
+       "u": "g",
+       "item": "butter, softened",
+       "aisle": "Dairy"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Spread the bread with mustard and layer the deli slices and cheese between the slices to make sandwiches.",
+       "min": 6
+      },
+      {
+       "text": "Butter the outsides.",
+       "min": 2
+      },
+      {
+       "text": "Griddle under a weighted pan until crisp and the cheese melts, turning once. Work in batches.",
+       "min": 12
+      },
+      {
+       "text": "Cut into fingers to share.",
+       "min": 0
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Block C chili and crackers",
+   "course": "s",
+   "prep_min": 10,
+   "cook_min": 30,
+   "make_ahead": "Make up to 2 days ahead; it is better the next day",
+   "ingredients": [
+    {
+     "q": 500,
+     "u": "g",
+     "item": "beef mince",
+     "aisle": "Meat"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "brown onion, diced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "garlic cloves, crushed",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "chilli powder",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "ground cumin",
+     "aisle": "Spices"
+    },
+    {
+     "q": 400,
+     "u": "g",
+     "item": "tin crushed tomatoes",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 400,
+     "u": "g",
+     "item": "tin red kidney beans, drained",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "packet water crackers",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Brown the mince with the onion and garlic.",
+     "min": 10
+    },
+    {
+     "text": "Stir in the chilli powder and cumin.",
+     "min": 2
+    },
+    {
+     "text": "Add the tomatoes, beans and a cup of water and simmer until thick. Season.",
+     "min": 30
+    },
+    {
+     "text": "Ladle into bowls with crackers on the side.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": true
+  },
+  {
+   "n": "Tango's Salisbury steak",
+   "course": "m",
+   "prep_min": 10,
+   "cook_min": 30,
+   "make_ahead": "Shape the patties a day ahead and keep chilled",
+   "ingredients": [
+    {
+     "q": 600,
+     "u": "g",
+     "item": "beef mince",
+     "aisle": "Meat"
+    },
+    {
+     "q": 40,
+     "u": "g",
+     "item": "dried breadcrumbs",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "egg",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "brown onions, sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 500,
+     "u": "ml",
+     "item": "beef stock",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "Worcestershire sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "green beans",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the mince, breadcrumbs, egg and salt and shape into 4 oval patties.",
+     "min": 5
+    },
+    {
+     "text": "Brown the patties on both sides and set aside.",
+     "min": 8
+    },
+    {
+     "text": "Fry the onions in the same pan until soft and brown, then stir in the flour.",
+     "min": 10
+    },
+    {
+     "text": "Whisk in the stock and Worcestershire, return the patties and simmer until cooked through.",
+     "min": 15
+    },
+    {
+     "text": "Boil the beans until tender and serve beside the patties.",
+     "min": 5
+    }
+   ],
+   "veg": false,
+   "af": true
+  },
+  {
+   "n": "Kiki's cupcakes",
+   "course": "w",
+   "prep_min": 25,
+   "cook_min": 48,
+   "make_ahead": "Up to 1 day, airtight",
+   "ingredients": [
+    {
+     "q": 80,
+     "u": "g",
+     "item": "butter, softened, for the cakes",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "egg",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "vanilla extract",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "self-raising flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 40,
+     "u": "ml",
+     "item": "milk, for the cakes",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "butter, softened, for icing",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 120,
+     "u": "g",
+     "item": "icing sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "milk, for icing",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 0.25,
+     "u": "tsp",
+     "item": "pink food colouring",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 20,
+     "u": "g",
+     "item": "sprinkles",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 180C with 8 cupcake cases in a tin. Beat the butter and sugar until pale, then beat in the egg and vanilla.",
+     "min": 10
+    },
+    {
+     "text": "Fold in the flour and milk, divide between the cases and bake.",
+     "min": 18
+    },
+    {
+     "text": "Cool the cupcakes completely.",
+     "min": 30
+    },
+    {
+     "text": "Beat the icing butter with the icing sugar and milk until fluffy and tint pink.",
+     "min": 8
+    },
+    {
+     "text": "Pipe onto the cupcakes and cover with sprinkles.",
+     "min": 7
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Tango's sharp-dressed cherry cola",
+   "course": "d",
+   "prep_min": 5,
+   "cook_min": 0,
+   "make_ahead": "Chill the cola well ahead; build each glass to serve",
+   "ingredients": [
+    {
+     "q": 1.25,
+     "u": "L",
+     "item": "cola",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 125,
+     "u": "ml",
+     "item": "cherry syrup",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "jar cocktail cherries",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "orange",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bag ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Fill 4 tall glasses with ice and add 2 tbsp cherry syrup to each.",
+     "min": 2
+    },
+    {
+     "text": "Top with cold cola, stir once, add a cherry and twist orange peel over the top.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": true
+  }
+ ]
+}

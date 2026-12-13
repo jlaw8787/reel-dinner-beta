@@ -1,0 +1,670 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Mosasaur feeding shrimp",
+   "course": "s",
+   "prep_min": 8,
+   "cook_min": 10,
+   "make_ahead": "Marinate up to 1 hour, grill fresh",
+   "ingredients": [
+    {
+     "q": 600,
+     "u": "g",
+     "item": "green prawns, peeled",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "garlic cloves, crushed",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "red chillies, chopped",
+     "aisle": "Produce"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "limes, one zested and the rest in wedges",
+     "aisle": "Produce"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "butter, melted",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Toss the prawns with the garlic, red chillies, lime zest and melted butter.",
+     "min": 10
+    },
+    {
+     "text": "Grill for 2 minutes a side until charred.",
+     "min": 5
+    },
+    {
+     "text": "Pile high on a platter with lime wedges.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Mosasaur feeding mushrooms",
+     "prep_min": 13,
+     "cook_min": 8,
+     "make_ahead": "Marinate up to 1 hour, grill fresh",
+     "ingredients": [
+      {
+       "q": 600,
+       "u": "g",
+       "item": "king brown mushrooms, cut into thick coins",
+       "aisle": "Produce"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "garlic cloves, crushed",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "red chillies, chopped",
+       "aisle": "Produce"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "limes, one zested and the rest in wedges",
+       "aisle": "Produce"
+      },
+      {
+       "q": 60,
+       "u": "g",
+       "item": "butter, melted",
+       "aisle": "Dairy"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "salt, to taste",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Toss the mushrooms with the garlic, red chillies, lime zest, melted butter and salt.",
+       "min": 10
+      },
+      {
+       "text": "Grill for 3 minutes a side until charred.",
+       "min": 8
+      },
+      {
+       "text": "Pile high on a platter with lime wedges.",
+       "min": 3
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Gyrosphere cheese balls",
+   "course": "s",
+   "prep_min": 20,
+   "cook_min": 60,
+   "make_ahead": "Up to 1 day, keep chilled",
+   "ingredients": [
+    {
+     "q": 200,
+     "u": "g",
+     "item": "cheddar, grated",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "cream cheese",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "snipped chives",
+     "aisle": "Produce"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "walnuts, finely chopped",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "smoked paprika",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "box water crackers",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the cheddar, cream cheese and chives. Roll into small balls.",
+     "min": 15
+    },
+    {
+     "text": "Coat in the walnuts mixed with the paprika.",
+     "min": 5
+    },
+    {
+     "text": "Chill for an hour until firm. Serve with water crackers.",
+     "min": 60
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Main Street cinnamon sugar pretzels",
+   "course": "s",
+   "prep_min": 25,
+   "cook_min": 75,
+   "make_ahead": "Make the dough up to a day ahead and keep it in the fridge, bake fresh",
+   "ingredients": [
+    {
+     "q": 500,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 7,
+     "u": "g",
+     "item": "dried yeast",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "salt",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 320,
+     "u": "ml",
+     "item": "warm water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "tbsp",
+     "item": "bicarb soda",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "butter, melted",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 115,
+     "u": "g",
+     "item": "caster sugar (1 tbsp for the dough)",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tsp",
+     "item": "ground cinnamon",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "jar caramel sauce, warmed",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the flour, yeast, salt, 1 tbsp sugar and warm water into a dough and knead for 8 minutes.",
+     "min": 10
+    },
+    {
+     "text": "Cover and rest for 1 hour until puffy.",
+     "min": 60
+    },
+    {
+     "text": "Heat the oven to 220C. Roll the dough into 8 ropes and twist each into a pretzel knot.",
+     "min": 10
+    },
+    {
+     "text": "Boil 2L water with the bicarb soda and dip each knot for 30 seconds, then lift onto a lined tray.",
+     "min": 8
+    },
+    {
+     "text": "Bake for 12 minutes until deep brown.",
+     "min": 12
+    },
+    {
+     "text": "Brush with the melted butter, toss in the rest of the sugar mixed with the cinnamon and serve with warm caramel sauce.",
+     "min": 5
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Smokehouse beef short ribs",
+   "course": "m",
+   "prep_min": 20,
+   "cook_min": 320,
+   "make_ahead": "Slow cook a day ahead, chill in the foil, glaze and roast to serve",
+   "ingredients": [
+    {
+     "q": 2,
+     "u": "kg",
+     "item": "beef short ribs",
+     "aisle": "Meat"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "smoked paprika",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "cracked black pepper",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "brown sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tsp",
+     "item": "salt",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 200,
+     "u": "ml",
+     "item": "barbecue sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "corn cobs",
+     "aisle": "Produce"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 0.5,
+     "u": "",
+     "item": "cabbage, shredded",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "carrot, grated",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "tbsp",
+     "item": "mayonnaise",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "white vinegar",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 140C. Rub the short ribs all over with the smoked paprika, pepper, brown sugar and salt.",
+     "min": 10
+    },
+    {
+     "text": "Wrap tightly in foil and cook for 5 hours until the meat pulls off the bone.",
+     "min": 300
+    },
+    {
+     "text": "Turn the oven up to 220C, unwrap, brush with the barbecue sauce and roast for 15 minutes until sticky.",
+     "min": 15
+    },
+    {
+     "text": "Boil the corn for 6 minutes and butter it.",
+     "min": 8
+    },
+    {
+     "text": "Toss the cabbage and carrot with the mayonnaise and vinegar for slaw and serve with the ribs and corn.",
+     "min": 5
+    }
+   ],
+   "veg": false,
+   "af": true
+  },
+  {
+   "n": "Isla Nublar fish tacos",
+   "course": "m",
+   "prep_min": 30,
+   "cook_min": 15,
+   "make_ahead": "Salsa up to 2 hours ahead, fish fresh",
+   "ingredients": [
+    {
+     "q": 600,
+     "u": "g",
+     "item": "cod fillets",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "chilli powder",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "ground cumin",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "salt",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 0.5,
+     "u": "",
+     "item": "pineapple, diced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 0.25,
+     "u": "",
+     "item": "red onion, finely diced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "limes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 300,
+     "u": "ml",
+     "item": "sour cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 8,
+     "u": "",
+     "item": "corn tortillas",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 0.25,
+     "u": "",
+     "item": "small cabbage, shredded",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Dice the pineapple and onion and mix with lime juice for the salsa. Mix the sour cream with lime for the crema.",
+     "min": 15
+    },
+    {
+     "text": "Dust the cod fillets in the chilli, cumin and salt and pan-fry in the oil until just cooked. Flake into pieces.",
+     "min": 10
+    },
+    {
+     "text": "Warm the tortillas and shred the cabbage.",
+     "min": 5
+    },
+    {
+     "text": "Fill the tortillas with cabbage, fish, salsa and crema.",
+     "min": 15
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Isla Nublar halloumi tacos",
+     "prep_min": 30,
+     "cook_min": 15,
+     "make_ahead": "Salsa up to 2 hours ahead, haloumi fresh",
+     "ingredients": [
+      {
+       "q": 500,
+       "u": "g",
+       "item": "haloumi, sliced",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "chilli powder",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "ground cumin",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 0.5,
+       "u": "",
+       "item": "pineapple, diced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 0.25,
+       "u": "",
+       "item": "red onion, finely diced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "limes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 300,
+       "u": "ml",
+       "item": "sour cream",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 8,
+       "u": "",
+       "item": "corn tortillas",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 0.25,
+       "u": "",
+       "item": "small cabbage, shredded",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Dice the pineapple and onion and mix with lime juice for the salsa. Mix the sour cream with lime for the crema.",
+       "min": 15
+      },
+      {
+       "text": "Dust the haloumi in the chilli and cumin and pan-fry in the oil until golden on both sides. Cut into strips.",
+       "min": 10
+      },
+      {
+       "text": "Warm the tortillas and shred the cabbage.",
+       "min": 5
+      },
+      {
+       "text": "Fill the tortillas with cabbage, haloumi, salsa and crema.",
+       "min": 15
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Dino egg chocolate mousse",
+   "course": "w",
+   "prep_min": 20,
+   "cook_min": 130,
+   "make_ahead": "Make a day ahead, keep chilled. The eggs stay raw, so use very fresh ones and skip for pregnant guests",
+   "ingredients": [
+    {
+     "q": 200,
+     "u": "g",
+     "item": "dark chocolate",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 300,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "eggs, separated",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "chocolate biscuits, crushed",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 8,
+     "u": "",
+     "item": "speckled chocolate eggs",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Melt the chocolate and cool slightly.",
+     "min": 10
+    },
+    {
+     "text": "Whip the cream and whisk the egg whites to soft peaks. Stir the yolks into the chocolate, then fold in the cream and whites.",
+     "min": 10
+    },
+    {
+     "text": "Spoon into glasses and chill for 2 hours.",
+     "min": 120
+    },
+    {
+     "text": "Top with crushed biscuits and a speckled chocolate egg.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Theme park frozen lemonade",
+   "course": "d",
+   "prep_min": 10,
+   "cook_min": 130,
+   "make_ahead": "Freeze a day ahead, blitz fresh",
+   "ingredients": [
+    {
+     "q": 6,
+     "u": "",
+     "item": "lemons, juiced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 500,
+     "u": "ml",
+     "item": "water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bag ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Dissolve the sugar in the lemon juice and water.",
+     "min": 8
+    },
+    {
+     "text": "Freeze in a tray for 2 hours.",
+     "min": 120
+    },
+    {
+     "text": "Blitz with a few handfuls of ice until slushy and pour into big cups with straws.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  }
+ ]
+}

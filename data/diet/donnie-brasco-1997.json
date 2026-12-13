@@ -1,0 +1,58 @@
+{
+ "text": {
+  "veg": [
+   [
+    "Miami Garlic Shrimp",
+    "Miami Garlic Funghi"
+   ],
+   [
+    "Seared with garlic, chilli flakes, white wine and butter. Bread for the juices.",
+    "Mushrooms seared with garlic, chilli flakes, white wine and butter. Bread for the juices."
+   ],
+   [
+    "Teriyaki Sirloin",
+    "Teriyaki Eggplant"
+   ],
+   [
+    "Shrimp Tempura",
+    "Garden Tempura"
+   ],
+   [
+    "Shrimp and garden vegetables in a light batter, radish dipping sauce.",
+    "Pumpkin and garden vegetables in a light batter, radish dipping sauce."
+   ],
+   [
+    "Sashimi",
+    "Oshinko"
+   ],
+   [
+    "Raw tuna and yellowtail, sliced to order. Raw? Don't even ask.",
+    "Daikon and cucumber pickles, sliced to order. Raw? Don't even ask."
+   ],
+   [
+    "Beef, tofu, noodles and greens, simmered at your table.",
+    "Shiitake, tofu, noodles and greens, simmered at your table."
+   ]
+  ],
+  "af": [
+   [
+    "Seared with garlic, chilli flakes, white wine and butter. Bread for the juices.",
+    "Seared with garlic, chilli flakes, lemon and butter. Bread for the juices."
+   ],
+   [
+    "Seared hot, glazed with soy, mirin and sake. Steamed rice, bok choy.",
+    "Seared hot, glazed with soy, apple juice and rice vinegar. Steamed rice, bok choy."
+   ],
+   [
+    "Scotch, sweet vermouth and bitters over one big cube, orange peel, a cherry.",
+    "Smoky tea, red grape juice and clove over one big cube, orange peel, a cherry."
+   ]
+  ],
+  "veg_af": [
+   [
+    "Seared with garlic, chilli flakes, white wine and butter. Bread for the juices.",
+    "Mushrooms seared with garlic, chilli flakes, verjuice and butter. Bread for the juices."
+   ]
+  ]
+ }
+}

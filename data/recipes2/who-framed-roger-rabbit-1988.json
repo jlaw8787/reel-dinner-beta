@@ -1,0 +1,508 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Ink and Paint Club canapés",
+   "course": "s",
+   "prep_min": 20,
+   "cook_min": 22,
+   "make_ahead": "Up to 4 hours, keep chilled",
+   "ingredients": [
+    {
+     "q": 6,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "mayonnaise",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "slices rye bread",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 20,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "smoked salmon",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 16,
+     "u": "",
+     "item": "cocktail franks",
+     "aisle": "Meat"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "brown sugar",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Boil the eggs hard, cool, peel and halve.",
+     "min": 15
+    },
+    {
+     "text": "Whip the yolks with mayonnaise and pipe back into the whites.",
+     "min": 10
+    },
+    {
+     "text": "Butter the rye squares and top with smoked salmon.",
+     "min": 8
+    },
+    {
+     "text": "Glaze the franks in a pan with the sugar and a splash of water.",
+     "min": 7
+    },
+    {
+     "text": "Serve on silver trays.",
+     "min": 2
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Ink and Paint Club canapés (vegetarian)",
+     "prep_min": 20,
+     "cook_min": 22,
+     "make_ahead": "Up to 4 hours, keep chilled",
+     "ingredients": [
+      {
+       "q": 6,
+       "u": "",
+       "item": "eggs",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "mayonnaise",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "slices rye bread",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 20,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "smoked tofu",
+       "aisle": "Deli"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "small bunch dill",
+       "aisle": "Produce"
+      },
+      {
+       "q": 16,
+       "u": "",
+       "item": "vegetarian cocktail sausages",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "brown sugar",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Boil the eggs hard, cool, peel and halve.",
+       "min": 15
+      },
+      {
+       "text": "Whip the yolks with mayonnaise and pipe back into the whites.",
+       "min": 10
+      },
+      {
+       "text": "Butter the rye squares, then slice the smoked tofu very thin and lay on top with a sprig of dill.",
+       "min": 8
+      },
+      {
+       "text": "Glaze the vegetarian cocktail sausages in a pan with the sugar and a splash of water until sticky and hot through.",
+       "min": 7
+      },
+      {
+       "text": "Serve on silver trays.",
+       "min": 2
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Honey roasted carrots with cheese dip",
+   "course": "s",
+   "prep_min": 13,
+   "cook_min": 25,
+   "make_ahead": "Up to 1 day",
+   "ingredients": [
+    {
+     "q": 2,
+     "u": "",
+     "item": "bunches baby carrots",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "honey",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "ground cumin",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch thyme",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "olive oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "cream cheese",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "bunch",
+     "item": "chives, snipped",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Toss the carrots with the honey, cumin, thyme and oil.",
+     "min": 8
+    },
+    {
+     "text": "Roast at 200C until caramelised.",
+     "min": 25
+    },
+    {
+     "text": "Whip the cream cheese with a splash of milk and snipped chives for the dip.",
+     "min": 5
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Valiant & Valiant pastrami on rye",
+   "course": "m",
+   "prep_min": 3,
+   "cook_min": 15,
+   "make_ahead": "Steam the pastrami up to 1 day ahead and keep it chilled; pile onto the rye and grill on the night",
+   "ingredients": [
+    {
+     "q": 400,
+     "u": "g",
+     "item": "pastrami",
+     "aisle": "Deli"
+    },
+    {
+     "q": 8,
+     "u": "",
+     "item": "slices rye bread",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "American mustard",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "slices Swiss cheese",
+     "aisle": "Deli"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "dill pickles",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Steam the pastrami until glossy.",
+     "min": 10
+    },
+    {
+     "text": "Pile onto rye spread with mustard and top with Swiss cheese.",
+     "min": 3
+    },
+    {
+     "text": "Grill until the cheese melts. Serve each with a dill pickle.",
+     "min": 5
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Valiant & Valiant mushroom pastrami on rye",
+     "prep_min": 8,
+     "cook_min": 15,
+     "make_ahead": "Slice and toss the mushrooms with the spices and soy up to 4 hours ahead in the fridge; fry, pile and grill on the night",
+     "ingredients": [
+      {
+       "q": 500,
+       "u": "g",
+       "item": "portobello mushrooms",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "smoked paprika",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "ground coriander",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "cracked black pepper",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 8,
+       "u": "",
+       "item": "slices rye bread",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "American mustard",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "slices Swiss cheese",
+       "aisle": "Deli"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "dill pickles",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Slice the mushrooms thickly and toss with the smoked paprika, coriander, pepper and soy sauce.",
+       "min": 5
+      },
+      {
+       "text": "Fry in the oil in a hot pan until browned and glossy.",
+       "min": 10
+      },
+      {
+       "text": "Pile onto the rye spread with mustard and top with the Swiss cheese.",
+       "min": 3
+      },
+      {
+       "text": "Grill until the cheese melts. Serve each with a dill pickle.",
+       "min": 5
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Jessica Rabbit's red velvet cake",
+   "course": "w",
+   "prep_min": 30,
+   "cook_min": 70,
+   "make_ahead": "Up to 2 days",
+   "ingredients": [
+    {
+     "q": 125,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "self-raising flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "cocoa",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 250,
+     "u": "ml",
+     "item": "buttermilk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "red food colouring",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "cream cheese",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 350,
+     "u": "g",
+     "item": "icing sugar",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Beat the butter and sugar, add the eggs, then fold in the flour, cocoa, buttermilk and red colouring.",
+     "min": 15
+    },
+    {
+     "text": "Bake in two tins at 175C.",
+     "min": 30
+    },
+    {
+     "text": "Cool the cakes completely.",
+     "min": 40
+    },
+    {
+     "text": "Beat the cream cheese with the icing sugar for the icing and layer the cakes.",
+     "min": 12
+    },
+    {
+     "text": "Pour a glossy red icing over the top.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Eddie's ginger beer over ice",
+   "course": "d",
+   "prep_min": 9,
+   "cook_min": 0,
+   "make_ahead": "Nothing to cook; chill the ginger beer and tumblers up to 1 day ahead and pour to order",
+   "ingredients": [
+    {
+     "q": 2,
+     "u": "",
+     "item": "limes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 8,
+     "u": "",
+     "item": "drops vanilla extract",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 800,
+     "u": "ml",
+     "item": "ginger beer",
+     "aisle": "Drinks"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "large ice blocks, to serve",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Put one large ice block in each of four heavy tumblers.",
+     "min": 3
+    },
+    {
+     "text": "Squeeze lime juice into each and add the vanilla.",
+     "min": 3
+    },
+    {
+     "text": "Top with cold ginger beer, poured slowly. Stir once and add a lime wheel.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": true
+  }
+ ]
+}

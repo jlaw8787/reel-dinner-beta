@@ -1,0 +1,679 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Speedster pancake stack",
+   "course": "s",
+   "prep_min": 8,
+   "cook_min": 23,
+   "make_ahead": "Cook the pancakes up to 1 day ahead, keep covered and reheat in a low oven; fry the bacon fresh",
+   "ingredients": [
+    {
+     "q": 250,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tsp",
+     "item": "baking powder",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 375,
+     "u": "ml",
+     "item": "buttermilk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 8,
+     "u": "",
+     "item": "rashers bacon",
+     "aisle": "Meat"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bottle maple syrup",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Whisk the flour, baking powder, eggs and buttermilk to a thick batter.",
+     "min": 5
+    },
+    {
+     "text": "Cook small pancakes in butter until golden.",
+     "min": 15
+    },
+    {
+     "text": "Fry the bacon until crisp.",
+     "min": 8
+    },
+    {
+     "text": "Stack the pancakes with bacon between and pour over maple syrup.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Speedster pancake stack (vegetarian)",
+     "prep_min": 8,
+     "cook_min": 23,
+     "make_ahead": "Cook the pancakes and make the smoky pecans up to 1 day ahead, keep covered; reheat the pancakes in a low oven",
+     "ingredients": [
+      {
+       "q": 250,
+       "u": "g",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tsp",
+       "item": "baking powder",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "eggs",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 375,
+       "u": "ml",
+       "item": "buttermilk",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 50,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "pecans",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 0.5,
+       "u": "tsp",
+       "item": "smoked paprika",
+       "aisle": "Spices"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "pinch salt",
+       "aisle": "Spices"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bottle maple syrup",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Whisk the flour, baking powder, eggs and buttermilk to a thick batter.",
+       "min": 5
+      },
+      {
+       "text": "Cook small pancakes in butter until golden.",
+       "min": 15
+      },
+      {
+       "text": "Toast the pecans in a dry pan, then toss with a tablespoon of maple syrup, the smoked paprika and salt until sticky.",
+       "min": 8
+      },
+      {
+       "text": "Stack the pancakes with the smoky pecans between and pour over the rest of the maple syrup.",
+       "min": 3
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Icelandic village smoked salmon",
+   "course": "s",
+   "prep_min": 12,
+   "cook_min": 0,
+   "make_ahead": "Up to 4 hours, keep chilled",
+   "ingredients": [
+    {
+     "q": 200,
+     "u": "g",
+     "item": "smoked salmon",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "packet rye crispbread",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 200,
+     "u": "ml",
+     "item": "crème fraîche",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch dill",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "jar pickled onions",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Slice a few pickled onions into rings.",
+     "min": 4
+    },
+    {
+     "text": "Spread the crispbreads with crème fraîche.",
+     "min": 4
+    },
+    {
+     "text": "Top with a fold of salmon, a sprig of dill and onion rings.",
+     "min": 3
+    },
+    {
+     "text": "Serve cold on a slate.",
+     "min": 1
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Icelandic village beetroot crispbreads",
+     "prep_min": 13,
+     "cook_min": 0,
+     "make_ahead": "Up to 4 hours, keep chilled",
+     "ingredients": [
+      {
+       "q": 2,
+       "u": "",
+       "item": "cooked beetroot, very thinly sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "packet rye crispbread",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 200,
+       "u": "ml",
+       "item": "crème fraîche",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bunch dill",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "jar pickled onions",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "pinch sea salt",
+       "aisle": "Spices"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Slice a few pickled onions into rings and season the beetroot with a pinch of sea salt.",
+       "min": 5
+      },
+      {
+       "text": "Spread the crispbreads with crème fraîche.",
+       "min": 4
+      },
+      {
+       "text": "Top with a fold of beetroot, a sprig of dill and onion rings.",
+       "min": 3
+      },
+      {
+       "text": "Serve cold on a slate.",
+       "min": 1
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Themyscira lemon lamb",
+   "course": "m",
+   "prep_min": 25,
+   "cook_min": 105,
+   "make_ahead": "Rub the lamb with the lemon, garlic and oregano up to 1 day ahead in the fridge; roast and chop the salad on the day",
+   "ingredients": [
+    {
+     "q": 2,
+     "u": "kg",
+     "item": "lamb leg",
+     "aisle": "Meat"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "lemons",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "garlic cloves",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "dried oregano",
+     "aisle": "Spices"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "olive oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "tomatoes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "Lebanese cucumber",
+     "aisle": "Produce"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "feta",
+     "aisle": "Dairy"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "salt, to taste",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rub the lamb with lemon juice, crushed garlic, oregano, oil and salt.",
+     "min": 10
+    },
+    {
+     "text": "Roast at 180C.",
+     "min": 90
+    },
+    {
+     "text": "Rest the lamb.",
+     "min": 15
+    },
+    {
+     "text": "Chop the tomatoes and cucumber and toss with feta, oil and lemon.",
+     "min": 10
+    },
+    {
+     "text": "Slice the lamb and serve with the salad.",
+     "min": 5
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Themyscira lemon roast eggplant",
+     "prep_min": 23,
+     "cook_min": 47,
+     "make_ahead": "Score and rub the eggplant up to 1 day ahead, keep chilled; roast and toss the salad on the day",
+     "ingredients": [
+      {
+       "q": 4,
+       "u": "",
+       "item": "small eggplants, halved lengthways",
+       "aisle": "Produce"
+      },
+      {
+       "q": 400,
+       "u": "g",
+       "item": "can chickpeas, drained",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "lemons",
+       "aisle": "Produce"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "garlic cloves",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "dried oregano",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 5,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "tomatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "Lebanese cucumber",
+       "aisle": "Produce"
+      },
+      {
+       "q": 200,
+       "u": "g",
+       "item": "feta",
+       "aisle": "Dairy"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "salt, to taste",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Score the eggplant flesh and rub with the juice of 2 lemons, crushed garlic, oregano, 4 tbsp of the oil and salt.",
+       "min": 12
+      },
+      {
+       "text": "Roast cut side up at 200C with the chickpeas scattered around until soft and golden.",
+       "min": 40
+      },
+      {
+       "text": "Rest for 5 minutes.",
+       "min": 5
+      },
+      {
+       "text": "Chop the tomatoes and cucumber and toss with feta, the rest of the oil and the last lemon.",
+       "min": 10
+      },
+      {
+       "text": "Serve the eggplant and chickpeas with the salad.",
+       "min": 3
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Speed force sundae",
+   "course": "w",
+   "prep_min": 9,
+   "cook_min": 8,
+   "make_ahead": "Make the caramel up to 3 days ahead, keep chilled and rewarm gently; scoop and add the popping candy at the table",
+   "ingredients": [
+    {
+     "q": 150,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 30,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "pinch salt",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "l",
+     "item": "vanilla ice cream",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "packets popping candy",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Melt the sugar in a pan without stirring to an amber caramel.",
+     "min": 8
+    },
+    {
+     "text": "Whisk in the cream, butter and salt and let it cool slightly.",
+     "min": 5
+    },
+    {
+     "text": "Scoop ice cream into bowls and pour over the warm caramel.",
+     "min": 3
+    },
+    {
+     "text": "Scatter popping candy on just before serving.",
+     "min": 1
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Arthur's whisky ginger highball",
+   "course": "d",
+   "prep_min": 8,
+   "cook_min": 12,
+   "make_ahead": "Simmer, cool and strain the ginger syrup up to 1 week ahead in the fridge; build the drinks to order",
+   "ingredients": [
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "honey",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "grated ginger",
+     "aisle": "Produce"
+    },
+    {
+     "q": 180,
+     "u": "ml",
+     "item": "Scotch whisky",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "limes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 600,
+     "u": "ml",
+     "item": "ginger ale",
+     "aisle": "Drinks"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bag ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Simmer the honey, water and ginger for 2 minutes, then cool and strain.",
+     "min": 12
+    },
+    {
+     "text": "Fill four tall glasses with ice.",
+     "min": 2
+    },
+    {
+     "text": "Add whisky, ginger syrup and lime juice to each.",
+     "min": 4
+    },
+    {
+     "text": "Top with ginger ale, stir once and garnish with a lime wedge.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Arthur's smoky tea and ginger",
+     "prep_min": 8,
+     "cook_min": 31,
+     "make_ahead": "Syrup and tea up to 1 day ahead, keep chilled",
+     "ingredients": [
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "honey",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "water",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "grated ginger",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tsp",
+       "item": "smoky black tea leaves, such as lapsang souchong",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 250,
+       "u": "ml",
+       "item": "boiling water",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "limes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 600,
+       "u": "ml",
+       "item": "ginger ale",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bag ice",
+       "aisle": "Frozen"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Simmer the honey, water and ginger for 2 minutes, then cool and strain.",
+       "min": 12
+      },
+      {
+       "text": "Steep the tea leaves in the boiling water for 4 minutes, strain and chill.",
+       "min": 19
+      },
+      {
+       "text": "Fill four tall glasses with ice.",
+       "min": 2
+      },
+      {
+       "text": "Add the smoky tea, ginger syrup and lime juice to each.",
+       "min": 4
+      },
+      {
+       "text": "Top with ginger ale, stir once and garnish with a lime wedge.",
+       "min": 2
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

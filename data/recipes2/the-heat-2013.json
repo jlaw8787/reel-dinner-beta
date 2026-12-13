@@ -1,0 +1,859 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Clam chowder with oyster crackers",
+   "course": "s",
+   "prep_min": 20,
+   "cook_min": 15,
+   "make_ahead": "Make the chowder base through to the tender potato up to 2 days ahead in the fridge; add the clams and cream on the night",
+   "ingredients": [
+    {
+     "q": 3,
+     "u": "",
+     "item": "rashers bacon, diced",
+     "aisle": "Meat"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "onion, diced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "celery sticks, diced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 400,
+     "u": "ml",
+     "item": "fish stock",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "potatoes, diced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "clams or vongole, cleaned",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 300,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "box oyster crackers",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "small bunch chives",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Fry the bacon until crisp, then add the onion and celery and cook until soft.",
+     "min": 10
+    },
+    {
+     "text": "Stir in the flour, then the fish stock and potato. Simmer until the potato is tender.",
+     "min": 12
+    },
+    {
+     "text": "Add the clams, cover and cook until open, then pick out the empty shells.",
+     "min": 6
+    },
+    {
+     "text": "Stir in the cream and heat through. Season with pepper and serve with oyster crackers and chives.",
+     "min": 7
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Boston mushroom and corn chowder with crackers",
+     "prep_min": 15,
+     "cook_min": 20,
+     "make_ahead": "Make the chowder base through to the tender potato up to 2 days ahead in the fridge; add the corn and cream on the night",
+     "ingredients": [
+      {
+       "q": 30,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 250,
+       "u": "g",
+       "item": "oyster mushrooms",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "smoked paprika",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "onion, diced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "celery sticks, diced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 400,
+       "u": "ml",
+       "item": "vegetable stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "small sheet kombu",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 300,
+       "u": "g",
+       "item": "potatoes, diced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "corn cobs",
+       "aisle": "Produce"
+      },
+      {
+       "q": 300,
+       "u": "ml",
+       "item": "thickened cream",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "box small salted crackers",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "small bunch chives",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Fry the torn oyster mushrooms in the butter with the smoked paprika until golden, then add the onion and celery and cook until soft.",
+       "min": 10
+      },
+      {
+       "text": "Stir in the flour, then the vegetable stock, the kombu and the potato. Simmer until the potato is tender.",
+       "min": 14
+      },
+      {
+       "text": "Cut the kernels from the corn cobs, add and simmer 4 minutes, then lift out the kombu.",
+       "min": 6
+      },
+      {
+       "text": "Stir in the cream and heat through. Season with pepper and serve with the crackers and chopped chives.",
+       "min": 5
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Watermelon toss buffalo wings",
+   "course": "s",
+   "prep_min": 15,
+   "cook_min": 42,
+   "make_ahead": "Toss the wings in the baking powder and salt and leave them uncovered in the fridge up to 1 day ahead, and mash the dip up to 2 days ahead; bake on the night",
+   "ingredients": [
+    {
+     "q": 1.2,
+     "u": "kg",
+     "item": "chicken wings",
+     "aisle": "Meat"
+    },
+    {
+     "q": 2,
+     "u": "tsp",
+     "item": "baking powder",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "salt",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 100,
+     "u": "ml",
+     "item": "hot sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "blue cheese",
+     "aisle": "Deli"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "sour cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "mayonnaise",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch celery, cut into sticks",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Pat the wings dry and toss with the baking powder and salt.",
+     "min": 5
+    },
+    {
+     "text": "Bake on a rack at 220C, turning once, until crisp.",
+     "min": 45
+    },
+    {
+     "text": "Mash the blue cheese with the sour cream, mayonnaise and a squeeze of lemon for the dip.",
+     "min": 4
+    },
+    {
+     "text": "Melt the butter with the hot sauce and toss the wings through it. Serve with the dip and celery.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Watermelon toss buffalo cauliflower wings",
+     "prep_min": 15,
+     "cook_min": 40,
+     "make_ahead": "Cut the cauliflower into florets and make the blue cheese dip up to 1 day ahead and keep both chilled. Coat, bake and toss on the night.",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "",
+       "item": "large cauliflower",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tsp",
+       "item": "baking powder",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "salt",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 50,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 100,
+       "u": "ml",
+       "item": "hot sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "blue cheese",
+       "aisle": "Deli"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "sour cream",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "mayonnaise",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "lemon",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bunch celery, cut into sticks",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Cut the cauliflower into large florets and toss with the olive oil, baking powder and salt.",
+       "min": 8
+      },
+      {
+       "text": "Bake on a rack at 220C for 35 minutes, turning once, until crisp.",
+       "min": 35
+      },
+      {
+       "text": "Mash the blue cheese with the sour cream, mayonnaise and a squeeze of lemon for the dip.",
+       "min": 4
+      },
+      {
+       "text": "Melt the butter with the hot sauce and toss the cauliflower through it. Serve with the dip and celery.",
+       "min": 4
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Sunday roast beef and gravy",
+   "course": "m",
+   "prep_min": 30,
+   "cook_min": 73,
+   "make_ahead": "Rub the beef up to 1 day ahead and keep it in the fridge, and parboil the potatoes up to 1 day ahead; roast and make the gravy on the night",
+   "ingredients": [
+    {
+     "q": 1.5,
+     "u": "kg",
+     "item": "beef topside",
+     "aisle": "Meat"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "Dijon mustard",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "garlic cloves, crushed",
+     "aisle": "Produce"
+    },
+    {
+     "q": 5,
+     "u": "tbsp",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1.2,
+     "u": "kg",
+     "item": "potatoes, quartered",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "carrots, halved",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "honey",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 400,
+     "u": "ml",
+     "item": "beef stock",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rub the beef with the mustard, garlic, a little oil and salt.",
+     "min": 5
+    },
+    {
+     "text": "Parboil the potatoes, drain, rough up and toss in oil.",
+     "min": 12
+    },
+    {
+     "text": "Roast the beef at 200C for medium rare, with the potatoes on a separate tray.",
+     "min": 60
+    },
+    {
+     "text": "Toss the carrots in the honey and add for the last part of the roasting.",
+     "min": 3
+    },
+    {
+     "text": "Rest the beef.",
+     "min": 15
+    },
+    {
+     "text": "Whisk the flour into the pan juices, add the stock and simmer to a gravy.",
+     "min": 8
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Mullins family nut roast and gravy",
+     "prep_min": 30,
+     "cook_min": 73,
+     "make_ahead": "Press the nut roast mix into the tin up to 1 day ahead and keep it covered in the fridge; roast on the night and add 10 minutes",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "",
+       "item": "onion, diced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "garlic cloves, crushed",
+       "aisle": "Produce"
+      },
+      {
+       "q": 250,
+       "u": "g",
+       "item": "mushrooms, chopped",
+       "aisle": "Produce"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "walnuts",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 400,
+       "u": "g",
+       "item": "tin brown lentils, drained",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 80,
+       "u": "g",
+       "item": "breadcrumbs",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "eggs",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "cheddar, grated",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "dried thyme",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "Dijon mustard",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 5,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1.2,
+       "u": "kg",
+       "item": "potatoes, quartered",
+       "aisle": "Produce"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "carrots, halved",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "honey",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 30,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 400,
+       "u": "ml",
+       "item": "vegetable stock",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Cook the onion, garlic and mushrooms in a little of the oil until soft and dry.",
+       "min": 10
+      },
+      {
+       "text": "Chop the walnuts fine and mix with the mushrooms, lentils, breadcrumbs, eggs, cheddar, thyme and mustard. Press into a lined loaf tin.",
+       "min": 10
+      },
+      {
+       "text": "Parboil the potatoes, drain, rough up and toss in the rest of the oil.",
+       "min": 12
+      },
+      {
+       "text": "Roast the nut roast and the potatoes at 200C.",
+       "min": 50
+      },
+      {
+       "text": "Toss the carrots in the honey and add for the last 25 minutes of roasting.",
+       "min": 3
+      },
+      {
+       "text": "Rest the nut roast in the tin before turning out and slicing.",
+       "min": 10
+      },
+      {
+       "text": "Melt the butter, whisk in the flour, add the stock and soy sauce and simmer to a gravy.",
+       "min": 8
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Boston cream pie",
+   "course": "w",
+   "prep_min": 45,
+   "cook_min": 50,
+   "make_ahead": "Up to 1 day, keep chilled",
+   "ingredients": [
+    {
+     "q": 5,
+     "u": "",
+     "item": "eggs (3 yolks for the custard, 2 whole for the cake)",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 210,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "cornflour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 420,
+     "u": "ml",
+     "item": "full cream milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "vanilla extract",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 125,
+     "u": "g",
+     "item": "butter, soft",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "self-raising flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "dark chocolate",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Whisk the yolks, some of the sugar and the cornflour, then whisk in hot milk. Return to the pan and stir until thick. Add the vanilla.",
+     "min": 10
+    },
+    {
+     "text": "Chill the custard.",
+     "min": 40
+    },
+    {
+     "text": "Beat the butter and remaining sugar, add the whole eggs, then fold in the flour and milk.",
+     "min": 8
+    },
+    {
+     "text": "Bake in a 20cm tin at 180C, then cool.",
+     "min": 30
+    },
+    {
+     "text": "Split the cake and fill with custard.",
+     "min": 3
+    },
+    {
+     "text": "Melt the chocolate with the cream and pour over the top.",
+     "min": 4
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Boston whiskey sour",
+   "course": "d",
+   "prep_min": 10,
+   "cook_min": 0,
+   "make_ahead": "Juice the lemons up to 1 day ahead and keep them in the fridge; shake with the egg white and ice to order",
+   "ingredients": [
+    {
+     "q": 240,
+     "u": "ml",
+     "item": "Irish whiskey",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "lemons, juiced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 80,
+     "u": "ml",
+     "item": "sugar syrup",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "egg whites (from 4 eggs)",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bottle aromatic bitters",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "jar cocktail cherries",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bag ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Shake the whiskey, lemon juice, sugar syrup and egg white hard without ice in a jar or shaker. Repeat for each drink.",
+     "min": 6
+    },
+    {
+     "text": "Add ice and shake again, then strain into short glasses over fresh ice.",
+     "min": 3
+    },
+    {
+     "text": "Top the foam with a couple of dashes of bitters and drop in a cherry.",
+     "min": 1
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Ashburn and Mullins lemon sour",
+     "prep_min": 10,
+     "cook_min": 15,
+     "make_ahead": "Brew and chill the tea up to 2 days ahead in the fridge; shake with the egg white and ice to order",
+     "ingredients": [
+      {
+       "q": 3,
+       "u": "",
+       "item": "black tea bags",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 300,
+       "u": "ml",
+       "item": "boiling water",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 0.5,
+       "u": "tsp",
+       "item": "vanilla extract",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "lemons, juiced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 80,
+       "u": "ml",
+       "item": "sugar syrup",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "egg whites (from 4 eggs)",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "jar cocktail cherries",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bag ice",
+       "aisle": "Frozen"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Brew the tea bags in the boiling water for 5 minutes, remove them and chill the tea.",
+       "min": 15
+      },
+      {
+       "text": "Shake 60ml of the tea, a drop of vanilla, the lemon juice, sugar syrup and egg white hard without ice in a jar or shaker. Repeat for each drink.",
+       "min": 6
+      },
+      {
+       "text": "Add ice and shake again, then strain into short glasses over fresh ice.",
+       "min": 3
+      },
+      {
+       "text": "Dot the foam with a few drops of syrup from the cherry jar and drop in a cherry.",
+       "min": 1
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

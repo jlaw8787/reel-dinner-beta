@@ -1,0 +1,617 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Val and Earl's pole vault jerky",
+   "course": "s",
+   "prep_min": 30,
+   "cook_min": 1000,
+   "make_ahead": "Up to 2 weeks, airtight in the fridge",
+   "ingredients": [
+    {
+     "q": 600,
+     "u": "g",
+     "item": "beef topside",
+     "aisle": "Meat"
+    },
+    {
+     "q": 60,
+     "u": "ml",
+     "item": "soy sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "Worcestershire sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "brown sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "cracked black pepper",
+     "aisle": "Spices"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Slice the beef thin across the grain.",
+     "min": 20
+    },
+    {
+     "text": "Marinate with the soy, Worcestershire, sugar and pepper overnight in the fridge.",
+     "min": 720
+    },
+    {
+     "text": "Dry on racks in a low oven with the door ajar until leathery.",
+     "min": 240
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Val and Earl's pole vault eggplant jerky",
+     "prep_min": 280,
+     "cook_min": 180,
+     "make_ahead": "Up to 1 week, airtight in the fridge",
+     "ingredients": [
+      {
+       "q": 2,
+       "u": "",
+       "item": "eggplants",
+       "aisle": "Produce"
+      },
+      {
+       "q": 80,
+       "u": "ml",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "brown sugar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "cracked black pepper",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Slice the eggplants lengthwise as thin as you can, about 3mm.",
+       "min": 20
+      },
+      {
+       "text": "Marinate with the soy, sugar and pepper for at least 4 hours in the fridge.",
+       "min": 240
+      },
+      {
+       "text": "Dry on racks in a 90C oven with the door ajar, turning once, until leathery.",
+       "min": 180
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Chang's Market spiced nuts and crackling",
+   "course": "s",
+   "prep_min": 20,
+   "cook_min": 170,
+   "make_ahead": "Up to 2 days, airtight",
+   "ingredients": [
+    {
+     "q": 600,
+     "u": "g",
+     "item": "pork rind",
+     "aisle": "Meat"
+    },
+    {
+     "q": 2,
+     "u": "tsp",
+     "item": "salt flakes",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "chilli flakes",
+     "aisle": "Spices"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "raw peanuts",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "honey",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "cayenne pepper",
+     "aisle": "Spices"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Score the pork rind finely, rub with salt and leave uncovered in the fridge.",
+     "min": 125
+    },
+    {
+     "text": "Pat dry and roast at 230C until blistered and crisp. Break into pieces and toss with chilli salt.",
+     "min": 35
+    },
+    {
+     "text": "Toss the peanuts with the honey, cayenne, salt and oil.",
+     "min": 5
+    },
+    {
+     "text": "Roast at 180C, stirring once.",
+     "min": 12
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Chang's Market spiced nuts and rice paper crackling",
+     "prep_min": 13,
+     "cook_min": 22,
+     "make_ahead": "Up to 2 days, airtight",
+     "ingredients": [
+      {
+       "q": 10,
+       "u": "",
+       "item": "rice paper sheets",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 500,
+       "u": "ml",
+       "item": "vegetable oil, for frying",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tsp",
+       "item": "salt flakes",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "chilli flakes",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 250,
+       "u": "g",
+       "item": "raw peanuts",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "honey",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "cayenne pepper",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Break the rice paper into large pieces.",
+       "min": 5
+      },
+      {
+       "text": "Heat the oil to 190C and fry the pieces a few at a time for a few seconds until puffed and crisp.",
+       "min": 10
+      },
+      {
+       "text": "Drain and toss with half the salt and the chilli flakes.",
+       "min": 3
+      },
+      {
+       "text": "Toss the peanuts with the honey, cayenne, the rest of the salt and 1 tbsp of the frying oil.",
+       "min": 5
+      },
+      {
+       "text": "Roast at 180C, stirring once.",
+       "min": 12
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Sirloin, sausages, beans and slaw",
+   "course": "m",
+   "prep_min": 25,
+   "cook_min": 30,
+   "make_ahead": "Simmer the beans up to 2 days ahead and reheat; dress the slaw up to 3 hours ahead and grill the meat on the night",
+   "ingredients": [
+    {
+     "q": 800,
+     "u": "g",
+     "item": "baked beans (2 tins)",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "onion, diced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "molasses",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 0.25,
+     "u": "",
+     "item": "cabbage",
+     "aisle": "Produce"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "mayonnaise",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "white vinegar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "rump steaks",
+     "aisle": "Meat"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "thick beef sausages",
+     "aisle": "Meat"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Simmer the baked beans with the onion and molasses.",
+     "min": 20
+    },
+    {
+     "text": "Shred the cabbage and toss with the mayonnaise and vinegar.",
+     "min": 8
+    },
+    {
+     "text": "Grill the rump steaks and sausages over hot coals.",
+     "min": 12
+    },
+    {
+     "text": "Slice the meat to share.",
+     "min": 5
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Halloumi, sausages, beans and slaw (vegetarian)",
+     "prep_min": 20,
+     "cook_min": 25,
+     "make_ahead": "Make the beans up to 2 days ahead in the fridge and reheat; dress the slaw up to 3 hours ahead; grill the haloumi and sausages to order",
+     "ingredients": [
+      {
+       "q": 800,
+       "u": "g",
+       "item": "baked beans (2 tins)",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "onion, diced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "molasses",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 0.25,
+       "u": "",
+       "item": "cabbage",
+       "aisle": "Produce"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "mayonnaise",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "white vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 250,
+       "u": "g",
+       "item": "haloumi, thickly sliced",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "thick vegetarian sausages",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Simmer the baked beans with the onion and molasses.",
+       "min": 20
+      },
+      {
+       "text": "Shred the cabbage and toss with the mayonnaise and vinegar.",
+       "min": 8
+      },
+      {
+       "text": "Brush the haloumi and vegetarian sausages with the oil and grill over hot coals.",
+       "min": 12
+      },
+      {
+       "text": "Slice the sausages and haloumi to share.",
+       "min": 5
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Graboid chocolate dirt cups",
+   "course": "w",
+   "prep_min": 13,
+   "cook_min": 140,
+   "make_ahead": "Up to 1 day, keep chilled",
+   "ingredients": [
+    {
+     "q": 600,
+     "u": "ml",
+     "item": "full cream milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "cocoa",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "cornflour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "chocolate biscuits, crushed",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bag gummy worms",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Whisk the milk, sugar, cocoa and cornflour in a pot over medium heat until thick.",
+     "min": 10
+    },
+    {
+     "text": "Pour into four cups and chill.",
+     "min": 120
+    },
+    {
+     "text": "Top with crushed biscuit and push gummy worms in so they poke out.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Perfection, Nevada bourbon iced tea",
+   "course": "d",
+   "prep_min": 5,
+   "cook_min": 127,
+   "make_ahead": "Tea up to 1 day, keep chilled",
+   "ingredients": [
+    {
+     "q": 4,
+     "u": "",
+     "item": "black tea bags",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 800,
+     "u": "ml",
+     "item": "boiling water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "tbsp",
+     "item": "honey",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "peach",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "lemons",
+     "aisle": "Produce"
+    },
+    {
+     "q": 180,
+     "u": "ml",
+     "item": "bourbon",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bag ice",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Brew the tea bags in the boiling water, remove, and stir in the honey.",
+     "min": 7
+    },
+    {
+     "text": "Cool and chill.",
+     "min": 120
+    },
+    {
+     "text": "Slice the peach and one lemon. Fill four jars with ice and the slices.",
+     "min": 3
+    },
+    {
+     "text": "Add bourbon to each, top with the tea, stir and serve with a squeeze of lemon.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Val and Earl's peach iced tea",
+     "prep_min": 5,
+     "cook_min": 127,
+     "make_ahead": "Tea up to 1 day, keep chilled",
+     "ingredients": [
+      {
+       "q": 4,
+       "u": "",
+       "item": "black tea bags",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 800,
+       "u": "ml",
+       "item": "boiling water",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "tbsp",
+       "item": "honey",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "vanilla extract",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "peach",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "lemons",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bag ice",
+       "aisle": "Frozen"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Brew the tea bags in the boiling water, remove, and stir in the honey and vanilla.",
+       "min": 7
+      },
+      {
+       "text": "Cool and chill.",
+       "min": 120
+      },
+      {
+       "text": "Slice the peach and one lemon. Fill four jars with ice and the slices.",
+       "min": 3
+      },
+      {
+       "text": "Top with the tea, stir and serve with a squeeze of lemon.",
+       "min": 2
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

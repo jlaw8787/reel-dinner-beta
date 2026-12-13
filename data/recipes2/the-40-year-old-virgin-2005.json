@@ -1,0 +1,858 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Andy's egg salad, bread included",
+   "course": "s",
+   "prep_min": 20,
+   "cook_min": 12,
+   "make_ahead": "Make the egg salad up to 1 day ahead and keep chilled; butter the bread and build the sandwiches just before serving",
+   "ingredients": [
+    {
+     "q": 8,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "Japanese mayonnaise",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tsp",
+     "item": "Dijon mustard",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "celery stick",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch chives",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "loaf soft milk bread",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "butter, softened",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "iceberg lettuce",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Boil the eggs for 9 minutes, cool in iced water and peel.",
+     "min": 14
+    },
+    {
+     "text": "Chop roughly and fold with the Japanese mayonnaise, the Dijon, the finely diced celery stick, the chives, salt and plenty of pepper.",
+     "min": 5
+    },
+    {
+     "text": "Butter the slices of soft milk bread.",
+     "min": 5
+    },
+    {
+     "text": "Lay iceberg lettuce on the slices, pile on the egg salad and close.",
+     "min": 5
+    },
+    {
+     "text": "Cut off the crusts, slice in half and press lightly.",
+     "min": 5
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Smart Tech poker night queso dip",
+   "course": "s",
+   "prep_min": 15,
+   "cook_min": 45,
+   "make_ahead": "Make the queso up to 2 days ahead and reheat gently with a splash of milk; serve hot with the corn chips and peanuts",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "",
+     "item": "chorizo sausage",
+     "aisle": "Deli"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "brown onion",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "jalapeño",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "cornflour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 375,
+     "u": "ml",
+     "item": "evaporated milk",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "cheddar",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "roasted red capsicum",
+     "aisle": "Deli"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "ground cumin, to taste",
+     "aisle": "Spices"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "corn chips",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "salted peanuts",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Fry the diced chorizo until crisp.",
+     "min": 14
+    },
+    {
+     "text": "Add half a diced onion and the chopped jalapeño for 3 minutes.",
+     "min": 10
+    },
+    {
+     "text": "Stir in the cornflour, then the evaporated milk, and simmer until it thickens.",
+     "min": 29
+    },
+    {
+     "text": "Over low heat, stir in the grated cheddar a handful at a time until smooth, then the chopped roasted capsicum and a pinch of cumin.",
+     "min": 3
+    },
+    {
+     "text": "Serve hot in a pan with the corn chips and the salted peanuts.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Smart Tech poker night queso dip (vegetarian)",
+     "prep_min": 15,
+     "cook_min": 45,
+     "make_ahead": "Make the whole dip up to 2 days ahead and chill; reheat gently with a splash of evaporated milk and serve with fresh corn chips",
+     "ingredients": [
+      {
+       "q": 200,
+       "u": "g",
+       "item": "button mushrooms",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "smoked paprika",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "brown onion",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "jalapeño",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "cornflour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 375,
+       "u": "ml",
+       "item": "evaporated milk",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 250,
+       "u": "g",
+       "item": "cheddar",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 80,
+       "u": "g",
+       "item": "roasted red capsicum",
+       "aisle": "Deli"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "ground cumin, to taste",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 250,
+       "u": "g",
+       "item": "corn chips",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "salted peanuts",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Fry the finely chopped button mushrooms in the oil with the smoked paprika and salt until dark and crisp.",
+       "min": 14
+      },
+      {
+       "text": "Add half the onion, diced, and the chopped jalapeño for 3 minutes.",
+       "min": 10
+      },
+      {
+       "text": "Stir in the cornflour, then the evaporated milk, and simmer until it thickens.",
+       "min": 29
+      },
+      {
+       "text": "Over low heat, stir in the grated cheddar a handful at a time until smooth, then the chopped roasted capsicum and a pinch of cumin.",
+       "min": 3
+      },
+      {
+       "text": "Serve hot in a pan with the corn chips and the salted peanuts.",
+       "min": 4
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Trish's lemon garlic roast chicken",
+   "course": "m",
+   "prep_min": 15,
+   "cook_min": 90,
+   "make_ahead": "Rub and stuff the chicken up to 1 day ahead, covered in the fridge, and cut the vegetables the same day; roast on the night",
+   "ingredients": [
+    {
+     "q": 1.8,
+     "u": "kg",
+     "item": "whole chicken",
+     "aisle": "Meat"
+    },
+    {
+     "q": 30,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "head garlic",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch thyme",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "potatoes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "carrots",
+     "aisle": "Produce"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "vegetable oil, to taste",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 300,
+     "u": "ml",
+     "item": "chicken stock",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 200C.",
+     "min": 3
+    },
+    {
+     "text": "Rub the chicken with the soft butter, salt and pepper and stuff with the halved lemon, the garlic cloves and thyme.",
+     "min": 3
+    },
+    {
+     "text": "Toss the potatoes and the carrots in chunks with oil and salt around it.",
+     "min": 3
+    },
+    {
+     "text": "Roast 1 hour 15 minutes, turning the vegetables once.",
+     "min": 78
+    },
+    {
+     "text": "Rest the chicken 10 minutes.",
+     "min": 10
+    },
+    {
+     "text": "Whisk the flour into the pan juices, add the stock and simmer 3 minutes for gravy.",
+     "min": 6
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Trish's lemon garlic roast cauliflower",
+     "prep_min": 20,
+     "cook_min": 75,
+     "make_ahead": "Boil the cauliflowers and make the herb butter up to 1 day ahead and keep chilled; rub, roast and make the gravy on the night",
+     "ingredients": [
+      {
+       "q": 2,
+       "u": "",
+       "item": "whole cauliflowers, leaves trimmed",
+       "aisle": "Produce"
+      },
+      {
+       "q": 60,
+       "u": "g",
+       "item": "butter, softened",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "lemon",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "head garlic",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bunch thyme",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "potatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "carrots",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "salt and pepper, to taste",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "plain flour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 300,
+       "u": "ml",
+       "item": "vegetable stock",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Heat the oven to 200C. Boil the cauliflowers whole for 8 minutes and drain.",
+       "min": 12
+      },
+      {
+       "text": "Mash the butter with the zest of the lemon, 4 crushed garlic cloves, thyme leaves, salt and pepper and rub all over the cauliflowers.",
+       "min": 4
+      },
+      {
+       "text": "Toss the potatoes and carrots in chunks with oil, salt, the rest of the garlic cloves and the halved lemon around them.",
+       "min": 4
+      },
+      {
+       "text": "Roast 1 hour, basting the cauliflowers and turning the vegetables once.",
+       "min": 60
+      },
+      {
+       "text": "Lift everything onto a platter. Whisk the flour into the pan juices, add the stock and simmer 3 minutes for gravy.",
+       "min": 6
+      },
+      {
+       "text": "Cut the cauliflowers into wedges to serve.",
+       "min": 5
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Mooj's lamb rogan josh",
+   "course": "m",
+   "prep_min": 25,
+   "cook_min": 110,
+   "make_ahead": "Make the curry up to 2 days ahead and reheat; it gets better",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "lamb shoulder, diced",
+     "aisle": "Meat"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "Greek yoghurt",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "Kashmiri chilli powder",
+     "aisle": "Spices"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "brown onions",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "garlic cloves",
+     "aisle": "Produce"
+    },
+    {
+     "q": 20,
+     "u": "g",
+     "item": "ginger",
+     "aisle": "Produce"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "ghee",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "garam masala",
+     "aisle": "Spices"
+    },
+    {
+     "q": 6,
+     "u": "",
+     "item": "cardamom pods",
+     "aisle": "Spices"
+    },
+    {
+     "q": 400,
+     "u": "g",
+     "item": "tinned crushed tomatoes",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "basmati rice",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "Lebanese cucumber",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "bunch",
+     "item": "coriander",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Fry the sliced onions in the ghee for 12 minutes until deep golden, then add the grated garlic and ginger, chilli, garam masala and cardamom for 1 minute.",
+     "min": 15
+    },
+    {
+     "text": "Add the lamb and brown on all sides, then stir in the tomatoes, 100g of the yoghurt and 250ml water.",
+     "min": 10
+    },
+    {
+     "text": "Cover and simmer gently for 1 and a half hours until the lamb is tender.",
+     "min": 90
+    },
+    {
+     "text": "Simmer the rice with 600ml water, covered, for 12 minutes, then rest for 5.",
+     "min": 17
+    },
+    {
+     "text": "Grate the cucumber, squeeze it out and mix with the rest of the yoghurt and a pinch of salt.",
+     "min": 4
+    },
+    {
+     "text": "Scatter the curry with coriander and serve with the rice and raita.",
+     "min": 2
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Mooj's chickpea and potato rogan josh",
+     "prep_min": 20,
+     "cook_min": 45,
+     "make_ahead": "Make the curry up to 2 days ahead and reheat; it gets better",
+     "ingredients": [
+      {
+       "q": 800,
+       "u": "g",
+       "item": "tinned chickpeas, drained",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 500,
+       "u": "g",
+       "item": "potatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 200,
+       "u": "g",
+       "item": "Greek yoghurt",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "Kashmiri chilli powder",
+       "aisle": "Spices"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "brown onions",
+       "aisle": "Produce"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "garlic cloves",
+       "aisle": "Produce"
+      },
+      {
+       "q": 20,
+       "u": "g",
+       "item": "ginger",
+       "aisle": "Produce"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "ghee",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "garam masala",
+       "aisle": "Spices"
+      },
+      {
+       "q": 6,
+       "u": "",
+       "item": "cardamom pods",
+       "aisle": "Spices"
+      },
+      {
+       "q": 400,
+       "u": "g",
+       "item": "tinned crushed tomatoes",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 300,
+       "u": "g",
+       "item": "basmati rice",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "Lebanese cucumber",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "bunch",
+       "item": "coriander",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Fry the sliced onions in the ghee for 12 minutes until deep golden, then add the grated garlic and ginger, chilli, garam masala and cardamom for 1 minute.",
+       "min": 15
+      },
+      {
+       "text": "Add the diced potato, chickpeas, tomatoes, 100g of the yoghurt and 250ml water and simmer for 25 minutes until the potato is tender.",
+       "min": 30
+      },
+      {
+       "text": "Simmer the rice with 600ml water, covered, for 12 minutes, then rest for 5.",
+       "min": 17
+      },
+      {
+       "text": "Grate the cucumber, squeeze it out and mix with the rest of the yoghurt and a pinch of salt.",
+       "min": 4
+      },
+      {
+       "text": "Scatter the curry with coriander and serve with the rice and raita.",
+       "min": 2
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Speed dating salted chocolate truffles",
+   "course": "w",
+   "prep_min": 40,
+   "cook_min": 312,
+   "make_ahead": "Chill the ganache until firm, then roll and coat the truffles up to 1 week ahead and keep frozen",
+   "ingredients": [
+    {
+     "q": 120,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "dark chocolate",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 20,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "cocoa powder, to taste",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 40,
+     "u": "g",
+     "item": "hazelnuts",
+     "aisle": "Pantry"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "freeze-dried raspberries, to taste",
+     "aisle": "Pantry"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "sea salt flakes, to taste",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the cream until just simmering and pour over the chopped dark chocolate.",
+     "min": 10
+    },
+    {
+     "text": "Stand 2 minutes, then stir until smooth with the butter and a pinch of salt.",
+     "min": 12
+    },
+    {
+     "text": "Chill 2 hours until firm.",
+     "min": 124
+    },
+    {
+     "text": "Scoop into balls and roll quickly in your hands.",
+     "min": 10
+    },
+    {
+     "text": "Roll a third in cocoa, a third in the crushed toasted hazelnuts and a third in crushed freeze-dried raspberries.",
+     "min": 134
+    },
+    {
+     "text": "Chill until serving.",
+     "min": 62
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Chocolate malt milkshake",
+   "course": "d",
+   "prep_min": 5,
+   "cook_min": 0,
+   "make_ahead": "Best blended just before serving; chill the glasses up to 2 hours ahead and crush the malt balls up to 1 day ahead",
+   "ingredients": [
+    {
+     "q": 500,
+     "u": "g",
+     "item": "chocolate ice cream",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 400,
+     "u": "ml",
+     "item": "milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "malted milk powder",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "chocolate malt balls",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Blend the chocolate ice cream, the cold milk and the malted milk powder until thick and smooth.",
+     "min": 1
+    },
+    {
+     "text": "Pour into tall chilled glasses.",
+     "min": 1
+    },
+    {
+     "text": "Whip the cream to soft peaks and spoon on top.",
+     "min": 1
+    },
+    {
+     "text": "Crush the chocolate malt balls and scatter over.",
+     "min": 1
+    },
+    {
+     "text": "Serve with straws.",
+     "min": 1
+    }
+   ],
+   "veg": true,
+   "af": true
+  }
+ ]
+}

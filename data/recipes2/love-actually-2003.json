@@ -1,0 +1,771 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Downing Street biscuits",
+   "course": "w",
+   "prep_min": 30,
+   "cook_min": 25,
+   "make_ahead": "Up to 4 days, airtight",
+   "ingredients": [
+    {
+     "q": 250,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "plain flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 50,
+     "u": "g",
+     "item": "rice flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "dark chocolate",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Beat the butter and sugar, then mix in the flours.",
+     "min": 8
+    },
+    {
+     "text": "Press into a tin.",
+     "min": 4
+    },
+    {
+     "text": "Bake at 160C.",
+     "min": 25
+    },
+    {
+     "text": "Cut into fingers while warm and cool.",
+     "min": 10
+    },
+    {
+     "text": "Melt the chocolate and dip half of each finger.",
+     "min": 8
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Nativity lobster bites",
+   "course": "s",
+   "prep_min": 16,
+   "cook_min": 6,
+   "make_ahead": "Up to 2 hours, keep chilled",
+   "ingredients": [
+    {
+     "q": 2,
+     "u": "",
+     "item": "lobster tails, cooked",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "mayonnaise",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "small bunch chives",
+     "aisle": "Produce"
+    },
+    {
+     "q": 6,
+     "u": "",
+     "item": "brioche buns",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "pinch smoked paprika",
+     "aisle": "Spices"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Chop the lobster meat and chives. Zest the lemon.",
+     "min": 10
+    },
+    {
+     "text": "Toss the lobster with mayonnaise, zest and chives.",
+     "min": 3
+    },
+    {
+     "text": "Split and toast the brioche buns.",
+     "min": 6
+    },
+    {
+     "text": "Pile in the lobster and dust with paprika.",
+     "min": 3
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Nativity hearts of palm bites",
+     "prep_min": 16,
+     "cook_min": 6,
+     "make_ahead": "Up to 2 hours, keep chilled",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "",
+       "item": "can hearts of palm (400 g), drained",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "mayonnaise",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "lemon",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "small bunch chives",
+       "aisle": "Produce"
+      },
+      {
+       "q": 6,
+       "u": "",
+       "item": "brioche buns",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "pinch smoked paprika",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Chop the hearts of palm and chives. Zest the lemon.",
+       "min": 10
+      },
+      {
+       "text": "Toss the hearts of palm with mayonnaise, zest, a squeeze of lemon and chives.",
+       "min": 3
+      },
+      {
+       "text": "Split and toast the brioche buns.",
+       "min": 6
+      },
+      {
+       "text": "Pile in the filling and dust with paprika.",
+       "min": 3
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "London Christmas roast",
+   "course": "m",
+   "prep_min": 40,
+   "cook_min": 110,
+   "make_ahead": "Make the stuffing, then stuff, roll and tie the turkey up to 1 day ahead and keep covered in the fridge. Peel the potatoes and trim the sprouts up to 1 day ahead, potatoes in cold water. Roast on the day",
+   "ingredients": [
+    {
+     "q": 1.5,
+     "u": "kg",
+     "item": "turkey breast",
+     "aisle": "Meat"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "brown onion",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "chopped sage",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "cup",
+     "item": "breadcrumbs",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "potatoes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 500,
+     "u": "g",
+     "item": "brussels sprouts",
+     "aisle": "Produce"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "olive oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "jar cranberry sauce",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Fry the chopped onion with sage and mix with the breadcrumbs for stuffing.",
+     "min": 15
+    },
+    {
+     "text": "Butterfly the turkey, spread with stuffing, roll and tie.",
+     "min": 10
+    },
+    {
+     "text": "Peel the potatoes and trim the sprouts.",
+     "min": 10
+    },
+    {
+     "text": "Toss the potatoes in the olive oil and roast with the turkey at 180C.",
+     "min": 90
+    },
+    {
+     "text": "Roast the sprouts for the last stretch.",
+     "min": 20
+    },
+    {
+     "text": "Rest the turkey, slice and serve with cranberry sauce.",
+     "min": 5
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "London Christmas roast with mushroom and sage stuffing",
+     "prep_min": 40,
+     "cook_min": 85,
+     "make_ahead": "Roll can be assembled the day before, roast fresh",
+     "ingredients": [
+      {
+       "q": 500,
+       "u": "g",
+       "item": "mushrooms, finely chopped",
+       "aisle": "Produce"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "cooked chestnuts, chopped",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "brown onion",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "chopped sage",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "cup",
+       "item": "breadcrumbs",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "egg",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "sheets puff pastry",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "potatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 500,
+       "u": "g",
+       "item": "brussels sprouts",
+       "aisle": "Produce"
+      },
+      {
+       "q": 4,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "jar cranberry sauce",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Fry the chopped onion and mushrooms with the sage in a little of the oil until dry. Mix with the chestnuts and breadcrumbs for stuffing.",
+       "min": 20
+      },
+      {
+       "text": "Lay out the pastry, spread with the stuffing, roll up and seal, then brush with beaten egg.",
+       "min": 10
+      },
+      {
+       "text": "Peel the potatoes and trim the sprouts.",
+       "min": 10
+      },
+      {
+       "text": "Roast the potatoes in the rest of the oil at 200C, adding the roll after 20 minutes.",
+       "min": 60
+      },
+      {
+       "text": "Roast the sprouts for the last stretch.",
+       "min": 20
+      },
+      {
+       "text": "Slice the roll and serve with cranberry sauce.",
+       "min": 5
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Christmas trifle",
+   "course": "w",
+   "prep_min": 16,
+   "cook_min": 660,
+   "make_ahead": "Up to 2 days, keep chilled",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "",
+     "item": "sponge cake",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 100,
+     "u": "ml",
+     "item": "sweet sherry",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "packet raspberry jelly crystals",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 500,
+     "u": "ml",
+     "item": "custard",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 300,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 125,
+     "u": "g",
+     "item": "raspberries",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cube the sponge and press into a glass bowl, then splash with sherry.",
+     "min": 8
+    },
+    {
+     "text": "Make up the jelly and pour over the sponge.",
+     "min": 5
+    },
+    {
+     "text": "Chill until set.",
+     "min": 180
+    },
+    {
+     "text": "Spoon over the custard and top with whipped cream.",
+     "min": 3
+    },
+    {
+     "text": "Chill overnight and top with raspberries.",
+     "min": 480
+    }
+   ],
+   "veg": false,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Christmas trifle",
+     "prep_min": 16,
+     "cook_min": 660,
+     "make_ahead": "Up to 2 days, keep chilled",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "",
+       "item": "sponge cake",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 100,
+       "u": "ml",
+       "item": "orange juice",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "packet raspberry jelly crystals",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 500,
+       "u": "ml",
+       "item": "custard",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 300,
+       "u": "ml",
+       "item": "thickened cream",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 125,
+       "u": "g",
+       "item": "raspberries",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Cube the sponge and press into a glass bowl, then splash with orange juice.",
+       "min": 8
+      },
+      {
+       "text": "Make up the jelly and pour over the sponge.",
+       "min": 5
+      },
+      {
+       "text": "Chill until set.",
+       "min": 180
+      },
+      {
+       "text": "Spoon over the custard and top with whipped cream.",
+       "min": 3
+      },
+      {
+       "text": "Chill overnight and top with raspberries.",
+       "min": 480
+      }
+     ]
+    },
+    "veg": {
+     "n": "Christmas trifle (vegetarian)",
+     "prep_min": 16,
+     "cook_min": 660,
+     "make_ahead": "Up to 2 days, keep chilled",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "",
+       "item": "sponge cake",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 100,
+       "u": "ml",
+       "item": "sweet sherry",
+       "aisle": "Bottle shop"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "packet vegetarian raspberry jelly crystals (agar-based)",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 500,
+       "u": "ml",
+       "item": "custard",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 300,
+       "u": "ml",
+       "item": "thickened cream",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 125,
+       "u": "g",
+       "item": "raspberries",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Cube the sponge and press into a glass bowl, then splash with sherry.",
+       "min": 8
+      },
+      {
+       "text": "Make up the jelly as the packet says and pour over the sponge.",
+       "min": 5
+      },
+      {
+       "text": "Chill until set.",
+       "min": 180
+      },
+      {
+       "text": "Spoon over the custard and top with whipped cream.",
+       "min": 3
+      },
+      {
+       "text": "Chill overnight and top with raspberries.",
+       "min": 480
+      }
+     ],
+     "af": false
+    },
+    "veg_af": {
+     "n": "Christmas trifle (vegetarian, alcohol-free)",
+     "prep_min": 16,
+     "cook_min": 660,
+     "make_ahead": "Up to 2 days, keep chilled",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "",
+       "item": "sponge cake",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 100,
+       "u": "ml",
+       "item": "orange juice",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "packet vegetarian raspberry jelly crystals (agar-based)",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 500,
+       "u": "ml",
+       "item": "custard",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 300,
+       "u": "ml",
+       "item": "thickened cream",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 125,
+       "u": "g",
+       "item": "raspberries",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Cube the sponge and press into a glass bowl, then splash with orange juice.",
+       "min": 8
+      },
+      {
+       "text": "Make up the jelly as the packet says and pour over the sponge.",
+       "min": 5
+      },
+      {
+       "text": "Chill until set.",
+       "min": 180
+      },
+      {
+       "text": "Spoon over the custard and top with whipped cream.",
+       "min": 3
+      },
+      {
+       "text": "Chill overnight and top with raspberries.",
+       "min": 480
+      }
+     ]
+    }
+   }
+  },
+  {
+   "n": "Mulled wine",
+   "course": "d",
+   "prep_min": 5,
+   "cook_min": 20,
+   "make_ahead": "Make it up to 2 days ahead and keep covered in the fridge; reheat gently without boiling",
+   "ingredients": [
+    {
+     "q": 750,
+     "u": "ml",
+     "item": "red wine",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "orange",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "cinnamon sticks",
+     "aisle": "Spices"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "whole cloves",
+     "aisle": "Spices"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "honey",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Slice the orange.",
+     "min": 3
+    },
+    {
+     "text": "Warm the wine with orange, cinnamon, cloves and honey gently without boiling.",
+     "min": 20
+    },
+    {
+     "text": "Ladle into mugs.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Mulled grape juice",
+     "prep_min": 5,
+     "cook_min": 20,
+     "make_ahead": "Make it up to 2 days ahead, remove the tea bag and keep covered in the fridge; reheat gently without boiling",
+     "ingredients": [
+      {
+       "q": 750,
+       "u": "ml",
+       "item": "red grape juice",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "black tea bags",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "orange",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "cinnamon sticks",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "whole cloves",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "honey",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Slice the orange.",
+       "min": 3
+      },
+      {
+       "text": "Warm the grape juice with the orange, cinnamon, cloves, honey and tea bag gently without boiling, lifting out the tea bag after 5 minutes.",
+       "min": 20
+      },
+      {
+       "text": "Ladle into mugs.",
+       "min": 2
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

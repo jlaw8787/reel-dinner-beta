@@ -1,0 +1,520 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Barricade chips and onion dip",
+   "course": "s",
+   "prep_min": 10,
+   "cook_min": 45,
+   "make_ahead": "Dip up to 2 days ahead, keep chilled",
+   "ingredients": [
+    {
+     "q": 2,
+     "u": "",
+     "item": "brown onions, thinly sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "sour cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "cream cheese",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "chopped chives",
+     "aisle": "Produce"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "ridged potato chips",
+     "aisle": "Pantry"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "salt, to taste",
+     "aisle": "Spices"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Slice the onions.",
+     "min": 5
+    },
+    {
+     "text": "Cook the onions in the oil over low heat until deep brown, then cool.",
+     "min": 40
+    },
+    {
+     "text": "Stir into the sour cream and cream cheese with the chives and salt. Serve with the chips.",
+     "min": 5
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Deli hero wedges",
+   "course": "s",
+   "prep_min": 20,
+   "cook_min": 0,
+   "make_ahead": "Up to 4 hours ahead, wrapped and chilled",
+   "ingredients": [
+    {
+     "q": 2,
+     "u": "",
+     "item": "long hero rolls",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "sliced ham",
+     "aisle": "Meat"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "sliced salami",
+     "aisle": "Meat"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "sliced provolone",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 0.5,
+     "u": "",
+     "item": "iceberg lettuce, shredded",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "tomatoes, sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "olive oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "red wine vinegar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "dried oregano",
+     "aisle": "Spices"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "salt and pepper, to taste",
+     "aisle": "Spices"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Split the rolls lengthwise.",
+     "min": 5
+    },
+    {
+     "text": "Layer the ham, salami, provolone, lettuce and tomato.",
+     "min": 8
+    },
+    {
+     "text": "Dress with the oil, vinegar, oregano, salt and pepper.",
+     "min": 3
+    },
+    {
+     "text": "Press down firmly, then cut each hero into 6 wedges.",
+     "min": 4
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Deli hero wedges (vegetarian)",
+     "prep_min": 20,
+     "cook_min": 0,
+     "make_ahead": "Up to 4 hours ahead, wrapped and chilled",
+     "ingredients": [
+      {
+       "q": 2,
+       "u": "",
+       "item": "long hero rolls",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 150,
+       "u": "g",
+       "item": "chargrilled eggplant in oil, drained",
+       "aisle": "Deli"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "drained roast capsicum",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "sliced provolone",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 0.5,
+       "u": "",
+       "item": "iceberg lettuce, shredded",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "tomatoes, sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "red wine vinegar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "dried oregano",
+       "aisle": "Pantry"
+      },
+      {
+       "q": null,
+       "u": "",
+       "item": "salt and pepper, to taste",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Split the rolls lengthwise.",
+       "min": 5
+      },
+      {
+       "text": "Layer the eggplant, roast capsicum, provolone, lettuce and tomato.",
+       "min": 8
+      },
+      {
+       "text": "Dress with the oil, vinegar, oregano, salt and pepper.",
+       "min": 3
+      },
+      {
+       "text": "Press down firmly, then cut each hero into 6 wedges.",
+       "min": 4
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Hostage pizza",
+   "course": "m",
+   "prep_min": 20,
+   "cook_min": 70,
+   "make_ahead": "Dough can be made a day ahead",
+   "ingredients": [
+    {
+     "q": 500,
+     "u": "g",
+     "item": "pizza dough",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 400,
+     "u": "g",
+     "item": "crushed tomatoes",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "dried oregano",
+     "aisle": "Spices"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "grated low-moisture mozzarella",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "pepperoni",
+     "aisle": "Deli"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "salt",
+     "aisle": "Spices"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rest the dough at room temperature so it relaxes. Season the tomatoes with salt and oregano.",
+     "min": 60
+    },
+    {
+     "text": "Stretch the bases thin, spread with sauce and top with the mozzarella and pepperoni.",
+     "min": 10
+    },
+    {
+     "text": "Bake on a preheated tray at the oven's highest setting until bubbling and golden.",
+     "min": 8
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Hostage pizza (vegetarian)",
+     "prep_min": 20,
+     "cook_min": 58,
+     "make_ahead": "Dough can be made a day ahead",
+     "ingredients": [
+      {
+       "q": 500,
+       "u": "g",
+       "item": "pizza dough",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 400,
+       "u": "g",
+       "item": "crushed tomatoes",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "dried oregano",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 250,
+       "u": "g",
+       "item": "grated low-moisture mozzarella",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "plant-based pepperoni",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 1,
+       "u": "tsp",
+       "item": "salt",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Rest the dough at room temperature so it relaxes. Season the tomatoes with salt and oregano.",
+       "min": 60
+      },
+      {
+       "text": "Stretch the bases thin, spread with sauce and top with the mozzarella and plant-based pepperoni.",
+       "min": 10
+      },
+      {
+       "text": "Bake on a preheated tray at the oven's highest setting until bubbling and golden.",
+       "min": 8
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Italian ice",
+   "course": "w",
+   "prep_min": 13,
+   "cook_min": 195,
+   "make_ahead": "Up to 2 days, keep frozen",
+   "ingredients": [
+    {
+     "q": 200,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 500,
+     "u": "ml",
+     "item": "water",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 6,
+     "u": "",
+     "item": "lemons",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Zest 2 lemons and simmer the zest with the sugar and water, then cool.",
+     "min": 5
+    },
+    {
+     "text": "Juice all the lemons and stir the juice into the syrup.",
+     "min": 5
+    },
+    {
+     "text": "Freeze in a shallow tray, scraping with a fork every 30 minutes until fluffy.",
+     "min": 180
+    },
+    {
+     "text": "Serve in paper cups.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Heatwave lager with lime and chilli salt",
+   "course": "d",
+   "prep_min": 10,
+   "cook_min": 0,
+   "make_ahead": "Rim the glasses up to 1 hour ahead",
+   "ingredients": [
+    {
+     "q": 4,
+     "u": "",
+     "item": "bottles lager",
+     "aisle": "Bottle shop"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "limes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "flaky sea salt",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 0.5,
+     "u": "tsp",
+     "item": "chilli powder",
+     "aisle": "Spices"
+    },
+    {
+     "q": 8,
+     "u": "",
+     "item": "ice cubes",
+     "aisle": "Frozen"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the salt, chilli powder and lime zest on a plate. Run a lime wedge around the rims of 4 chilled glasses and dip in the chilli salt.",
+     "min": 5
+    },
+    {
+     "text": "Squeeze lime juice into each glass, add ice, then pour in the cold lager slowly.",
+     "min": 5
+    }
+   ],
+   "veg": true,
+   "af": false,
+   "alt": {
+    "af": {
+     "n": "Heatwave cold one with lime and chilli salt",
+     "prep_min": 10,
+     "cook_min": 0,
+     "make_ahead": "Rim the glasses up to 1 hour ahead",
+     "ingredients": [
+      {
+       "q": 4,
+       "u": "",
+       "item": "bottles alcohol-free lager",
+       "aisle": "Drinks"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "limes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "flaky sea salt",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 0.5,
+       "u": "tsp",
+       "item": "chilli powder",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 8,
+       "u": "",
+       "item": "ice cubes",
+       "aisle": "Frozen"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Mix the salt, chilli powder and lime zest on a plate. Run a lime wedge around the rims of 4 chilled glasses and dip in the chilli salt.",
+       "min": 5
+      },
+      {
+       "text": "Squeeze lime juice into each glass, add ice, then pour in the cold alcohol-free lager slowly.",
+       "min": 5
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

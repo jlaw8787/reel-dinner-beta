@@ -1,0 +1,838 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Tattoo parlour pork spring rolls",
+   "course": "s",
+   "prep_min": 40,
+   "cook_min": 10,
+   "make_ahead": "Cook the filling and roll up to 1 day ahead, covered and chilled; deep fry on the night",
+   "ingredients": [
+    {
+     "q": 300,
+     "u": "g",
+     "item": "pork mince",
+     "aisle": "Meat"
+    },
+    {
+     "q": 0.25,
+     "u": "",
+     "item": "savoy cabbage",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "carrot",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "garlic cloves",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "oyster sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "soy sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 16,
+     "u": "",
+     "item": "spring roll wrappers",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 150,
+     "u": "ml",
+     "item": "sweet chilli sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lime",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch coriander",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "l",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Fry the pork mince until browned, add the finely shredded cabbage, the grated carrot, the crushed garlic cloves, the oyster sauce and the soy, and cook 3 minutes.",
+     "min": 10
+    },
+    {
+     "text": "Cool completely.",
+     "min": 1
+    },
+    {
+     "text": "Roll the filling in each of the spring roll wrappers, sealing the edge with a little water.",
+     "min": 14
+    },
+    {
+     "text": "Deep fry in the vegetable oil at 180C for 3 to 4 minutes until golden, then drain on paper towel.",
+     "min": 11
+    },
+    {
+     "text": "Stir the juice of the lime into the sweet chilli sauce and serve with coriander.",
+     "min": 14
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Sweet and Dude mushroom spring rolls",
+     "prep_min": 35,
+     "cook_min": 15,
+     "make_ahead": "Cook the mushroom filling up to 2 days ahead and roll up to 1 day ahead, chilled; deep fry on the night",
+     "ingredients": [
+      {
+       "q": 300,
+       "u": "g",
+       "item": "button mushrooms",
+       "aisle": "Produce"
+      },
+      {
+       "q": 0.25,
+       "u": "",
+       "item": "savoy cabbage",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "carrot",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "garlic cloves",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "vegetarian mushroom oyster sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 16,
+       "u": "",
+       "item": "spring roll wrappers",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 150,
+       "u": "ml",
+       "item": "sweet chilli sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "lime",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bunch coriander",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "l",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Fry the finely chopped button mushrooms in a little of the oil until browned, add the finely shredded cabbage, the grated carrot, the crushed garlic cloves, the vegetarian mushroom oyster sauce and the soy, and cook 3 minutes.",
+       "min": 12
+      },
+      {
+       "text": "Cool completely.",
+       "min": 5
+      },
+      {
+       "text": "Roll the filling in each of the spring roll wrappers, sealing the edge with a little water.",
+       "min": 14
+      },
+      {
+       "text": "Deep fry at 180C for 3 to 4 minutes until golden, then drain on paper towel.",
+       "min": 11
+      },
+      {
+       "text": "Stir the juice of the lime into the sweet chilli sauce and serve with coriander.",
+       "min": 8
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Zoltan's popping candy caramel corn",
+   "course": "s",
+   "prep_min": 15,
+   "cook_min": 24,
+   "make_ahead": "Bake up to 1 day ahead and store airtight; add the popping candy just before serving so it keeps its pop",
+   "ingredients": [
+    {
+     "q": 100,
+     "u": "g",
+     "item": "popcorn kernels",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "brown sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 60,
+     "u": "ml",
+     "item": "golden syrup",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 0.5,
+     "u": "tsp",
+     "item": "bicarbonate of soda",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "white chocolate",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bottle blue food colouring",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "packets popping candy",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Pop the popcorn kernels in the oil and tip into a big bowl, picking out any unpopped kernels.",
+     "min": 4
+    },
+    {
+     "text": "Boil the butter, the brown sugar and the golden syrup for 4 minutes, take off the heat and stir in the bicarbonate of soda and a pinch of salt.",
+     "min": 6
+    },
+    {
+     "text": "Pour over the popcorn, toss and spread on a lined tray.",
+     "min": 4
+    },
+    {
+     "text": "Bake at 120C for 20 minutes, stirring once.",
+     "min": 22
+    },
+    {
+     "text": "Melt the white chocolate with the blue colouring, drizzle over and scatter with the popping candy.",
+     "min": 4
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Drive-through lemon chicken and fried rice",
+   "course": "m",
+   "prep_min": 30,
+   "cook_min": 35,
+   "make_ahead": "Cook and chill the rice the day before and make the lemon sauce up to 2 days ahead; fry the chicken just before serving",
+   "ingredients": [
+    {
+     "q": 700,
+     "u": "g",
+     "item": "chicken thigh fillets",
+     "aisle": "Meat"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 120,
+     "u": "g",
+     "item": "cornflour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "",
+     "item": "lemons",
+     "aisle": "Produce"
+    },
+    {
+     "q": 80,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 300,
+     "u": "g",
+     "item": "jasmine rice",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "frozen peas",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "soy sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch spring onions",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "head broccoli",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "garlic cloves",
+     "aisle": "Produce"
+    },
+    {
+     "q": 500,
+     "u": "ml",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "ml",
+     "item": "water",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cook the jasmine rice the day before and chill.",
+     "min": 18
+    },
+    {
+     "text": "Cut the chicken thigh into strips, dip in the beaten egg, then toss in the cornflour.",
+     "min": 8
+    },
+    {
+     "text": "Shallow fry in the vegetable oil at 180C for 5 minutes until crisp.",
+     "min": 9
+    },
+    {
+     "text": "Simmer the juice of the lemons, the caster sugar, the water and the cornflour until glossy, and pour over.",
+     "min": 18
+    },
+    {
+     "text": "Fry the cold rice in a hot wok with the scrambled eggs, the peas, the soy and the spring onions.",
+     "min": 11
+    },
+    {
+     "text": "Stir-fry the head broccoli with the garlic cloves for 3 minutes.",
+     "min": 12
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "And then? Lemon cauliflower and fried rice",
+     "prep_min": 30,
+     "cook_min": 35,
+     "make_ahead": "Cook and chill the rice the day before and make the lemon sauce up to 2 days ahead; fry the cauliflower just before serving",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "",
+       "item": "large cauliflower, in small florets",
+       "aisle": "Produce"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "eggs",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 120,
+       "u": "g",
+       "item": "cornflour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 3,
+       "u": "",
+       "item": "lemons",
+       "aisle": "Produce"
+      },
+      {
+       "q": 80,
+       "u": "g",
+       "item": "caster sugar",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 300,
+       "u": "g",
+       "item": "jasmine rice",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "frozen peas",
+       "aisle": "Frozen"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bunch spring onions",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "head broccoli",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "garlic cloves",
+       "aisle": "Produce"
+      },
+      {
+       "q": 500,
+       "u": "ml",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 150,
+       "u": "ml",
+       "item": "water",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Cook the jasmine rice the day before and chill.",
+       "min": 18
+      },
+      {
+       "text": "Dip the cauliflower in 2 of the eggs, beaten, then toss in most of the cornflour.",
+       "min": 8
+      },
+      {
+       "text": "Shallow fry in the vegetable oil at 180C for 5 minutes until crisp and tender.",
+       "min": 12
+      },
+      {
+       "text": "Simmer the juice of the lemons, the caster sugar, the water and the rest of the cornflour until glossy, and pour over.",
+       "min": 15
+      },
+      {
+       "text": "Fry the cold rice in a hot wok with the last egg scrambled, the peas, the soy and the spring onions.",
+       "min": 11
+      },
+      {
+       "text": "Stir-fry the broccoli with the garlic for 3 minutes.",
+       "min": 12
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "'And then?' beef and black bean noodles",
+   "course": "m",
+   "prep_min": 20,
+   "cook_min": 12,
+   "make_ahead": "Slice and marinate the beef up to 1 day ahead, keep chilled",
+   "ingredients": [
+    {
+     "q": 500,
+     "u": "g",
+     "item": "beef rump, thinly sliced",
+     "aisle": "Meat"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "cornflour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "soy sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 3,
+     "u": "tbsp",
+     "item": "black bean sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "green capsicum, sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "onion, sliced",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "garlic cloves, crushed",
+     "aisle": "Produce"
+    },
+    {
+     "q": 500,
+     "u": "g",
+     "item": "fresh hokkien noodles",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "spring onions, sliced",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Toss the beef with the cornflour and 1 tbsp soy.",
+     "min": 5
+    },
+    {
+     "text": "Stir-fry the beef in half the oil in a very hot wok until browned, then lift out.",
+     "min": 4
+    },
+    {
+     "text": "Stir-fry the onion, capsicum and garlic in the rest of the oil, add the noodles, black bean sauce and the rest of the soy.",
+     "min": 5
+    },
+    {
+     "text": "Toss the beef back through and top with spring onion.",
+     "min": 2
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "'And then?' tofu and black bean noodles",
+     "prep_min": 20,
+     "cook_min": 12,
+     "make_ahead": "Slice and marinate the tofu up to 1 day ahead, keep chilled",
+     "ingredients": [
+      {
+       "q": 400,
+       "u": "g",
+       "item": "firm tofu, cubed",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "cornflour",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "soy sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "black bean sauce",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "green capsicum, sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "onion, sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "garlic cloves, crushed",
+       "aisle": "Produce"
+      },
+      {
+       "q": 500,
+       "u": "g",
+       "item": "fresh hokkien noodles",
+       "aisle": "Produce"
+      },
+      {
+       "q": 3,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "spring onions, sliced",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Toss the tofu with the cornflour.",
+       "min": 3
+      },
+      {
+       "text": "Fry the tofu in half the oil in a hot wok until golden, then lift out.",
+       "min": 8
+      },
+      {
+       "text": "Stir-fry the onion, capsicum and garlic in the rest of the oil, add the noodles, black bean sauce and soy.",
+       "min": 5
+      },
+      {
+       "text": "Toss the tofu back through and top with spring onion.",
+       "min": 2
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Fridge full of chocolate pudding pots",
+   "course": "w",
+   "prep_min": 15,
+   "cook_min": 126,
+   "make_ahead": "Up to 1 day, keep chilled",
+   "ingredients": [
+    {
+     "q": 80,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 30,
+     "u": "g",
+     "item": "cocoa powder",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 30,
+     "u": "g",
+     "item": "cornflour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 600,
+     "u": "ml",
+     "item": "full cream milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "dark chocolate",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tsp",
+     "item": "vanilla extract",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "tbsp",
+     "item": "salted caramel sauce",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 200,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "chocolate biscuits",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Whisk the caster sugar, the cocoa, the cornflour and a pinch of salt in a saucepan, then slowly whisk in the milk.",
+     "min": 3
+    },
+    {
+     "text": "Stir over medium heat until it boils and thickens, about 6 minutes.",
+     "min": 9
+    },
+    {
+     "text": "Take off the heat and stir in the chopped dark chocolate and the vanilla.",
+     "min": 3
+    },
+    {
+     "text": "Pour into jars, press cling film on top and chill 2 hours.",
+     "min": 123
+    },
+    {
+     "text": "Top each with a spoon of caramel sauce, whipped cream from the thickened cream and the crushed chocolate biscuits.",
+     "min": 3
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Drive-through lychee lime slushie",
+   "course": "d",
+   "prep_min": 8,
+   "cook_min": 180,
+   "make_ahead": "Freeze the lychees flat on a tray up to 1 week ahead and keep frozen; blend with the lime, ice and lemonade to serve",
+   "ingredients": [
+    {
+     "q": 1,
+     "u": "",
+     "item": "565g tin lychees",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "limes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bag ice",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 600,
+     "u": "ml",
+     "item": "lemonade",
+     "aisle": "Drinks"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Drain the tin of lychees, keeping the syrup, and freeze the fruit flat on a tray for at least 3 hours.",
+     "min": 182
+    },
+    {
+     "text": "Blend the frozen lychees with the syrup, the juice of the limes and the ice until smooth and slushy.",
+     "min": 2
+    },
+    {
+     "text": "Add the cold lemonade and pulse twice to mix without losing the fizz.",
+     "min": 2
+    },
+    {
+     "text": "Pour into big cups and finish each with a lime wheel and a straw.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  }
+ ]
+}

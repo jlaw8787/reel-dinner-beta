@@ -1,0 +1,666 @@
+{
+ "serves": 4,
+ "dishes": [
+  {
+   "n": "Maryland crab cakes",
+   "course": "s",
+   "prep_min": 15,
+   "cook_min": 35,
+   "make_ahead": "Up to 1 day uncooked, keep chilled",
+   "ingredients": [
+    {
+     "q": 400,
+     "u": "g",
+     "item": "crab meat",
+     "aisle": "Seafood"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "mayonnaise",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "Dijon mustard",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "spring onions",
+     "aisle": "Produce"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "breadcrumbs",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "vegetable oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "lemons",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the crab with the mayonnaise, Dijon, sliced spring onion and breadcrumbs.",
+     "min": 8
+    },
+    {
+     "text": "Shape into small cakes and chill for at least 30 minutes.",
+     "min": 32
+    },
+    {
+     "text": "Pan-fry in the vegetable oil until golden on both sides.",
+     "min": 10
+    },
+    {
+     "text": "Serve with lemon wedges.",
+     "min": 0
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Maryland hearts of palm cakes",
+     "prep_min": 18,
+     "cook_min": 35,
+     "make_ahead": "Up to 1 day uncooked, keep chilled",
+     "ingredients": [
+      {
+       "q": 2,
+       "u": "",
+       "item": "cans hearts of palm (400 g each), drained",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "sheet nori, finely crumbled",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "mayonnaise",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 1,
+       "u": "tbsp",
+       "item": "Dijon mustard",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "spring onions",
+       "aisle": "Produce"
+      },
+      {
+       "q": 100,
+       "u": "g",
+       "item": "breadcrumbs",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "vegetable oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "lemons",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Chop the hearts of palm finely and squeeze dry in a clean tea towel.",
+       "min": 6
+      },
+      {
+       "text": "Mix with the nori, mayonnaise, Dijon, sliced spring onion and breadcrumbs.",
+       "min": 5
+      },
+      {
+       "text": "Shape into small cakes and chill for at least 30 minutes.",
+       "min": 32
+      },
+      {
+       "text": "Pan-fry in the oil until golden on both sides.",
+       "min": 10
+      },
+      {
+       "text": "Serve with lemon wedges.",
+       "min": 0
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Diner hash browns",
+   "course": "s",
+   "prep_min": 15,
+   "cook_min": 20,
+   "make_ahead": "Up to 1 day, reheat in a hot oven",
+   "ingredients": [
+    {
+     "q": 800,
+     "u": "g",
+     "item": "potatoes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "brown onion",
+     "aisle": "Produce"
+    },
+    {
+     "q": 100,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 300,
+     "u": "ml",
+     "item": "sour cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch chives",
+     "aisle": "Produce"
+    },
+    {
+     "q": null,
+     "u": "",
+     "item": "salt and pepper, to taste",
+     "aisle": "Spices"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Grate the potatoes and onion, then squeeze out as much liquid as you can.",
+     "min": 10
+    },
+    {
+     "text": "Season and shape into small flat cakes.",
+     "min": 5
+    },
+    {
+     "text": "Fry in butter over medium heat until crisp on both sides.",
+     "min": 20
+    },
+    {
+     "text": "Serve hot with sour cream and chives.",
+     "min": 0
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Eggs Benedict",
+   "course": "m",
+   "prep_min": 15,
+   "cook_min": 5,
+   "make_ahead": "Hollandaise is best fresh, keep warm up to 30 minutes",
+   "ingredients": [
+    {
+     "q": 11,
+     "u": "",
+     "item": "eggs (3 yolks for the sauce, 8 for poaching)",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "butter",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "lemon",
+     "aisle": "Produce"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "English muffins",
+     "aisle": "Bakery"
+    },
+    {
+     "q": 200,
+     "u": "g",
+     "item": "leg ham",
+     "aisle": "Deli"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "bunch chives",
+     "aisle": "Produce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Melt the butter.",
+     "min": 3
+    },
+    {
+     "text": "Whisk the 3 yolks with lemon juice over a gentle simmer, then slowly pour in the butter until thick.",
+     "min": 7
+    },
+    {
+     "text": "Poach the eggs in barely simmering water.",
+     "min": 3
+    },
+    {
+     "text": "Toast the muffins and top with ham and the eggs.",
+     "min": 5
+    },
+    {
+     "text": "Spoon over the hollandaise and finish with chives.",
+     "min": 2
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Eggs Florentine with mushrooms",
+     "prep_min": 15,
+     "cook_min": 8,
+     "make_ahead": "Hollandaise is best fresh, keep warm up to 30 minutes",
+     "ingredients": [
+      {
+       "q": 11,
+       "u": "",
+       "item": "eggs (3 yolks for the sauce, 8 for poaching)",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 170,
+       "u": "g",
+       "item": "butter",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "lemon",
+       "aisle": "Produce"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "English muffins",
+       "aisle": "Bakery"
+      },
+      {
+       "q": 200,
+       "u": "g",
+       "item": "baby spinach",
+       "aisle": "Produce"
+      },
+      {
+       "q": 4,
+       "u": "",
+       "item": "field mushrooms, sliced",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "bunch chives",
+       "aisle": "Produce"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Melt 150 g of the butter.",
+       "min": 3
+      },
+      {
+       "text": "Whisk the 3 yolks with lemon juice over a gentle simmer, then slowly pour in the melted butter until thick.",
+       "min": 7
+      },
+      {
+       "text": "Fry the mushrooms in the rest of the butter, then wilt the spinach in the same pan.",
+       "min": 5
+      },
+      {
+       "text": "Poach the eggs in barely simmering water and toast the muffins.",
+       "min": 4
+      },
+      {
+       "text": "Top the muffins with spinach, mushrooms and eggs, spoon over the hollandaise and finish with chives.",
+       "min": 4
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Rehearsal dinner lemon roast chicken",
+   "course": "m",
+   "prep_min": 20,
+   "cook_min": 80,
+   "make_ahead": "Stuff and season the chicken up to 1 day ahead in the fridge",
+   "ingredients": [
+    {
+     "q": 1.8,
+     "u": "kg",
+     "item": "whole chicken",
+     "aisle": "Meat"
+    },
+    {
+     "q": 2,
+     "u": "",
+     "item": "lemons",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "bunch",
+     "item": "thyme",
+     "aisle": "Produce"
+    },
+    {
+     "q": 1,
+     "u": "",
+     "item": "garlic bulb",
+     "aisle": "Produce"
+    },
+    {
+     "q": 60,
+     "u": "g",
+     "item": "butter, softened",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "kg",
+     "item": "small potatoes",
+     "aisle": "Produce"
+    },
+    {
+     "q": 2,
+     "u": "tbsp",
+     "item": "olive oil",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 400,
+     "u": "g",
+     "item": "green beans",
+     "aisle": "Produce"
+    },
+    {
+     "q": 30,
+     "u": "g",
+     "item": "flaked almonds",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 200C. Rub the chicken with butter mixed with thyme leaves and salt and stuff it with a halved lemon and half the garlic.",
+     "min": 10
+    },
+    {
+     "text": "Roast the chicken for 1 hour 15 minutes with the halved potatoes tossed in oil around it, until the juices run clear.",
+     "min": 75
+    },
+    {
+     "text": "Rest the chicken for 15 minutes and crush the potatoes with a fork in the pan juices.",
+     "min": 15
+    },
+    {
+     "text": "Boil the beans for 4 minutes, drain and toss with the rest of the garlic, sliced and fried in a little oil, the almonds and the other lemon.",
+     "min": 6
+    },
+    {
+     "text": "Carve and serve with the potatoes and beans.",
+     "min": 5
+    }
+   ],
+   "veg": false,
+   "af": true,
+   "alt": {
+    "veg": {
+     "n": "Rehearsal dinner lemon roast cauliflower",
+     "prep_min": 15,
+     "cook_min": 60,
+     "make_ahead": "Stuff and season the cauliflower up to 1 day ahead in the fridge",
+     "ingredients": [
+      {
+       "q": 1,
+       "u": "",
+       "item": "large cauliflower",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "",
+       "item": "lemons",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "bunch",
+       "item": "thyme",
+       "aisle": "Produce"
+      },
+      {
+       "q": 1,
+       "u": "",
+       "item": "garlic bulb",
+       "aisle": "Produce"
+      },
+      {
+       "q": 60,
+       "u": "g",
+       "item": "butter, softened",
+       "aisle": "Dairy"
+      },
+      {
+       "q": 1,
+       "u": "kg",
+       "item": "small potatoes",
+       "aisle": "Produce"
+      },
+      {
+       "q": 2,
+       "u": "tbsp",
+       "item": "olive oil",
+       "aisle": "Pantry"
+      },
+      {
+       "q": 400,
+       "u": "g",
+       "item": "green beans",
+       "aisle": "Produce"
+      },
+      {
+       "q": 30,
+       "u": "g",
+       "item": "flaked almonds",
+       "aisle": "Pantry"
+      }
+     ],
+     "steps": [
+      {
+       "text": "Heat the oven to 200C. Boil the whole cauliflower for 6 minutes and drain well.",
+       "min": 10
+      },
+      {
+       "text": "Rub with butter mixed with thyme, half the garlic, crushed, the zest of a lemon and salt, and roast for 55 minutes with the halved potatoes tossed in oil around it.",
+       "min": 55
+      },
+      {
+       "text": "Boil the beans for 4 minutes, drain and toss with the rest of the garlic, sliced and fried in a little oil, the almonds and the lemon juice.",
+       "min": 6
+      },
+      {
+       "text": "Crush the potatoes, cut the cauliflower into wedges and serve with the beans.",
+       "min": 5
+      }
+     ],
+     "af": true
+    }
+   }
+  },
+  {
+   "n": "Abandoned wedding cake",
+   "course": "w",
+   "prep_min": 30,
+   "cook_min": 70,
+   "make_ahead": "Bake up to 1 day ahead, ice on the day",
+   "ingredients": [
+    {
+     "q": 250,
+     "u": "g",
+     "item": "butter, softened",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "caster sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 4,
+     "u": "",
+     "item": "eggs",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "self-raising flour",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 150,
+     "u": "g",
+     "item": "strawberry jam",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 300,
+     "u": "ml",
+     "item": "thickened cream",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 250,
+     "u": "g",
+     "item": "icing sugar",
+     "aisle": "Pantry"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "milk",
+     "aisle": "Dairy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Beat the butter and sugar, add the eggs, then fold in the flour. Divide between 2 tins.",
+     "min": 20
+    },
+    {
+     "text": "Bake at 175C until golden and springy.",
+     "min": 25
+    },
+    {
+     "text": "Cool completely.",
+     "min": 40
+    },
+    {
+     "text": "Whip the cream and sandwich the cakes with jam and cream.",
+     "min": 8
+    },
+    {
+     "text": "Ice white with icing sugar mixed with milk.",
+     "min": 7
+    }
+   ],
+   "veg": true,
+   "af": true
+  },
+  {
+   "n": "Hale diner orange creamsicle shake",
+   "course": "d",
+   "prep_min": 10,
+   "cook_min": 0,
+   "make_ahead": "Best made just before serving",
+   "ingredients": [
+    {
+     "q": 4,
+     "u": "",
+     "item": "oranges",
+     "aisle": "Produce"
+    },
+    {
+     "q": 6,
+     "u": "",
+     "item": "scoops vanilla ice cream (about 600 ml)",
+     "aisle": "Frozen"
+    },
+    {
+     "q": 200,
+     "u": "ml",
+     "item": "full cream milk",
+     "aisle": "Dairy"
+    },
+    {
+     "q": 1,
+     "u": "tbsp",
+     "item": "honey",
+     "aisle": "Pantry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Squeeze the oranges for juice and zest one of them.",
+     "min": 5
+    },
+    {
+     "text": "Blend the juice and zest with the ice cream, milk and honey until smooth and frothy.",
+     "min": 3
+    },
+    {
+     "text": "Pour into 4 tall glasses with an orange slice on the rim and a straw.",
+     "min": 2
+    }
+   ],
+   "veg": true,
+   "af": true
+  }
+ ]
+}
