@@ -1,15 +1,18 @@
 <!doctype html>
 <html lang="en-AU">
 <head>
-<meta name="robots" content="noindex, nofollow">
 <meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#5a0f1f">
 <script id="reel-boot">/* app mode switch (docs/APP-BUILD.md). The website never loads app-mode.js, so nothing blocks its first paint.
    The iPhone and Android app, the www/ build and a browser opened with ?app=1 (sticks for the tab, ?app=0 turns it off) load app-art.js and app-mode.js here */
 (function(){var W=window,c=W.Capacitor,n=!!(c&&typeof c.isNativePlatform==="function"&&c.isNativePlatform()),f=false;
 try{var q=location.search.match(/[?&]app=([01])(?:&|$)/);if(q)sessionStorage.setItem("reel-app",q[1]);f=sessionStorage.getItem("reel-app")==="1"}catch(e){}
-if(n||f||W.REEL_APP_BUILD)document.write('<script src="app-art.js?v=d308a24c"><\/script><script src="app-mode.js?v=c60ea5a0"><\/script>');else{W.REEL_APP=false;W.REEL_NATIVE=false;if(/(^|\.)reeldinner\.com$/.test(location.hostname)){var g=document.createElement("script");g.async=true;g.src="https://gc.zgo.at/count.js";g.setAttribute("data-goatcounter","https://reeldinner.goatcounter.com/count");document.head.appendChild(g)}}})();</script>
+if(n||f||W.REEL_APP_BUILD)document.write('<script src="app-art.js?v=d308a24c"><\/script><script src="app-mode.js?v=c60ea5a0"><\/script>');else{W.REEL_APP=false;W.REEL_NATIVE=false;if(/^(www\.)?reeldinner\.com$/.test(location.hostname)){var g=document.createElement("script");g.async=true;g.src="https://gc.zgo.at/count.js";g.setAttribute("data-goatcounter","https://reeldinner.goatcounter.com/count");document.head.appendChild(g)}}})();</script>
+<script>/* problem reports: keep the last error of this visit (this tab only, sessionStorage mns-last-err) so Settings can put it in a report. Never sent anywhere */
+(function(){function keep(m,src,ln){try{var e={m:String(m||"Unknown error").replace(/https?:\/\/[^\s)]+/g,function(u){return u.split(/[?#]/)[0].split("/").pop()||"link"}).slice(0,200),f:src?String(src).split(/[?#]/)[0].split("/").pop():"",l:ln||0,t:Date.now()};window.__lastErr=e;sessionStorage.setItem("mns-last-err",JSON.stringify(e))}catch(x){}}
+addEventListener("error",function(e){keep(e.message,e.filename,e.lineno)});addEventListener("unhandledrejection",function(e){var r=e.reason;keep(r&&r.message?r.message:r)})})();</script>
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Reel Dinner">
@@ -80,6 +83,15 @@ if(n||f||W.REEL_APP_BUILD)document.write('<script src="app-art.js?v=d308a24c"><\
 .reqm .req-err{margin:10px 0 0;font-size:14px;color:#ff8f8a}
 /* offline: a calm note where something needs the internet */
 .off-note{margin:10px 0 0;font-size:14px;line-height:1.4;opacity:.85}.syncbox .off-note{margin:0 0 12px}
+/* add to home screen note: cinema red and gold, along the bottom on phones (clear of the Spin the wheel and See the menu buttons), bottom right on wide screens */
+.a2hs{position:fixed;z-index:45;left:12px;right:12px;bottom:max(12px,env(safe-area-inset-bottom,0px));display:grid;grid-template-columns:48px 1fr;gap:10px 12px;align-items:start;padding:14px;border-radius:16px;background:#1e0a0e;border:1px solid rgba(226,176,79,.45);color:var(--screen);box-shadow:0 14px 40px rgba(0,0,0,.6);opacity:0;transform:translateY(16px);transition:opacity .25s,transform .25s}
+.a2hs.on{opacity:1;transform:none}
+.a2hs img{width:48px;height:48px;border-radius:50%}
+.a2hs-t{font-size:14px;line-height:1.4;color:#f1e3c4}.a2hs-t b{display:block;font-size:16px;color:#f3dfb4;margin:0 0 2px}
+.a2hs-b{grid-column:1/-1;display:flex;gap:10px}.a2hs-b .btn{flex:1;min-height:44px;margin:0}
+@media (max-width:900px){.a2hs{padding:12px;gap:8px 12px}}
+@media (min-width:901px){.a2hs{left:auto;right:24px;bottom:24px;width:380px}}
+@media (prefers-reduced-motion:reduce){.a2hs{transition:none}}
 .reqm .req-thanks{text-align:center;padding:18px 0 6px}
 .reqm .req-thanks h4{font:400 24px/1.15 var(--f-disp);letter-spacing:.01em;text-transform:none;color:#f3dfb4;margin:0 0 8px}
 .reqm .req-thanks p{margin:0 0 16px;font-size:16px;color:#f1e3c4}
@@ -118,7 +130,7 @@ if(n||f||W.REEL_APP_BUILD)document.write('<script src="app-art.js?v=d308a24c"><\
 </head>
 <body>
 <a class="skip-link" href="#spin" id="skipLink">Skip to the wheel</a>
-<title>Reel Dinner</title>
+<title>Reel Dinner: spin the wheel, cook the movie</title>
 <meta name="description" content="Spin the wheel for tonight's film and get a themed menu to cook, with a shopping list and prep sheet. 1,000 films to land on.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Reel Dinner">
@@ -315,7 +327,7 @@ body::after{content:none}
 .cal button b{display:block;font:400 13px var(--f-board);letter-spacing:.03em}
 .cal button small{color:var(--muted);font-size:11.5px}
 .cal button.on{background:var(--sg);color:var(--sf);border-color:var(--sg)}
-.cal button.on small{color:inherit;opacity:.85}
+.cal button.on small{color:inherit;opacity:1}
 .aisle.season .aisle-sign{background:var(--sg);color:var(--sf);box-shadow:0 4px 0 var(--ss)}
 .aisle.season .aisle-spin{color:var(--sl,var(--sg));border-color:var(--sl,var(--sg))}
 .aisle.season.later .aisle-sign{opacity:.8}
@@ -1391,6 +1403,8 @@ body.winner .bulbs-glow i{animation:bulbFlash .3s steps(2) 6;animation-delay:0s}
 .theatre .curtain.l{left:0;background-position:0 100%;transform:translateX(-102%) scaleX(.55);transform-origin:0 50%;box-shadow:inset -18px 0 24px rgba(0,0,0,.45)}
 .theatre .curtain.r{right:0;background-position:100% 100%;transform:translateX(102%) scaleX(.55);transform-origin:100% 50%;box-shadow:inset 18px 0 24px rgba(0,0,0,.45)}
 .theatre.closed .curtain{transform:translateX(0) scaleX(1)}
+/* speed on phones: the drape picture waits until the app has loaded (the curtains are open and off screen until then), so it doesn't slow the first screen */
+html:not(.rd-late) .theatre .curtain{background-image:none}
 .theatre .valance{display:none}
 
 .theatre .valance::after{display:none}
@@ -2826,6 +2840,8 @@ dialog.trivia .acts .go{background:#ffcf4a;color:#1a1406;border:0}
 #viewShop .shop-filt>summary{border-color:#ffb62a;background:var(--gv-grad);color:var(--gv-deep);box-shadow:0 4px 0 var(--gv-purple)}
 #viewShop .shop-filt[open] .sf-in{background:var(--gv-night);border-color:var(--gv-teal)}
 #viewShop .sv-board{background:#12091f;box-shadow:inset 0 0 0 2px var(--gv-teal),inset 0 0 30px rgba(0,0,0,.6)}
+/* the aisle chips along the shelves are signs like the hanging ones (cream board, purple letters), not the dark price board: purple on the dark board read at 2:1 */
+#viewShop .sv-more .sv-board{background:#f3ecd8;box-shadow:0 .4cqw .8cqw rgba(0,0,0,.45)}
 #viewShop .svb-row b{color:var(--gv-gold)}
 #viewShop .svb-fri{background:var(--gv-grad);color:var(--gv-deep);box-shadow:0 4px 0 var(--gv-purple)}
 #viewShop .an-card{background:var(--gv-grad);color:var(--gv-deep);box-shadow:0 5px 0 var(--gv-purple)}
@@ -3948,6 +3964,18 @@ dialog.settings .set-acts button:focus-visible{outline:2px solid #ffe3a1;outline
 dialog.settings .set-acts .danger{color:#ff8f8a;box-shadow:inset 0 0 0 1px rgba(229,72,77,.7)}
 dialog.settings .set-acts .danger:hover{background:rgba(229,72,77,.12);box-shadow:inset 0 0 0 1px #e5484d;color:#ffb3ae}
 dialog.settings .set-acts .danger.arm{background:#c62a2f;color:#fff;box-shadow:none}
+/* Something not right? The Email it link wears the same ghost pill as the buttons, the report sits in a glass box */
+.settings .set-rep{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (max-width:480px){.settings .set-rep{grid-template-columns:1fr}}
+dialog.settings .set-acts .set-mail{display:flex;align-items:center;justify-content:center;min-height:50px;padding:0 12px;border-radius:26px;color:#f4ede3;text-decoration:none;box-shadow:inset 0 0 0 1px rgba(244,237,227,.3);
+  font:600 12.5px/1.15 "Oswald",sans-serif;letter-spacing:.1em;text-transform:uppercase;transition:background .2s,box-shadow .2s}
+dialog.settings .set-acts .set-mail[hidden]{display:none}
+dialog.settings .set-acts .set-mail:hover{background:rgba(217,164,65,.1);box-shadow:inset 0 0 0 1px rgba(217,164,65,.7);color:#fff}
+dialog.settings .set-acts .set-mail:focus-visible{outline:2px solid #ffe3a1;outline-offset:2px}
+dialog.settings .set-rep-txt{display:block;width:100%;box-sizing:border-box;margin:4px 0 0;padding:12px 14px;border:0;border-radius:14px;resize:vertical;background:rgba(244,237,227,.05);color:#f4ede3;box-shadow:inset 0 0 0 1px rgba(217,164,65,.35);
+  font:400 13px/1.5 ui-monospace,Menlo,Consolas,monospace;white-space:pre-wrap}
+dialog.settings .set-rep-txt[hidden]{display:none}
+dialog.settings .set-rep-txt:focus-visible{outline:2px solid #ffe3a1;outline-offset:2px}
 /* Request a movie */
 dialog.reqm .set-top{gap:12px}
 dialog.reqm label{font:500 11px/1.2 "Oswald",sans-serif;letter-spacing:.24em;color:#d9a441;margin:16px 0 6px}
@@ -3966,7 +3994,7 @@ dialog.reqm .req-thanks p{color:#c4b3a4}
 dialog.reqm .req-thanks button{min-height:50px;padding:0 28px;border:0;border-radius:26px;background:transparent;color:#f4ede3;box-shadow:inset 0 0 0 1px rgba(244,237,227,.3);
   font:600 13px/1 "Oswald",sans-serif;letter-spacing:.12em;text-transform:uppercase}
 dialog.reqm .req-thanks button:hover{background:rgba(217,164,65,.1);box-shadow:inset 0 0 0 1px rgba(217,164,65,.7)}
-@media (prefers-reduced-motion:reduce){dialog.settings .x,dialog.settings .set-acts button,dialog.settings .set-g .pl-b,dialog.reqm .req-go{transition:none}}
+@media (prefers-reduced-motion:reduce){dialog.settings .x,dialog.settings .set-acts button,dialog.settings .set-acts .set-mail,dialog.settings .set-g .pl-b,dialog.reqm .req-go{transition:none}}
 /* ===== Cinematic upgrade, step 14: Trivia spin and Rate the night on the night stage. Dark glass cards, Anton titles, Oswald brass labels,
    gold and ghost pills. Trivia answers sit in glass rows and keep green for right and red for wrong. The popcorn scores are unchanged.
    What every button does is unchanged. ===== */
@@ -4255,7 +4283,7 @@ body:not(.in-shop) .rd-toast{border:0;border-radius:26px;padding:12px 20px;backg
         </div>
         <div class="field find">
           <label for="findFilm">Find a film</label>
-          <input type="search" id="findFilm" placeholder="Title, genre, mood or food" autocomplete="off" aria-controls="findList" aria-describedby="findHint">
+          <input type="search" id="findFilm" role="combobox" aria-autocomplete="list" aria-expanded="false" placeholder="Title, genre, mood or food" autocomplete="off" aria-controls="findList" aria-describedby="findHint">
           <div class="find-list" id="findList" role="listbox" aria-label="Matching films" hidden></div>
           <span class="sr" id="findHint">Search by title, genre, mood, era, a famous line or a dish. Pick a match to open its menu</span>
         </div>
@@ -4354,11 +4382,11 @@ body:not(.in-shop) .rd-toast{border:0;border-radius:26px;padding:12px 20px;backg
 <script src="formats-core.js?v=996c93d5" defer></script>
 <script src="search.js?v=db80a47a" defer></script>
 <script src="account.js?v=a9edd7c8" defer></script>
-<script src="app.js?v=bde9d73b" defer></script>
+<script src="app.js?v=aed6f1cf" defer></script>
 <script src="match.js?v=6d4ac0d1" defer></script>
 <script src="friends.js?v=fefdf1fe" defer></script>
 <script src="quiz.js?v=cbe30965" defer></script>
-<script src="cinema.js?v=8271c6d3" defer></script>
+<script src="cinema.js?v=638ae6bd" defer></script>
 <script src="galaxy-cine.js?v=59f4a39a" defer></script>
 <script src="candy-cine.js?v=c145fcd9" defer></script>
 <script src="stage-modes.js?v=ed64673d" defer></script>
@@ -4383,6 +4411,14 @@ body:not(.in-shop) .rd-toast{border:0;border-radius:26px;padding:12px 20px;backg
       <button type="button" class="danger" id="setReset">Reset everything</button>
     </div>
     <p class="tp" id="setMsg" role="status" aria-live="polite">Saved on this device. Reset clears stubs, saved menus, watched films, this week's film, rentals and settings.</p>
+    <h4>Something not right?</h4>
+    <p class="tp">Copy a short report of what was on screen and what this device is, then paste it into an email to privacy@reeldinner.com. Nothing is sent unless you send it.</p>
+    <div class="set-acts set-rep">
+      <button type="button" id="setRep">Copy a problem report</button>
+      <a class="set-mail" id="setRepMail" href="mailto:privacy@reeldinner.com" hidden>Email it</a>
+    </div>
+    <p class="tp" id="setRepMsg" role="status" aria-live="polite"></p>
+    <textarea class="set-rep-txt" id="setRepTxt" readonly hidden aria-label="Your problem report" rows="11"></textarea>
   </div>
 </dialog>
 <dialog class="trolley settings reqm" id="reqMovie" aria-label="Request a movie" data-keep>

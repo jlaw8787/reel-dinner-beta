@@ -305,9 +305,12 @@ function spinPick(L){const ids=new Set(L.map(f=>f.id)),keep=Math.floor(L.length*
 var skipReq=false;
 window.spinForce=null;
 /* opt.power (0 to 1) and opt.dir (1 or -1) come from a finger flick on the wheel: a harder flick turns more times and runs longer */
+/* counts a tap, never who tapped (GoatCounter, website only). Nothing is sent from the phone app, the beta or a local copy */
+function goatEvent(path,title){try{if(window.goatcounter&&window.goatcounter.count)window.goatcounter.count({path,title:title||path,event:true})}catch(e){}}
 function spin(opt){
   if(spinning||(!list.length&&!window.spinForce))return;opt=opt||{};
   if(navigator.onLine===false&&!spinPool().length&&!window.spinForce){const st=$("status");if(st)st.textContent="You're offline and no menus are saved on this device yet. Open a few films while you're online and they'll be here next time.";savedScan();return}
+  goatEvent("wheel/spin","Wheel: spin");
   spinning=true;sel.disabled=true;$("skipWatched").disabled=true;updateWatchButton();renderWatchList();$("spin").disabled=true;winner=-1;document.body.classList.add("spinning");document.body.classList.remove("winner");
   if(soundOn&&ac()&&audio.state==="suspended")audio.resume();
   /* refresh the wedges on the far side so every spin shows new titles, and plant the winner there */
@@ -365,6 +368,8 @@ const tapWord=t=>isTouch()?t:String(t).replace(/\bTap\b/,"Click").replace(/\btap
 if(!isTouch())document.querySelectorAll(".cb-k,.sv-tap,.skip-k,[data-tap]").forEach(e=>{e.textContent=tapWord(e.textContent)});
 /* ---------- curtains and the easel tilt ---------- */
 const theatre=$("theatre"),easel=$("easel");
+/* the drape picture is held back until here (speed on phones), before any curtain can close */
+document.documentElement.classList.add("rd-late");
 function closeCurtains(){theatre.classList.add("closed");$("tease").textContent=pick(["Setting the table","Warming the plates","Popping the corn","Chilling the glasses","Lighting the candles"])}
 /* the old film-leader countdown on the curtain before it opens */
 function leader(done){
@@ -1363,10 +1368,13 @@ function scalePreview(){if(card.parentNode!==preview)return;const pw=preview.cli
        centred in the column, so a narrow panel is not blown up to a page one and a half screens tall (Lebowski) */
     let k=pw/f.w,dx=0;if(pvDesk&&!swipeW()){const sp=cardSmallPx();k=Math.min(k,Math.max(14/sp,innerHeight*1.05/f.h,(pw*.7)/f.w));dx=Math.max(0,(pw-f.w*k)/2)}preview.classList.add("pv-swipe");
     card.style.transform=`translate(${-f.x*k+pvDrag+dx}px,${-f.y*k}px) scale(${k})`;prep.style.transform="none";preview.style.height=f.h*k+"px";/* review 42: a page centred in a wider column shows only itself, not a strip of the page beside it (Collateral) */{const cw1=+card.dataset.w||card.offsetWidth,ch1=+card.dataset.h||card.offsetHeight;card.style.clipPath=dx>0&&!pvDrag?`inset(${f.y}px ${Math.max(0,cw1-f.x-f.w)}px ${Math.max(0,ch1-f.y-f.h)}px ${f.x}px)`:""}pvMask(f,k);preview.dataset.part=f.part||"";
-    preview.setAttribute("aria-label",`Printed menu, ${f.panel?"part":"page"} ${pvFace+1} of ${fs.length}. Open it full size`);return}
-  pvMask(null);card.style.clipPath="";delete preview.dataset.part;if(preview.classList.contains("pv-swipe")){preview.classList.remove("pv-swipe");preview.setAttribute("aria-label","Open the printed menu full size")}
+    pvLabel(`Printed menu, ${f.panel?"part":"page"} ${pvFace+1} of ${fs.length}. Open it full size`);return}
+  pvMask(null);card.style.clipPath="";delete preview.dataset.part;if(preview.classList.contains("pv-swipe")){preview.classList.remove("pv-swipe");pvLabel("Open the printed menu full size")}
   const land=card.classList.contains("fmt"),cw=+card.dataset.w||(land?1123:794),ch=+card.dataset.h||(land?794:1123),kc=pw/cw,kp=pw/794;card.style.transform=`scale(${kc})`;prep.style.transform="none";preview.style.height=tab==="prep"?"auto":ch*kc+"px"}
 let tab="menu";
+/* the preview is a button (open full size) only on the Menu tab; on the Prep tab it holds the tickable shopping list, so it is a plain labelled region (a button may not hold other controls) */
+function pvLabel(s){preview.dataset.mlbl=s;if(tab==="menu")preview.setAttribute("aria-label",s)}
+function pvRole(){if(tab==="menu"){preview.setAttribute("role","button");preview.setAttribute("aria-label",preview.dataset.mlbl||"Open the printed menu full size")}else{preview.setAttribute("role","region");preview.setAttribute("aria-label","Prep sheet and shopping list")}}
 function setTab(t){tab=t;{const pb=$("planner");if(pb)pb.hidden=!(pb.dataset.has&&t==="prep")}if(t==="menu")phoneOn=true;card.hidden=t!=="menu";prep.hidden=t!=="prep";$("tabMenu").classList.toggle("on",t==="menu");$("tabPrep").classList.toggle("on",t==="prep");$("tabMenu").setAttribute("aria-selected",t==="menu");$("tabPrep").setAttribute("aria-selected",t==="prep");if(window.__spinbarUpd)setTimeout(window.__spinbarUpd,0);if(t==="prep"&&current){if(!prep.querySelector(".pp-cols")&&current.menu){try{styleCard(prep,current);prep.classList.add("pp-sheet");prep.innerHTML=prepHTML(current,current.menu)}catch(e){}}fitPrep(prep)}scalePreview();applyPhone()}
 $("tabMenu").addEventListener("click",()=>setTab("menu"));
 $("tabPrep").addEventListener("click",()=>setTab("prep"));
@@ -1379,7 +1387,7 @@ function applyPhone(){
   const has=!!fmtPhone.innerHTML,on=has&&narrow()&&tab==="menu";
   fmtPhone.hidden=!on;$("easel").hidden=false;$("fmtBack").hidden=true;
   scalePreview();if(on)fitPhoneTitle();
-  {const has=tab==="menu"&&!!card.innerHTML.trim()&&!document.body.classList.contains("staged");preview.tabIndex=has?0:-1;if(has)preview.removeAttribute("aria-hidden")}const zh=$("zoomHint");if(zh){const ok=tab==="menu"&&!!card.innerHTML.trim();zh.hidden=!ok;preview.style.cursor=ok?"":"auto";const tap=isTouch()?"tap":"click";zh.textContent=ok&&cardFaces().length>1&&swipeW()?`Swipe to turn, ${tap} to zoom`:`${tap[0].toUpperCase()+tap.slice(1)} the menu to read it full size`}
+  {const has=tab==="menu"&&!!card.innerHTML.trim()&&!document.body.classList.contains("staged");preview.tabIndex=has?0:-1;pvRole();if(has)preview.removeAttribute("aria-hidden")}const zh=$("zoomHint");if(zh){const ok=tab==="menu"&&!!card.innerHTML.trim();zh.hidden=!ok;preview.style.cursor=ok?"":"auto";const tap=isTouch()?"tap":"click";zh.textContent=ok&&cardFaces().length>1&&swipeW()?`Swipe to turn, ${tap} to zoom`:`${tap[0].toUpperCase()+tap.slice(1)} the menu to read it full size`}
 }
 /* the phone text menu uses the Prep sheet's own recipe for a dish: same amounts for tonight's guests, same method */
 /* review 42: a phone or page step that heats, cooks, chills or rests says how long, the same time the prep sheet shows ("Roast at 220°C with the potatoes in the tray, 45 min.") */
@@ -1419,6 +1427,7 @@ $("fmtBack").addEventListener("click",()=>{phoneOn=true;applyPhone()});
    Phones open one page at a time at fit to width: pinch to zoom, swipe or use the arrows to turn the page. */
 /* See the menu, no fuss: once the film's printed menu has drawn, open it whole in the pop-up */
 function seeWholeMenu(f,trigger){
+  goatEvent("menu/open","Menu: opened whole");
   /* wait for this film's card to draw: it must change after the ask (unless it's already this film on screen), then sit still a moment */
   const already=!f||(typeof current!=="undefined"&&current===f&&!!card.innerHTML.trim());
   let changed=already,last=Date.now();const t0=last;
@@ -1500,7 +1509,7 @@ function openMenuZoom(trigger,opts){
   const onRz=()=>{if(!o.isConnected){removeEventListener("resize",onRz);return}const t=o.querySelector(".mz-turn");if(t)t.hidden=innerWidth>innerHeight;if(Math.abs(k-fitWas)<.01){toFit();fitWas=k}};let fitWas=k;
   addEventListener("resize",onRz);o.querySelector(".mz-fit").addEventListener("click",()=>{fitWas=k});
 }
-preview.setAttribute("role","button");preview.tabIndex=-1;preview.setAttribute("aria-label","Open the printed menu full size");
+preview.setAttribute("role","button");preview.tabIndex=-1;pvLabel("Open the printed menu full size");
 preview.addEventListener("click",e=>{if(tab==="menu"&&!e.target.closest("a,button,input,select,textarea"))openMenuZoom(preview)});
 preview.addEventListener("keydown",e=>{if(tab!=="menu"||e.target!==preview)return;
   if(e.key==="Enter"||e.key===" "){e.preventDefault();openMenuZoom(preview)}
@@ -2267,7 +2276,7 @@ function prepHTML2(f,menu){
   /* a dry list folds lines that dry to the same drink into one, amounts added, as the shopping dialog and Copy text do (dryJoin).
      Only folded lines print already dried; the rest stay raw for kidsDryDom. The folded line's tick carries the others (data-of) */
   const dryP=typeof dryNow==="function"&&dryNow(f);
-  const shop=prepShopGroups(f).map(([a,l])=>`<div class="pp-aisle"><h4>${a}</h4><ul>${(dryP?dryJoin(l.map(x=>[x,dryText(x,true)])):l.map(x=>({x,of:[x],text:x}))).map(e=>{const x=e.x,k=tickKey(x),on=!!tk[k],more=e.of.slice(1).map(tickKey);return `<li role="checkbox" tabindex="0" aria-checked="${on}" data-k="${ESC(k)}"${more.length?` data-of="${ESC(more.join("\n"))}"`:""}${on?' class="pp-done"':""}><span class="pp-box"></span>${ESC(more.length?e.text:x)}</li>`}).join("")}</ul></div>`).join("");
+  const shop=prepShopGroups(f).map(([a,l])=>`<div class="pp-aisle"><h4>${a}</h4><ul role="group" aria-label="${ESC(a)}">${(dryP?dryJoin(l.map(x=>[x,dryText(x,true)])):l.map(x=>({x,of:[x],text:x}))).map(e=>{const x=e.x,k=tickKey(x),on=!!tk[k],more=e.of.slice(1).map(tickKey);return `<li role="checkbox" tabindex="0" aria-checked="${on}" data-k="${ESC(k)}"${more.length?` data-of="${ESC(more.join("\n"))}"`:""}${on?' class="pp-done"':""}><span class="pp-box"></span>${ESC(more.length?e.text:x)}</li>`}).join("")}</ul></div>`).join("");
   const TT=ds.map(x=>dishTimes(x,x.snack?PLAN.guests/4:PLAN.guests/((f._r2&&f._r2.serves)||4))),hands=TT.reduce((s,x)=>s+(x.hands!=null?x.hands:x.prep),0),aheadAt=ds.map((x,i)=>!x.extra&&aheadWhole(x)&&TT[i].wait>=CAL_LONG),waitMax=TT.reduce((m,x,i)=>aheadAt[i]?m:Math.max(m,x.wait),0),overN=ds.some((x,i)=>!aheadAt[i]&&!x.extra&&prepSaysOver(x)),aheadN=(LB0=>ds.filter((x,i)=>aheadAt[i]).map(x=>LB0[x.orig||x.n]&&!x.tag?LB0[x.orig||x.n]:x.n))(planLabels(f)),PWN=prepWhen(f,ds,TT);
   const L2={s:"Snack",m:"Main",w:"Sweet",d:"Drink",c:"Candy bar"},K=PLAN.guests/((f._r2&&f._r2.serves)||4);const LBp=planLabels(f);
   const steps=ds.filter(x=>(x.steps||[]).length).map((x,i)=>{const kk=x.snack?PLAN.guests/4:K,T=dishTimes(x,kk),hot=(x.steps||[]).some(s=>HEAT_RE.test(s.text));
@@ -3440,6 +3449,7 @@ function renderMotw(){
   const box=$("motw");if(!box||typeof FMT_INDEX==="undefined")return;
   const ids=Object.keys(FMT_INDEX).filter(id=>FILMS.some(f=>f.id===id)&&(!kidsMode||isKidSafe(FILMS.find(f=>f.id===id)))).sort();
   if(!ids.length){box.hidden=true;return}
+  try{const S=bigSeason(),l=S?ids.filter(id=>S.ids.has(id)):[];if(l.length)ids.splice(0,ids.length,...l)}catch(e){}
   const f=FILMS.find(x=>x.id===ids[weekNo(new Date())%ids.length]);
   if(week&&week.id===f.id){box.hidden=true;return}
   const sp={fmt:FMT_INDEX[f.id]},p=lobbyPoster(f);
@@ -3448,7 +3458,7 @@ function renderMotw(){
   $("motwOpen").addEventListener("click",()=>{setView("wheel");replay(f);addHistory(f);toMenu();seeWholeMenu(f,$("motwOpen"))});
   $("motwLock").addEventListener("click",()=>{setWeek(f);replay(f);lockAsk(f,$("weekSet"))});
 }
-function setWeek(f){week=newWeekPlan(f.id);saveWeek(true);renderWeek();updateWatchButton();if(typeof refreshPrepTime==="function")refreshPrepTime();$("status").textContent=`${f.title} is locked in for this week.`;
+function setWeek(f){if(typeof goatEvent==="function")goatEvent("menu/lock-in","Menu: locked in");week=newWeekPlan(f.id);saveWeek(true);renderWeek();updateWatchButton();if(typeof refreshPrepTime==="function")refreshPrepTime();$("status").textContent=`${f.title} is locked in for this week.`;
   /* the app: locking in only updates reminders already allowed; the permission is asked from the calendar button */
   if(globalThis.REEL_NATIVE)appRemind(false).then(r=>{if(/^set/.test(r))$("status").textContent+=" We'll remind you on this phone when each step is due.";else if(r==="ask"&&!calPassed())$("status").textContent+=" Tap Add to calendar to get reminders on this phone."})}
 function listText(f,groups,serves){return `${f.title} (${f.year}) shopping list, serves ${serves||(f._r2?PLAN.guests:4)}\n`+groups.map(([a,l])=>`\n${a}\n${l.map(x=>"- "+x).join("\n")}`).join("\n")}
@@ -3772,6 +3782,14 @@ function seasonState(now){
   return SEASONS.map(s=>{let on=false,next=null,day=null,end=null;
     for(const yy of[y-1,y,y+1]){const w=s.win(yy);if(!w)continue;const[a,b,c]=w;if(t>=a&&t<=b){on=true;end=b}if(a>t&&(!next||a<next)){next=a;day=c||b}}
     return{s,on,next,day,end}});
+}
+/* the big day coming up in the next two weeks, for the front stage and Menu of the week. Uses the store's own shelves, so there is one calendar to keep */
+function bigSeason(now){
+  const t=dayStart(now||new Date()),y=t.getFullYear(),up=[];
+  for(const s of SEASONS){if(!s.big)continue;for(const yy of[y-1,y,y+1]){const w=s.win(yy);if(!w)continue;const day=w[2]||w[1];if(t>=w[0]&&t<=w[1]&&t>=addD(day,-14))up.push({s,day})}}
+  if(!up.length)return null;
+  const {s}=up.sort((a,b)=>a.day-b.day)[0],l=s.rows?s.rows(FILMS).flatMap(r=>r[1]):FILMS.filter(s.has),ids=new Set(l.map(f=>f.id));
+  return ids.size?{id:s.id,name:s.name,ids}:null;
 }
 const daysTo=d=>Math.round((d-dayStart(new Date()))/864e5);
 /* a shelf colour as text on the aisle's purple (its lightest stripe): lifted toward white until it reads at 4.5 to 1 (Movember's brown, Friday the 13th's red) */
@@ -4128,7 +4146,7 @@ async function afterSignIn(){
     delete member.pin;try{localStorage.setItem("mns-member",JSON.stringify(member))}catch(e){}
   }
   await acctPull();
-  if(typeof goatEvent==="function")goatEvent("member-signin");
+  if(typeof goatEvent==="function")goatEvent("member-signin","Member: signed in");
   /* friends.js picks up a waiting invite link here */
   try{window.dispatchEvent(new Event("rd-signed-in"))}catch(e){}
 }
@@ -5214,6 +5232,7 @@ function tagCanvas(cv){if(!cv||!cv.width)return cv;try{const t=trimWhite(cv),W=t
   x.textAlign="center";x.textBaseline="middle";x.fillText(TAG_TEXT,W/2,H+s*.5);return o}catch(e){return cv}}
 function setLightUI(){const b=$("lightBtn");if(!b)return;b.setAttribute("aria-pressed",lightPrint);b.textContent=lightPrint?"Lighter print: on":"Lighter print: off"}
 async function exportMenu(kind,parts,opts){
+  goatEvent(opts&&opts.print?"menu/print":"menu/save",opts&&opts.print?"Menu: print":"Menu: save");
   parts=parts||"all";opts=opts||{};const toPrint=!!opts.print;
   /* printing: every page sits on A4 with an even 5mm white margin, so home printers never clip the border (see addImage below) */let sides=0,orient="portrait";
   if(!current)return;
@@ -5600,6 +5619,33 @@ setList();size();renderHist();scalePreview();renderWeek();renderMotw();
 try{document.documentElement.style.setProperty("--grainTile",`url("${noiseTile()}")`)}catch(e){}
 /* the app carries every file already and Android serves it from https://localhost, so app mode never registers the worker */
 if("serviceWorker" in navigator&&location.protocol==="https:"&&!globalThis.REEL_APP)addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));
+/* add to home screen: a gentle note from the second visit on, at the box office only, once the welcome card is done and nothing else is open.
+   Chrome and Edge get a real Add button (their install prompt). iPhone and iPad Safari get the two taps to do it. Other browsers can't install, so no note.
+   Not now or Got it means never again on this device; installing means never again. Visits are counted once per browser session. Nothing leaves the device */
+{const A2HS="mns-a2hs";let ask=null,shown=false;
+ const get=k=>{try{return localStorage.getItem(k)}catch(e){return null}},set=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
+ const installed=()=>matchMedia("(display-mode: standalone)").matches||matchMedia("(display-mode: fullscreen)").matches||navigator.standalone===true;
+ const ua=navigator.userAgent,ios=(/iPhone|iPad|iPod/.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1))&&/Safari/.test(ua)&&!/CriOS|FxiOS|EdgiOS|OPiOS/.test(ua);
+ let visits=+get("mns-visits")||0;try{if(!sessionStorage.getItem("mns-visit-on")){sessionStorage.setItem("mns-visit-on","1");visits++;set("mns-visits",String(visits))}}catch(e){}
+ const busy=()=>!!document.querySelector("dialog[open],.welcome,[aria-modal=true]:not([hidden])")||$("viewWheel").hidden||document.visibilityState!=="visible";
+ const offer=()=>{
+  if(shown||globalThis.REEL_APP||installed()||get(A2HS)||visits<2||!get("mns-welcome")||!(ask||ios))return;
+  if(busy())return void setTimeout(offer,4000);
+  shown=true;
+  const n=document.createElement("aside");n.className="a2hs";n.setAttribute("aria-label","Add Reel Dinner to your home screen");
+  const phone=matchMedia("(max-width:900px)").matches;
+  n.innerHTML=`<img src="assets/app/icon-192.png" alt="" width="48" height="48"><div class="a2hs-t"><b>${phone?"Add it to your home screen":"Install Reel Dinner"}</b><span>${ios?"Tap Share, then Add to Home Screen. Menus you've opened work offline.":phone?"Opens full screen. Menus you've opened work offline.":"It opens in its own window, and menus you've opened work offline."}</span></div><div class="a2hs-b">${ios?"":`<button class="btn primary" type="button" data-a="add">Add it</button>`}<button class="btn" type="button" data-a="no">${ios?"Got it":"Not now"}</button></div>`;
+  const close=v=>{if(v)set(A2HS,v);n.classList.remove("on");setTimeout(()=>n.remove(),300)};
+  n.addEventListener("click",async e=>{const b=e.target.closest("button");if(!b)return;
+   if(b.dataset.a==="add"&&ask){const p=ask;ask=null;try{await p.prompt();const r=await p.userChoice;close(r&&r.outcome==="accepted"?"installed":"no")}catch(err){close("no")}}else close("no")});
+  n.addEventListener("keydown",e=>{if(e.key==="Escape")close("no")});
+  document.body.appendChild(n);requestAnimationFrame(()=>requestAnimationFrame(()=>n.classList.add("on")));
+ };
+ addEventListener("beforeinstallprompt",e=>{if(globalThis.REEL_APP||get(A2HS)||visits<2)return;e.preventDefault();ask=e;setTimeout(offer,8000)});
+ addEventListener("appinstalled",()=>{set(A2HS,"installed");const n=document.querySelector(".a2hs");if(n)n.remove()});
+ if(ios)addEventListener("load",()=>setTimeout(offer,8000));
+ globalThis.__a2hs={offer,visits:()=>visits};
+}
 /* offline: once the page has settled, the worker saves every film's menu, the layouts and the dish lists in the background (about 4 MB over the wire),
    and the candy bar and Galaxy Video photos load once, so a spin works anywhere with no signal. Skipped when the phone is set to save data */
 function warmOffline(reg){
@@ -5629,7 +5675,8 @@ setKidsUI();if(kidsMode)setList();
 /* back from Google: finish the sign-in. Otherwise the usual pull for a signed-in member or an old PIN card. */
 if(globalThis.RDAuth&&RDAuth.fromGoogle()){try{localStorage.removeItem("rd-join")}catch(e){}afterSignIn().then(welcomeMember)}else pullSync();
 if(globalThis.RD_AUTH_ERROR){try{const j=localStorage.getItem("rd-join");localStorage.removeItem("rd-join");if(j){const st=$("shopCount");if(st)st.textContent="Google sign-in didn't finish. Try again, or use the email code."}}catch(e){}}
-try{if(!localStorage.getItem("mns-welcome"))setTimeout(()=>{const w=document.getElementById("walkin");if(w&&!w.hidden)document.addEventListener("walkin-done",()=>setTimeout(showWelcome,300),{once:true});else showWelcome()},400)}catch(e){}
+/* 22 Dec: someone who tapped through to a film (Google, Instagram, a mate) gets the film, not the welcome card. The card waits for their first plain visit */
+try{if(!localStorage.getItem("mns-welcome")&&!new URLSearchParams(location.search).get("film"))setTimeout(()=>{const w=document.getElementById("walkin");if(w&&!w.hidden)document.addEventListener("walkin-done",()=>setTimeout(showWelcome,300),{once:true});else showWelcome()},400)}catch(e){}
 /* a shared film link always opens on its menu, whatever tab was open last */try{const v=new URLSearchParams(location.search).get("film")?"wheel":localStorage.getItem("mns-view");if(location.hash==="#shop"||v==="shop")setView("shop");else if(location.hash==="#crave"||v==="crave")setView("crave")}catch(e){}
 document.fonts.ready.then(draw);
 const initialFilmId=new URLSearchParams(window.location.search).get("film");
@@ -5671,9 +5718,9 @@ function openFilm(f){if(!f)return;addHistory(f);goView("wheel",true);if(tab!=="m
 {const inp=$("findFilm"),box=$("findList");let hits=[],at=-1;
   inp.addEventListener("focus",()=>{if(innerWidth<760)setTimeout(()=>{const t=inp.getBoundingClientRect().top;if(t>innerHeight*0.3)scrollBy({top:t-70,behavior:reduce?"auto":"smooth"})},250)});
  const norm=s=>s.toLocaleLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/[^a-z0-9 ]+/g," ").replace(/\s+/g," ").trim();
- const close=()=>{box.hidden=true;box.innerHTML="";hits=[];at=-1;inp.setAttribute("aria-expanded","false")};
+ const close=()=>{box.hidden=true;box.innerHTML="";hits=[];at=-1;inp.setAttribute("aria-expanded","false");inp.removeAttribute("aria-activedescendant")};
  let whys=[];
- const draw=()=>{box.innerHTML=hits.length?hits.map((f,i)=>`<button type="button" role="option" data-i="${i}" aria-selected="${i===at}"><span>${ESC(f.title)}${whys[i]?`<em>${ESC(whys[i])}</em>`:""}</span><small>${ESC(f.year)}</small></button>`).join(""):`<p class="none">Nothing on the shelves for that.${tryHTML(inp.value)||" Try fewer letters."}</p>`;box.hidden=false;inp.setAttribute("aria-expanded","true")};
+ const draw=()=>{box.innerHTML=hits.length?hits.map((f,i)=>`<button type="button" role="option" id="findOpt${i}" tabindex="-1" data-i="${i}" aria-selected="${i===at}"><span>${ESC(f.title)}${whys[i]?`<em>${ESC(whys[i])}</em>`:""}</span><small>${ESC(f.year)}</small></button>`).join(""):`<p class="none">Nothing on the shelves for that.${tryHTML(inp.value)||" Try fewer letters."}</p>`;box.hidden=false;inp.setAttribute("aria-expanded","true");if(at>=0)inp.setAttribute("aria-activedescendant","findOpt"+at);else inp.removeAttribute("aria-activedescendant")};
  const run=()=>{const q=norm(inp.value);if(q.length<2){close();return}
    const r=findFilms(inp.value,kidsMode?FILMS.filter(isKidSafe):FILMS).slice(0,8);hits=r.map(x=>x.f);whys=r.map(x=>x.tier>=4?x.why:"");at=hits.length?0:-1;draw()};
  inp.addEventListener("input",()=>{run();ensureSearch()});
@@ -6048,8 +6095,51 @@ $("setClearSaved").addEventListener("click",()=>{FAV=[];favSave();renderFav();$(
 {let armed=0;$("setReset").addEventListener("click",()=>{const b=$("setReset");
   if(!armed){armed=setTimeout(()=>{armed=0;b.classList.remove("arm");b.textContent="Reset everything"},5000);b.classList.add("arm");b.textContent=tapWord("Tap again to reset");$("setMsg").textContent="This clears everything saved on this device. Tap again to confirm.";return}
   clearTimeout(armed);try{Object.keys(localStorage).filter(k=>k.startsWith("mns-")&&k!=="mns-welcome").forEach(k=>localStorage.removeItem(k))}catch(e){}
-  location.replace(location.pathname)})}
+  try{sessionStorage.removeItem("mns-last-err")}catch(e){}location.replace(location.pathname)})}
 renderFav();setSync();
+
+/* problem report: start. Settings, Something not right? Built on the device from what is on screen; copied, or put in an email, only when the person taps. tests/problem-report.test.cjs runs this part */
+function repDevice(ua,touch){ua=String(ua||"");let m;
+  const ipad=/iPad/.test(ua)||(/Macintosh/.test(ua)&&touch>1);
+  const os=/iPhone/.test(ua)?"iPhone":ipad?"iPad":(m=ua.match(/Android (\d+)/))?"Android "+m[1]:/Android/.test(ua)?"Android":/Windows/.test(ua)?"Windows":/CrOS/.test(ua)?"Chromebook":/Mac OS X/.test(ua)?"Mac":/Linux/.test(ua)?"Linux":"Unknown device";
+  const ios=(/iPhone|iPad/.test(ua)&&(m=ua.match(/OS (\d+)_(\d+)/)))?`, iOS ${m[1]}.${m[2]}`:"";
+  const br=(m=ua.match(/EdgA?\/(\d+)/))?"Edge "+m[1]:(m=ua.match(/EdgiOS\/(\d+)/))?"Edge "+m[1]:(m=ua.match(/SamsungBrowser\/(\d+)/))?"Samsung Internet "+m[1]:(m=ua.match(/(?:Firefox|FxiOS)\/(\d+)/))?"Firefox "+m[1]:(m=ua.match(/CriOS\/(\d+)/))?"Chrome "+m[1]:(m=ua.match(/Chrome\/(\d+)/))?"Chrome "+m[1]:(m=ua.match(/Version\/(\d+(?:\.\d+)?).*Safari/))?"Safari "+m[1]:/AppleWebKit/.test(ua)?"in-app browser":"";
+  return os+ios+(br?", "+br:"")}
+function repErr(e,now){if(!e||!e.m)return "none this visit";const mins=Math.max(0,Math.round((now-(e.t||now))/60000));
+  return `${e.m}${e.f?` (${e.f}${e.l?" line "+e.l:""})`:""}, ${mins<1?"just now":mins===1?"1 minute ago":mins<120?mins+" minutes ago":"over an hour ago"}`}
+function repText(o){return ["Reel Dinner problem report",
+  "When: "+o.when,
+  "Screen: "+o.screen,
+  "Pop-ups open: "+(o.pops&&o.pops.length?o.pops.join(", "):"none"),
+  "Film: "+(o.film||"none picked yet"),
+  "Device: "+o.device,
+  "Window: "+o.win,
+  "Settings: "+o.settings,
+  "Version: "+(o.ver||"unknown"),
+  "Last error: "+repErr(o.err,o.now),
+  "",
+  "What went wrong (type it here): ",""].join("\n")}
+/* problem report: end */
+function repGather(){const now=Date.now(),v=curView(),place={wheel:"Box office",shop:"Galaxy Video",crave:"Candy bar"}[v]||v;
+  const pops=[...document.querySelectorAll("dialog[open]")].filter(d=>d.id!=="settings").map(d=>d.getAttribute("aria-label")||d.id).filter(Boolean);
+  let err=window.__lastErr;if(!err)try{err=JSON.parse(sessionStorage.getItem("mns-last-err")||"null")}catch(e){}
+  let inst=false;try{inst=matchMedia("(display-mode: standalone)").matches||navigator.standalone===true}catch(e){}
+  const mode=globalThis.REEL_APP?"phone app":inst?"added to home screen":"website";
+  const sc=document.querySelector('script[src*="app.js?v="]'),ver=sc?(sc.getAttribute("src").split("v=")[1]||""):"";
+  let tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||""}catch(e){}
+  let when;try{when=new Date(now).toLocaleString("en-AU",{day:"numeric",month:"short",year:"numeric",hour:"numeric",minute:"2-digit"})}catch(e){when=new Date(now).toISOString()}
+  return repText({now,when:when+(tz?` (${tz})`:""),screen:place+(v==="wheel"&&current?(tab==="prep"?", Prep tab":", Menu tab"):""),pops,film:current&&current.id,
+    device:repDevice(navigator.userAgent,navigator.maxTouchPoints||0),win:`${innerWidth} x ${innerHeight}, ${mode}${navigator.onLine===false?", offline":""}`,
+    settings:`kids mode ${kidsMode?"on":"off"}, vegetarian ${DIET.veg?"on":"off"}, no alcohol ${DIET.af||kidsMode?"on":"off"}, ${USUAL} guest${USUAL===1?"":"s"}`,ver,err})}
+{const btn=$("setRep"),ta=$("setRepTxt"),msg=$("setRepMsg"),mail=$("setRepMail");
+ if(btn&&ta&&msg&&mail){
+  /* each time Settings opens the old report is put away, so a fresh one is made from what is on screen now */
+  $("setBtn").addEventListener("click",()=>{ta.hidden=true;ta.value="";mail.hidden=true;msg.textContent=""});
+  btn.addEventListener("click",async()=>{const t=repGather();ta.value=t;ta.hidden=false;
+   mail.href="mailto:privacy@reeldinner.com?subject="+encodeURIComponent("Reel Dinner problem report")+"&body="+encodeURIComponent(t);mail.hidden=false;
+   let ok=false;try{await navigator.clipboard.writeText(t);ok=true}catch(e){try{ta.focus({preventScroll:true});ta.select();ok=document.execCommand("copy");btn.focus({preventScroll:true})}catch(x){}}
+   msg.textContent=ok?"Copied. Paste it into an email and say what went wrong, or tap Email it.":"This device would not copy it. Tap Email it, or select the report below and copy it.";
+   ta.scrollIntoView({block:"nearest",behavior:reduce?"auto":"smooth"})})}}
 
 
 /* video store on phone: keep the pinned search below the top bar, fold the filters, and show how many are on */
