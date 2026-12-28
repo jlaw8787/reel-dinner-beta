@@ -415,16 +415,17 @@
     const f = FR.friends || [], inc = FR.incoming || [], out = FR.outgoing || [];
     const noName = !(member && member.name && member.name.trim());
     body.innerHTML = `${noName ? `<p class="acct-hint">Friends see the name on your member card. <button type="button" class="acct-link" id="acctNameGo">Add your name</button> so they know it's you.</p>` : ''}
-      <div class="acct-acts"><button type="button" class="acct-go" id="acctInvite">Invite a friend</button></div>
+      <div class="acct-acts"><button type="button" class="acct-go" id="acctInvite">Invite a friend</button><button type="button" class="acct-ghost" id="rdGames">Play with friends</button></div>
       <form class="acct-add" id="acctAdd"><label for="acctNo">Or add someone by their member number</label><div><input id="acctNo" inputmode="numeric" autocomplete="off" maxlength="7" placeholder="123 456"><button type="submit" class="acct-ghost">Add</button></div><p class="acct-err" id="acctErr" role="alert"></p></form>
       ${inc.length ? `<h3 class="acct-h">Want to be friends</h3><ul class="acct-cards">${inc.map(p => `<li class="acct-card new"><div class="acct-ct"><b>${ESC(nm(p))}</b><small>${ESC(noFmt(p.no))}</small></div><div class="acct-cb"><button type="button" class="acct-go sm" data-yes="${ESC(p.id)}">Accept</button><button type="button" class="acct-ghost sm" data-no="${ESC(p.id)}">No thanks</button></div></li>`).join('')}</ul>` : ''}
       <h3 class="acct-h">Your friends${f.length ? ` (${f.length})` : ''}</h3>
       ${f.length ? `<ul class="acct-cards">${f.map(p => `<li class="acct-card"><div class="acct-ct"><b>${ESC(nm(p))}</b><small>${ESC(noFmt(p.no))}${p.streak > 1 ? ` · ${p.streak} matches in a row` : ''}</small></div>
-        <div class="acct-cb"><button type="button" class="acct-go sm" data-duelf="${ESC(p.id)}">Send a duel</button><button type="button" class="acct-ghost sm" data-quizf="${ESC(p.id)}">Quiz</button><button type="button" class="acct-ghost sm" data-esp="${ESC(p.id)}">ESP</button><button type="button" class="acct-ghost sm" data-more="${ESC(p.id)}" aria-expanded="false">More</button></div>
+        <div class="acct-cb"><button type="button" class="acct-go sm" data-esp="${ESC(p.id)}">Play</button><button type="button" class="acct-ghost sm" data-more="${ESC(p.id)}" aria-expanded="false">More</button></div>
         <div class="acct-more" hidden><button type="button" class="acct-ghost sm" data-rm="${ESC(p.id)}">Remove</button><button type="button" class="acct-ghost sm danger" data-block="${ESC(p.id)}">Block</button><small>Blocking removes them and stops their links, requests and duels reaching you.</small></div></li>`).join('')}</ul>`
         : `<p class="acct-wait">No one yet. Send your invite link to the people you have dinner with.</p>`}
       ${out.length ? `<h3 class="acct-h">Waiting to hear back</h3><ul class="acct-cards">${out.map(p => `<li class="acct-card"><div class="acct-ct"><b>${ESC(noFmt(p.no) || nm(p))}</b><small>Asked ${ESC(ago(p.at))}</small></div><div class="acct-cb"><button type="button" class="acct-ghost sm" data-rm="${ESC(p.id)}">Take it back</button></div></li>`).join('')}</ul>` : ''}`;
     const ng = body.querySelector('#acctNameGo'); if (ng) ng.onclick = () => { tab = 'settings'; draw() };
+    body.querySelector('#rdGames').onclick=()=>{dismissModal(box); window.RDPlay.lobby()};
     body.querySelector('#acctInvite').onclick = async e => {
       const b = e.currentTarget; b.disabled = true;
       let r; try { r = await rpc('friend_invite') } catch (x) { b.disabled = false; return toast("Couldn't make a link. Check your connection.") }
@@ -444,14 +445,11 @@
       er.textContent = s === 'notfound' ? "No member with that number. Check it with them." : s === 'self' ? "That's your own number." : s === 'already' ? "You're already friends." : s === 'slow' ? "That's a lot of requests for one day. Try again tomorrow." : "Couldn't send that. Try again.";
     };
     wireRequests(body, () => friends(body));
-    body.querySelectorAll('[data-duelf]').forEach(b => b.onclick = () => { const p = f.find(x => x.id === b.dataset.duelf); dismissModal(box); RDMatch.newDuel({ id: p.id, name: nm(p) }) });
     body.querySelectorAll('[data-esp]').forEach(b => b.onclick = () => {
       const p=f.find(x=>x.id===b.dataset.esp)
       if(!p)return
-      try{sessionStorage.setItem('espFriend',JSON.stringify({name:nm(p),at:Date.now()}))}catch{}
-      location.assign('/esp.html')
+      dismissModal(box); window.RDPlay.lobby({id:p.id,name:nm(p)})
     })
-    body.querySelectorAll('[data-quizf]').forEach(b => b.onclick = () => { const p = f.find(x => x.id === b.dataset.quizf); dismissModal(box); RDQuiz.challenge({ id: p.id, name: nm(p) }) });
     body.querySelectorAll('[data-more]').forEach(b => b.onclick = () => { const m = b.closest('li').querySelector('.acct-more'); m.hidden = !m.hidden; b.setAttribute('aria-expanded', String(!m.hidden)) });
     const arm = (b, label, go) => b.onclick = async () => {
       if (!b.classList.contains('arm')) { const was = b.textContent; b.classList.add('arm'); b.textContent = label; setTimeout(() => { if (b.isConnected) { b.classList.remove('arm'); b.textContent = was } }, 5000); return }
@@ -568,3 +566,145 @@
   }
   startPing();
 })();
+
+;/* Shared beta game launcher. No changes to member data or message tables. */
+(()=>{
+const dlg=document.createElement('dialog')
+dlg.id='rdTogether'
+const css=document.createElement('style')
+css.textContent=`
+#rdTogether{background:#23151c;color:#fff3d6;width:min(94vw,470px);border:1px solid #86574b;border-radius:18px;padding:18px;margin:auto;max-height:92dvh;box-sizing:border-box;text-align:left;font:16px/1.4 system-ui;overflow:auto;overscroll-behavior:contain;color-scheme:dark}
+#rdTogether::backdrop{background:#10090ce8}
+#rdTogether .gt{display:flex;align-items:center;justify-content:space-between;font:bold 11px monospace;letter-spacing:2px;color:#ffc370}
+#rdTogether h2{font:700 29px/1.1 Georgia;margin:14px 0;color:#fff2d0;overflow-wrap:anywhere}
+#rdTogether .gt button{width:44px;margin:0}
+#rdTogether button,.rdKitPlay{background:#f8c473;color:#301320;width:100%;font:700 16px/1.25 system-ui;min-height:46px;border:0;border-radius:9px;padding:12px 8px;cursor:pointer;white-space:normal;margin:5px 0}
+#rdTogether .sub{background:#412630;color:#fff1cf;border:1px solid #72504d}
+#rdTogether button small{display:block;font:13px/1.4 system-ui;opacity:.86;margin-top:3px}
+#rdTogether .gd{color:#edd7ba;font:15px/1.4 system-ui;margin:10px 0;overflow-wrap:anywhere}
+#rdTogether .gflex{display:flex;gap:6px}
+#rdTogether input{font:16px system-ui;width:100%;box-sizing:border-box;border:1px solid #87625a;border-radius:7px;padding:12px;margin:7px 0;color:#fff8e4;background:#170e12}
+#rdTogether .pg{overflow:auto;max-height:56dvh;background:white;position:relative}
+#rdTogether .holder{position:relative;overflow:hidden}
+#rdTogether canvas.pen{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:crosshair;z-index:8}
+#rdTogether .slotpage{position:absolute;top:0;left:0;transform-origin:0 0}
+#rdTogether .slotpage .kit-page{display:block!important;margin:0!important}
+`
+document.head.append(css);document.body.append(dlg)
+let friend=null,film=null,peer='',questions,round,points,previous=[],turn=0
+const all=()=>typeof FILMS==='undefined'?[]:FILMS
+const key=f=>f.id.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')
+const find=k=>all().find(f=>key(f)===k)
+const el=(tag,t,cls='',par=dlg)=>{const e=document.createElement(tag);e.className=cls;if(t!=null)e.textContent=t;par.append(e);return e}
+function close(){turn++;dlg.close()}
+function page(t,desc){dlg.setAttribute("aria-label",t);turn++;dlg.replaceChildren();if(!dlg.open)dlg.showModal();dlg.scrollTop=0
+const top=el('div','REEL DINNER   /   PLAY','gt');const x=button('×',close,true,top);x.setAttribute('aria-label','Close');el('h2',t);if(desc)note(desc)}
+const note=t=>el('p',t,'gd')
+function button(t,fn,sub=true,par=dlg,hint){const e=el('button',t,sub?'sub':'',par);e.type='button';e.onclick=fn;if(hint)el('small',hint,'',e);return e}
+const go=fn=>()=>{close();fn()}
+async function share(text,url){
+ try{if(navigator.share){await navigator.share({text,url});return}}catch(e){if(e.name==='AbortError')return}
+ try{await navigator.clipboard.writeText(text+' '+url);note('Copied. Paste it into your chat.')}catch{const i=el('input');i.readOnly=true;i.value=url;i.select()}
+}
+function link(f,kind,rows=[]){
+ let u=new URL('/',location.href);u.searchParams.set('table',key(f));u.searchParams.set('game',kind)
+ if(rows.length)u.hash='scores='+encodeURIComponent(JSON.stringify(rows.slice(-8)))
+ return u.href
+}
+function send(f,k,rows=[]){return share((friend?'Hey '+friend.name+', ':'')+'play '+f.title+' with me on Reel Dinner.',link(f,k,rows))}
+function esp(){if(friend)try{sessionStorage.setItem('espFriend',JSON.stringify({name:friend.name,at:Date.now()}))}catch{}location.assign('/esp.html')}
+function lobby(who=null){
+ friend=who;previous=[];film=null
+ page(friend?'Play with '+friend.name:'Play with friends')
+ button('Film night',pick,false,dlg,'Pick a film for trivia or a table card')
+ button('Quiz night',go(()=>RDQuiz.challenge(friend)),true,dlg,'Same ten questions • compare scores')
+ button('Match night',go(()=>RDMatch.newDuel(friend)),true,dlg,'Swipe to find a film together')
+ button('Name that film',()=>{page('Name that film','Share today’s puzzle. Play in the same kids or standard mode before midnight Brisbane time.');button('Send puzzle',()=>share('Who can guess today’s film first?',location.origin+'/?play=film'),false);button('Play now',go(()=>RDNameFilm.open()));back()})
+ button('Mystery night',go(()=>RDMystery.open()),true,dlg,'Choose a menu, then share the sealed invitation')
+ button('Ghostbusters ESP',esp,true,dlg,'Read a friend’s mind')
+}
+function back(){button('All games',()=>lobby(friend))}
+function pick(){
+ page('Pick your film');const input=el('input');input.placeholder='Search film titles';input.setAttribute('aria-label',input.placeholder);let box=el('div')
+ function list(){box.replaceChildren();let q=input.value.toLowerCase().trim()
+ let films=all().filter(f=>f.id.toLowerCase().includes(q)).sort((a,b)=>Number(!!window.KIT_VER?.[key(b)])-Number(!!window.KIT_VER?.[key(a)]))
+ for(const f of films.slice(0,12))button(f.id,()=>menu(f),true,box)
+ if(!films.length)el('p','Try another title.','gd',box)}
+ input.oninput=list;list();back()
+}
+function menu(f){previous=[];film=f;page(f.title,'Play on one phone or send the same game to friends.')
+ if(key(f)==='ghostbusters-1984')button('Play ESP',esp,false)
+ button('Three-question challenge',()=>quiz(f),false)
+ button('Invite to trivia',()=>send(f,'quiz'))
+ if(window.KIT_VER?.[key(f)])button('Play the table card',()=>card(f))
+ back()}
+async function quiz(f){
+ film=f;page(f.title,'Dealing questions…');const id=turn
+ try{const data=await fetch('/data/trivia.json').then(r=>r.json());if(id!==turn)return
+ questions=data[f.id];if(!questions?.length)throw Error()
+ round=points=0;question()
+ }catch{if(id===turn){page('Couldn’t load questions');button('Try again',()=>quiz(f),false);back()}}
+}
+function question(){
+ const q=questions[round];page(film.title,'Question '+(round+1)+' of '+questions.length+'   •   '+points+' correct')
+ note(q.q)
+ q.a.forEach((a,i)=>button(a,()=>{
+  if(i===q.c)points++
+  page(i===q.c?'Correct!':'Nearly!','Answer: '+q.a[q.c]);round++
+  button(round===questions.length?'See scores':'Next question',round===questions.length?results:question,false)
+ }))
+}
+function results(){
+ page(points+' / '+questions.length,film.title)
+ for(const [n,s] of previous)note(n+'  ·  '+s+'/3')
+ const inp=el('input');inp.placeholder='Nickname (optional)';inp.maxLength=18;inp.setAttribute('aria-label',inp.placeholder)
+ const rows=()=>[...previous,[inp.value.trim()||'Player '+(previous.length+1),points]].slice(-8)
+ button('Share score & challenge',()=>send(film,'quiz',rows()),false)
+ button('Pass the phone',()=>{previous=rows();round=points=0;page('Next player','Same three questions. Hand over the phone.');button('Start',question,false)})
+ note('Nickname and score travel in the shared link. Share the latest result to keep up to eight players together.');back()
+}
+async function card(f){
+ page(f.title,'Opening the game card…');let id=turn
+ try{
+ const kit=await sigLoad(f);if(id!==turn)return
+ if(!kit)throw Error()
+ let plan=kitPlan(f,kit,{t:kit.pieces.map(x=>x.id)},[],2)
+ const item=plan.find(x=>x.p.id==='game')||plan.find(x=>/game|bingo/i.test(x.p.name))
+ const pg=item?.make()[0];if(!pg)throw Error()
+ const w=+pg.dataset.w,h=+pg.dataset.h
+ page(f.title,'Tap to mark or draw on your card. Send a blank copy to each friend.');id=turn
+ button('Send card to friends',()=>send(f,'card'),false)
+ const pane=el('div',null,'pg'),holder=el('div',null,'holder',pane),layer=el('div',null,'slotpage',holder);layer.append(pg)
+ const pen=el('canvas',null,'pen',holder);pen.width=w;pen.height=h;const ctx=pen.getContext('2d')
+ let zoom=1,draw=false,ink=true,stack=[]
+ function size(){const scale=pane.clientWidth/w*zoom;holder.style.width=w*scale+'px';holder.style.height=h*scale+'px';layer.style.transform='scale('+scale+')'}
+ size();const ro=new ResizeObserver(()=>{if(!pane.isConnected)ro.disconnect();else size()});ro.observe(pane)
+ const coords=e=>{let r=pen.getBoundingClientRect();return [(e.clientX-r.left)*w/r.width,(e.clientY-r.top)*h/r.height]}
+ pen.onpointerdown=e=>{if(!ink||draw)return;stack.push(ctx.getImageData(0,0,w,h));if(stack.length>12)stack.shift();pen.setPointerCapture(e.pointerId);draw=true;let [x,y]=coords(e);ctx.fillStyle=ctx.strokeStyle='#d32135';ctx.lineWidth=7;ctx.lineCap='round';ctx.beginPath();ctx.arc(x,y,7,0,7);ctx.fill();ctx.beginPath();ctx.moveTo(x,y)}
+ pen.onpointermove=e=>{if(draw){ctx.lineTo(...coords(e));ctx.stroke()}}
+ pen.onpointerup=pen.onpointercancel=()=>draw=false
+ const bar=el('div',null,'gflex')
+ const z=button('Zoom',()=>{zoom=zoom===1?2:1;z.textContent=zoom===1?'Zoom':'Fit';size()},true,bar)
+ const pan=button('Move',()=>{ink=!ink;pan.textContent=ink?'Move':'Draw';pen.style.touchAction=ink?'none':'auto'},true,bar)
+ button('Undo',()=>{if(stack.length)ctx.putImageData(stack.pop(),0,0)},true,bar)
+ note('Marks stay on this screen. Use Move to scroll the card.');button('Other games',()=>menu(f))
+ await sigReady(kit,[pg]);if(id===turn&&[...pg.querySelectorAll('img')].some(im=>im.complete&&!im.naturalWidth))throw Error()
+ }catch{if(turn===id){page(f.title,'This card couldn’t open here. You can still play trivia.');button('Play trivia',()=>quiz(f),false);back()}}
+}
+window.RDPlay={lobby,menu}
+function attach(){
+ const t=document.querySelector('dialog.kit .kit-box h3')
+ if(!t||t.parentNode.querySelector('.rdKitPlay'))return
+ const f=typeof current!=='undefined'&&current?.title===t.textContent?current:all().find(x=>x.title===t.textContent)
+ if(!f)return
+ const b=document.createElement('button');b.className='rdKitPlay';b.type='button';b.textContent='Play with friends';b.onclick=()=>{friend=null;menu(f)};t.after(b)
+}
+new MutationObserver(records=>{if(records.some(r=>[...r.addedNodes].some(n=>n.nodeType===1&&(n.matches("dialog.kit")||n.querySelector("dialog.kit")))))attach()}).observe(document.body,{childList:true,subtree:true});attach()
+const params=new URLSearchParams(location.search),code=params.get('table')
+if(params.get('games')==='1')lobby()
+else if(code&&find(code)){
+ const f=find(code)
+ try{const rows=JSON.parse(decodeURIComponent(location.hash.slice(8)));if(location.hash.startsWith('#scores=')&&Array.isArray(rows))previous=rows.filter(x=>Array.isArray(x)&&typeof x[0]==='string'&&x[0].length<=18&&Number.isInteger(x[1])&&x[1]>=0&&x[1]<=3).slice(-8)}catch{}
+ if(params.get('game')==='card')card(f);else quiz(f)
+}
+})()
