@@ -420,7 +420,7 @@
       ${inc.length ? `<h3 class="acct-h">Want to be friends</h3><ul class="acct-cards">${inc.map(p => `<li class="acct-card new"><div class="acct-ct"><b>${ESC(nm(p))}</b><small>${ESC(noFmt(p.no))}</small></div><div class="acct-cb"><button type="button" class="acct-go sm" data-yes="${ESC(p.id)}">Accept</button><button type="button" class="acct-ghost sm" data-no="${ESC(p.id)}">No thanks</button></div></li>`).join('')}</ul>` : ''}
       <h3 class="acct-h">Your friends${f.length ? ` (${f.length})` : ''}</h3>
       ${f.length ? `<ul class="acct-cards">${f.map(p => `<li class="acct-card"><div class="acct-ct"><b>${ESC(nm(p))}</b><small>${ESC(noFmt(p.no))}${p.streak > 1 ? ` · ${p.streak} matches in a row` : ''}</small></div>
-        <div class="acct-cb"><button type="button" class="acct-go sm" data-duelf="${ESC(p.id)}">Send a duel</button><button type="button" class="acct-ghost sm" data-quizf="${ESC(p.id)}">Quiz</button><button type="button" class="acct-ghost sm" data-more="${ESC(p.id)}" aria-expanded="false">More</button></div>
+        <div class="acct-cb"><button type="button" class="acct-go sm" data-duelf="${ESC(p.id)}">Send a duel</button><button type="button" class="acct-ghost sm" data-quizf="${ESC(p.id)}">Quiz</button><button type="button" class="acct-ghost sm" data-esp="${ESC(p.id)}">ESP</button><button type="button" class="acct-ghost sm" data-more="${ESC(p.id)}" aria-expanded="false">More</button></div>
         <div class="acct-more" hidden><button type="button" class="acct-ghost sm" data-rm="${ESC(p.id)}">Remove</button><button type="button" class="acct-ghost sm danger" data-block="${ESC(p.id)}">Block</button><small>Blocking removes them and stops their links, requests and duels reaching you.</small></div></li>`).join('')}</ul>`
         : `<p class="acct-wait">No one yet. Send your invite link to the people you have dinner with.</p>`}
       ${out.length ? `<h3 class="acct-h">Waiting to hear back</h3><ul class="acct-cards">${out.map(p => `<li class="acct-card"><div class="acct-ct"><b>${ESC(noFmt(p.no) || nm(p))}</b><small>Asked ${ESC(ago(p.at))}</small></div><div class="acct-cb"><button type="button" class="acct-ghost sm" data-rm="${ESC(p.id)}">Take it back</button></div></li>`).join('')}</ul>` : ''}`;
@@ -445,6 +445,12 @@
     };
     wireRequests(body, () => friends(body));
     body.querySelectorAll('[data-duelf]').forEach(b => b.onclick = () => { const p = f.find(x => x.id === b.dataset.duelf); dismissModal(box); RDMatch.newDuel({ id: p.id, name: nm(p) }) });
+    body.querySelectorAll('[data-esp]').forEach(b => b.onclick = () => {
+      const p=f.find(x=>x.id===b.dataset.esp)
+      if(!p)return
+      try{sessionStorage.setItem('espFriend',JSON.stringify({name:nm(p),at:Date.now()}))}catch{}
+      location.assign('/esp.html')
+    })
     body.querySelectorAll('[data-quizf]').forEach(b => b.onclick = () => { const p = f.find(x => x.id === b.dataset.quizf); dismissModal(box); RDQuiz.challenge({ id: p.id, name: nm(p) }) });
     body.querySelectorAll('[data-more]').forEach(b => b.onclick = () => { const m = b.closest('li').querySelector('.acct-more'); m.hidden = !m.hidden; b.setAttribute('aria-expanded', String(!m.hidden)) });
     const arm = (b, label, go) => b.onclick = async () => {
@@ -549,5 +555,16 @@
   let waiting = null; try { waiting = localStorage.getItem('rd-invite') } catch (e) { }
   /* a Google sign-in on its way back finishes first; its rd-signed-in event picks the invite up */
   if (waiting && !(globalThis.RDAuth && RDAuth.fromGoogle())) handleInvite(waiting);
+  if(new URLSearchParams(location.search).get('espJoin')==='1'||globalThis.RDAuth?.fromGoogle()){
+    const back=()=>{let state;try{state=JSON.parse(sessionStorage.getItem('espReturn'))}catch{}
+      if(state&&Date.now()-state.at<900000&&/^[0-9a-f]{8}$/.test(state.seed))location.replace('/esp.html#'+state.seed)
+    }
+    if(globalThis.RDAuth?.fromGoogle())addEventListener('rd-signed-in',back,{once:true})
+    else if(inn())back()
+    else if(typeof openJoin==='function'){
+      addEventListener('rd-signed-in',back,{once:true})
+      setTimeout(openJoin,200)
+    }
+  }
   startPing();
 })();
