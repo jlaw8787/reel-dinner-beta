@@ -28,14 +28,44 @@ small{display:block;color:#ddd9c7;margin:9px 0;text-transform:none;letter-spacin
 #needle{transition:transform .5s;animation:read .6s;transform-origin:50px 53px}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
+<style>
+body{background:repeating-linear-gradient(89deg,#0001 0 1px,transparent 3px 12px),radial-gradient(ellipse at top,#6d4327,#160f0b 84%)}
+main{background:linear-gradient(125deg,#ffffff14,transparent 28%,#0002 69%),repeating-linear-gradient(1deg,#ffffff04 0 1px,transparent 1px 3px),#35403f;box-shadow:0 20px 40px #000b,inset 0 1px 2px #eee9,inset 0 -4px 7px #0007,0 8px #121918}
+.screen{position:relative;overflow:hidden;border:8px solid #101412;box-shadow:inset 0 2px 24px 5px #020e09,0 2px 1px #87928d,0 -2px 2px #050a08;padding:12px 15px}
+.screen:after{content:'';inset:0;position:absolute;background:linear-gradient(155deg,#d0fdea22,transparent 42%);pointer-events:none}
+.trace{height:36px}h1{margin:8px 0 0;font-size:clamp(24px,7.7vw,36px)}h1.big{font:1000 clamp(42px,13vw,61px)/1 Arial;letter-spacing:-3px;font-style:italic}
+.intro{font:15px/1.25 monospace;background:#eee1be;position:relative;margin:16px 1px;padding:14px}
+.intro:before{content:'';background:#e8cc9299;position:absolute;left:38%;top:-7px;width:24%;height:16px;transform:rotate(4deg)}
+.line{display:flex;align-items:center;gap:10px}
+.fan{display:flex;justify-content:center;align-items:center;width:92px;margin-right:4px;flex:none}
+.fan svg{background:#f9edcf;border:1px solid #bfaf88;color:#1b2020;border-radius:4px;width:49px;height:73px;flex:none;box-shadow:1px 2px 4px #0005;transform:rotate(-17deg)}
+.fan svg+svg{margin-left:-25px;transform:translateY(-6px) rotate(-2deg)}.fan svg:last-child{transform:rotate(15deg);color:#a33b21}
+.flat{color:#eee5cb;background:#1e2525;box-shadow:inset 0 1px 4px #000,0 1px #78857f;font-size:13px;margin:6px 0;min-height:44px}
+button small{color:inherit;font:12px Arial;margin:4px 0 0;letter-spacing:0}button{min-height:50px}button:disabled{opacity:.55}
+.keys button{min-width:0}.keys svg{max-height:55px}
+.track{margin:15px auto;display:flex;justify-content:center;gap:10px}.slot{width:16%;max-width:53px;aspect-ratio:1/1;display:grid;place-items:center;background:#1b2422;box-shadow:inset 0 2px 4px #000b,0 1px #8b8d83;border-radius:5px;font:16px monospace;color:#90a198}
+.slot svg{width:80%}.slot.hit{color:#affd8d}.slot.miss{color:#ff966a}.slot.next{color:#fff3d7;border:1px solid #cfb987}
+.card{position:relative;width:116px;height:149px;background:repeating-radial-gradient(ellipse at center,#622b21 0 2px,#a0573c 2px 3px,#6f2018 3px 4px);box-shadow:0 7px 9px #0007,2px 2px #dfcba2,4px 4px #594733;transform:rotate(-5deg);margin:18px auto}
+.card:before{content:'';position:absolute;inset:5px;border:1px solid currentColor;border-radius:3px;opacity:.48}
+.face{background:radial-gradient(#fff9e4,#e4d1a7);transform:rotate(3deg)}
+.panel{margin:11px 0}.panel .vents{height:32px}
+.warn .screen{color:#ffca80;background:repeating-linear-gradient(#0002 0 1px,transparent 1px 3px),radial-gradient(#572e12,#1a1108);text-shadow:0 0 8px #ffa358}
+.warn .screen .bar{color:#ffd99e}.warn .trace{filter:hue-rotate(-75deg)}
+.warn .screen:after{background:repeating-linear-gradient(0deg,#ffe28522 0 1px,transparent 1px 6px);animation:fault .6s 2}
+@keyframes fault{50%{transform:translateY(9px)}}
+@media(prefers-reduced-motion:reduce){.warn .screen:after{animation:none}}
+#out{display:block;width:100%;max-width:334px;margin:14px auto;box-shadow:0 4px 8px #0008;transform:rotate(-1deg)}
+#exit{width:auto;margin:0;min-height:36px;padding:5px 10px}footer{gap:5px}
+</style>
 <main><header><a href="/">Reel Dinner</a>Ghostbusters / 1984</header>
 <div class=panel><svg class=gauge viewBox="0 0 100 52"><rect width="100" height="52" fill="#ecdfb9"/><path d="M9 29Q50 -13 91 29" fill="none" stroke="#30322b" stroke-width="6" stroke-dasharray="1 3"/><path d="M71 14Q83 20 91 29" stroke="#b63417" stroke-width="6" fill="none"/><text x="50" y="36" text-anchor="middle" font-size="10" font-family="monospace">µV</text><path id="needle" d="M50 53V6" stroke="#ba3217" stroke-width="2"/><circle cx="50" cy="53" r="10" fill="#282420"/></svg><div class=vents></div><button id=sound aria-pressed=false onclick="audioSwitch()">SOUND OFF</button></div>
-<section aria-live=polite></section><div id=note role=status></div><footer><span>RD–84 / BETA</span><span id=ref></span></footer></main>
+<section aria-live=polite></section><div id=note role=status></div><footer><button id=exit class=flat onclick="quit()">Lab home</button><span id=ref></span></footer></main>
 <script>
 const $=s=>document.querySelector(s), shapes=['Circle','Cross','Waves','Square','Star'],paths=['<circle cx="50" cy="50" r="32"/>','<path d="M50 14V86M14 50H86"/>',[28,50,72].map(y=>'<path d="M10 '+y+' q20 -18 40 0t40 0"/>').join(''),'<rect x="20" y="20" width="60" height="60"/>','<path d="M50 10L60 38H90L66 56L75 85L50 68L25 85L34 56L10 38H40Z"/>']
 const icon=i=>'<svg viewBox="0 0 100 100" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="7" stroke-linejoin="round">'+paths[i]+'</svg>'
 const jobs=['Ask whether the fridge has always made that noise. Get someone else to check.','Convince someone to leave an empty chair for the previous tenant.','Get someone to say “probably the plumbing” without saying it yourself.','Ask for a second opinion on whether the mash looks haunted.','Persuade someone to give the table a minute of silence. Try to last five seconds.','Get someone to help you count the chairs twice. Look worried.']
 const esc=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const joinID=location.hash.slice(1)
 let seed=/^#[0-9a-f]{8}$/.test(location.hash)?location.hash.slice(1):crypto.getRandomValues(new Uint32Array(1))[0].toString(16).padStart(8,'0')
 history.replaceState(null,'','#'+seed);$('#ref').textContent='Test '+seed
 let deck=[],x=parseInt(seed,16),board=[],name='',round=0,score=0,job=''
@@ -45,21 +75,88 @@ let ac,on=false
 function audioSwitch(){try{ac??=new (window.AudioContext||window.webkitAudioContext)();ac.resume();on=!on;$('#sound').setAttribute('aria-pressed',on);$('#sound').textContent=on?'SOUND ON':'SOUND OFF';tone(660,.17)}catch{$('#note').textContent='Sound unavailable on this device.'}}
 function tone(hz,d=.05){if(!on)return;const o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime;o.type='triangle';o.frequency.value=hz;o.connect(g);g.connect(ac.destination);g.gain.setValueAtTime(.12,t);g.gain.exponentialRampToValueAtTime(.001,t+d);o.start();o.stop(t+d)}
 const trace='<svg class="trace" viewBox="0 0 320 52" aria-hidden="true"><defs><pattern id="grid" width="16" height="13" patternUnits="userSpaceOnUse"><path d="M16 0H0V13" fill="none" stroke="#76ea8266"/></pattern></defs><rect width="320" height="52" fill="url(#grid)"/><path stroke="#b2ff89" stroke-width="2" fill="none" d="M0 27H34l9 -6 8 14 6 -8H91l9 -12 8 19 6 -7h15l10 -20 7 40 8 -44 8 39 8 -15h18l8 -10 9 18 6 -8H245l5 -8 5 13 7 -5H320"/><rect width="14" height="52" fill="#baff8522" class="sweep"/></svg>'
-function show(tag,title,body,level=-33){$('#note').textContent='';$('#needle').style.transform='rotate('+level+'deg)';$('section').innerHTML='<div class=screen><div class=bar>'+tag+'<span>● NYC</span></div><h1>'+title+'</h1>'+trace+'</div>'+body;scrollTo(0,0);tone(170)}
+function show(tag,title,body,level=-33){$('#exit').style.display=title==='ESP Lab'?'none':'';document.body.classList.remove("warn");$('#note').textContent='';$('#needle').style.transform='rotate('+level+'deg)';$('section').innerHTML='<div class=screen><div class=bar>'+tag+'<span>● NYC</span></div><h1>'+title+'</h1>'+trace+'</div>'+body;scrollTo(0,0);tone(170)}
 function ranks(){return board.length?'<div class=log><div class=bar>Test subjects <span>This phone</span></div>'+[...board].sort((a,b)=>b.score-a.score).map(r=>'<div class="row"><span>'+esc(r.name)+'</span><b>'+r.score+'/5</b></div>').join('')+'</div>':''}
-function home(){show('Parapsychology dept.','ESP test',`<article><div class=bar>Subject intake <b>Form 04</b></div><p>Guess five hidden symbols. One point per hit. Please declare any prior contact with the dead.</p><form id=intake onsubmit="begin();return false"><label>Subject name<input maxlength=20 autocomplete=off placeholder="Player ${board.length+1}"></label></form></article><button form=intake>Start my test →</button>`+btn('Invite a friend','shareIt(false)',true)+'<small>Send the same deck to a friend. Compare scores by message or take turns on this phone.</small>'+ranks()+btn('New deck','fresh()',true))}
-function begin(){name=$('input').value.trim()||'Player '+(board.length+1);round=score=0;job=jobs[(parseInt(seed,16)+board.length+Array.from(name).reduce((a,c)=>a+c.codePointAt(0),0))%jobs.length];ask()}
-function ask(){show('Card 0'+(round+1)+' / 05 • '+score+' hits','Focus.', '<div class=card>?</div><div class=bar>Pick the hidden symbol</div><div class=keys>'+shapes.map((s,i)=>btn(icon(i)+s,'guess('+i+')')).join('')+'</div><small>Symbols can repeat. The equipment is perfectly safe. Probably.</small>',-30+round*9)}
-function guess(i){let k=deck[round++],ok=i===k;if(ok)score++;show('Card 0'+round+' / 05 • '+score+' hits',ok?'Direct hit!':'No signal', '<div class="card face">'+icon(k)+'</div><div class=bar>Your guess: '+shapes[i]+'<span>Card: '+shapes[k]+'</span></div><p>'+(ok?['We saw that too.','Keep this out of the papers.','The needle just bent.','Stop reading my notes.','Call the dean.'][score-1]:['We’re blaming the microwave.','The card denies moving.','Someone unplugged the lab.','Try using the other eyebrow.','That one was a control.'][round-1])+'</p>'+btn(round===5?'See my report':'Next card →',round===5?'finish()':'ask()'),ok?44:-46);tone(ok?890:90,.3)}
 const titles=['Psychic blackout','Control subject','Mildly suspicious','Possibly haunted','Unlicensed psychic','Security incident']
 const report=['No detectable activity. To be fair, we tested the empty chair afterwards and it scored two.','Subject displayed considerable confidence despite overwhelming evidence to the contrary. Retain as a control subject.','One more hit than expected. Funding application now describes this as a breakthrough.','The subject is picking up signals. Unfortunately, so is the toaster.','Subject correctly identified four cards and the technician’s childhood nickname.','Subject knew the results before we printed them. Please change the locks.']
-function finish(){board.push({name,score});result()}
-function result(){show('Evaluation complete',score+' / 5 hits','<article><div class=bar>Subject 0'+board.length+'<b>Filed</b></div><p><strong>'+esc(name)+'</strong></p>'+report[score]+'<br><span class=stamp>'+titles[score]+'</span></article>'+btn('Reveal my secret dinner mission','mission()')+btn('Share score & challenge','shareIt(true)',true)+btn('Pass the phone','pass()',true)+ranks()+btn('New deck','fresh()',true),score*18-45)}
 function mission(){show('Eyes only','Case file','<article><div class=bar>Field assignment</div><span class=stamp>Confidential</span><p>'+job+'</p>Keep a straight face. Confess after dessert.</article>'+btn('Hide mission','result()'))}
-function pass(){show('Same deck / new player','Pass it over','<article>Hand the phone to someone who hasn’t seen the cards.</article>'+btn('I’m ready','home()'))}
+function pass(){show('Same deck / new player','Pass it over','<article>Hand the phone to someone who hasn’t seen the cards.</article>'+btn('I’m ready','solo()'))}
 function fresh(){if(board.length&&!confirm('Clear this phone’s scores and deal a new test?'))return;location.replace(location.pathname+'?new='+Date.now())}
 async function shareIt(done){const text=done?name+' scored '+score+'/5 — '+titles[score]+'. Can you beat me?':'Parapsychology Dept., NYC • 1984. You’ve been selected for a five-card ESP test. Send your score back!',url=location.href.split('?')[0].split('#')[0]+'#'+seed
 try{if(navigator.share){await navigator.share({text,url});return}}catch(e){if(e.name==='AbortError')return}
 try{await navigator.clipboard.writeText(text+' '+url);$('#note').textContent='Challenge copied. Paste it into your chat.'}catch{$('#note').textContent=text+' '+url}}
-home()
+const incoming=/^lab-[a-f0-9]{24}$/.test(joinID)?joinID:null
+let mode='solo',answers=[],hits=[],picks=[],peer,link,room,phase,clock,version=0,reader=false,locked=false
+const flat=(t,f)=>'<button class=flat onclick="'+f+'">'+t+'</button>'
+const duo=(t,f,m)=>btn(t+'<small>'+m+'</small>',f)
+const keys=f=>'<div class=keys>'+shapes.map((s,i)=>btn(icon(i)+s,f+'('+i+')')).join('')+'</div>'
+const table=()=>'<div class=track>'+Array.from({length:5},(_,i)=>'<div class="slot '+(i<round?(hits[i]?'hit':'miss'):i===round?'next':'')+'">'+(i<round?icon(answers[i]):i+1)+'</div>').join('')+'</div>'
+const file=(title,text)=>'<article><div class=bar>RD–84 <b>'+title+'</b></div><p>'+text+'</p></article>'
+const linkURL=()=>location.origin+location.pathname+'#'+room
+function quit(){if((phase==='pending'||phase==='play'||phase==='wait'||phase==='select')&&!confirm('Leave this test?'))return;clear();home()}
+function clear(){version++;clearTimeout(clock);if(peer)peer.destroy();peer=link=null;phase='idle';reader=false}
+function home(){phase='idle';show('Parapsychology dept.','ESP Lab',`<article class=intro><div class=bar>New York • 1984 <b>Study 05</b></div><div class=line><p>Five cards. One mind to read. Try to look convincing.</p><div class=fan>${icon(2)+icon(0)+icon(4)}</div></div></article>`+duo('Play head to head','choose()','Researcher vs subject · 1 or 2 phones')+btn('Take the solo test','solo()',true)+ranks());$('h1').className='big'}
+function solo(){mode='solo';intake()}
+function intake(){show('Subject intake','Your test',file('Voluntary, allegedly','Guess five hidden symbols. One point per hit. Symbols can repeat.')+'<form onsubmit="begin();return false"><label>Nickname · optional<input maxlength=18 autocomplete=off placeholder="Player '+(board.length+1)+'"></label><button>Start my test →</button></form>'+(mode==='solo'?flat('Invite a friend to this deck','shareIt(false)')+flat('New deck','fresh()'):''))}
+function choose(){show('Two players','Mind reader',file('Protocol 02','The researcher secretly sets five cards. The subject gets one read per card. Three hits win the test. No changing cards after a guess.')+btn('Pass one phone','local()')+btn('Link two phones','consent(false)',true)+flat('Back','home()'))}
+function local(){mode='local';setup()}
+function reset(){round=score=0;hits=[];picks=[];answers=[];locked=false}
+function setup(){reset();phase='select';select()}
+function select(){show('Researcher • eyes only','Set the deck','<p>Keep the screen hidden. Tap five shapes in order. Repeats are allowed.</p><div class=track>'+Array.from({length:5},(_,i)=>'<div class="slot '+(answers.length===i?'next':'')+'">'+(i<answers.length?icon(answers[i]):i+1)+'</div>').join('')+'</div>'+(answers.length===5?btn(mode==='local'?'Seal & pass the phone':'Seal deck & start','seal()'):keys('add'))+(answers.length?flat('Undo last card','undo()'):''),answers.length*14-36)}
+function add(i){if(answers.length<5)answers.push(i);select()}
+function undo(){answers.pop();select()}
+function seal(){if(mode==='local')show('Private • deck sealed','Hand it over',file('Subject only','Give the phone to your opponent. Three hits out of five beats the researcher.')+btn('I’m the subject','intake()'));else{phase='wait';link.send({type:'start'});watch()}}
+function begin(){name=$('input').value.trim()||'Player '+(board.length+1);if(mode==='solo'){reset();answers=deck.slice()}assign();ask()}
+function assign(){job=jobs[crypto.getRandomValues(new Uint32Array(1))[0]%jobs.length]}
+function status(){return 'Card '+(round+1)+' / 5 · '+score+' hits'}
+function ask(){phase='play';locked=false;show(status(),['Focus.','Tune in.','Hold steady.','Interference','Final card'][round],table()+'<div class=card>?</div><div class=bar>Choose a symbol</div>'+keys('guess')+'<small>'+['One point per hit. No peeking.','First instinct. Second thoughts cost extra.','Ignore the humming. It’s mostly harmless.','Voltage unstable. Please remain smug.','Last reading. Make it count.'][round]+'</small>',round*19-36);if(round>=3){document.body.classList.add('warn');tone(78,.45)}}
+function guess(i){if(locked||phase!=='play')return;locked=true;if(mode==='live'){phase='pending';picks.push(i);clock=setTimeout(()=>{if(phase==='pending'){clear();show('Connection interrupted','Link lost',btn('Play locally','local()'))}},15000);link.send({type:'pick',i,r:round});show('Transmitting','Reading…','<p>Waiting for the lab.</p>');return}reveal(i)}
+function reveal(i){phase='reveal';let k=answers[round],hit=i===k;hits.push(hit);if(mode!=='live')picks.push(i);round++;if(hit)score++
+show('Card '+round+' / 5 · '+score+' hits',hit?'Direct hit!':'No signal',table()+'<div class="card face">'+icon(k)+'</div><div class=bar>Guess: '+shapes[i]+'<span>Card: '+shapes[k]+'</span></div><p>'+(hit?['We saw that too.','Keep this out of the papers.','The needle just bent.','Stop reading my notes.','Call the dean.'][score-1]:['We’re blaming the microwave.','The card denies moving.','Someone unplugged the lab.','Try using the other eyebrow.','That one was a control.'][round-1])+'</p>'+btn(round===5?'See my report':'Next card →',round===5?'finish()':'ask()'),hit?44:-46)
+tone(hit?870:105,.3);if(hit)setTimeout(()=>tone(1320,.2),120)}
+function finish(){phase='done';if(mode!=='live')board.push({name,score});result()}
+function result(){show('Evaluation complete',mode==='solo'?score+' / 5 hits':score>=3?'Subject wins':'Lab wins','<img id=out alt="Test result">'+btn('Share report image','sendReport()')+btn('Secret dinner mission','mission()',true)+(mode==='solo'?flat('Share score & challenge','shareIt(true)')+flat('Pass the phone','pass()')+flat('Fresh deck','fresh()'):mode==='local'?flat('Swap roles & play again','local()'):'')+flat('Back to lab','quit()')+(mode==='live'?'':ranks()),score*18-45);draw()}
+let blob
+function draw(){
+ const cv=document.createElement('canvas');cv.width=900;cv.height=932;let c=cv.getContext('2d')
+ c.fillStyle='#f2e7c9';c.fillRect(0,0,900,932);c.fillStyle='#78553212';for(let i=0;i<32000;i++)c.fillRect(Math.random()*900,Math.random()*932,2,2)
+ function txt(s,y,z=34,x=48,col='#25261e'){c.fillStyle=col;c.font='bold '+z+'px monospace';c.fillText(s,x,y,804)}
+ txt('PARAPSYCHOLOGY DEPT.      NYC • 1984',74,35)
+ c.fillRect(48,100,800,5);txt('SUBJECT   '+name,165,37);txt(score+' / 5',300,122);txt('CORRECT',294,32,470)
+ for(let i=0;i<5;i++){c.save();c.translate(55+164*i,348);c.strokeStyle=hits[i]?'#286242':'#92341e';c.lineWidth=7;c.lineJoin='round';for(let m of paths[answers[i]].matchAll(/ d="([^"]+)"/g))c.stroke(new Path2D(m[1]));if(answers[i]===0){c.beginPath();c.arc(50,50,32,0,Math.PI*2);c.stroke()}txt(hits[i]?'HIT':'MISS',140,30,10,c.strokeStyle);c.restore()}
+ let y=566,line='';for(let w of report[score].split(' ')){if((line+w).length>39){txt(line,y,33);line='';y+=43}line+=w+' '}txt(line,y,33)
+ c.save();c.translate(55,782);c.rotate(-.04);c.strokeStyle='#a6341e';c.lineWidth=6;c.strokeRect(0,-53,596,76);txt(titles[score].toUpperCase(),0,43,14,'#a6341e');c.restore()
+ txt('REEL DINNER   /   ESP LAB       RD–84',892,34);$('#out').src=cv.toDataURL();$('#out').alt=name+' scored '+score+' out of 5. '+report[score]+' '+titles[score];blob=null;cv.toBlob(b=>blob=b)
+}
+async function sendReport(){if(!blob)return;const f=new File([blob],'ESP-report.png',{type:'image/png'});try{if(navigator.canShare?.({files:[f]})){await navigator.share({files:[f]});return}}catch(e){if(e.name==='AbortError')return}let a=document.createElement('a');a.download=f.name;a.href=$('#out').src;a.click();$('#note').textContent='If the download didn’t open, hold the report to save it.'}
+function consent(join){
+ show('Experimental • 2 devices',join?'Join the lab':'Pair phones',file('Private invite','Keep both tabs open. Only pair with someone you trust. The first guest with the link joins. This uses jsDelivr, Google STUN and PeerJS Cloud for setup. The other device may see your IP address. Only game moves are sent.')+btn(join?'Connect as subject':'Create invite link',join?'connect(true)':'connect(false)')+flat('Use one phone instead','local()'))
+}
+async function invite(){const url=linkURL();try{if(navigator.share){await navigator.share({text:'Can you read my mind? Join my ESP lab.',url});return}}catch(e){if(e.name==='AbortError')return}try{await navigator.clipboard.writeText(url);$('#note').textContent='Private invite copied.'}catch{$('#note').textContent=url}}
+function connect(join){
+ clear();reset();mode='live';reader=join;phase='wait';const id=version
+ show('Link test','Connecting…','<p>Keep this page open.</p>'+flat('Cancel','quit()'))
+ function fail(){if(id!==version||round===5)return;clear();show('Signal lost','Link offline',file('No connection','The invite may be busy or this network may block direct play. Try again or pass one phone.')+btn('Retry','consent('+join+')')+flat('Play locally','local()'))}
+ clock=setTimeout(fail,22000)
+ function boot(){if(id!==version)return
+ try{peer=new Peer(join?undefined:'lab-'+Array.from(crypto.getRandomValues(new Uint8Array(12)),v=>v.toString(16).padStart(2,'0')).join(''),{secure:true,config:{iceServers:[{urls:'stun:stun.l.google.com:19302'}]}})
+ peer.on('error',fail)
+ peer.on('open',()=>{if(id!==version)return
+ if(join){wire(peer.connect(incoming,{reliable:true}));return}
+ clearTimeout(clock);room=peer.id
+ show('Researcher • standby','Lab open',file('Waiting for subject','Send the private link to one friend. Return here and wait for them to join.')+btn('Share private link','invite()')+flat('Cancel','quit()'))
+ })
+ peer.on('connection',c=>{if(join||link||id!==version){c.close();return}wire(c)})
+ }catch{fail()}}
+ function wire(c){link=c;clearTimeout(clock);clock=setTimeout(fail,18000);c.on('close',fail);c.on('error',fail);c.on('open',()=>{if(id!==version)return;clearTimeout(clock);if(join){name='Test subject';assign();show('Link established','Connected',file('Stand by','The researcher is setting five cards. Three hits and you win.'))}else setup()})
+ c.on('data',m=>{if(id!==version||!m||round>=5)return
+ if(join&&m.type==='start'&&phase==='wait'){ask();return}
+ if(!Number.isInteger(m.i)||m.i<0||m.i>4||m.r!==round)return
+ if(join&&phase==='pending'&&m.type==='card'){clearTimeout(clock);answers.push(m.i);reveal(picks[round])}
+ else if(!join&&phase==='wait'&&m.type==='pick'&&answers.length===5){link.send({type:'card',r:round,i:answers[round]});hits.push(m.i===answers[round]);picks.push(m.i);if(hits[round])score++;round++;watch()}
+ })}
+ if(window.Peer)boot();else{let s=document.createElement('script');s.src='https://cdn.jsdelivr.net/npm/peerjs@1.5.5/dist/peerjs.min.js';s.crossOrigin='anonymous';s.integrity='sha384-x0YgkOr/3UOZP2CRDxGW9e0Q+2Qjyr3uJrm4xU32Y7ZCNAo7Cc7bjhrZMi/dwczu';s.onload=boot;s.onerror=fail;document.head.append(s)}
+}
+function watch(){if(round===5){phase='done';name='Test subject';assign();result();return}show('Researcher • live','Transmit',table()+'<div class="card face">'+icon(answers[round])+'</div><p>Think about the '+shapes[answers[round]].toLowerCase()+'. Waiting for the subject’s guess.</p><div class=bar>Subject: '+score+' / 5 hits</div>'+(round?'<p>Last guess: '+shapes[picks[round-1]]+' • '+(hits[round-1]?'Hit':'Miss')+'</p>':''),round*15-33)}
+incoming?consent(true):home()
 </script></html>
