@@ -579,7 +579,7 @@ css.textContent=`
 #rdTogether h2{font:700 29px/1.1 Georgia;margin:14px 0;color:#fff2d0;overflow-wrap:anywhere}
 #rdTogether .gt button{width:44px;margin:0}
 #rdTogether button,.rdKitPlay{background:#f8c473;color:#301320;width:100%;font:700 16px/1.25 system-ui;min-height:46px;border:0;border-radius:9px;padding:12px 8px;cursor:pointer;white-space:normal;margin:5px 0}
-#rdTogether .sub{background:#412630;color:#fff1cf;border:1px solid #72504d}
+#rdTogether .rdSub{background:#412630;color:#fff1cf;border:1px solid #72504d}
 #rdTogether button small{display:block;font:13px/1.4 system-ui;opacity:.86;margin-top:3px}
 #rdTogether .gd{color:#edd7ba;font:15px/1.4 system-ui;margin:10px 0;overflow-wrap:anywhere}
 #rdTogether .gflex{display:flex;gap:6px}
@@ -592,7 +592,7 @@ css.textContent=`
 `
 document.head.append(css);document.body.append(dlg)
 let friend=null,film=null,peer='',questions,round,points,previous=[],turn=0
-const all=()=>typeof FILMS==='undefined'?[]:FILMS
+const all=()=>typeof FILMS==='undefined'?[]:typeof kidsMode!=='undefined'&&kidsMode?FILMS.filter(isKidSafe):FILMS
 const key=f=>f.id.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')
 const find=k=>all().find(f=>key(f)===k)
 const el=(tag,t,cls='',par=dlg)=>{const e=document.createElement(tag);e.className=cls;if(t!=null)e.textContent=t;par.append(e);return e}
@@ -600,14 +600,14 @@ function close(){turn++;dlg.close()}
 function page(t,desc){dlg.setAttribute("aria-label",t);turn++;dlg.replaceChildren();if(!dlg.open)dlg.showModal();dlg.scrollTop=0
 const top=el('div','REEL DINNER   /   PLAY','gt');const x=button('×',close,true,top);x.setAttribute('aria-label','Close');el('h2',t);if(desc)note(desc)}
 const note=t=>el('p',t,'gd')
-function button(t,fn,sub=true,par=dlg,hint){const e=el('button',t,sub?'sub':'',par);e.type='button';e.onclick=fn;if(hint)el('small',hint,'',e);return e}
+function button(t,fn,sub=true,par=dlg,hint){const e=el('button',t,sub?'rdSub':'',par);e.type='button';e.onclick=fn;if(hint)el('small',hint,'',e);return e}
 const go=fn=>()=>{close();fn()}
 async function share(text,url){
  try{if(navigator.share){await navigator.share({text,url});return}}catch(e){if(e.name==='AbortError')return}
  try{await navigator.clipboard.writeText(text+' '+url);note('Copied. Paste it into your chat.')}catch{const i=el('input');i.readOnly=true;i.value=url;i.select()}
 }
 function link(f,kind,rows=[]){
- let u=new URL('/',location.href);u.searchParams.set('table',key(f));u.searchParams.set('game',kind)
+ let u=new URL('/',location.href);u.searchParams.set('table',key(f));u.searchParams.set('game',kind);if(new URLSearchParams(location.search).get('play')==='night')u.searchParams.set('play','night')
  if(rows.length)u.hash='scores='+encodeURIComponent(JSON.stringify(rows.slice(-8)))
  return u.href
 }
@@ -707,4 +707,98 @@ else if(code&&find(code)){
  try{const rows=JSON.parse(decodeURIComponent(location.hash.slice(8)));if(location.hash.startsWith('#scores=')&&Array.isArray(rows))previous=rows.filter(x=>Array.isArray(x)&&typeof x[0]==='string'&&x[0].length<=18&&Number.isInteger(x[1])&&x[1]>=0&&x[1]<=3).slice(-8)}catch{}
  if(params.get('game')==='card')card(f);else quiz(f)
 }
+})()
+
+;(()=>{
+if(new URLSearchParams(location.search).get('play')!=='night')return
+function init(){
+ const by=id=>document.getElementById(id)
+ const films=['Ghostbusters (1984)','Pulp Fiction (1994)','Back to the Future (1985)','Jaws (1975)','Ratatouille (2007)'].map(id=>FILMS.find(f=>f.id===id)).filter(Boolean)
+ const look=[['#99d6b6','Firehouse supper','M17 2L7 14H14L11 23L21 10H14Z'],['#ffb168','Late-night diner','M3 9H21Q20 3 12 3Q4 3 3 9ZM3 13L7 11L12 14L17 11L21 13M3 16H21Q21 21 17 21H7Q3 21 3 16Z'],['#99caff','Soda fountain','M12 2A10 10 0 1 0 12 22A10 10 0 1 0 12 2M12 6V12L17 15'],['#79d6df','Amity Island','M2 18Q7 18 10 15T18 4Q16 11 20 17M2 21Q5 19 8 21T14 21T20 21'],['#ffac9f','Paris kitchen','M6 14C-1 12 3 3 8 6Q12 -1 16 6C21 3 25 12 18 14V21H6ZM6 17H18']]
+ const paths=['M3 11L12 3L21 11V21H15V14H9V21H3Z','M12 2A10 10 0 1 0 12 22A10 10 0 1 0 12 2M12 2V22M2 12H22M5 5L19 19M19 5L5 19','M8 6H16Q20 6 21 12L22 17Q22 22 16 16H8Q2 22 2 17L3 12Q4 6 8 6ZM6 11H10M8 9V13M15 12H15.5M18 10H18.5','M2 5H22V10Q18 12 22 14V19H2V14Q6 12 2 10ZM15 6V9M15 12V13M15 16V18','M12 3A4 4 0 1 0 12 11A4 4 0 1 0 12 3M4 21Q4 14 12 14T20 21Z']
+ const svg=d=>'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="'+d+'"/></svg>'
+ const style=document.createElement('style')
+ style.textContent=`
+ body.rdPreview{padding-bottom:calc(82px + env(safe-area-inset-bottom))!important}body.rdPreview #spinbar{display:none!important}
+ #rpNav,#rpMain{font:16px/1.35 system-ui,sans-serif;position:fixed;left:0;right:0;box-sizing:border-box;color:#fff1d8;background:#21131c;z-index:4000;text-align:left}
+ #rpNav{bottom:0;display:flex;justify-content:center;padding:5px 3px max(6px,env(safe-area-inset-bottom));border-top:1px solid #68404a;box-shadow:0 -8px 30px #0d061128;z-index:4001}
+ #rpNav button,#rpMain button{appearance:none;cursor:pointer;box-sizing:border-box;font:inherit;background:none;color:inherit;border:0;padding:0;border-radius:0;box-shadow:none;text-transform:none;letter-spacing:normal}
+ #rpNav button{width:min(20%,118px);display:grid;gap:3px;justify-items:center;align-content:center;font-weight:600;font-size:clamp(10px,2.75vw,12px);color:#e9cfbf;min-height:57px;border-radius:11px}
+ #rpNav svg{width:23px;height:23px}#rpNav button[aria-current]{color:#ffcb7c;background:#4a2830}
+ #rpMain{inset:0;overflow:auto;overscroll-behavior:contain;padding:18px 17px calc(106px + env(safe-area-inset-bottom));background:radial-gradient(ellipse at top,#692637 0,transparent 66%),#190f17}
+ #rpMain[hidden]{display:none!important}body:has(#rpMain:not([hidden])){overflow:hidden}
+ #rpMain .rpInner{max-width:545px;margin:auto}
+ #rpMain .rpBar{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #e0b18e66;margin-bottom:22px;padding-bottom:9px}
+ #rpMain .rpBrand{font:bold italic 25px Georgia;letter-spacing:-1px;color:#ffdc99}
+ #rpMain a{font-size:13px;color:#ffe4be;padding:12px 0}
+ #rpMain h1{outline:none;font:bold clamp(32px,8vw,54px)/1.04 Georgia;letter-spacing:-1px;color:#fff0d1;margin:6px 0 17px;text-transform:none}
+ #rpMain .rpLabel{font:bold 11px monospace;letter-spacing:2px;text-transform:uppercase;color:#f5c18d;margin-top:20px}
+ #rpMain .rpPick{display:flex;position:relative;align-items:center;gap:13px;width:100%;padding:13px 12px;margin:10px 0;background:linear-gradient(105deg,color-mix(in srgb,var(--film) 15%,#241921),#281922);border-radius:10px;border:1px solid #ffffff29;border-left:4px solid var(--film);text-align:left}
+ #rpMain .rpPick svg{width:30px;height:30px;color:var(--film);flex:none}
+ #rpMain .rpPick strong{font:700 19px/1.15 Georgia;color:#ffefd6;display:block}
+ #rpMain small{display:block;font:13px/1.4 system-ui;color:#eacfbf;margin-top:3px}
+ #rpMain .rpPick:after{content:'›';font:26px Georgia;margin-left:auto;color:var(--film);padding-left:12px;border-left:1px dashed #fff4}
+ #rpMain .rpAction{width:100%;display:block;text-align:left;padding:15px 17px;border-radius:9px;background:#ffffff0d;border:1px solid #ffffff27;font-weight:650;min-height:53px;margin:9px 0}
+ #rpMain .rpAction.primary{background:#ffd18a;color:#391c23}
+ #rpMain button:active,#rpNav button:active{transform:scale(.98)}
+ #rpMain .rpNote{font-size:14px;color:#ffddb4;overflow-wrap:anywhere}
+ `
+ document.head.append(style)
+ const nav=document.createElement('nav'),main=document.createElement('div')
+ nav.id='rpNav';nav.setAttribute('aria-label','Movie night');main.id='rpMain';main.hidden=true
+ document.body.classList.add('rdPreview');document.body.append(main,nav)
+ const safe=f=>f&&(!kidsMode||isKidSafe(f))
+ let pick=null,box,openTab=0,busy=false
+ try{pick=FILMS.find(f=>f.id===localStorage.getItem('rd-night-pick')&&safe(f))}catch{}
+ function remember(f){if(!safe(f))return;pick=f;try{localStorage.setItem('rd-night-pick',f.id)}catch{}}
+ function mark(n){openTab=n;[...nav.children].forEach((b,i)=>{if(n===i)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')})}
+ function base(tab,label,title){
+ main.hidden=false;mark(tab);main.innerHTML='<div class="rpInner"><div class="rpBar"><div class="rpBrand">Reel Dinner</div><a href="/">Classic view</a></div></div>';box=main.firstChild
+ add('div',label,'rpLabel');const t=add('h1',title);t.tabIndex=-1;t.focus({preventScroll:true});main.scrollTop=0
+ }
+ function add(tag,text,cl=''){const e=document.createElement(tag);e.className=cl;e.textContent=text;box.append(e);return e}
+ function action(label,fn,first=false){const b=add('button',label,'rpAction'+(first?' primary':''));b.onclick=fn;return b}
+ function home(){
+ base(0,'Five featured nights','What’s on tonight?')
+ if(safe(pick))action('Resume · '+pick.title,night,true)
+ films.forEach((f,i)=>{if(!safe(f))return;const [c,d,path]=look[i],b=add('button','','rpPick');b.style.setProperty('--film',c);b.innerHTML=svg(path)+'<span><strong></strong><small></small></span>';b.querySelector('strong').textContent=f.title;b.querySelector('small').textContent=f.year+'  /  '+d;b.onclick=()=>{remember(f);night()}})
+ action('Browse Galaxy Video',()=>{main.hidden=true;mark(0);goView('shop')})
+ }
+ function wheel(){main.hidden=true;mark(1);goView('wheel',true);by('modeSpin').click();by('spin').scrollIntoView({block:'center',behavior:'instant'})}
+ async function filmPage(dest){
+ if(busy||!safe(pick))return
+ const f=pick,b=box;busy=true
+ const msg=add('p','Opening '+f.title+'…','rpNote')
+ try{
+ goView('wheel',true);by('modeSpin').click()
+ if(current!==f||!f.menu||document.body.classList.contains('staged')){window.__stage=false;await show(f,true)}
+ if(b!==box||main.hidden||current!==f)return
+ by('theatre').classList.remove('closed');if(dest==='kit'){msg.remove();openKit();return}
+ main.hidden=true;mark(3);setTab(dest)
+ requestAnimationFrame(()=>{by(dest==='prep'?'tabPrep':'tabMenu').scrollIntoView({block:'start'})})
+ }catch{msg.textContent='Unable to open this film. Try again.'}finally{busy=false}
+ }
+ function night(){
+ if(!safe(pick)){home();return}
+ const f=pick
+ base(3,'My night  /  '+f.year,f.title)
+ action('Play with friends',()=>RDPlay.menu(f),true)
+ action('Explore menu',()=>filmPage('menu'))
+ action('Cook & shop',()=>filmPage('prep'))
+ action('Open table kit',()=>filmPage('kit'))
+ action('Invite to film trivia',async()=>{const url=new URL('/',location.href);url.searchParams.set('table',sigKey(f));url.searchParams.set('game','quiz');url.searchParams.set('play','night')
+ const text='Join me for '+f.title+' trivia on Reel Dinner.'
+ try{if(navigator.share){await navigator.share({text,url:url.href});return}}catch(e){if(e.name==='AbortError')return}
+ try{await navigator.clipboard.writeText(text+' '+url.href);add('div','Copied. Paste the invite in your chat.','rpNote')}catch{add('div',url.href,'rpNote')}})
+ action('Choose another film',home)
+ }
+ const actions=[home,wheel,()=>{if(safe(pick))RDPlay.menu(pick);else RDPlay.lobby()},night,()=>by('acctBtn').click()]
+ ;['Home','Spin','Play','My Night','Member'].forEach((s,i)=>{const b=document.createElement('button');b.innerHTML=svg(paths[i])+s;b.onclick=actions[i];nav.append(b)})
+ const track=()=>{if(main.hidden&&current&&!document.body.classList.contains('staged')&&safe(current))remember(current)}
+ new MutationObserver(track).observe(document.body,{attributes:true,attributeFilter:['class']})
+ new MutationObserver(()=>setTimeout(track,150)).observe(by('now'),{childList:true})
+ const f=FILMS.find(f=>sigKey(f)===new URLSearchParams(location.search).get('table'))
+ if(safe(f)){remember(f);night()}else home()
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else setTimeout(init,0)
 })()
