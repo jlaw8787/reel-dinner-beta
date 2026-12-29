@@ -615,7 +615,7 @@ function send(f,k,rows=[]){return share((friend?'Hey '+friend.name+', ':'')+'pla
 /* games made from a table kit card. The film's kit and the Play menu both open them */
 const GAMES={
  'ghostbusters-1984':['/esp.html','ESP Test','Read each other’s minds. Science is watching.'],
- 'the-big-lebowski-1998':['/games/ten-frames.html','Ten Frames','Call it before it happens for a strike.',1],
+ 'the-big-lebowski-1998':['/games/ten-frames.html','Ten Frames','See it first for a strike. Miss it and it’s a gutter.',1],
  'pulp-fiction-1994':['/games/what-happened-first.html','What Really Happened First?','Put the film back in order. Then spot nine things.',1],
  'the-godfather-1972':['/games/an-offer.html','An Offer They Can’t Refuse','Twenty favours, six prizes, sealed envelopes.'],
  'point-break-1991':['/games/undercover-report.html','Undercover Report','Name the masks. File what you see.',1],
