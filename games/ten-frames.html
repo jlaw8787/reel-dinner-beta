@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow">
 <title>Ten Frames • Reel Dinner</title><meta name="theme-color" content="#1f1410">
-<link rel="icon" href="/assets/app/favicon-48.png"><link rel="stylesheet" href="/games/table.css?v=a1342ec8">
+<link rel="icon" href="/assets/app/favicon-48.png"><link rel="stylesheet" href="/games/table.css?v=593cb553">
 <style>
 @font-face{font-family:'Yellowtail';font-weight:400;font-display:swap;src:url(/assets/fonts/files/yellowtail-9f39f63af4.woff2) format('woff2')}
 @font-face{font-family:'Courier Prime';font-weight:400;font-display:swap;src:url(/assets/fonts/files/courier-prime-c5de710dac.woff2) format('woff2')}
@@ -22,7 +22,7 @@ body[data-k=dim]{--bg:#1f1410;--ink:#f3e2bf;--ring:#f0b13c;--line:#6b5138}html:h
 .act button{min-height:54px;border:2px solid currentColor;border-radius:3px;background:transparent;font-size:18px;font-weight:600;line-height:1.1}.act .main{border-color:var(--ac)}
 </style></head>
 <body class="lobby"><main id="g"></main><div id="say" class="sr" role="status"></div>
-<script src="/assets/lib/qrcode-2.0.4.js"></script><script src="/account.js?v=a9edd7c8"></script><script src="/games/table.js?v=2a702d93"></script><script src="/games/film.js?v=be1e284d"></script>
+<script src="/assets/lib/qrcode-2.0.4.js"></script><script src="/account.js?v=a9edd7c8"></script><script src="/games/table.js?v=da869da9"></script><script src="/games/film.js?v=be1e284d"></script>
 <script>
 const F=RDFilm,M=['The rug gets ruined','Somebody has the wrong Lebowski','A ball gets licked','A gun comes out over a foul','There is a marmot in the bath','A small toe turns up','The wrong car gets smashed','A dream bowls through some dancers','A car catches fire','The wind changes']
 const many=(n,w)=>n+' '+w+(n===1?'':'s'),V={X:10,'/':5,0:0},blank=()=>({s:Array(10).fill(null),c:null}),mine=T=>T.got(2,F.me(T))||blank(),sum=m=>m.s.reduce((a,x)=>a+(x===null?0:V[x]),0)
@@ -30,7 +30,8 @@ const STAR='<svg aria-hidden="true" viewBox="0 0 90 80" fill="currentColor"><pat
 const hd=t=>`<div class="hd"><div><h1 data-head tabindex="-1">Score sheet</h1><p>${t}</p></div>${STAR}</div>`
 const put=(T,m)=>{T.loc.undo=JSON.stringify(mine(T));T.loc.open=null;T.play([[2,m]],F.me(T))}
 const T=RDTable({id:'ten-frames',film:'The Big Lebowski',title:'Ten Frames',min:1,show:true,oneMin:1,
- how:'Ten things happen in this film. Call one before it does for a strike. Catch it as it happens for a spare.',
+ how:'Ten things happen in this film. Call one before it does for a strike. Catch it as it happens for a spare. Call it wrong and that one is a zero.',
+ eg:["You call the rug. The rug gets ruined. Strike, 10.", "You never called it but you saw it happen. Spare, 5.", "You call the rug, but the marmot turns up first. The rug is now worth nothing."],
  oneHead:'One sheet on the ball return.',oneText:'The whole table bowls as one. Argue about the calls.',
  invite:'league game tonight. Here is your score sheet.',pace:()=>4000,over:T=>!!T.st.end,
  draw(T){

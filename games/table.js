@@ -28,7 +28,8 @@
     let timer = 0, busy = null, more = false, fails = 0, lastKey = null, lastHTML = null, note = '', member = null, friend = '', pals = null, dead = false, opening = false;
     const last = G.rounds || 0;
     T.esc = esc; T.list = list; T.now = () => Date.now() + T.skew;
-    T.bar = who => `<div class="bar"><button type="button" class="exit" data-do="exit">${X}Exit</button><div class="who">${who || ''}</div></div>`;
+    T.bar = who => `<div class="bar"><button type="button" class="exit" data-do="exit">${X}Exit</button>${T.step === 'play' || T.step === 'solo' ? '<button type="button" class="htp" data-do="how">How to play</button>' : ''}<div class="who">${who || ''}</div></div>`;
+    const eg = () => G.eg ? `<div class="eg"><h2>For example</h2><ul>${G.eg.map(x => `<li>${x}</li>`).join('')}</ul></div>` : '';
     const save = () => dead || put(SAVE, T.step === 'name' || T.step === 'gone' ? null : { mode: T.mode, step: T.step, code: T.code, key: T.key, me: T.me, at: T.at, q: T.q, held: T.held, g: T.st.g, names: T.names, when: T.when, one: T.mode === 'one' ? { seats: T.seats, open: T.open, moves: T.moves, st: T.st } : null });
     T.save = save;
     T.seat = s => T.seats.find(x => x.s === s);
@@ -123,7 +124,7 @@
       return `<svg class="q" role="img" aria-label="QR code to join this table" viewBox="-3 -3 ${n + 6} ${n + 6}" shape-rendering="crispEdges"><path fill="#1b1210" d="${d}"/></svg>`;
     }
     const tabs = () => `<div class="tabs"><button type="button" aria-pressed="${T.mode === 'many'}" data-do="many">A phone each</button><button type="button" aria-pressed="${T.mode === 'one'}" data-do="one">Pass this one</button></div>`;
-    const head = (t, how) => T.bar(`<span style="color:#efba52">${esc(G.film)}, ${esc(G.title)}</span>`) + `<div class="lob"><h1 data-head tabindex="-1">${t}</h1>` + (how ? `<p class="how">${how}</p>` : '');
+    const head = (t, how) => T.bar(`<span style="color:#efba52">${esc(G.film)}, ${esc(G.title)}</span>`) + `<div class="lob"><h1 data-head tabindex="-1">${t}</h1>` + (how ? `<p class="how">${how}</p>${T.code ? '' : eg()}` : '');
     const myName = () => T.typed != null ? T.typed : (member && member.name) || get('rd-table-name') || '';
     function lobby() {
       if (T.step === 'gone') return { key: 'gone', html: head('Table closed') + `<p class="how">Tables clear after twelve hours. Pull up a new one.</p><div class="foot"><button type="button" class="go" data-do="reset">New table</button></div></div>` };
@@ -137,7 +138,7 @@
       }
       if (T.step === 'name') return { key: 'name', html: head('Get everyone in', G.how) + tabs() + `<form class="slip" data-form="make"><label for="nm">Your name</label><input id="nm" maxlength="18" autocomplete="nickname" enterkeyhint="go" value="${esc(myName())}" placeholder="What the table calls you"><p class="err" role="alert" data-l="err"></p></form><div class="foot"><button type="button" class="go" data-do="make">Open a table</button><button type="button" class="u" data-do="havecode">Got a code?</button>${extra()}</div></div>`, live: { err: note } };
       const host = T.here()[0] || {}, mine = host.s === T.me || (T.seat(host.s) && !host.on), n = T.here().length, min = G.min || 2;
-      return { key: 'lobby', html: head('Get everyone in', G.how) + `<div class="slip qr">${qr(url())}<div><p>Point a camera at this, or type</p><div class="code" aria-label="${T.code.split('').join(' ')}">${T.code}</div><p style="font-weight:500;font-size:16px;overflow-wrap:anywhere">at ${location.host}/join<br>No sign up.</p></div></div><button type="button" class="pill" data-do="text">Text ${friend ? esc(friend) : 'them'} the link</button><div data-l="pals"></div><p class="how" style="padding:8px 0 0;overflow-wrap:anywhere" data-note></p><div class="seats"><h2 data-l="n"></h2><ul data-l="who"></ul></div><div class="foot"><button type="button" class="go" data-do="start" data-l="go"></button></div></div>`,
+      return { key: 'lobby', html: head('Get everyone in', G.how) + `<div class="slip qr">${qr(url())}<div><p>Point a camera at this, or type</p><div class="code" aria-label="${T.code.split('').join(' ')}">${T.code}</div><p style="font-weight:500;font-size:16px;overflow-wrap:anywhere">at ${location.host}/join<br>No sign up.</p></div></div><button type="button" class="pill" data-do="text">Text ${friend ? esc(friend) : 'them'} the link</button><div data-l="pals"></div><p class="how" style="padding:8px 0 0;overflow-wrap:anywhere" data-note></p><div class="seats"><h2 data-l="n"></h2><ul data-l="who"></ul></div>${eg()}<div class="foot"><button type="button" class="go" data-do="start" data-l="go"></button></div></div>`,
         live: { pals: !member ? '' : !pals ? '<button type="button" class="pill" data-do="pals">Ask a member friend</button>' : typeof pals === 'string' ? `<p class="how" style="padding:12px 0 0">${esc(pals)}</p>` : pals.map((x, i) => `<button type="button" class="pill" data-do="ask:${i}">Send it to ${esc(x)}</button>`).join(''), n: 'At the table: ' + n, who: T.here().map(x => `<li>${esc(x.n)}<span>${x === host ? 'Host' : x.m ? 'Member' : 'Guest'}${x.s === T.me ? ', you' : ''}${x.on ? '' : ', signal gone'}</span></li>`).join(''), go: n < min ? 'Waiting for ' + (min - n === 1 ? 'one more' : min - n + ' more') : mine ? 'Start with ' + n : 'Waiting for ' + esc(host.n) + ' to start' }, off: { go: n < min || !mine } };
     }
     const extra = () => G.extra ? G.extra(T) : '';
@@ -193,6 +194,7 @@
       next: () => T.next(),
       reset() { put(SAVE, null); location.replace(location.pathname) },
       exit() { if (T.step === 'play' && !T.done() || T.step === 'solo' && !G.soloDone(T)) { const d = $('#leave'); $('p', d).textContent = T.mode === 'many' ? 'The others can carry on without you.' : 'This game will be cleared.'; d.showModal() } else leave() },
+      how() { $('#htp').showModal() }, shut() { $('#htp').close() },
       stay() { $('#leave').close() }, leave
     };
     function leave() {
@@ -210,7 +212,7 @@
     addEventListener('pageshow', e => { if (e.persisted && dead) location.reload() });
 
     /* ---------- open ---------- */
-    document.body.insertAdjacentHTML('beforeend', `<div id="sig" role="status" hidden></div><dialog id="leave" aria-labelledby="lvh"><h2 id="lvh">Leave the game?</h2><p></p><button type="button" class="main" data-do="stay">Keep playing</button><button type="button" data-do="leave">Leave</button></dialog>`);
+    document.body.insertAdjacentHTML('beforeend', `<div id="sig" role="status" hidden></div><dialog id="leave" aria-labelledby="lvh"><h2 id="lvh">Leave the game?</h2><p></p><button type="button" class="main" data-do="stay">Keep playing</button><button type="button" data-do="leave">Leave</button></dialog><dialog id="htp" aria-labelledby="hth"><h2 id="hth">${esc(G.title)}</h2><p>${G.how}</p>${eg()}<button type="button" class="main" data-do="shut">Got it</button></dialog>`);
     const p = new URLSearchParams(location.search), t = (p.get('t') || '').toUpperCase(), was = get(SAVE);
     const f = get('espFriend', sessionStorage); if (f) { put('espFriend', null, sessionStorage); if (Date.now() - f.at < 60000) friend = String(f.name || '').slice(0, 32) }
     if (was && Date.now() - was.when < 432e5 && (!t || t === was.code) && (was.step === 'lobby' || was.step === 'play')) {
