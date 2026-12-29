@@ -185,14 +185,9 @@ h1,h2,h3,.line span,.option span,.resume strong{overflow-wrap:anywhere}
 
 
 nav{gap:3px}nav button{font-size:clamp(11px,3.2vw,16px);letter-spacing:.6px;white-space:nowrap}
-.stageRD{text-align:center}
-.stageRD h1{font-size:clamp(26px,8.7vw,46px);margin:8px 0 12px}
-#disc{display:block;width:min(96vw,53svh,510px);position:relative;left:50%;transform:translateX(-50%);filter:drop-shadow(0 10px 13px #0009);touch-action:manipulation}
-#disc svg{width:100%;height:auto;font-family:Anton}
-#outcome p{font-size:15px;color:#efdecd;margin:16px 0 3px}
-#outcome .resume{text-align:left}
-#outcome img{width:38px;border-radius:2px}
-.stageRD .sub{text-decoration:underline;text-underline-offset:4px}
+#frame:has(#originalWheel) main{padding:0;margin:0;animation:none}
+#frame:has(#originalWheel) footer{display:none}
+#originalWheel{display:block;width:100%;height:calc(100dvh - 101px);border:0;background:#10090b}
 </style>
 <div id=frame><header><div class=row><button class=logo aria-label="Reel Dinner home" onclick="go('wheel')"><img alt="" src="assets/app/reel-dinner-logo.webp"><svg viewBox="0 0 202 37" aria-hidden="true"><g transform="translate(7 1) skewX(-11)" fill-rule="evenodd"><g fill="#fff0ce"><path transform="translate(0 0)" d="M0 0H11Q19 0 19 8V11Q19 16 15 17L20 29H12L8 18H7V29H0ZM7 6V13H10Q12 13 12 10V9Q12 6 10 6Z"/><path transform="translate(22 0)" d="M0 0H16V6H7V11H14L13 17H7V23H16V29H0Z"/><path transform="translate(40 0)" d="M0 0H16V6H7V11H14L13 17H7V23H16V29H0Z"/><path transform="translate(58 0)" d="M0 0H7V23H15L14 29H0Z"/><path transform="translate(81 0)" d="M0 0H10Q19 0 19 9V20Q19 29 10 29H0ZM7 6V23H9Q12 23 12 19V10Q12 6 9 6Z"/><path transform="translate(102 0)" d="M0 0H7V29H0Z"/><path transform="translate(111 0)" d="M0 0H7L13 15V0H19V29H12L6 14V29H0Z"/><path transform="translate(132 0)" d="M0 0H7L13 15V0H19V29H12L6 14V29H0Z"/><path transform="translate(153 0)" d="M0 0H16V6H7V11H14L13 17H7V23H16V29H0Z"/><path transform="translate(171 0)" d="M0 0H11Q19 0 19 8V11Q19 16 15 17L20 29H12L8 18H7V29H0ZM7 6V13H10Q12 13 12 10V9Q12 6 10 6Z"/></g><path fill="#ef4937" d="M0 32H68L62 35H0ZM77 32H190V35H71Z"/></g></svg></button><div class=controls><button id=search aria-label="Search films" onclick="go('search')"></button><button id=member class=person aria-label="My account" onclick="go('night')"></button></div></div><nav></nav></header><main></main><footer><a href="/">Classic view</a> · Beta · Saved on this device</footer></div><dialog id=appLayer><div class=row><button onclick="this.closest('dialog').close()">‹ Back</button><b id=label></b><button id=take hidden></button></div></dialog><div id=flash role=status></div><script src="films.js"></script><script src="tmdb-posters.js"></script><script src="ratings.js"></script><script src="account.js"></script><script>
 const $=s=>document.querySelector(s),main=$("main");
@@ -320,46 +315,26 @@ function nativeMode(k){
  action.textContent='Plan dinner'
  frame.src='/?play=marquee';layer.append(frame);layer.showModal()
 }
-let reel=[],win=-1
-function shuffleReel(){
- const pool=films.map((_,i)=>i)
- reel=Array.from({length:12},()=>pool.splice(Math.floor(Math.random()*pool.length),1)[0])
-}
 function wheelPage(){
- if(!reel.length)shuffleReel()
- const choice=films[win]
- const labels=reel.map((n,i)=>{
- const words=films[n].title.toUpperCase().split(' '),lines=['']
- for(let word of words){let j=lines.length-1;if(lines[j].length+word.length>12&&lines[j]&&j<2)lines.push(word);else lines[j]+=(lines[j]?' ':'')+word}
- return `<g transform="rotate(${i*30})"><path d="M0 0L-45.29 -169.04A175 175 0 0 1 45.29 -169.04Z" fill="url(#${i%2?'wine':'ink'})" stroke="#bf9057" stroke-width=".85"/>
- <g transform="translate(0 -120) rotate(${i>6?90:-90})">${lines.map((l,j)=>`<text text-anchor="middle" y="${5+15*(j-(lines.length-1)/2)}" font-size="${Math.min(14,145/l.length)}" fill="#ffe8bc">${escapeText(l)}</text>`).join('')}</g></g>`
- }).join('')
- main.innerHTML=`<section class=stageRD><div class="caps gold">✦ &nbsp; Reel Dinner &nbsp; ✦</div>
- <h1>What’s playing tonight?</h1>
- <button id=disc onclick="roll()" aria-label="Spin the wheel"><svg viewBox="-205 -216 410 420" aria-hidden="true">
- <defs><linearGradient id="brass" x2=".8" y2="1"><stop stop-color="#8c4c20"/><stop offset=".27" stop-color="#ffe6a1"/><stop offset=".52" stop-color="#94532b"/><stop offset=".8" stop-color="#ffd991"/><stop offset="1" stop-color="#703d23"/></linearGradient>
- ${[['wine','#50141e','#a52a27'],['ink','#170e13','#382025'],['hub','#df4031','#851317']].map(([id,a,b])=>`<radialGradient id="${id}" gradientUnits="userSpaceOnUse" r="${id==='hub'?51:175}"><stop stop-color="${a}"/><stop offset="1" stop-color="${b}"/></radialGradient>`).join('')}</defs>
- <circle r="197" fill="#251218" stroke="url(#brass)" stroke-width="6"/>
- ${Array.from({length:48},(_,i)=>`<circle transform="rotate(${i*7.5})" cy="-186" r="${i%4?2:3.6}" fill="${i%4?'#c08950':'#ffe8a2'}"/>`).join('')}
- <circle r="176" fill="none" stroke="url(#brass)" stroke-width="4"/>
- <g id=rotor style="transform:rotate(${choice?-30*reel.indexOf(win):0}deg)">${labels}</g>
- <circle r="57" fill="#230e13" stroke="url(#brass)" stroke-width="3"/><circle r="51" fill="url(#hub)" stroke="url(#brass)" stroke-width="3"/>
- <text text-anchor="middle" fill="#fff1d0" font-size="34" letter-spacing="1" y="14">SPIN</text>
- <path d="M-14 -209H14L0 -174Z" fill="#ef4532" stroke="#ffe4a3" stroke-width="3"/></svg></button>
- <div id=outcome aria-live=polite>${choice?`<button class=resume onclick="pick(${win})">${picture(choice)}<span><strong>${escapeText(choice.title)}</strong><small>See the menu · ${choice.year}</small></span>${ic('next')}</button>`:'<p>Tap the wheel to pick a film and its menu.</p>'}</div>
- <button class=sub onclick="win=-1;shuffleReel();wheelPage()">Shuffle films</button></section>`
- if(saved()?.menu)main.innerHTML+=back
+ main.innerHTML='<iframe id="originalWheel" title="Reel Dinner spinner" allow="web-share; clipboard-write" style="visibility:hidden"></iframe>'
+ const frame=$('#originalWheel')
+ frame.style.height='calc(100dvh - '+Math.ceil($('header').getBoundingClientRect().height)+'px)'
+ frame.onload=()=>{
+ frame.onload=null
+ try{
+ const w=frame.contentWindow,d=w.document
+ const style=d.createElement('style')
+ style.textContent='.wrap>#cine,.wrap>header.top{display:none!important}.wrap{padding-top:0!important}html{scroll-behavior:auto!important}'
+ d.head.append(style)
+ w.goView('wheel',true)
+ d.getElementById('modeSpin').click()
+ w.scrollTo(0,0)
+ w.dispatchEvent(new w.Event('resize'))
+ frame.style.visibility='visible'
+ }catch{main.innerHTML='<a class="btn" href="/?play=marquee">Open the original spinner</a>'}
+ }
+ frame.src='/?play=marquee'
 }
-async function roll(){
- const disc=$('#disc'),rotor=$('#rotor')
- if(disc.disabled)return
- disc.disabled=true
- const n=Math.floor(Math.random()*12),angle=1440-n*30
- await rotor.animate([{transform:rotor.style.transform},{transform:'rotate('+angle+'deg)'}],{duration:matchMedia('(prefers-reduced-motion: reduce)').matches?0:3600,easing:'cubic-bezier(.12,.58,.12,1)'}).finished.catch(()=>{})
- if(!disc.isConnected)return
- win=reel[n];wheelPage();$('#outcome button').focus({preventScroll:true});$('#outcome').scrollIntoView({block:'nearest'})
-}
-
 function render(){
 const f=films[idx],title=f.title,other=saved()
  $('#frame').style.setProperty('--tint',f.tint)
