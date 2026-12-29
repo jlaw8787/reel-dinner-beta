@@ -183,22 +183,22 @@ h1,h2,h3,.line span,.option span,.resume strong{overflow-wrap:anywhere}
 .paper .line{scroll-margin-top:160px}
 @media(min-width:520px){.browse{grid-template-columns:repeat(3,1fr)}.hero{height:365px}}
 
-#launch,.controls #quick{background:linear-gradient(104deg,#f2af3e,#ffe197 55%,#f7bb4c);color:#301315;font-family:Anton;text-transform:uppercase}
-#launch{display:flex;align-items:center;gap:14px;text-align:left;width:100%;padding:6px 16px 6px 9px;margin:0 0 20px;border-radius:9px;box-shadow:inset 0 0 0 1px #ffeaac,inset 0 0 0 4px #ecaa4422,0 5px 20px #0004;font-size:clamp(21px,6vw,28px);letter-spacing:1px;line-height:1.2}
-#launch svg:first-child{width:clamp(56px,16vw,74px);height:auto;flex:none}
-#launch small{display:block;font:600 13px DM;text-transform:none;letter-spacing:0;margin-top:3px}
-#launch svg:last-child{margin-left:auto}
-.controls #quick{display:flex;align-items:center;justify-content:center;gap:4px;font-size:14px;letter-spacing:.7px;width:72px;border-radius:22px}
-.controls #quick[hidden]{display:none}
-header:has(#quick:not([hidden])) .logo svg{width:clamp(94px,29vw,155px)}
-@media(max-width:374px){header:has(#quick:not([hidden])) .logo img{display:none}.controls{gap:0}#launch{gap:8px;padding-right:9px}#launch small{font-size:12px}}
-@media(prefers-reduced-motion:no-preference){#launch svg g{transform-origin:50px 52px;animation:turn .85s ease-out}@keyframes turn{from{transform:rotate(-135deg)}}}
+
+nav{gap:3px}nav button{font-size:clamp(11px,3.2vw,16px);letter-spacing:.6px;white-space:nowrap}
+.stageRD{text-align:center}
+.stageRD h1{font-size:clamp(26px,8.7vw,46px);margin:8px 0 12px}
+#disc{display:block;width:min(96vw,53svh,510px);position:relative;left:50%;transform:translateX(-50%);filter:drop-shadow(0 10px 13px #0009);touch-action:manipulation}
+#disc svg{width:100%;height:auto;font-family:Anton}
+#outcome p{font-size:15px;color:#efdecd;margin:16px 0 3px}
+#outcome .resume{text-align:left}
+#outcome img{width:38px;border-radius:2px}
+.stageRD .sub{text-decoration:underline;text-underline-offset:4px}
 </style>
-<div id=frame><header><div class=row><button class=logo aria-label="Reel Dinner home" onclick="go('home')"><img alt="" src="assets/app/reel-dinner-logo.webp"><svg viewBox="0 0 202 37" aria-hidden="true"><g transform="translate(7 1) skewX(-11)" fill-rule="evenodd"><g fill="#fff0ce"><path transform="translate(0 0)" d="M0 0H11Q19 0 19 8V11Q19 16 15 17L20 29H12L8 18H7V29H0ZM7 6V13H10Q12 13 12 10V9Q12 6 10 6Z"/><path transform="translate(22 0)" d="M0 0H16V6H7V11H14L13 17H7V23H16V29H0Z"/><path transform="translate(40 0)" d="M0 0H16V6H7V11H14L13 17H7V23H16V29H0Z"/><path transform="translate(58 0)" d="M0 0H7V23H15L14 29H0Z"/><path transform="translate(81 0)" d="M0 0H10Q19 0 19 9V20Q19 29 10 29H0ZM7 6V23H9Q12 23 12 19V10Q12 6 9 6Z"/><path transform="translate(102 0)" d="M0 0H7V29H0Z"/><path transform="translate(111 0)" d="M0 0H7L13 15V0H19V29H12L6 14V29H0Z"/><path transform="translate(132 0)" d="M0 0H7L13 15V0H19V29H12L6 14V29H0Z"/><path transform="translate(153 0)" d="M0 0H16V6H7V11H14L13 17H7V23H16V29H0Z"/><path transform="translate(171 0)" d="M0 0H11Q19 0 19 8V11Q19 16 15 17L20 29H12L8 18H7V29H0ZM7 6V13H10Q12 13 12 10V9Q12 6 10 6Z"/></g><path fill="#ef4937" d="M0 32H68L62 35H0ZM77 32H190V35H71Z"/></g></svg></button><div class=controls><button id=quick hidden onclick="spin()" aria-label="Spin the wheel"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="52" r="46" fill="#331316" stroke="#fff0bb" stroke-width="2"/><g><path transform="rotate(0 50 52)" d="M50 52L40.2 15.3A38 38 0 0 1 59.8 15.3Z" fill="#ed4736"/><circle transform="rotate(0 50 52)" cx="50" cy="10" r="1.6" fill="#ffeaaa"/><path transform="rotate(30 50 52)" d="M50 52L40.2 15.3A38 38 0 0 1 59.8 15.3Z" fill="#fff0bd"/><circle transform="rotate(30 50 52)" cx="50" cy="10" r="1.6" fill="#ffeaaa"/><path transform="rotate(60 50 52)" d="M50 52L40.2 15.3A38 38 0 0 1 59.8 15.3Z" fill="#351721"/><circle transform="rotate(60 50 52)" cx="50" cy="10" r="1.6" fill="#ffeaaa"/><path transform="rotate(90 50 52)" d="M50 52L40.2 15.3A38 38 0 0 1 59.8 15.3Z" fill="#f7b744"/><circle transform="rotate(90 50 52)" cx="50" cy="10" r="1.6" fill="#ffeaaa"/><path transform="rotate(120 50 52)" d="M50 52L40.2 15.3A38 38 0 0 1 59.8 15.3Z" fill="#ed4736"/><circle transform="rotate(120 50 52)" cx="50" cy="10" r="1.6" fill="#ffeaaa"/><path transform="rotate(150 50 52)" d="M50 52L40.2 15.3A38 38 0 0 1 59.8 15.3Z" fill="#fff0bd"/><circle transform="rotate(150 50 52)" cx="50" cy="10" r="1.6" fill="#ffeaaa"/><path transform="rotate(180 50 52)" d="M50 52L40.2 15.3A38 38 0 0 1 59.8 15.3Z" fill="#351721"/><circle transform="rotate(180 50 52)" cx="50" cy="10" r="1.6" fill="#ffeaaa"/><path transform="rotate(210 50 52)" d="M50 52L40.2 15.3A38 38 0 0 1 59.8 15.3Z" fill="#f7b744"/><circle transform="rotate(210 50 52)" cx="50" cy="10" r="1.6" fill="#ffeaaa"/><path transform="rotate(240 50 52)" d="M50 52L40.2 15.3A38 38 0 0 1 59.8 15.3Z" fill="#ed4736"/><circle transform="rotate(240 50 52)" cx="50" cy="10" r="1.6" fill="#ffeaaa"/><path transform="rotate(270 50 52)" d="M50 52L40.2 15.3A38 38 0 0 1 59.8 15.3Z" fill="#fff0bd"/><circle transform="rotate(270 50 52)" cx="50" cy="10" r="1.6" fill="#ffeaaa"/><path transform="rotate(300 50 52)" d="M50 52L40.2 15.3A38 38 0 0 1 59.8 15.3Z" fill="#351721"/><circle transform="rotate(300 50 52)" cx="50" cy="10" r="1.6" fill="#ffeaaa"/><path transform="rotate(330 50 52)" d="M50 52L40.2 15.3A38 38 0 0 1 59.8 15.3Z" fill="#f7b744"/><circle transform="rotate(330 50 52)" cx="50" cy="10" r="1.6" fill="#ffeaaa"/></g><circle cx="50" cy="52" r="10" fill="#ffcf67" stroke="#331316" stroke-width="4"/><path d="M40 2H60L50 25Z" fill="#da3424" stroke="#331316" stroke-width="3"/></svg>Spin</button><button id=search aria-label="Search films" onclick="go('search')"></button><button id=member class=person aria-label="My account" onclick="go('night')"></button></div></div><nav></nav></header><main></main><footer><a href="/">Classic view</a> · Beta · Saved on this device</footer></div><dialog id=appLayer><div class=row><button onclick="this.closest('dialog').close()">‹ Back</button><b id=label></b><button id=take hidden></button></div></dialog><div id=flash role=status></div><script src="films.js"></script><script src="tmdb-posters.js"></script><script src="ratings.js"></script><script src="account.js"></script><script>
+<div id=frame><header><div class=row><button class=logo aria-label="Reel Dinner home" onclick="go('wheel')"><img alt="" src="assets/app/reel-dinner-logo.webp"><svg viewBox="0 0 202 37" aria-hidden="true"><g transform="translate(7 1) skewX(-11)" fill-rule="evenodd"><g fill="#fff0ce"><path transform="translate(0 0)" d="M0 0H11Q19 0 19 8V11Q19 16 15 17L20 29H12L8 18H7V29H0ZM7 6V13H10Q12 13 12 10V9Q12 6 10 6Z"/><path transform="translate(22 0)" d="M0 0H16V6H7V11H14L13 17H7V23H16V29H0Z"/><path transform="translate(40 0)" d="M0 0H16V6H7V11H14L13 17H7V23H16V29H0Z"/><path transform="translate(58 0)" d="M0 0H7V23H15L14 29H0Z"/><path transform="translate(81 0)" d="M0 0H10Q19 0 19 9V20Q19 29 10 29H0ZM7 6V23H9Q12 23 12 19V10Q12 6 9 6Z"/><path transform="translate(102 0)" d="M0 0H7V29H0Z"/><path transform="translate(111 0)" d="M0 0H7L13 15V0H19V29H12L6 14V29H0Z"/><path transform="translate(132 0)" d="M0 0H7L13 15V0H19V29H12L6 14V29H0Z"/><path transform="translate(153 0)" d="M0 0H16V6H7V11H14L13 17H7V23H16V29H0Z"/><path transform="translate(171 0)" d="M0 0H11Q19 0 19 8V11Q19 16 15 17L20 29H12L8 18H7V29H0ZM7 6V13H10Q12 13 12 10V9Q12 6 10 6Z"/></g><path fill="#ef4937" d="M0 32H68L62 35H0ZM77 32H190V35H71Z"/></g></svg></button><div class=controls><button id=search aria-label="Search films" onclick="go('search')"></button><button id=member class=person aria-label="My account" onclick="go('night')"></button></div></div><nav></nav></header><main></main><footer><a href="/">Classic view</a> · Beta · Saved on this device</footer></div><dialog id=appLayer><div class=row><button onclick="this.closest('dialog').close()">‹ Back</button><b id=label></b><button id=take hidden></button></div></dialog><div id=flash role=status></div><script src="films.js"></script><script src="tmdb-posters.js"></script><script src="ratings.js"></script><script src="account.js"></script><script>
 const $=s=>document.querySelector(s),main=$("main");
 const paths={search:'M17 10a7 7 0 1 1-14 0a7 7 0 1 1 14 0M15 15l6 6',member:'M2 4H26V20H2ZM6 11a3 3 0 1 0 6 0a3 3 0 1 0-6 0M5 17q4-5 8 0M16 10h6M16 14h4',spin:'M22 12a10 10 0 1 0-20 0a10 10 0 1 0 20 0M12 2v10l7 7M12 12L5 5',bag:'M3 7h18l-1 15H4ZM8 9V6a4 4 0 1 1 8 0v3',prep:'M6 14C-1 12 3 3 8 6Q12 -1 16 6C21 3 25 12 18 14V21H6ZM6 17H18',game:'M8 6H16Q20 6 21 12L22 17Q22 22 16 16H8Q2 22 2 17L3 12Q4 6 8 6ZM6 11H10M8 9V13M15 12H15.5M18 10H18.5',ticket:'M2 5H22V10Q18 12 22 14V19H2V14Q6 12 2 10ZM15 6V9M15 12V13M15 16V18',next:'M9 5L16 12L9 19',back:'M15 5L8 12L15 19',menu:'M3 3l9 2 9-2v17l-9 2-9-2ZM12 5v17'}
 const ic=k=>'<svg viewBox="0 0 '+(k==='member'?28:24)+' 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="'+paths[k]+'"/></svg>'
-const tabs={home:'Box Office',game:'Play',snacks:'Candy Bar',catalog:'Galaxy Video'}
+const tabs={wheel:'Spin',home:'Box Office',game:'Play',snacks:'Candy Bar',catalog:'Galaxy Video'}
 const back='<button class=back onclick="go(\'night\')">'+ic('back')+' My Night</button>'
 const entry=(i,title,desc,k)=>`<button class=entry onclick="go('${k}')">${ic(i)}<span><strong>${title}</strong><small>${desc}</small></span></button>`
 const escapeText=t=>t.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
@@ -219,7 +219,7 @@ const films=FILMS.map((x,i)=>{
 let user='guest'
 try{const m=JSON.parse(localStorage.getItem('mns-member'));if(window.RDAuth?.signedIn()&&m?.no)user=String(m.no)}catch{}
 const storeKey='rd-marquee-1-'+user+(kids?'-kids':'')
-let app={night:null,plans:{},selected:{}},idx=0,view='home',plan=false,state,spinning=false,sequence=0,stack=[],timer,category='',searchText='',catLimit=18,stored=true
+let app={night:null,plans:{},selected:{}},idx=0,view='wheel',plan=false,state,spinning=false,sequence=0,stack=[],timer,category='',searchText='',catLimit=18,stored=true
 try{const r=JSON.parse(localStorage.getItem(storeKey));if(r?.plans&&r.selected)app=r}catch{}
 const savedIndex=()=>films.findIndex(f=>f.key===app.night)
 const saved=()=>films[savedIndex()]
@@ -249,7 +249,7 @@ async function go(k,i=idx,replace=false){
  if(['night','prep','shop','snacks'].includes(k))i=savedIndex()>=0?savedIndex():idx
  if(k==='home'&&i>=5)i=0
  const seq=++sequence
- if(!['search','catalog','home','game'].includes(k)&&!(k==='night'&&!saved())){
+ if(!['search','catalog','home','game','wheel'].includes(k)&&!(k==='night'&&!saved())){
   const wait=setTimeout(()=>notify('Opening '+films[i].title+'…'),350)
   try{await load(films[i])}catch{if(seq===sequence){idx=i;notify('Opening the original menu instead.');nativeMode('full')}return}
   finally{clearTimeout(wait);if(seq===sequence)$('#flash').textContent=''}
@@ -320,11 +320,51 @@ function nativeMode(k){
  action.textContent='Plan dinner'
  frame.src='/?play=marquee';layer.append(frame);layer.showModal()
 }
+let reel=[],win=-1
+function shuffleReel(){
+ const pool=films.map((_,i)=>i)
+ reel=Array.from({length:12},()=>pool.splice(Math.floor(Math.random()*pool.length),1)[0])
+}
+function wheelPage(){
+ if(!reel.length)shuffleReel()
+ const choice=films[win]
+ const labels=reel.map((n,i)=>{
+ const words=films[n].title.toUpperCase().split(' '),lines=['']
+ for(let word of words){let j=lines.length-1;if(lines[j].length+word.length>12&&lines[j]&&j<2)lines.push(word);else lines[j]+=(lines[j]?' ':'')+word}
+ return `<g transform="rotate(${i*30})"><path d="M0 0L-45.29 -169.04A175 175 0 0 1 45.29 -169.04Z" fill="url(#${i%2?'wine':'ink'})" stroke="#bf9057" stroke-width=".85"/>
+ <g transform="translate(0 -120) rotate(${i>6?90:-90})">${lines.map((l,j)=>`<text text-anchor="middle" y="${5+15*(j-(lines.length-1)/2)}" font-size="${Math.min(14,145/l.length)}" fill="#ffe8bc">${escapeText(l)}</text>`).join('')}</g></g>`
+ }).join('')
+ main.innerHTML=`<section class=stageRD><div class="caps gold">✦ &nbsp; Reel Dinner &nbsp; ✦</div>
+ <h1>What’s playing tonight?</h1>
+ <button id=disc onclick="roll()" aria-label="Spin the wheel"><svg viewBox="-205 -216 410 420" aria-hidden="true">
+ <defs><linearGradient id="brass" x2=".8" y2="1"><stop stop-color="#8c4c20"/><stop offset=".27" stop-color="#ffe6a1"/><stop offset=".52" stop-color="#94532b"/><stop offset=".8" stop-color="#ffd991"/><stop offset="1" stop-color="#703d23"/></linearGradient>
+ ${[['wine','#50141e','#a52a27'],['ink','#170e13','#382025'],['hub','#df4031','#851317']].map(([id,a,b])=>`<radialGradient id="${id}" gradientUnits="userSpaceOnUse" r="${id==='hub'?51:175}"><stop stop-color="${a}"/><stop offset="1" stop-color="${b}"/></radialGradient>`).join('')}</defs>
+ <circle r="197" fill="#251218" stroke="url(#brass)" stroke-width="6"/>
+ ${Array.from({length:48},(_,i)=>`<circle transform="rotate(${i*7.5})" cy="-186" r="${i%4?2:3.6}" fill="${i%4?'#c08950':'#ffe8a2'}"/>`).join('')}
+ <circle r="176" fill="none" stroke="url(#brass)" stroke-width="4"/>
+ <g id=rotor style="transform:rotate(${choice?-30*reel.indexOf(win):0}deg)">${labels}</g>
+ <circle r="57" fill="#230e13" stroke="url(#brass)" stroke-width="3"/><circle r="51" fill="url(#hub)" stroke="url(#brass)" stroke-width="3"/>
+ <text text-anchor="middle" fill="#fff1d0" font-size="34" letter-spacing="1" y="14">SPIN</text>
+ <path d="M-14 -209H14L0 -174Z" fill="#ef4532" stroke="#ffe4a3" stroke-width="3"/></svg></button>
+ <div id=outcome aria-live=polite>${choice?`<button class=resume onclick="pick(${win})">${picture(choice)}<span><strong>${escapeText(choice.title)}</strong><small>See the menu · ${choice.year}</small></span>${ic('next')}</button>`:'<p>Tap the wheel to pick a film and its menu.</p>'}</div>
+ <button class=sub onclick="win=-1;shuffleReel();wheelPage()">Shuffle films</button></section>`
+ if(saved()?.menu)main.innerHTML+=back
+}
+async function roll(){
+ const disc=$('#disc'),rotor=$('#rotor')
+ if(disc.disabled)return
+ disc.disabled=true
+ const n=Math.floor(Math.random()*12),angle=1440-n*30
+ await rotor.animate([{transform:rotor.style.transform},{transform:'rotate('+angle+'deg)'}],{duration:matchMedia('(prefers-reduced-motion: reduce)').matches?0:3600,easing:'cubic-bezier(.12,.58,.12,1)'}).finished.catch(()=>{})
+ if(!disc.isConnected)return
+ win=reel[n];wheelPage();$('#outcome button').focus({preventScroll:true});$('#outcome').scrollIntoView({block:'nearest'})
+}
+
 function render(){
 const f=films[idx],title=f.title,other=saved()
  $('#frame').style.setProperty('--tint',f.tint)
- $('#quick').hidden=view==='home'&&scrollY<150
  $('nav').innerHTML=Object.entries(tabs).map(([k,n])=>`<button class="${view===k?'active':''}" onclick="go('${k}')">${n}</button>`).join('')
+ if(view==='wheel')return wheelPage()
  const head='<div class=cardhead>'+picture(f)+'<div><div class="caps gold">Your feature · '+f.year+'</div><h2>'+title+'</h2></div></div>'
 
 const account=entry('member','Membership & friends','Open your account','account')
@@ -342,7 +382,7 @@ const {base:od,p:op}=dataFor(other)
  resumeText=[remaining?remaining+' to buy':'Shopping done',pending<0?'Prep done':'Step '+(pending+1)+' of '+od.steps.length].join('  ·  ')
 }
  if(view==='home'){
- main.innerHTML=`<button id=launch onclick="spin()"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="52" r="46" fill="#331316" stroke="#fff0bb" stroke-width="2"/><g><path transform="rotate(0 50 52)" d="M50 52L40.2 15.3A38 38 0 0 1 59.8 15.3Z" fill="#ed4736"/><circle transform="rotate(0 50 52)" cx="50" cy="10" r="1.6" fill="#ffeaaa"/><path transform="rotate(30 50 52)" d="M50 52L40.2 15.3A38 38 0 0 1 59.8 15.3Z" fill="#fff0bd"/><circle transform="rotate(30 50 52)" cx="50" cy="10" r="1.6" fill="#ffeaaa"/><path transform="rotate(60 50 52)" d="M50 52L40.2 15.3A38 38 0 0 1 59.8 15.3Z" fill="#351721"/><circle transform="rotate(60 50 52)" cx="50" cy="10" r="1.6" fill="#ffeaaa"/><path transform="rotate(90 50 52)" d="M50 52L40.2 15.3A38 38 0 0 1 59.8 15.3Z" fill="#f7b744"/><circle transform="rotate(90 50 52)" cx="50" cy="10" r="1.6" fill="#ffeaaa"/><path transform="rotate(120 50 52)" d="M50 52L40.2 15.3A38 38 0 0 1 59.8 15.3Z" fill="#ed4736"/><circle transform="rotate(120 50 52)" cx="50" cy="10" r="1.6" fill="#ffeaaa"/><path transform="rotate(150 50 52)" d="M50 52L40.2 15.3A38 38 0 0 1 59.8 15.3Z" fill="#fff0bd"/><circle transform="rotate(150 50 52)" cx="50" cy="10" r="1.6" fill="#ffeaaa"/><path transform="rotate(180 50 52)" d="M50 52L40.2 15.3A38 38 0 0 1 59.8 15.3Z" fill="#351721"/><circle transform="rotate(180 50 52)" cx="50" cy="10" r="1.6" fill="#ffeaaa"/><path transform="rotate(210 50 52)" d="M50 52L40.2 15.3A38 38 0 0 1 59.8 15.3Z" fill="#f7b744"/><circle transform="rotate(210 50 52)" cx="50" cy="10" r="1.6" fill="#ffeaaa"/><path transform="rotate(240 50 52)" d="M50 52L40.2 15.3A38 38 0 0 1 59.8 15.3Z" fill="#ed4736"/><circle transform="rotate(240 50 52)" cx="50" cy="10" r="1.6" fill="#ffeaaa"/><path transform="rotate(270 50 52)" d="M50 52L40.2 15.3A38 38 0 0 1 59.8 15.3Z" fill="#fff0bd"/><circle transform="rotate(270 50 52)" cx="50" cy="10" r="1.6" fill="#ffeaaa"/><path transform="rotate(300 50 52)" d="M50 52L40.2 15.3A38 38 0 0 1 59.8 15.3Z" fill="#351721"/><circle transform="rotate(300 50 52)" cx="50" cy="10" r="1.6" fill="#ffeaaa"/><path transform="rotate(330 50 52)" d="M50 52L40.2 15.3A38 38 0 0 1 59.8 15.3Z" fill="#f7b744"/><circle transform="rotate(330 50 52)" cx="50" cy="10" r="1.6" fill="#ffeaaa"/></g><circle cx="50" cy="52" r="10" fill="#ffcf67" stroke="#331316" stroke-width="4"/><path d="M40 2H60L50 25Z" fill="#da3424" stroke="#331316" stroke-width="3"/></svg><span>Spin the wheel<small>Pick my film and dinner</small></span>${ic("next")}</button><div class=row><span class=caps>Now showing</span><div class=filmrow><div class=dots>${films.slice(0,5).map((_,i)=>'<i class="'+(i===idx?'sel':'')+'"></i>').join('')}</div><span class=caps>0${idx+1} / 05</span></div></div>
+ main.innerHTML=`<div class=row><span class=caps>Now showing</span><div class=filmrow><div class=dots>${films.slice(0,5).map((_,i)=>'<i class="'+(i===idx?'sel':'')+'"></i>').join('')}</div><span class=caps>0${idx+1} / 05</span></div></div>
  <div class=hero style="--size:min(${Math.min(32,161/f.word.length)}vw,${Math.min(154,773/f.word.length)}px);--accent:${f.accent}">
  <div class=word aria-hidden=true>${f.word}</div>${picture(f)}<div class="word over" aria-hidden=true>${f.word}</div>
  <button class="arrow l" aria-label="Previous film" onclick="move(-1)">${ic('back')}</button><button class="arrow r" aria-label="Next film" onclick="move(1)">${ic('next')}</button></div>
@@ -387,7 +427,6 @@ const {sel,p,base:data}=dataFor(f);state=p
  }
 }
 
-addEventListener('scroll',()=>{$('#quick').hidden=view==='home'&&scrollY<150},{passive:true})
 async function init(){if(saved()){try{await load(saved())}catch{notify('Saved menu unavailable. Try again shortly.')}}render()}
 init()
 </script></html>
