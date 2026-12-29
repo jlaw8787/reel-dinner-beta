@@ -612,7 +612,10 @@ function link(f,kind,rows=[]){
  return u.href
 }
 function send(f,k,rows=[]){return share((friend?'Hey '+friend.name+', ':'')+'play '+f.title+' with me on Reel Dinner.',link(f,k,rows))}
-function esp(){if(friend)try{sessionStorage.setItem('espFriend',JSON.stringify({name:friend.name,at:Date.now()}))}catch{}location.assign('/esp.html')}
+/* games made from a table kit card. The film's kit and the Play menu both open them */
+const GAMES={'ghostbusters-1984':['/esp.html','ESP Test','Ghostbusters • read each other’s minds'],'goodfellas-1990':['/games/the-cut.html','The Cut','Goodfellas • the greediest gets nothing'],'speed-1994':['/games/fifty-seconds.html','Fifty Seconds','Speed • talk without slowing down'],'jaws-1975':['/games/beach-bingo.html','Beach Bingo','Jaws • play it during the film']}
+function play(k){if(friend)try{sessionStorage.setItem('espFriend',JSON.stringify({name:friend.name,at:Date.now()}))}catch{}location.assign(GAMES[k][0])}
+function games(){page('Film games','A phone each or pass one round. Nobody has to sign up.');for(const k in GAMES)button(GAMES[k][1],()=>play(k),true,dlg,GAMES[k][2]);button('Join with a code',()=>location.assign('/join.html'));back()}
 function lobby(who=null){
  friend=who;previous=[];film=null
  page(friend?'Play with '+friend.name:'Play with friends')
@@ -621,7 +624,7 @@ function lobby(who=null){
  button('Match night',go(()=>RDMatch.newDuel(friend)),true,dlg,'Swipe to find a film together')
  button('Name that film',()=>{page('Name that film','Share today’s puzzle. Play in the same kids or standard mode before midnight Brisbane time.');button('Send puzzle',()=>share('Who can guess today’s film first?',location.origin+'/?play=film'),false);button('Play now',go(()=>RDNameFilm.open()));back()})
  button('Mystery night',go(()=>RDMystery.open()),true,dlg,'Choose a menu, then share the sealed invitation')
- button('Ghostbusters ESP',esp,true,dlg,'Read a friend’s mind')
+ button('Film games',games,true,dlg,'ESP Test, The Cut, Fifty Seconds, Beach Bingo')
 }
 function back(){button('All games',()=>lobby(friend))}
 function pick(){
@@ -633,7 +636,7 @@ function pick(){
  input.oninput=list;list();back()
 }
 function menu(f){previous=[];film=f;page(f.title,'Play on one phone or send the same game to friends.')
- if(key(f)==='ghostbusters-1984')button('Play ESP',esp,false)
+ if(GAMES[key(f)])button('Play '+GAMES[key(f)][1],()=>play(key(f)),false,dlg,GAMES[key(f)][2].split(' • ')[1])
  button('Three-question challenge',()=>quiz(f),false)
  button('Invite to trivia',()=>send(f,'quiz'))
  if(window.KIT_VER?.[key(f)])button('Play the table card',()=>card(f))
