@@ -188,8 +188,22 @@ nav{gap:3px}nav button{font-size:clamp(11px,3.2vw,16px);letter-spacing:.6px;whit
 #frame:has(#originalWheel) main{padding:0;margin:0;animation:none}
 #frame:has(#originalWheel) footer{display:none}
 #originalWheel{display:block;width:100%;height:calc(100dvh - 101px);border:0;background:#10090b}
+
+header{padding:12px 18px 0}
+nav{margin-top:7px}
+nav button{font-size:clamp(11.5px,3.45vw,17px);letter-spacing:.65px}
+#member{width:auto;display:flex;gap:6px;color:#ffe1a4;font:14px Anton;text-transform:uppercase;letter-spacing:.8px}
+#member svg{width:29px}
+#frame .mini{top:109px}
+@media(max-width:370px){header{padding-inline:12px}.logo svg{width:109px}.logo img{width:30px;height:30px}#member svg{display:none}.controls{gap:1px}}
+.shelf{display:flex;gap:13px;overflow-x:auto;scroll-snap-type:x proximity;margin:12px -20px 25px;padding:0 20px 9px;scrollbar-width:thin;scrollbar-color:#8a4934 transparent}
+.shelf button{flex:0 0 34%;scroll-snap-align:center;text-align:left;align-self:start;font:600 14px DM}
+.shelf img{width:100%;display:block;aspect-ratio:2/3;object-fit:cover;border-radius:4px;margin-bottom:8px}
+.locked img{width:42px;border-radius:2px}
+.locked{margin:0 0 18px;text-align:left}
+.shelfTitle{margin-top:22px;padding-top:19px;border-top:1px solid #ffeabc35}
 </style>
-<div id=frame><header><div class=row><button class=logo aria-label="Reel Dinner home" onclick="go('wheel')"><img alt="" src="assets/app/reel-dinner-logo.webp"><svg viewBox="0 0 202 37" aria-hidden="true"><g transform="translate(7 1) skewX(-11)" fill-rule="evenodd"><g fill="#fff0ce"><path transform="translate(0 0)" d="M0 0H11Q19 0 19 8V11Q19 16 15 17L20 29H12L8 18H7V29H0ZM7 6V13H10Q12 13 12 10V9Q12 6 10 6Z"/><path transform="translate(22 0)" d="M0 0H16V6H7V11H14L13 17H7V23H16V29H0Z"/><path transform="translate(40 0)" d="M0 0H16V6H7V11H14L13 17H7V23H16V29H0Z"/><path transform="translate(58 0)" d="M0 0H7V23H15L14 29H0Z"/><path transform="translate(81 0)" d="M0 0H10Q19 0 19 9V20Q19 29 10 29H0ZM7 6V23H9Q12 23 12 19V10Q12 6 9 6Z"/><path transform="translate(102 0)" d="M0 0H7V29H0Z"/><path transform="translate(111 0)" d="M0 0H7L13 15V0H19V29H12L6 14V29H0Z"/><path transform="translate(132 0)" d="M0 0H7L13 15V0H19V29H12L6 14V29H0Z"/><path transform="translate(153 0)" d="M0 0H16V6H7V11H14L13 17H7V23H16V29H0Z"/><path transform="translate(171 0)" d="M0 0H11Q19 0 19 8V11Q19 16 15 17L20 29H12L8 18H7V29H0ZM7 6V13H10Q12 13 12 10V9Q12 6 10 6Z"/></g><path fill="#ef4937" d="M0 32H68L62 35H0ZM77 32H190V35H71Z"/></g></svg></button><div class=controls><button id=search aria-label="Search films" onclick="go('search')"></button><button id=member class=person aria-label="My account" onclick="go('night')"></button></div></div><nav></nav></header><main></main><footer><a href="/">Classic view</a> · Beta · Saved on this device</footer></div><dialog id=appLayer><div class=row><button onclick="this.closest('dialog').close()">‹ Back</button><b id=label></b><button id=take hidden></button></div></dialog><div id=flash role=status></div><script src="films.js"></script><script src="tmdb-posters.js"></script><script src="ratings.js"></script><script src="account.js"></script><script>
+<div id=frame><header><div class=row><button class=logo aria-label="Reel Dinner home" onclick="go('wheel')"><img alt="" src="assets/app/reel-dinner-logo.webp"><svg viewBox="0 0 202 37" aria-hidden="true"><g transform="translate(7 1) skewX(-11)" fill-rule="evenodd"><g fill="#fff0ce"><path transform="translate(0 0)" d="M0 0H11Q19 0 19 8V11Q19 16 15 17L20 29H12L8 18H7V29H0ZM7 6V13H10Q12 13 12 10V9Q12 6 10 6Z"/><path transform="translate(22 0)" d="M0 0H16V6H7V11H14L13 17H7V23H16V29H0Z"/><path transform="translate(40 0)" d="M0 0H16V6H7V11H14L13 17H7V23H16V29H0Z"/><path transform="translate(58 0)" d="M0 0H7V23H15L14 29H0Z"/><path transform="translate(81 0)" d="M0 0H10Q19 0 19 9V20Q19 29 10 29H0ZM7 6V23H9Q12 23 12 19V10Q12 6 9 6Z"/><path transform="translate(102 0)" d="M0 0H7V29H0Z"/><path transform="translate(111 0)" d="M0 0H7L13 15V0H19V29H12L6 14V29H0Z"/><path transform="translate(132 0)" d="M0 0H7L13 15V0H19V29H12L6 14V29H0Z"/><path transform="translate(153 0)" d="M0 0H16V6H7V11H14L13 17H7V23H16V29H0Z"/><path transform="translate(171 0)" d="M0 0H11Q19 0 19 8V11Q19 16 15 17L20 29H12L8 18H7V29H0ZM7 6V13H10Q12 13 12 10V9Q12 6 10 6Z"/></g><path fill="#ef4937" d="M0 32H68L62 35H0ZM77 32H190V35H71Z"/></g></svg></button><div class=controls><button id=search aria-label="Search films" onclick="go('search')"></button><button id=member class=person aria-label="My Night" onclick="go('night')"></button></div></div><nav></nav></header><main></main><footer><a href="/">Classic view</a> · Beta · Saved on this device</footer></div><dialog id=appLayer><div class=row><button onclick="this.closest('dialog').close()">‹ Back</button><b id=label></b><button id=take hidden></button></div></dialog><div id=flash role=status></div><script src="films.js"></script><script src="tmdb-posters.js"></script><script src="ratings.js"></script><script src="account.js"></script><script>
 const $=s=>document.querySelector(s),main=$("main");
 const paths={search:'M17 10a7 7 0 1 1-14 0a7 7 0 1 1 14 0M15 15l6 6',member:'M2 4H26V20H2ZM6 11a3 3 0 1 0 6 0a3 3 0 1 0-6 0M5 17q4-5 8 0M16 10h6M16 14h4',spin:'M22 12a10 10 0 1 0-20 0a10 10 0 1 0 20 0M12 2v10l7 7M12 12L5 5',bag:'M3 7h18l-1 15H4ZM8 9V6a4 4 0 1 1 8 0v3',prep:'M6 14C-1 12 3 3 8 6Q12 -1 16 6C21 3 25 12 18 14V21H6ZM6 17H18',game:'M8 6H16Q20 6 21 12L22 17Q22 22 16 16H8Q2 22 2 17L3 12Q4 6 8 6ZM6 11H10M8 9V13M15 12H15.5M18 10H18.5',ticket:'M2 5H22V10Q18 12 22 14V19H2V14Q6 12 2 10ZM15 6V9M15 12V13M15 16V18',next:'M9 5L16 12L9 19',back:'M15 5L8 12L15 19',menu:'M3 3l9 2 9-2v17l-9 2-9-2ZM12 5v17'}
 const ic=k=>'<svg viewBox="0 0 '+(k==='member'?28:24)+' 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="'+paths[k]+'"/></svg>'
@@ -199,6 +213,15 @@ const entry=(i,title,desc,k)=>`<button class=entry onclick="go('${k}')">${ic(i)}
 const escapeText=t=>t.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
 $('#search').innerHTML=ic('search')
 $('#member').innerHTML='<svg viewBox="0 0 40 30"><defs><linearGradient id="metal" x2="1" y2=".7"><stop stop-color="#b9843d"/><stop offset=".5" stop-color="#fff2bc"/><stop offset="1" stop-color="#be8c40"/></linearGradient></defs><rect x="1" y="2" width="38" height="26" rx="4" fill="url(#metal)"/><rect x="3" y="4" width="34" height="22" rx="2" stroke="#4d2019" fill="none"/><g fill="#451d18"><circle cx="12" cy="12" r="3.6"/><path d="M6 21Q12 11 18 21ZM21 10h12v2H21ZM21 14h9v2h-9ZM21 18h11v2H21Z"/></g></svg>'
+$('#member').append('My Night')
+let weekly=''
+function lockedFilm(){try{return films.find(f=>f.id===JSON.parse(localStorage.getItem('mns-week'))?.id)}catch{return null}}
+function featureCard(f,label){
+ return f? `<button class="resume locked" onclick="pick(${films.indexOf(f)})">${picture(f)}<span><small class="caps gold">${label}</small><strong>${escapeText(f.title)}</strong></span>${ic('next')}</button>`:''
+}
+function shelf(label,list){
+ return list.length?'<div class="caps gold shelfTitle">'+label+'</div><div class=shelf>'+list.map(f=>`<button onclick="pick(${films.indexOf(f)})">${picture(f)}${escapeText(f.title)}</button>`).join('')+'</div>':''
+}
 function toggle(k,i){let a=state[k];if(a.includes(i))a.splice(a.indexOf(i),1);else a.push(i);if(k==='pantry')state.bought=state.bought.filter(n=>n!==i);save();render();document.querySelectorAll(".line").forEach((e,j)=>{if(e.getAttribute("onclick")?.endsWith(","+i+")"))e.focus({preventScroll:true})})}
 let kids=false
 try{kids=localStorage.getItem('mns-kids')==='1'}catch{}
@@ -239,7 +262,7 @@ async function load(f){
  if(f.key==='jaws-1975')f.dish=3
 }
 async function go(k,i=idx,replace=false){
- if(k==='full'||k==='account'||k==='kit'||k==='lobby'||k==='duel'){nativeMode(k);return}
+ if(k==='match'||k==='quiz'||k==='full'||k==='account'||k==='kit'||k==='lobby'||k==='duel'){nativeMode(k);return}
  if(k==='snacks'&&!saved()){nativeMode('snacks');return}
  if(['night','prep','shop','snacks'].includes(k))i=savedIndex()>=0?savedIndex():idx
  if(k==='home'&&i>=5)i=0
@@ -288,7 +311,7 @@ layer.onclose=()=>{clearInterval(poll);layer.querySelector('iframe')?.remove()}
 function nativeMode(k){
  const frame=document.createElement('iframe'),action=$('#take')
  action.hidden=true
- frame.title=$('#label').textContent=({spin:'Spin the wheel',full:'Film menu',kit:'Table kit',account:'My account',snacks:'Candy Bar',duel:'Play',lobby:'Games'})[k]
+ frame.title=$('#label').textContent=({match:'Match It',quiz:'Quiz It',spin:'Spin the wheel',full:'Film menu',kit:'Table kit',account:'My account',snacks:'Candy Bar',duel:'Play',lobby:'Games'})[k]
  frame.allow='web-share; clipboard-write'
  frame.onload=async()=>{
  frame.onload=null
@@ -296,6 +319,12 @@ function nativeMode(k){
  const w=frame.contentWindow,d=w.document,f=films[idx]
  const bridge=d.createElement('script');bridge.textContent='window.pickRD={films:FILMS,now:()=>winner>=0?wedges[winner]||current:current}';d.body.append(bridge)
  const ff=w.pickRD.films.find(a=>a.id===f.id)||f
+ if(k==='match'||k==='quiz'){
+ const css=d.createElement('style')
+ css.textContent='.wrap>#cine,.wrap>header.top{display:none!important}.wrap{padding-top:0!important}html{scroll-behavior:auto!important}'
+ d.head.append(css);w.goView('wheel',true)
+ d.getElementById(k==='match'?'modeMatch':'modeQuiz').click();w.scrollTo(0,0)
+ }
  if(k==='duel')w.RDPlay.menu(ff)
  if(k==='lobby')w.RDPlay.lobby()
  if(k==='account')d.getElementById('acctBtn').click()
@@ -325,7 +354,23 @@ function wheelPage(){
  const w=frame.contentWindow,d=w.document
  const style=d.createElement('style')
  style.textContent='.wrap>#cine,.wrap>header.top{display:none!important}.wrap{padding-top:0!important}html{scroll-behavior:auto!important}'
+ style.textContent+=`
+ #viewWheel #motw,#viewWheel #nfStrip,#viewWheel .mode-sw,#viewWheel .controls .find,#viewWheel .controls #mysBtn,#viewWheel .controls #trivBtn{display:none!important}
+ #viewWheel .deck{padding-top:22px;gap:19px}
+ #viewWheel .controls{width:min(88%,440px);margin-inline:auto}
+ #viewWheel .controls .field:first-child{display:block}
+ #viewWheel .controls .field:first-child label{position:absolute;clip-path:inset(50%)}
+ #viewWheel #themeSel{font-size:16px;min-height:46px;border-radius:24px;text-align:center;text-align-last:center;padding-inline:32px}
+ #viewWheel .controls:not(.expanded) .toggle:not(#moreOptions){display:none!important}
+ #viewWheel #moreOptions{grid-column:1/-1;box-shadow:none!important;font-size:13px;min-height:44px;color:#edd3a1}
+ #viewWheel #count{margin-top:0}
+ `
  d.head.append(style)
+ const controls=d.querySelector('#viewWheel .controls'),more=d.createElement('button')
+ more.id='moreOptions';more.className='toggle';more.textContent='More options +';more.setAttribute('aria-expanded','false')
+ more.onclick=()=>{const open=controls.classList.toggle('expanded');more.textContent=open?'Fewer options −':'More options +';more.setAttribute('aria-expanded',open)}
+ controls.insertBefore(more,controls.querySelector('#dfBtn'))
+ weekly=d.querySelector('.motw-n')?.textContent||weekly
  w.goView('wheel',true)
  d.getElementById('modeSpin').click()
  w.scrollTo(0,0)
@@ -342,13 +387,14 @@ const f=films[idx],title=f.title,other=saved()
  if(view==='wheel')return wheelPage()
  const head='<div class=cardhead>'+picture(f)+'<div><div class="caps gold">Your feature · '+f.year+'</div><h2>'+title+'</h2></div></div>'
 
+const locked=lockedFilm(),lockedCard=featureCard(locked,'Locked in')
 const account=entry('member','Membership & friends','Open your account','account')
 const kit=hasKit(f)?entry('ticket','Table kit','Open the film kit','kit'):''
 const full=entry('menu','Full film menu','See all courses','full')
 const play=entry('game','Play with friends','Play here or invite friends','game')
 if(view==='search'||view==='catalog')return catalogue()
-if(view==='game'){main.innerHTML=head+entry('game','Play '+title,'Pass the phone or send an invite','duel')+kit+entry('spin','All games','Choose another game','lobby')+entry('menu','Browse films','Choose a film for tonight','catalog');return}
-if(view==='night'&&!other){main.innerHTML='<h1>My Night</h1><p>Choose a dish to start your shopping list and kitchen prep.</p>'+entry('menu','See the menu',title,'menu')+entry('search','Find another film','Browse Galaxy Video','catalog')+account;return}
+if(view==='game'){main.innerHTML='<h1>Play</h1>'+entry('ticket','Match It','Swipe to find a film together','match')+entry('game','Quiz It','Test your film knowledge','quiz')+entry('spin','All games','Mystery night, Name that film and more','lobby')+'<div class="caps gold shelfTitle">Film games</div>'+head+entry('game','Play '+title,'Pass the phone or send an invite','duel')+kit+entry('menu','Browse films','Choose a film for tonight','catalog');return}
+if(view==='night'&&!other){main.innerHTML='<h1>My Night</h1>'+lockedCard+'<p>Choose a dish to start your shopping list and kitchen prep.</p>'+(locked?'':entry('menu','See the menu',title,'menu'))+entry('search','Find another film','Browse Galaxy Video','catalog')+account;return}
 let resumeText=''
 if(other?.menu){
 const {base:od,p:op}=dataFor(other)
@@ -365,7 +411,12 @@ const {base:od,p:op}=dataFor(other)
  <div class=act><button class=btn onclick="go('menu')">See the menu</button></div>
  <button class=sub onclick="go('game')">${ic('game')} Play with friends</button>
  `
-if(other?.menu)main.innerHTML+=` <button class=resume onclick="go('night')">${ic('ticket')}<span><strong>Resume ${other.title}</strong><small>${resumeText}</small></span>${ic('next')}</button>`
+if(other?.menu)main.insertAdjacentHTML("afterbegin",` <button class="resume locked" onclick="go('night')">${ic('ticket')}<span><strong>Resume ${other.title}</strong><small>${resumeText}</small></span>${ic('next')}</button>`)
+ if(locked&&locked!==other)main.insertAdjacentHTML('afterbegin',lockedCard)
+ const kits=films.filter(hasKit),weekFilm=films.find(m=>m.id===weekly)||kits[Math.floor(Date.now()/604800000)%kits.length]
+ const staff=['The Warriors','Coming to America','The Goonies','The Blues Brothers','Beverly Hills Cop','Home Alone','Jurassic Park','The Godfather'].map(t=>films.find(m=>m.title===t)).filter(Boolean)
+ const offset=Math.floor(Date.now()/86400000)%Math.max(1,kits.length)
+ main.insertAdjacentHTML('beforeend',featureCard(weekFilm,'Movie of the week')+shelf('Staff picks',staff.length?staff:films.slice(5,13))+shelf('With a table kit',kits.slice(offset).concat(kits.slice(0,offset)).slice(0,9))+entry('search','Galaxy Video','Browse all films','catalog'))
  let x;$('.hero').ontouchstart=e=>x=e.touches[0].clientX;$('.hero').ontouchend=e=>{const dx=e.changedTouches[0].clientX-x;if(Math.abs(dx)>60)move(dx>0?-1:1)}
 return}
 const {sel,p,base:data}=dataFor(f);state=p
@@ -374,8 +425,8 @@ const {sel,p,base:data}=dataFor(f);state=p
  const links=entry('bag','Shopping list',b+' of '+total+' bought · '+state.pantry.length+' in pantry','shop')+entry('prep','Kitchen prep',c+' of '+data.steps.length+' steps done · '+data.steps.filter((_,i)=>!state.steps.includes(i)).reduce((t,i)=>t+i.min,0)+' min left','prep')
  const trail='<div class=mini>'+Object.entries({night:'My Night',menu:'Menu',prep:'Prep',shop:'Shop',game:'Play'}).map(([k,t])=>'<button class="'+(view===k?'here':'')+'" onclick="go(\''+k+'\')">'+(k==='night'?ic('back'):'')+t+'</button>').join('')+'</div>'
  if(view==='night'){
- main.innerHTML=`<div class=row><span class="caps gold">My account</span><small>${stored?'✓ Saved here':'Session only'}</small></div><h1>My Night</h1>
- <div class=panel><div class=ticket>${picture(f)}<div><div class="caps gold">Now showing · ${f.year}</div><h2>${title}</h2><small>${data.n}</small></div></div><div class=stub><span class="caps gold">Admit four</span><div class=barcode></div><span class=caps>RD · ${f.year}</span></div></div>
+ main.innerHTML=`<div class=row><span class="caps gold">My account</span><small>${stored?'✓ Saved here':'Session only'}</small></div><h1>My Night</h1>${locked&&locked!==other?lockedCard:""}
+ <div class=panel><div class=ticket>${picture(f)}<div><div class="caps gold">${locked===other?'Locked in':'Saved dinner'} · ${f.year}</div><h2>${title}</h2><small>${data.n}</small></div></div><div class=stub><span class="caps gold">Admit four</span><div class=barcode></div><span class=caps>RD · ${f.year}</span></div></div>
  <div class=caps>Your plan</div>${links}${entry('menu','Dinner menu','4 serves · Change dish','menu')}${play}${kit}${account}${entry('ticket','Candy Bar','Add snacks to your list','snacks')}`
  main.querySelectorAll('.entry span').forEach((e,i)=>{if(i<2){let r=i?c/data.steps.length:b/Math.max(1,total);e.insertAdjacentHTML('beforeend','<span class="rail"><i style="width:'+Math.round(r*100)+'%"></i></span>')}})
  }
