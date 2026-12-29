@@ -613,9 +613,39 @@ function link(f,kind,rows=[]){
 }
 function send(f,k,rows=[]){return share((friend?'Hey '+friend.name+', ':'')+'play '+f.title+' with me on Reel Dinner.',link(f,k,rows))}
 /* games made from a table kit card. The film's kit and the Play menu both open them */
-const GAMES={'ghostbusters-1984':['/esp.html','ESP Test','Ghostbusters • read each other’s minds'],'goodfellas-1990':['/games/the-cut.html','The Cut','Goodfellas • the greediest gets nothing'],'speed-1994':['/games/fifty-seconds.html','Fifty Seconds','Speed • talk without slowing down'],'jaws-1975':['/games/beach-bingo.html','Beach Bingo','Jaws • play it during the film']}
+const GAMES={
+ 'ghostbusters-1984':['/esp.html','ESP Test','Read each other’s minds. Science is watching.'],
+ 'the-big-lebowski-1998':['/games/ten-frames.html','Ten Frames','Call it before it happens for a strike.',1],
+ 'pulp-fiction-1994':['/games/what-happened-first.html','What Really Happened First?','Put the film back in order. Then spot nine things.',1],
+ 'the-godfather-1972':['/games/an-offer.html','An Offer They Can’t Refuse','Twenty favours, six prizes, sealed envelopes.'],
+ 'point-break-1991':['/games/undercover-report.html','Undercover Report','Name the masks. File what you see.',1],
+ 'office-space-1999':['/games/tps-report.html','TPS Report','Watch the film, then decide who washes up.',1],
+ 'the-fifth-element-1997':['/games/four-elements.html','Four Elements','Rock, paper, scissors, plus one that beats the lot.'],
+ 'transformers-2007':['/games/sector-7.html','Sector 7 Inspection','One of your friends will not pass.',1],
+ 'jaws-1975':['/games/beach-bingo.html','Beach Bingo','Four in a row picks the next film.',1],
+ 'groundhog-day-1993':['/games/how-many-times.html','How Many Times?','Guess first, then count. Again. And again.',1],
+ 'independence-day-1996':['/games/first-clean-shot.html','First Clean Shot','Lowest number nobody else picked.'],
+ 'clueless-1995':['/games/whatever.html','Whatever, As If, Totally','Scissors, paper, rock, but better dressed.'],
+ 'goodfellas-1990':['/games/the-cut.html','The Cut','A pot of 100. The greediest gets nothing.'],
+ 'speed-1994':['/games/fifty-seconds.html','Fifty Seconds','Talk without slowing down.']}
 function play(k){if(friend)try{sessionStorage.setItem('espFriend',JSON.stringify({name:friend.name,at:Date.now()}))}catch{}location.assign(GAMES[k][0])}
-function games(){page('Film games','A phone each or pass one round. Nobody has to sign up.');for(const k in GAMES)button(GAMES[k][1],()=>play(k),true,dlg,GAMES[k][2]);button('Join with a code',()=>location.assign('/join.html'));back()}
+function games(){close();goView('games')}
+/* the Games room behind the header tab: film games first, then the ones that work for any film */
+function room(){
+ const v=document.getElementById('viewGames');if(!v)return
+ const E=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c])
+ const on=k=>{const f=find(k);return f&&GAMES[k]?[k,f,GAMES[k]]:null},l=Object.keys(GAMES).map(on).filter(Boolean)
+ const grid=a=>'<ul class="gm-grid">'+a.map(([k,f,g])=>'<li><a class="gm-c" href="'+g[0]+'"><img src="https://image.tmdb.org/t/p/w342'+TMDB_POSTERS[f.id]+'" alt="" loading="lazy" width="342" height="513"><b>'+E(g[1])+'</b><small>'+E(f.title)+'</small><span>'+E(g[2])+'</span></a></li>').join('')+'</ul>'
+ v.innerHTML='<h2>Games</h2><p class="gm-how">A phone each or pass one round. Nobody has to sign up.</p><form class="gm-code"><input id="gmCode" maxlength="4" autocomplete="off" autocapitalize="characters" spellcheck="false" enterkeyhint="go" placeholder="Got a code?" aria-label="Table code" aria-describedby="gmErr"><button type="submit">Join</button></form><p class="gm-err" id="gmErr" role="alert"></p><h3>Round the table</h3>'+grid(l.filter(x=>!x[2][3]))+'<h3>While the film is on</h3>'+grid(l.filter(x=>x[2][3]))+'<h3>Any film</h3><ul class="gm-more"></ul>'
+ v.querySelector('form').onsubmit=e=>{e.preventDefault();const c=document.getElementById('gmCode').value.toUpperCase().replace(/[^A-Z0-9]/g,'');if(/^[A-Z]{3}[2-9]$/.test(c))location.assign('/join.html?t='+c);else{document.getElementById('gmErr').textContent='Codes are three letters and a number.';document.getElementById('gmCode').focus()}}
+ const ul=v.querySelector('.gm-more'),add=(t,s,fn)=>{const b=el('button',t,'',el('li',null,'',ul));b.type='button';el('span',s,'',b);b.onclick=()=>{friend=null;fn()}}
+ add('Name that film','Today’s puzzle',()=>RDNameFilm.open())
+ add('Quiz night','Same ten questions',()=>{goView('wheel');document.getElementById('modeQuiz').click()})
+ add('Match night','Swipe to find a film',()=>{goView('wheel');document.getElementById('modeMatch').click()})
+ add('Mystery night','A sealed menu',()=>RDMystery.open())
+ add('Film trivia','Pick any film',pick)
+}
+document.addEventListener('rd-games',room);if(document.body.classList.contains('in-games'))room()
 function lobby(who=null){
  friend=who;previous=[];film=null
  page(friend?'Play with '+friend.name:'Play with friends')
@@ -624,7 +654,7 @@ function lobby(who=null){
  button('Match night',go(()=>RDMatch.newDuel(friend)),true,dlg,'Swipe to find a film together')
  button('Name that film',()=>{page('Name that film','Share today’s puzzle. Play in the same kids or standard mode before midnight Brisbane time.');button('Send puzzle',()=>share('Who can guess today’s film first?',location.origin+'/?play=film'),false);button('Play now',go(()=>RDNameFilm.open()));back()})
  button('Mystery night',go(()=>RDMystery.open()),true,dlg,'Choose a menu, then share the sealed invitation')
- button('Film games',games,true,dlg,'ESP Test, The Cut, Fifty Seconds, Beach Bingo')
+ button('Film games',games,true,dlg,'Made from the table kits')
 }
 function back(){button('All games',()=>lobby(friend))}
 function pick(){
@@ -636,7 +666,7 @@ function pick(){
  input.oninput=list;list();back()
 }
 function menu(f){previous=[];film=f;page(f.title,'Play on one phone or send the same game to friends.')
- if(GAMES[key(f)])button('Play '+GAMES[key(f)][1],()=>play(key(f)),false,dlg,GAMES[key(f)][2].split(' • ')[1])
+ if(GAMES[key(f)])button('Play '+GAMES[key(f)][1],()=>play(key(f)),false,dlg,GAMES[key(f)][2])
  button('Three-question challenge',()=>quiz(f),false)
  button('Invite to trivia',()=>send(f,'quiz'))
  if(window.KIT_VER?.[key(f)])button('Play the table card',()=>card(f))
@@ -704,8 +734,7 @@ function attach(){
 }
 new MutationObserver(records=>{if(records.some(r=>[...r.addedNodes].some(n=>n.nodeType===1&&(n.matches("dialog.kit")||n.querySelector("dialog.kit")))))attach()}).observe(document.body,{childList:true,subtree:true});attach()
 const params=new URLSearchParams(location.search),code=params.get('table')
-if(params.get('games')==='1')lobby()
-else if(code&&find(code)){
+if(code&&find(code)){
  const f=find(code)
  try{const rows=JSON.parse(decodeURIComponent(location.hash.slice(8)));if(location.hash.startsWith('#scores=')&&Array.isArray(rows))previous=rows.filter(x=>Array.isArray(x)&&typeof x[0]==='string'&&x[0].length<=18&&Number.isInteger(x[1])&&x[1]>=0&&x[1]<=3).slice(-8)}catch{}
  if(params.get('game')==='card')card(f);else quiz(f)

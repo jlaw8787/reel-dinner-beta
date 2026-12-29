@@ -8,7 +8,7 @@
   const RPC = 'https://zpcgxupmclkxbzikdnfb.supabase.co/rest/v1/rpc/', KEY = 'sb_publishable_xKYQtgzsYWRLh843SrO9bQ_CfWc30ME';
   const $ = (s, el) => (el || document).querySelector(s);
   const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
-  const list = a => a.length < 2 ? a.join('') : a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1];
+  const list = l => { const a = l.map((x, i) => i && x === 'You' ? 'you' : x); return a.length < 2 ? a.join('') : a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1] };
   const get = (k, s) => { try { return JSON.parse((s || localStorage).getItem(k)) } catch (e) { return null } };
   const put = (k, v, s) => { try { v == null ? (s || localStorage).removeItem(k) : (s || localStorage).setItem(k, JSON.stringify(v)) } catch (e) { } };
   const rid = () => Array.from(crypto.getRandomValues(new Uint8Array(16)), v => v.toString(16).padStart(2, '0')).join('');
@@ -133,7 +133,7 @@
         return { key: 'one', html: head('Get everyone in', G.how) + tabs() + (G.oneMin === 1 ? `<div class="slip"><p style="font:400 30px/1.1 Anton,sans-serif">${G.oneHead}</p><p style="padding-top:8px;font-weight:500">${G.oneText}</p></div>` :
           `<form class="slip" data-form="add"><label for="nm">Who is playing?</label><div class="two"><input id="nm" maxlength="18" autocomplete="off" enterkeyhint="done" placeholder="Add a name"><button type="submit">Add</button></div><p class="err" role="alert" data-l="err"></p></form><div class="seats"><h2 data-l="n"></h2><ul data-l="who"></ul></div>`) +
           `<div class="foot"><button type="button" class="go" data-do="startOne" data-l="go"></button>${extra()}</div></div>`,
-          live: { err: note, n: 'At the table: ' + T.names.length, who: T.names.map((n, i) => `<li>${esc(n)}<button type="button" data-do="cut:${i}" aria-label="Remove ${esc(n)}">Remove</button></li>`).join(''), go: G.oneMin === 1 ? 'Start' : ok ? 'Start with ' + T.names.length : 'Add ' + (T.names.length ? 'one more' : 'two names') }, off: { go: !ok && G.oneMin !== 1 } };
+          live: { err: note, n: 'At the table: ' + T.names.length, who: T.names.map((n, i) => `<li>${esc(n)}<button type="button" data-do="cut:${i}" aria-label="Remove ${esc(n)}">Remove</button></li>`).join(''), go: G.oneMin === 1 ? 'Start' : ok ? 'Start with ' + T.names.length : 'Add ' + (m => m === 1 ? 'one more' : (m === 2 ? 'two' : m === 3 ? 'three' : m) + (T.names.length ? ' more' : ' names'))((G.oneMin || 2) - T.names.length) }, off: { go: !ok && G.oneMin !== 1 } };
       }
       if (T.step === 'name') return { key: 'name', html: head('Get everyone in', G.how) + tabs() + `<form class="slip" data-form="make"><label for="nm">Your name</label><input id="nm" maxlength="18" autocomplete="nickname" enterkeyhint="go" value="${esc(myName())}" placeholder="What the table calls you"><p class="err" role="alert" data-l="err"></p></form><div class="foot"><button type="button" class="go" data-do="make">Open a table</button><button type="button" class="u" data-do="havecode">Got a code?</button>${extra()}</div></div>`, live: { err: note } };
       const host = T.here()[0] || {}, mine = host.s === T.me || (T.seat(host.s) && !host.on), n = T.here().length, min = G.min || 2;
@@ -226,6 +226,6 @@
     return T;
   };
   /* where each game lives, for the join page and the site's Play menu */
-  window.RDTable.where = { esp: '/esp.html', 'the-cut': '/games/the-cut.html', 'fifty-seconds': '/games/fifty-seconds.html', 'beach-bingo': '/games/beach-bingo.html' };
+  window.RDTable.where = { esp: '/esp.html', 'the-cut': '/games/the-cut.html', 'fifty-seconds': '/games/fifty-seconds.html', 'beach-bingo': '/games/beach-bingo.html', 'whatever': '/games/whatever.html', 'how-many-times': '/games/how-many-times.html', 'first-clean-shot': '/games/first-clean-shot.html', 'tps-report': '/games/tps-report.html', 'undercover-report': '/games/undercover-report.html', 'what-happened-first': '/games/what-happened-first.html', 'ten-frames': '/games/ten-frames.html', 'four-elements': '/games/four-elements.html', 'an-offer': '/games/an-offer.html', 'sector-7': '/games/sector-7.html' };
   window.RDTable.look = c => rpc('table_look', { p_code: c });
 })();

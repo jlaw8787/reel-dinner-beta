@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow">
+<title>Ten Frames • Reel Dinner</title><meta name="theme-color" content="#1f1410">
+<link rel="icon" href="/assets/app/favicon-48.png"><link rel="stylesheet" href="/games/table.css?v=a1342ec8">
+<style>
+@font-face{font-family:'Yellowtail';font-weight:400;font-display:swap;src:url(/assets/fonts/files/yellowtail-9f39f63af4.woff2) format('woff2')}
+@font-face{font-family:'Courier Prime';font-weight:400;font-display:swap;src:url(/assets/fonts/files/courier-prime-c5de710dac.woff2) format('woff2')}
+@font-face{font-family:'Courier Prime';font-weight:700;font-display:swap;src:url(/assets/fonts/files/courier-prime-ce1bcc36ae.woff2) format('woff2')}
+:root{--bg:#fbefd0;--ink:#22201d;--body:Oswald,sans-serif;--ring:#1d6f74;--grain:.12;--exitR:3px;--headFont:400 56px/1 Yellowtail,cursive;--ac:#bd4814;--mainFont:600 23px/1.1 Oswald,sans-serif;--numFont:400 34px/1 Anton,sans-serif}
+body[data-k=dim]{--bg:#1f1410;--ink:#f3e2bf;--ring:#f0b13c;--line:#6b5138}html:has([data-k=dim]){background:#1f1410}
+.hd{background:#bd4814;color:#fff4df;margin-top:12px;padding:6px 18px 12px;display:flex;justify-content:space-between;align-items:center;overflow:hidden}
+[data-k=dim] .hd{background:#5a2814}
+.hd h1{font:400 50px/1.15 Yellowtail,cursive}.hd p{font-size:17px;font-weight:600;letter-spacing:.02em}.hd svg{width:78px;flex:none;color:#f0b13c}
+.say{font:700 17px/1.35 'Courier Prime',monospace;min-height:46px;padding:10px 0 4px}
+.fr{list-style:none;margin:0;padding:0}
+.fr li{border-bottom:1px solid var(--line,#22201d)}
+.fr li>button{display:grid;grid-template-columns:36px 1fr 46px 24px;align-items:center;gap:10px;width:100%;min-height:50px;border:0;background:transparent;text-align:left;padding:4px 0;font-size:18px;font-weight:500;line-height:1.2}
+.fr i{font:400 19px/34px Anton,sans-serif;background:#1d6f74;color:#fff;height:34px;text-align:center;font-style:normal}
+.fr b{font:400 27px/1 Anton,sans-serif;text-align:center}.fr em{font:700 18px 'Courier Prime',monospace;text-align:right}
+.fr .c i{background:#f0b13c;color:#22201d}.fr .c b{font:600 15px Oswald,sans-serif;color:#f0b13c}
+.act{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:4px 0 12px}
+.act button{min-height:54px;border:2px solid currentColor;border-radius:3px;background:transparent;font-size:18px;font-weight:600;line-height:1.1}.act .main{border-color:var(--ac)}
+</style></head>
+<body class="lobby"><main id="g"></main><div id="say" class="sr" role="status"></div>
+<script src="/assets/lib/qrcode-2.0.4.js"></script><script src="/account.js?v=a9edd7c8"></script><script src="/games/table.js?v=2a702d93"></script><script src="/games/film.js?v=be1e284d"></script>
+<script>
+const F=RDFilm,M=['The rug gets ruined','Somebody has the wrong Lebowski','A ball gets licked','A gun comes out over a foul','There is a marmot in the bath','A small toe turns up','The wrong car gets smashed','A dream bowls through some dancers','A car catches fire','The wind changes']
+const many=(n,w)=>n+' '+w+(n===1?'':'s'),V={X:10,'/':5,0:0},blank=()=>({s:Array(10).fill(null),c:null}),mine=T=>T.got(2,F.me(T))||blank(),sum=m=>m.s.reduce((a,x)=>a+(x===null?0:V[x]),0)
+const STAR='<svg aria-hidden="true" viewBox="0 0 90 80" fill="currentColor"><path d="M52 6L55 34L84 40L55 46L52 76L49 46L20 40L49 34Z"/><path d="M14 2L15.500 11L25 13L15.500 15L14 24L12.500 15L3 13L12.500 11ZM18 56L19.500 63L27 65L19.500 67L18 74L16.500 67L9 65L16.500 63Z"/></svg>'
+const hd=t=>`<div class="hd"><div><h1 data-head tabindex="-1">Score sheet</h1><p>${t}</p></div>${STAR}</div>`
+const put=(T,m)=>{T.loc.undo=JSON.stringify(mine(T));T.loc.open=null;T.play([[2,m]],F.me(T))}
+const T=RDTable({id:'ten-frames',film:'The Big Lebowski',title:'Ten Frames',min:1,show:true,oneMin:1,
+ how:'Ten things happen in this film. Call one before it does for a strike. Catch it as it happens for a spare.',
+ oneHead:'One sheet on the ball return.',oneText:'The whole table bowls as one. Argue about the calls.',
+ invite:'league game tonight. Here is your score sheet.',pace:()=>4000,over:T=>!!T.st.end,
+ draw(T){
+  if(T.st.end)return end(T)
+  const m=mine(T),o=F.seats(T,2).filter(s=>s!==T.me).map(s=>[s,sum(T.got(2,s)||blank())]).sort((a,b)=>b[1]-a[1])[0]
+  const say=T.loc.say||(m.c!==null?`You called frame ${m.c+1}. Now wait for it.`:'Tap a frame. Call one at a time.')
+  return {key:'sheet'+T.st.g,tone:'dim',html:T.bar('Dimmed for the film')+hd(`${sum(m)} so far${o&&T.mode==='many'?`. ${T.esc(T.name(o[0]))}: ${o[1]}`:''}`)+`<div class="pg" style="padding-top:0"><p class="say" role="status">${say}</p><ol class="fr">${M.map((t,i)=>{const v=m.s[i],c=m.c===i;return `<li class="${c?'c':''}"><button type="button" data-do="row:${i}" aria-expanded="${T.loc.open===i}" ${v!==null?'disabled':''}><i>${i+1}</i><span>${t}</span><b aria-label="${v==='X'?'strike':v==='/'?'spare':v===0?'gutter':''}">${v===null?(c?'Called':''):v===0?'–':v}</b><em>${v===null?'':V[v]}</em></button>${T.loc.open===i?`<div class="act"><button type="button" data-do="${c?'uncall':'call'}:${i}">${c?'Take it back':'Call it'}</button><button type="button" class="main" data-do="hit:${i}">It just happened</button></div>`:''}</li>`}).join('')}</ol>${T.loc.undo?'<button type="button" class="u" data-do="undo">Undo that last one</button>':''}<div class="fill"></div>${F.credits(T,'Add up the sheets for the whole lane?')}</div>`}
+ },
+ on:{...F.on,
+  row(T,i){T.loc.open=T.loc.open===+i?null:+i;T.paint()},
+  call(T,i){const m=mine(T);put(T,{s:m.s,c:+i});T.loc.say=null;T.paint()},
+  uncall(T){put(T,{s:mine(T).s,c:null});T.loc.say=null;T.paint()},
+  hit(T,i){i=+i;const m=mine(T),s=[...m.s];let t;if(m.c===i){s[i]='X';t='Strike. Ten.'}else{s[i]='/';t='Spare. Five.';if(m.c!==null){s[m.c]=0;t+=` Foot over the line on frame ${m.c+1}, so that one is a zero.`}}T.loc.say=t;put(T,{s,c:null})},
+  undo(T){const u=T.loc.undo;T.loc.undo=null;T.loc.say=null;T.play([[2,JSON.parse(u)]],F.me(T))}}})
+function end(T){
+ const p={},o=F.seats(T,2);for(const s of o)p[s]=T.got(2,s)||blank();o.sort((a,b)=>sum(p[b])-sum(p[a]))
+ const solo=o.length<2,w=F.top(o,s=>sum(p[s])),l=F.top(o,s=>sum(p[s]),true)
+ return {key:'end'+T.st.g,html:T.bar('League night')+hd(solo?`${sum(p[o[0]])} out of 100`:F.does(T,w,'pick','picks')+' the next film')+`<div class="pg"><ul class="res">${o.map(s=>`<li>${T.esc(T.name(s))}<b>${sum(p[s])}</b><span>${many(p[s].s.filter(x=>x==='X').length,'strike')}, ${many(p[s].s.filter(x=>x==='/').length,'spare')}</span></li>`).join('')}</ul><p class="sum">${solo?(sum(p[o[0]])>49?'A quiet beverage has been earned.':'Well, that is just the sheet’s opinion.'):l.length===o.length?'Dead level. Everybody rinses their own glass.':F.does(T,l,'rinse','rinses')+' the glasses.'}</p>${F.foot(T,'Bowl another ten')}</div>`}
+}
+</script></body></html>
