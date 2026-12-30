@@ -647,7 +647,17 @@ const GAMES={
  'dodgeball-a-true-underdog-story-2004':['/games/hot-seat.html','The Hot Seat','Dodge three questions in a row.'],
  'fight-club-1999':['/games/hidden.html','Hidden','Fourteen words, one grid, race.'],
  'forrest-gump-1994':['/games/shrimp-list.html','The Shrimp List','Five seconds each. No repeats.'],
- 'jumanji-1995':['/games/jungle-run.html','The Jungle Run','Roll, move, survive the jungle squares.']}
+ 'jumanji-1995':['/games/jungle-run.html','The Jungle Run','Roll, move, survive the jungle squares.'],
+ 'chef-2014':['/games/twelve-words.html','Twelve Word Review','Review a dish in twelve words. Guess it.'],
+ 'crocodile-dundee-1986':['/games/fact-or-bluff.html','Bush Fact or Bluff','Straight-faced bush stories. Call the bluff.'],
+ 'dumb-and-dumber-1994':['/games/one-in-a-million.html','One in a Million','Ten bets, locked before the film.',1],
+ 'elf-2003':['/games/ninny-muggins.html','Ninny Muggins','Three words they must not say.'],
+ 'footloose-1984':['/games/six-steps.html','Six Steps to Kevin Bacon','Link any star in six films or fewer.'],
+ 'galaxy-quest-1999':['/games/find-someone.html','Find Someone Who','Nine squares, a different guest each.'],
+ 'gladiator-2000':['/games/food-bracket.html','The Food Bracket','Eight foods enter. One leaves.',1],
+ 'monsters-inc-2001':['/games/fill-the-canister.html','Fill the Canister','Push your luck. Roll a 1 and lose it all.'],
+ 'mrs-doubtfire-1993':['/games/say-it.html','Say It Without Saying It','Sixty seconds. Any accent you like.'],
+ 'raiders-of-the-lost-ark-1981':['/games/dig-at-tanis.html','Dig at Tanis','Hide the Ark, dodge the snakes.']}
 function play(k){if(friend)try{sessionStorage.setItem('espFriend',JSON.stringify({name:friend.name,at:Date.now()}))}catch{}location.assign(GAMES[k][0])}
 function games(){close();goView('games')}
 /* the Games room behind the header tab: film games first, then the ones that work for any film */
