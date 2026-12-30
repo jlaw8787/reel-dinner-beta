@@ -627,7 +627,17 @@ const GAMES={
  'independence-day-1996':['/games/first-clean-shot.html','First Clean Shot','Lowest number nobody else picked.'],
  'clueless-1995':['/games/whatever.html','Whatever, As If, Totally','Scissors, paper, rock, but better dressed.'],
  'goodfellas-1990':['/games/the-cut.html','The Cut','A pot of 100. The greediest gets nothing.'],
- 'speed-1994':['/games/fifty-seconds.html','Fifty Seconds','Talk without slowing down.']}
+ 'speed-1994':['/games/fifty-seconds.html','Fifty Seconds','Talk without slowing down.'],
+ 'a-christmas-story-1983':['/games/dare-ladder.html','The Dare Ladder','Climb all the way to the triple dog dare.'],
+ 'ace-ventura-pet-detective-1994':['/games/whose-pet.html','Whose Pet Is Whose','Four flats, four hidden pets, one landlord.'],
+ 'airplane-1980':['/games/take-it-literally.html','Take It Literally','Answer it literally. Do not laugh.'],
+ 'alien-1979':['/games/last-one-standing.html','Last One Standing','Eight on board. Who leaves first?',1],
+ 'anchorman-the-legend-of-ron-burgundy-2004':['/games/breaking-news.html','Breaking News','Blind words, read live off the autocue.'],
+ 'beetlejuice-1988':['/games/summon-me.html','Summon Me','Get them to say it three times.'],
+ 'big-1988':['/games/wishes.html','Wishes','Make a wish. Guess everyone else’s.'],
+ 'dirty-dancing-1987':['/games/count-the-beat.html','Count the Beat','Mambo on every three. Keep the beat.'],
+ 'gremlins-1984':['/games/multiply.html','Multiply','Dots and boxes. Close one, a critter moves in.'],
+ 'pirates-of-the-caribbean-the-curse-of-the-black-pearl-2003':['/games/aztec-gold.html','Aztec Gold','Three coins each and a lot of lying.']}
 function play(k){if(friend)try{sessionStorage.setItem('espFriend',JSON.stringify({name:friend.name,at:Date.now()}))}catch{}location.assign(GAMES[k][0])}
 function games(){close();goView('games')}
 /* the Games room behind the header tab: film games first, then the ones that work for any film */
