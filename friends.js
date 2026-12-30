@@ -667,7 +667,17 @@ const GAMES={
  'indiana-jones-and-the-last-crusade-1989':['/games/stepping-stones.html','The Stepping Stones','Spell it across. Choose wisely.'],
  'mean-girls-2004':['/games/mathletes.html','Mathletes Final','Same sum, fastest wins.'],
  'ocean-s-eleven-2001':['/games/higher-lower.html','Higher or Lower','Five runs each. Know when to bank.'],
- 'the-princess-bride-1987':['/games/battle-of-wits.html','A Battle of Wits','Two goblets, one poisoned.']}
+ 'the-princess-bride-1987':['/games/battle-of-wits.html','A Battle of Wits','Two goblets, one poisoned.'],
+ 'harry-potter-and-the-philosopher-s-stone-2001':['/games/sorting-hat.html','The Sorting Hat','Six questions. The hat decides.'],
+ 'hot-fuzz-2007':['/games/incident-report.html','Incident Report','A crime at this table. Name the culprit.'],
+ 'john-wick-2014':['/games/the-wink.html','The Wink','One wink and you are out.'],
+ 'jurassic-park-1993':['/games/helicopter-list.html','The Helicopter List','Ten people, one helicopter.',1],
+ 'kill-bill-vol-1-2003':['/games/stare-down.html','The Stare Down','Three courses. No blinking.'],
+ 'legally-blonde-2001':['/games/objection.html','Objection!','Argue it, object once, the judge rules.'],
+ 'lethal-weapon-1987':['/games/guess-the-year.html','Guess the Year','Twelve years. Spot on scores three.'],
+ 'national-lampoon-s-christmas-vacation-1989':['/games/the-tangle.html','The Tangle','Six plugs, six bulbs, one knot.'],
+ 'ratatouille-2007':['/games/anyone-can-cook.html','Anyone Can Cook','Three rolls, one dish, a hard critic.'],
+ 'spaceballs-1987':['/games/combination.html','Guess the Combination','Crack it. Never 1 2 3 4 5.']}
 function play(k){if(friend)try{sessionStorage.setItem('espFriend',JSON.stringify({name:friend.name,at:Date.now()}))}catch{}location.assign(GAMES[k][0])}
 function games(){close();goView('games')}
 /* the Games room behind the header tab: film games first, then the ones that work for any film */
