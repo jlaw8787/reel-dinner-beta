@@ -687,7 +687,17 @@ const GAMES={
  'school-of-rock-2003':['/games/clap-it-back.html','Clap It Back','Copy the pattern, add one.'],
  'shaun-of-the-dead-2004':['/games/pub-quiz.html','Pub Quiz','Ten questions down the pub.'],
  'star-wars-1977':['/games/trust-your-feelings.html','Trust Your Feelings','Three blind shots at the port.'],
- 'superbad-2007':['/games/party-hangman.html','Hangman, Party Words','Ten cups. Be cool about it.']}
+ 'superbad-2007':['/games/party-hangman.html','Hangman, Party Words','Ten cups. Be cool about it.'],
+ 'notting-hill-1999':['/games/last-brownie.html','The Last Brownie','The saddest story wins it.'],
+ 'planes-trains-and-automobiles-1987':['/games/quick-draw.html','Quick Draw, Travel Words','Twenty seconds to draw it.'],
+ 'reservoir-dogs-1992':['/games/hide-three.html','The Story: Hide Three','Three details hidden in a story.'],
+ 'step-brothers-2008':['/games/in-common.html','Six Things in Common','Two minutes to become best friends.'],
+ 'teenage-mutant-ninja-turtles-1990':['/games/sneak-up.html','Sneak Up','Creep up, freeze when it buzzes.'],
+ 'terminator-2-judgment-day-1991':['/games/judgment-day.html','Judgment Day','Do not take the 29th.'],
+ 'the-goonies-1985':['/games/fill-the-chest.html','Fill the Chest','Spot it first, keep the gold.',1],
+ 'the-shawshank-redemption-1994':['/games/contraband.html','Contraband','Secret values, five minutes to trade.'],
+ 'the-shining-1980':['/games/out-of-the-maze.html','Out of the Maze','Same maze on every phone.'],
+ 'the-silence-of-the-lambs-1991':['/games/anagrams.html','Anagrams','Eight shuffled words from the film.']}
 function play(k){if(friend)try{sessionStorage.setItem('espFriend',JSON.stringify({name:friend.name,at:Date.now()}))}catch{}location.assign(GAMES[k][0])}
 function games(){close();goView('games')}
 /* the Games room behind the header tab: film games first, then the ones that work for any film */
