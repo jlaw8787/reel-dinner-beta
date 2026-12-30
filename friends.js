@@ -697,7 +697,17 @@ const GAMES={
  'the-goonies-1985':['/games/fill-the-chest.html','Fill the Chest','Spot it first, keep the gold.',1],
  'the-shawshank-redemption-1994':['/games/contraband.html','Contraband','Secret values, five minutes to trade.'],
  'the-shining-1980':['/games/out-of-the-maze.html','Out of the Maze','Same maze on every phone.'],
- 'the-silence-of-the-lambs-1991':['/games/anagrams.html','Anagrams','Eight shuffled words from the film.']}
+ 'the-silence-of-the-lambs-1991':['/games/anagrams.html','Anagrams','Eight shuffled words from the film.'],
+ 'shrek-2001':['/games/twenty-questions.html','Twenty Questions','Pick a fairy tale character. Twenty to guess it.'],
+ 'spider-man-2002':['/games/caption-contest.html','Caption Contest','Write the headline. The table picks the front page.'],
+ 'stand-by-me-1986':['/games/campfire.html','Would You Rather','Eight campfire questions. Guess theirs.'],
+ 'the-blues-brothers-1980':['/games/the-order.html','The Order','Say the whole order, then add a dish.'],
+ 'the-devil-wears-prada-2006':['/games/real-paint.html','Real Paint or Made Up','Twelve colours. Earn the nod.'],
+ 'the-hangover-2009':['/games/twenty-one.html','Twenty-One Against the House','One die, five hands, no real money.'],
+ 'the-karate-kid-1984':['/games/crane-stance.html','Crane Stance','Answer on one leg.'],
+ 'the-lord-of-the-rings-the-fellowship-of-the-ring-2001':['/games/who-bears-it.html','Who Bears It','A ring is hidden at the table.'],
+ 'the-matrix-1999':['/games/who-said-it.html','Who Said It First?','Ten lines, seven names.',1],
+ 'toy-story-1995':['/games/moving-day.html','Moving Day','Fifteen boxes. One minute to look.']}
 function play(k){if(friend)try{sessionStorage.setItem('espFriend',JSON.stringify({name:friend.name,at:Date.now()}))}catch{}location.assign(GAMES[k][0])}
 function games(){close();goView('games')}
 /* the Games room behind the header tab: film games first, then the ones that work for any film */
