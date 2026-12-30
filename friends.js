@@ -657,7 +657,17 @@ const GAMES={
  'gladiator-2000':['/games/food-bracket.html','The Food Bracket','Eight foods enter. One leaves.',1],
  'monsters-inc-2001':['/games/fill-the-canister.html','Fill the Canister','Push your luck. Roll a 1 and lose it all.'],
  'mrs-doubtfire-1993':['/games/say-it.html','Say It Without Saying It','Sixty seconds. Any accent you like.'],
- 'raiders-of-the-lost-ark-1981':['/games/dig-at-tanis.html','Dig at Tanis','Hide the Ark, dodge the snakes.']}
+ 'raiders-of-the-lost-ark-1981':['/games/dig-at-tanis.html','Dig at Tanis','Hide the Ark, dodge the snakes.'],
+ 'e-t-the-extra-terrestrial-1982':['/games/build-the-phone.html','Build the Phone','Six parts, one call home.',1],
+ 'ferris-bueller-s-day-off-1986':['/games/excuse.html','Write Your Own Excuse','Thirteen gaps, filled blind.'],
+ 'finding-nemo-2003':['/games/speak-whale.html','Speak Whale','Low, slow, one long breath.'],
+ 'grease-1978':['/games/most-likely.html','Most Likely To','The senior vote, in private.'],
+ 'happy-gilmore-1996':['/games/flick-golf.html','Flick Golf','Nine holes round the table.'],
+ 'home-alone-1990':['/games/who-cops-it.html','Who Cops It?','Ten traps, two burglars.',1],
+ 'indiana-jones-and-the-last-crusade-1989':['/games/stepping-stones.html','The Stepping Stones','Spell it across. Choose wisely.'],
+ 'mean-girls-2004':['/games/mathletes.html','Mathletes Final','Same sum, fastest wins.'],
+ 'ocean-s-eleven-2001':['/games/higher-lower.html','Higher or Lower','Five runs each. Know when to bank.'],
+ 'the-princess-bride-1987':['/games/battle-of-wits.html','A Battle of Wits','Two goblets, one poisoned.']}
 function play(k){if(friend)try{sessionStorage.setItem('espFriend',JSON.stringify({name:friend.name,at:Date.now()}))}catch{}location.assign(GAMES[k][0])}
 function games(){close();goView('games')}
 /* the Games room behind the header tab: film games first, then the ones that work for any film */
