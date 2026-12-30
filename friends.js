@@ -637,7 +637,17 @@ const GAMES={
  'big-1988':['/games/wishes.html','Wishes','Make a wish. Guess everyone else’s.'],
  'dirty-dancing-1987':['/games/count-the-beat.html','Count the Beat','Mambo on every three. Keep the beat.'],
  'gremlins-1984':['/games/multiply.html','Multiply','Dots and boxes. Close one, a critter moves in.'],
- 'pirates-of-the-caribbean-the-curse-of-the-black-pearl-2003':['/games/aztec-gold.html','Aztec Gold','Three coins each and a lot of lying.']}
+ 'pirates-of-the-caribbean-the-curse-of-the-black-pearl-2003':['/games/aztec-gold.html','Aztec Gold','Three coins each and a lot of lying.'],
+ 'back-to-the-future-1985':['/games/night-in-order.html','Put the Night in Order','Ten moments, knocked out of order. Fix them.',1],
+ 'batman-1989':['/games/bad-jokes.html','Bad Jokes','Terrible jokes. Keep a straight face.'],
+ 'beverly-hills-cop-1984':['/games/detroit-or-bh.html','Detroit or Beverly Hills?','Same street, eight differences. Race.'],
+ 'bill-ted-s-excellent-adventure-1989':['/games/excellent-or-bogus.html','Excellent or Bogus','History, true or totally false.'],
+ 'coming-to-america-1988':['/games/barbershop-debate.html','The Barbershop Debate','Pick a side. Most voices wins.'],
+ 'die-hard-1988':['/games/take-the-stairs.html','Take the Stairs','Forty floors, twelve moments, no lift.',1],
+ 'dodgeball-a-true-underdog-story-2004':['/games/hot-seat.html','The Hot Seat','Dodge three questions in a row.'],
+ 'fight-club-1999':['/games/hidden.html','Hidden','Fourteen words, one grid, race.'],
+ 'forrest-gump-1994':['/games/shrimp-list.html','The Shrimp List','Five seconds each. No repeats.'],
+ 'jumanji-1995':['/games/jungle-run.html','The Jungle Run','Roll, move, survive the jungle squares.']}
 function play(k){if(friend)try{sessionStorage.setItem('espFriend',JSON.stringify({name:friend.name,at:Date.now()}))}catch{}location.assign(GAMES[k][0])}
 function games(){close();goView('games')}
 /* the Games room behind the header tab: film games first, then the ones that work for any film */
