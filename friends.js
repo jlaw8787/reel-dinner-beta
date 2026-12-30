@@ -707,7 +707,17 @@ const GAMES={
  'the-karate-kid-1984':['/games/crane-stance.html','Crane Stance','Answer on one leg.'],
  'the-lord-of-the-rings-the-fellowship-of-the-ring-2001':['/games/who-bears-it.html','Who Bears It','A ring is hidden at the table.'],
  'the-matrix-1999':['/games/who-said-it.html','Who Said It First?','Ten lines, seven names.',1],
- 'toy-story-1995':['/games/moving-day.html','Moving Day','Fifteen boxes. One minute to look.']}
+ 'toy-story-1995':['/games/moving-day.html','Moving Day','Fifteen boxes. One minute to look.'],
+ 'the-breakfast-club-1985':['/games/sit-in-a-circle.html','Sit in a Circle','Two truths and a lie. Fool nobody, do the dishes.'],
+ 'the-lion-king-1994':['/games/last-standing.html','Last One Standing','Get one wrong and you sit down.'],
+ 'the-sandlot-1993':['/games/dice-baseball.html','Dice Baseball','Nine innings. The dice do the pitching.'],
+ 'the-wizard-of-oz-1939':['/games/kansas-or-oz.html','Kansas or Oz?','Ten moments. Brown and white, or colour?',1],
+ 'titanic-1997':['/games/french-portrait.html','Draw Me a Portrait','Draw the guest across. The film adds the rest.',1],
+ 'top-gun-1986':['/games/lock-on.html','Lock On','Lock three targets. Most kills wins.',1],
+ 'wayne-s-world-1992':['/games/categories.html','Categories','One letter, four categories, two minutes.'],
+ 'when-harry-met-sally-1989':['/games/ten-foods.html','Ten Foods','Rank ten foods, then guess theirs.'],
+ 'willy-wonka-the-chocolate-factory-1971':['/games/up-and-down.html','Up and Down','Word ladders. One letter at a time.'],
+ 'zoolander-2001':['/games/pull-a-face.html','Pull a Face','Pull a look, no words. First to five.']}
 function play(k){if(friend)try{sessionStorage.setItem('espFriend',JSON.stringify({name:friend.name,at:Date.now()}))}catch{}location.assign(GAMES[k][0])}
 function games(){close();goView('games')}
 /* the Games room behind the header tab: film games first, then the ones that work for any film */
