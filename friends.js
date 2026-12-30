@@ -677,7 +677,17 @@ const GAMES={
  'lethal-weapon-1987':['/games/guess-the-year.html','Guess the Year','Twelve years. Spot on scores three.'],
  'national-lampoon-s-christmas-vacation-1989':['/games/the-tangle.html','The Tangle','Six plugs, six bulbs, one knot.'],
  'ratatouille-2007':['/games/anyone-can-cook.html','Anyone Can Cook','Three rolls, one dish, a hard critic.'],
- 'spaceballs-1987':['/games/combination.html','Guess the Combination','Crack it. Never 1 2 3 4 5.']}
+ 'spaceballs-1987':['/games/combination.html','Guess the Combination','Crack it. Never 1 2 3 4 5.'],
+ 'meet-the-parents-2000':['/games/dream-job.html','Dream Job','A secret job and a lie detector.'],
+ 'men-in-black-1997':['/games/explain-yourself.html','Explain Yourself','The reason matters more than the answer.'],
+ 'napoleon-dynamite-2004':['/games/ligers.html','Ligers and Other Mixes','Real animal mixes, then draw your own.'],
+ 'pretty-woman-1990':['/games/which-fork.html','Which Fork?','Eight pieces, one place setting.',1],
+ 'psycho-1960':['/games/mother-says.html','Mother Says','Only if Mother says. Twelve lights each.'],
+ 'rocky-1976':['/games/judges-card.html','Judges\' Scorecard','Score the big fight round by round.',1],
+ 'school-of-rock-2003':['/games/clap-it-back.html','Clap It Back','Copy the pattern, add one.'],
+ 'shaun-of-the-dead-2004':['/games/pub-quiz.html','Pub Quiz','Ten questions down the pub.'],
+ 'star-wars-1977':['/games/trust-your-feelings.html','Trust Your Feelings','Three blind shots at the port.'],
+ 'superbad-2007':['/games/party-hangman.html','Hangman, Party Words','Ten cups. Be cool about it.']}
 function play(k){if(friend)try{sessionStorage.setItem('espFriend',JSON.stringify({name:friend.name,at:Date.now()}))}catch{}location.assign(GAMES[k][0])}
 function games(){close();goView('games')}
 /* the Games room behind the header tab: film games first, then the ones that work for any film */
