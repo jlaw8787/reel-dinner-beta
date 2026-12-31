@@ -757,7 +757,17 @@ const GAMES={
  'return-of-the-jedi-1983':['/games/forest-talk.html','Forest talk','Explain things with made up words only. No real words allowed.'],
  'superman-1978':['/games/spot-the-change.html','Spot the change','Change one thing about how you look. Can the table spot it?'],
  'the-mask-1994':['/games/big-face.html','Big face','Pull the biggest face you can. The table guesses the feeling.'],
- 'the-incredibles-2004':['/games/grab-it.html','Grab it!','Grab the salt shaker when the phone says go. Not before.']}
+ 'the-incredibles-2004':['/games/grab-it.html','Grab it!','Grab the salt shaker when the phone says go. Not before.'],
+ 'aladdin-1992':['/games/carpet-ride.html','Carpet ride','Repeat everything you saw from the magic carpet, then add one.'],
+ 'beauty-and-the-beast-1991':['/games/what-am-i.html','What am I?','You are a household object. The table asks yes or no questions.'],
+ 'apollo-13-1995':['/games/mission-fix.html','Mission fix','Fix a silly disaster with three random things. Win hands.'],
+ 'braveheart-1995':['/games/highland-games.html','Highland games','Four silly table events. One champion of the clans.'],
+ 'cast-away-2000':['/games/island-time.html','Island time','No clocks. Stop the phone when you think the time is up.'],
+ 'close-encounters-of-the-third-kind-1977':['/games/five-notes.html','Five notes','Hum five notes of a tune. The table names it.'],
+ 'cool-runnings-1993':['/games/bobsled-run.html','Bobsled run','The whole table leans together on the calls. Do not crash.'],
+ 'field-of-dreams-1989':['/games/cornfield-ball.html','Cornfield ball','Baseball on the table. Flick a napkin into the cups.'],
+ 'edward-scissorhands-1990':['/games/tear-it.html','Tear it','Tear a napkin into a secret shape. No scissors.'],
+ 'catch-me-if-you-can-2002':['/games/bluff-the-expert.html','Bluff the expert','Talk like an expert in a job you have never done.']}
 function play(k){if(friend)try{sessionStorage.setItem('espFriend',JSON.stringify({name:friend.name,at:Date.now()}))}catch{}location.assign(GAMES[k][0])}
 function games(){close();goView('games')}
 /* the Games room itself is games-room.js. It reads the list from here */
