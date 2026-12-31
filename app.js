@@ -3832,7 +3832,9 @@ const priceOf=f=>isNew(f)?(isTuesday()?2:4):2;
 const priceTag=f=>isNew(f)?(isTuesday()?"Tuesday $2":"3 nights $4"):"Weekly $2";
 const STAFF=["Kate","Sam","Dave","Michelle","Andrew","Lisa","Ben","Nicole"];
 const TALK={"Action and cops":["Turn it up.","Still holds up.","Proper Friday night film."],"Superheroes":["Stay for the end credits.","Better than you remember.","Big screen energy."],"Sci-fi":["Watch it twice.","Still holds up.","Lights down for this one."],"Horror":["Lights off. Doors locked.","Not one for the kids.","Watch it with company."],"Family":["One for the whole house.","Kids will want it again.","Grown-ups will love it too."],"Fantasy and adventure":["Settle in for this one.","Pure Saturday afternoon.","Still holds up."],"Comedy and teen":["Quote it all week.","Better with a crowd.","Still makes me laugh."],"Romance":["Have the tissues handy.","Date night sorted.","Better than you remember."],"Crime and mob":["Don't skip the ending.","Clear your evening.","A proper classic."],"Drama":["Worth the slow start.","Have the tissues handy.","Stays with you."],"Westerns":["Saddle up.","A proper classic.","Watch it on the big telly."],"Musicals":["Sing along, nobody minds.","You will be humming it all week.","Turn the sound right up."],"Around the world":["Something different tonight.","Worth the subtitles.","A hidden gem."],"Holiday":["Put the tree lights on.","Every year without fail.","One for the whole house."]};
-const talkFor=f=>{const h=hashN(f.id+"t"),a=aisleOf(f)||"Drama",L=(a==="Horror"&&isKidSafe(f))?["Spooky, not scary.","Fine with the kids up.","A Halloween regular."]:(TALK[a]||TALK.Drama);return [STAFF[h%STAFF.length],L[(h>>>3)%L.length]]};
+/* a real line for each film in the staff pool, so the note always fits the tape */
+const STAFF_NOTE={"Back to the Future (1985)": "Set your watch. Then set it back.", "The Princess Bride (1987)": "Swords, giants and one very good kiss.", "Jaws (1975)": "You hardly see the shark. That is the trick.", "Ghostbusters (1984)": "Best job interview in any film.", "Raiders of the Lost Ark (1981)": "The first ten minutes beat most whole films.", "Die Hard (1988)": "Yes, it counts as a Christmas film.", "Groundhog Day (1993)": "I have seen it a lot. Fitting.", "Paddington 2 (2017)": "Marmalade sandwiches. I cried twice.", "My Neighbor Totoro (1988)": "Wait for the bus stop in the rain.", "Amélie (2001)": "Have something with a crust to crack.", "The Castle (1997)": "Rissoles on. Everyone at the table.", "Hunt for the Wilderpeople (2016)": "The birthday song is on a loop at my place.", "Toy Story (1995)": "You will check on your old toys after.", "Pulp Fiction (1994)": "Order a burger. You will want one.", "Goodfellas (1990)": "Watch how they slice the garlic.", "The Big Lebowski (1998)": "It really is about the rug.", "Alien (1979)": "Eat dinner before, not during.", "The Thing (1982)": "Do not trust the dog.", "Mad Max: Fury Road (2015)": "One long chase. Hold your drink.", "Knives Out (2019)": "I want that jumper.", "Ratatouille (2007)": "Never watch it hungry.", "Galaxy Quest (1999)": "Funnier the more sci-fi you know.", "Hot Fuzz (2007)": "Rewind it. The jokes are hiding.", "Shaun of the Dead (2004)": "A pint, a plan, not much else.", "Moonstruck (1987)": "Egg in the toast. Try it after.", "When Harry Met Sally... (1989)": "I also order everything on the side.", "Strictly Ballroom (1992)": "Sequins. So many sequins.", "Muriel's Wedding (1994)": "ABBA up loud, please.", "Babe (1995)": "Not a bacon night.", "The Iron Giant (1999)": "One word at the end got me.", "Coco (2017)": "Call your nan after.", "Everything Everywhere All at Once (2022)": "Yes, the bagel. Just go with it.", "Get Out (2017)": "Go in knowing nothing.", "Arrival (2016)": "Watch it, sit there, watch it again.", "Casablanca (1942)": "Every line you know is in this one.", "Some Like It Hot (1959)": "The last line is the best line.", "Fargo (1996)": "Cold film. Wear socks.", "Heat (1995)": "All for two blokes having a coffee.", "Big Night (1996)": "Wait for them to cut that pasta open.", "Chef (2014)": "Have cheese in the house.", "Ferris Bueller's Day Off (1986)": "Call in sick, then press play.", "The Dish (2000)": "Sheep, cricket and the moon landing."};
+const talkFor=f=>{if(STAFF_NOTE[f.id])return [STAFF[hashN(f.id+"t")%STAFF.length],STAFF_NOTE[f.id]];const h=hashN(f.id+"t"),a=aisleOf(f)||"Drama",L=(a==="Horror"&&isKidSafe(f))?["Spooky, not scary.","Fine with the kids up.","A Halloween regular."]:(TALK[a]||TALK.Drama);return [STAFF[h%STAFF.length],L[(h>>>3)%L.length]]};
 const weeklyCol=f=>["#ff3d9a","#7ee08a","#ff9f1c","#ffe14d","#4dd8ff"][hashN(f.id+"w")%5];
 /* membership card, rentals and late fees live on this phone only */
 let member=null;
@@ -4283,6 +4285,17 @@ function fillShelvesLater(){
   idle(step);
 }
 var peekSeason="";
+/* an aisle is proper shelves, one per decade once there are enough tapes to fill them. The strip on the shelf edge names it */
+function shelfRow(r,cls,q,n){
+  const one=(l,tag)=>`<div class="shelf" data-k="${shelfRest.push(l.slice(SHELF_FIRST))-1}">${l.slice(0,SHELF_FIRST).map(tapeHTML).join("")}</div>${tag?`<p class="shelf-tag">${tag}</p>`:""}`;
+  if(/lateshow/.test(cls||""))return one([],"");
+  if(q)return one(r,"");
+  if(r.length<10||n==="Staff picks"||/wall/.test(cls||""))return one(r,/wall/.test(cls||"")?"$4 for 3 nights":"$2 for 7 nights");
+  const by={};r.forEach(f=>{const y=+f.year,k=y<1980?1970:Math.floor(y/10)*10;(by[k]=by[k]||[]).push(f)});
+  const g=Object.keys(by).map(Number).sort().reduce((a,k)=>{const last=a[a.length-1];if(last&&(by[k].length<4||last.l.length<4)){last.l.push(...by[k]);last.b=k}else a.push({a:k,b:k,l:by[k]});return a},[]);
+  const dec=k=>k>=2000?`The ${k}s`:`The ${String(k).slice(2)}s`;
+  return g.map(x=>one(x.l,(x.a===1970?(x.b===1970?"Before 1980":`${dec(x.b)} and older`):x.a===x.b?dec(x.a):`${dec(x.a)} to ${dec(x.b).replace("The ","the ")}`)+`<span>${x.l.length} tapes</span>`)).join("");
+}
 function renderShop(){
   shelfRest=[];
   if(!dishesReady)ensureDishes().then(()=>{if(!$("viewShop").hidden)renderShop()});
@@ -4308,7 +4321,7 @@ function renderShop(){
   if(!q&&peekSeason){const c=cal.find(c=>c.s.id===peekSeason&&!c.on&&c.next);if(c)rows.unshift(...seasonRows(c.s,list,c.next).map(r=>{r[2]=(r[2]||"").replace(/^Back on /,"Sneak look. Back on ");return r}))}
   renderMember();
   $("shopCount").textContent=list.length?`${nAU(list.length)} of ${nAU(FILMS.length)} titles on the shelves`:"";
-  const aisle=([n,r,note,cls,st,sid])=>`<section class="aisle${cls?" "+cls:""}" data-name="${ESC(n)}" data-count="${r.length}"${st?` style="${st}"`:""}${sid?` id="season-${sid}${/late show/.test(n)?"-late":""}"`:""}><div class="aisle-top"><h3 class="aisle-sign">${ESC(n)}<span><b class="sr">, </b>${r.length}<b class="sr"> tapes</b></span></h3>${r.length>1?`<button class="aisle-spin" type="button" data-aisle="${ESC(n)}">Spin this aisle</button>`:""}${note?`<p class="aisle-note">${ESC(note)}</p>`:""}</div>${/lateshow/.test(cls||"")?`<button class="ls-curtain" type="button" aria-expanded="false" aria-label="Pull back the curtain"><img src="assets/hero/latedoor.webp" alt="" loading="lazy"><span class="ls-sign fit" style="left:34.81%;top:3.31%;width:31.12%;height:5.52%"><span class="fit-t">Late Show</span></span><span class="ls-tap">Pull back the curtain</span></button>`:""}<div class="shelf" data-k="${shelfRest.push(/lateshow/.test(cls||"")?[]:r.slice(SHELF_FIRST))-1}">${(/lateshow/.test(cls||"")?[]:r.slice(0,SHELF_FIRST)).map(tapeHTML).join("")}</div></section>`;
+  const aisle=([n,r,note,cls,st,sid])=>`<section class="aisle${cls?" "+cls:""}" data-name="${ESC(n)}" data-count="${r.length}"${st?` style="${st}"`:""}${sid?` id="season-${sid}${/late show/.test(n)?"-late":""}"`:""}><div class="aisle-top"><h3 class="aisle-sign">${ESC(n)}<span><b class="sr">, </b>${r.length}<b class="sr"> tapes</b></span></h3>${r.length>1?`<button class="aisle-spin" type="button" data-aisle="${ESC(n)}">Spin this aisle</button>`:""}<p class="aisle-note">${ESC(note||(r.length===1?"1 tape on the shelf":`${r.length} tapes on the shelves`))}</p></div>${/lateshow/.test(cls||"")?`<button class="ls-curtain" type="button" aria-expanded="false" aria-label="Pull back the curtain"><span class="ls-tap">Pull back the curtain</span></button>`:""}${shelfRow(r,cls,q,n)}</section>`;
   $("shopAisles").innerHTML=rows.length?rows.map(aisle).join("")+(later.length?`<div class="aisles-later"><h3>Holiday shelves</h3><p>Each one moves to the front of the shop when its day comes round.</p>${later.map(aisle).join("")}</div>`:""):`<p class="shelf-empty">${q?`No tapes match "${ESC(q)}".${tryHTML(q)||" Check the spelling, or clear the filters."}`:"Nothing on the shelves matches that. Try another title or clear the filters."}</p>`;
   fillShelvesLater();buildAisleNav();
 }
@@ -4589,7 +4602,7 @@ document.addEventListener("rd-search",()=>{if(!$("viewShop").hidden&&$("shopSear
 $("shopAisles").addEventListener("click",e=>{const b=e.target.closest("[data-try]");if(!b)return;const s=$("shopSearch");s.value=b.dataset.try;s.dispatchEvent(new Event("input"))});
 $("shopCal").addEventListener("click",e=>{const b=e.target.closest("[data-season]");if(!b)return;const id=b.dataset.season;
   if(!b.classList.contains("on")){peekSeason=peekSeason===id?"":id;$("shopSearch").value="";renderShop();if(!peekSeason)return}
-  const el=document.getElementById("season-"+id);if(el)el.scrollIntoView({behavior:reduce?"auto":"smooth",block:"start"})});
+  const el=document.getElementById("season-"+id);if(el&&el.dataset.name){goAisle(el.dataset.name);return}if(el)el.scrollIntoView({behavior:reduce?"auto":"smooth",block:"start"})});
 /* the signs in the shop photo walk you to that aisle the same way the aisle cards do: that aisle on its own, scrolled into view */
 /* phone tap pads for the store's aisle signs: the photo pans at 720x360, so 44px is 12.2% of its height; each pad is centred on its sign (a big near sign grows upward only, so it never covers the far signs under it) and passes the tap on */
 if(typeof document!=="undefined"&&document.querySelectorAll)setTimeout(()=>{try{document.querySelectorAll(".sv-pan").forEach(pan=>{if(pan.querySelector(".sv-hit"))return;const first=pan.querySelector(".sv-hang");
@@ -4610,9 +4623,9 @@ if(typeof document!=="undefined"&&document.addEventListener)document.addEventLis
 $("shopAisles").addEventListener("scroll",e=>{const sh=e.target;if(sh.classList&&sh.classList.contains("shelf")&&sh.scrollLeft+sh.clientWidth>sh.scrollWidth-600)fillShelf(sh)},true);
 $("shopAisles").addEventListener("click",e=>{
   const lc=e.target.closest(".ls-curtain");
-  if(lc){const sec=lc.closest(".aisle");const n="Late Show";const ls=FILMS.filter(f=>(f.theme==="horror"||/^(MA15\+|R18\+)$/.test(ratingOf(f)||""))&&onSvc(f,svc)).sort((a,b)=>a.title.replace(/^(The|A) /,"").localeCompare(b.title.replace(/^(The|A) /,"")));sec.querySelector(".shelf").innerHTML=ls.map(tapeHTML).join("");sec.classList.add("open");lc.setAttribute("aria-expanded","true");sfx.swish();return}
+  if(lc){const sec=lc.closest(".aisle");const n="Late Show";const ls=FILMS.filter(f=>isLate(f)&&onSvc(f,svc)).sort((a,b)=>a.title.replace(/^(The|A) /,"").localeCompare(b.title.replace(/^(The|A) /,"")));sec.querySelector(".shelf").innerHTML=ls.map(tapeHTML).join("");sec.classList.add("open");lc.setAttribute("aria-expanded","true");sfx.swish();return}
   const sp=e.target.closest(".aisle-spin");
-  if(sp){fillShelf(sp.closest(".aisle").querySelector(".shelf"));const tapes=[...sp.closest(".aisle").querySelectorAll(".tape")];const pick=tapes[Math.floor(Math.random()*tapes.length)];
+  if(sp){sp.closest(".aisle").querySelectorAll(".shelf").forEach(fillShelf);const tapes=[...sp.closest(".aisle").querySelectorAll(".tape")];const pick=tapes[Math.floor(Math.random()*tapes.length)];
     buzz([20,40,20]);tapes.forEach(t=>t.classList.remove("picked"));pick.classList.add("picked");pick.scrollIntoView({behavior:reduce?"auto":"smooth",inline:"center",block:"nearest"});
     setTimeout(()=>{pick.classList.remove("picked");const f=FILMS.find(x=>x.id===pick.dataset.id);if(f)openCase(f)},reduce?0:700);return}
   const t=e.target.closest(".tape");if(t){const f=FILMS.find(x=>x.id===t.dataset.id);if(f)openCase(f)}});
@@ -6504,7 +6517,7 @@ function openWalkin(){
   setTimeout(()=>{try{document.getElementById("wiIn").focus({preventScroll:true})}catch(e){}},50);
 }
 /* the cinema is the front door: the shopfront only plays the first time you step into Galaxy Video */
-{const sb=document.getElementById("viewShopBtn");if(sb)sb.addEventListener("click",()=>setTimeout(openWalkin,60))}
+/* 31 Dec: the shopfront is the top of the page now (galaxy-cine.js), so nothing pops up on the way in */
 
 /* fade the aisle signs at whichever edge has more to scroll */
 document.addEventListener("scroll",e=>{const r=e.target;if(r&&r.classList&&r.classList.contains("an-row"))anEdge(r)},true);
@@ -6516,17 +6529,21 @@ function buildAisleNav(){
   const secs=[...box.querySelectorAll(".aisle[data-name]")];
   if(secs.length<2){nav.hidden=true;box.classList.remove("one-aisle");return}
   nav.hidden=false;
-  if(hereAisle&&!secs.some(s=>s.dataset.name===hereAisle))hereAisle=null;
+  /* one aisle at a time (31 Dec): only a search shows more than one. You start at whatever is on at the front of the shop */
+  const seeking=!!$("shopSearch").value.trim();
+  if(seeking){nav.hidden=true;box.classList.remove("one-aisle");box.querySelectorAll(".aisle.here").forEach(s=>s.classList.remove("here"));return}
+  if(!secs.some(s=>s.dataset.name===hereAisle))hereAisle=secs[0].dataset.name;
   const card=(name,count,cls,unit)=>`<button type="button" class="an-card${cls?" "+cls:""}" data-go="${ESC(name)}" aria-pressed="${(name===""&&!hereAisle)||name===hereAisle}"><span class="an-sign">${ESC(name||"Every aisle")}</span><span class="an-n">${count} ${unit||"tape"}${count==1?"":"s"}</span></button>`;
-  nav.querySelector(".an-row").innerHTML=card("",secs.length,"all","aisle")+secs.map(s=>card(s.dataset.name,+s.dataset.count||0,"")).join("");requestAnimationFrame(()=>{const r=nav.querySelector(".an-row");if(r)anEdge(r)});
+  nav.querySelector(".an-row").innerHTML=secs.map(s=>card(s.dataset.name,+s.dataset.count||0,"")).join("");requestAnimationFrame(()=>{const r=nav.querySelector(".an-row");if(r)anEdge(r)});
   applyAisle(false);
 }
 function applyAisle(scroll){
+  document.dispatchEvent(new Event("rd-aisle"));
   const box=$("shopAisles"),nav=$("aisleNav");if(!box||!nav)return;
   box.classList.toggle("one-aisle",!!hereAisle);
   box.querySelectorAll(".aisle[data-name]").forEach(s=>s.classList.toggle("here",s.dataset.name===hereAisle));
   nav.querySelectorAll(".an-card").forEach(c=>c.setAttribute("aria-pressed",String((c.dataset.go===""&&!hereAisle)||c.dataset.go===hereAisle)));
-  $("aisleBack").hidden=!hereAisle;
+  $("aisleBack").hidden=true;
   const on=nav.querySelector('.an-card[aria-pressed="true"]');
   if(on){try{on.scrollIntoView({block:"nearest",inline:"center",behavior:scroll&&!reduce?"smooth":"auto"})}catch(e){}}
   if(scroll){const here=box.querySelector(".aisle.here");if(here){const sh=here.querySelector(".shelf[data-k]");try{fillShelf(sh)}catch(e){}}const st=document.querySelector("#viewShop .shop-tools"),pin=st&&/sticky|fixed/.test(getComputedStyle(st).position)?st.getBoundingClientRect().height:0;const y=nav.getBoundingClientRect().top+scrollY-topH()-pin-8;try{window.scrollTo({top:Math.max(0,y),behavior:reduce?"auto":"smooth"})}catch(e){window.scrollTo(0,Math.max(0,y))}}

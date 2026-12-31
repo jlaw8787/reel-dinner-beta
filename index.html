@@ -19,7 +19,7 @@ addEventListener("error",function(e){keep(e.message,e.filename,e.lineno)});addEv
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Reel Dinner">
-<script>/* opening straight on the Candy bar: show it from the first paint, not the wheel, while the rest of the site loads. app.js takes over once it is in */
+<script>/* opening straight on the Candy bar: show it from the first paint, not the wheel, while the rest of the site loads. The main script takes over once it is in */
 (function(){var D=document.documentElement,h=location.hash,v="";try{v=localStorage.getItem("mns-view")||""}catch(e){}if(/[?&](film|games)=/.test(location.search))return;
 if(h==="#crave"||(!h&&(v==="crave"||/[?&]snack=/.test(location.search)))){D.classList.add("boot-crave");addEventListener("DOMContentLoaded",function(){D.classList.remove("boot-crave")})}})();</script>
 <style>.boot-crave #viewWheel{display:none!important}.boot-crave #viewCrave{display:block!important}.boot-crave #snackCounter:empty::before{content:"Getting the recipes ready";display:block;padding:8px 0 60px;font:600 17px/1.4 Jost,sans-serif;color:#d9c6ac}</style>
@@ -4203,28 +4203,6 @@ body.in-games .spinbar{display:none!important}
   body #viewShop .shop-tools,body #viewCrave.kb-on .sc-cats{top:calc(105px + env(safe-area-inset-top,0px));padding-top:10px}}
 @media (min-width:1000px){body #viewCrave.kb-on .sc-cats{top:68px}}
 
-/* ---------- Games: every game in one room ---------- */
-.gm{padding:26px 0 40px}
-.gm h2{font:400 clamp(44px,12vw,84px)/1 Anton,Impact,sans-serif;color:#f4ede3;margin:0 0 6px}
-.gm .gm-how{font-size:18px;line-height:1.4;color:#d9c6ac;margin:0 0 18px;max-width:34em}
-.gm .gm-code{display:flex;gap:8px;max-width:420px;margin:0 0 30px}
-.gm .gm-code input{flex:1;min-width:0;height:52px;border-radius:26px;border:1px solid rgba(231,192,105,.5);background:#241013;color:#f4ede3;font:600 18px var(--f-body);padding:0 20px;text-transform:uppercase;letter-spacing:.08em}
-.gm .gm-code input::placeholder{text-transform:none;letter-spacing:0;color:#cbb79f;font-weight:400;opacity:1}
-.gm .gm-code button{flex:none;height:52px;padding:0 24px;border:0;border-radius:26px;background:#d9a441;color:#1d1404;font:600 16px Oswald,sans-serif;cursor:pointer}
-.gm .gm-err{color:#ffb4a8;margin:-22px 0 22px;font-size:16px}.gm .gm-err:empty{display:none}
-.gm .gm-find{max-width:520px;margin:0 0 26px}.gm .gm-find input{width:100%;height:52px;border-radius:26px;border:1px solid rgba(231,192,105,.5);background:#241013 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' fill='none' stroke='%23e7c069' stroke-width='2'%3E%3Ccircle cx='8.5' cy='8.5' r='6'/%3E%3Cpath d='m13 13 5 5'/%3E%3C/svg%3E") no-repeat 18px 50%;color:#f4ede3;font:400 18px var(--f-body);padding:0 20px 0 48px}.gm .gm-find input::placeholder{color:#cbb79f;opacity:1}.gm .gm-found{margin:8px 4px 0;font-size:16px;color:#d9c6ac}.gm .gm-found:empty{display:none}.gm [hidden]{display:none!important}
-.gm h3{font:400 26px/1.1 Anton,Impact,sans-serif;color:#f4ede3;margin:0 0 12px}
-.gm-grid{list-style:none;margin:0 0 36px;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:22px 14px}
-.gm-c{display:block;color:#f4ede3;text-decoration:none}
-.gm-c img{display:block;width:100%;height:auto;aspect-ratio:2/3;object-fit:cover;border-radius:4px;background:#241013}
-.gm-c b{display:block;font:400 23px/1.1 Anton,Impact,sans-serif;margin-top:10px}
-.gm-c span{display:block;font-size:15px;line-height:1.3;color:#d9c6ac;margin-top:4px}
-.gm-c small{display:block;font:600 14px/1.3 var(--f-body);color:#e7c069;margin-top:4px}
-.gm-c:hover b,.gm-c:focus-visible b{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px}
-.gm :focus-visible{outline:3px solid #ffe3a1;outline-offset:3px}
-.gm-more{list-style:none;margin:0;padding:0;border-top:1px solid rgba(217,164,65,.3)}
-.gm-more button{display:flex;width:100%;min-height:62px;align-items:center;justify-content:space-between;gap:16px;padding:10px 2px;background:none;border:0;border-bottom:1px solid rgba(217,164,65,.3);color:#f4ede3;font:600 18px/1.25 var(--f-body);text-align:left;cursor:pointer}
-.gm-more span{font-weight:400;font-size:15px;color:#d9c6ac;text-align:right}
 body.in-crave .cine,body.in-games .cine,body.in-games .cine-head,body.in-games .feature{display:none!important}
 /* 31 Dec tidy up. Box office: one path under the wheel. Settings sits by the programme, requests are in the footer, Name that film keeps its own card,
    and Menu of the week steps aside while the same film leads the front stage */
@@ -4252,6 +4230,199 @@ body:not(.picked) #motw.on-stage{display:none!important}
   #viewShop>.gv-walk{order:2}
   #viewShop>.cnt-h{order:20}#viewShop>#memberCard,#viewShop>#svBoard{order:21}#viewShop>.req-line{order:22}#viewShop>.sv-front{order:23;margin-top:18px;border-radius:14px}
 }
+
+/* ---------- The Games room: Deal me in, then every game in colour bands (games-room.js, 31 Dec 2026) ---------- */
+.gm#viewGames{padding:0;margin-inline:calc(50% - 50vw);width:100vw;overflow:clip}
+#viewGames h2,#viewGames h3{font-family:Anton,Impact,sans-serif;font-weight:400;text-wrap:balance}
+.gr-top{background:#8e1220;color:#f4ede3;padding:16px 18px 22px}
+.gr-say h2{margin:0;font-size:clamp(70px,21vw,150px);line-height:.98;color:#ffc93c;text-transform:uppercase;white-space:nowrap}
+.gr-seats{display:flex;align-items:center;gap:6px;margin-top:12px}
+.gr-seats span{margin-right:auto;font:600 17px/1 var(--f-body)}
+.gr-seats button{width:48px;height:46px;border:0;border-radius:4px;background:#5f0a15;color:#f4ede3;font:400 22px/1 Anton,Impact,sans-serif;cursor:pointer}
+.gr-seats button[aria-pressed="true"]{background:#ffc93c;color:#2a0a0e}
+.gr-fan{position:relative;height:360px;margin-top:12px;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.gr-card{position:absolute;left:50%;top:12px;width:232px;height:328px;margin-left:-116px;padding:0;border:0;border-radius:3px;overflow:hidden;background:#f4ede3;box-shadow:0 14px 26px rgba(40,0,6,.5);cursor:pointer;transition:transform .45s cubic-bezier(.2,.9,.3,1.15)}
+.gr-card img{width:100%;height:100%;object-fit:cover;object-position:top;display:block;pointer-events:none}
+.gr-card[data-p="0"]{z-index:3;transform:rotate(-2deg)}
+.gr-card[data-p="1"]{z-index:2;transform:translate(98px,8px) rotate(11deg) scale(.94)}
+.gr-card[data-p="2"]{z-index:1;transform:translate(-98px,8px) rotate(-13deg) scale(.94)}
+.gr-card.fly{animation:grDeal .5s cubic-bezier(.2,.8,.3,1) var(--d) backwards}
+@keyframes grDeal{from{transform:translate(40vw,520px) rotate(70deg)}}
+.gr-pick h3{margin:0;font-size:38px;line-height:1.06}
+.gr-pick p{margin:4px 0 0;font:500 17px/1.35 var(--f-body);min-height:2.7em}
+.gr-pick p b{color:#ffc93c;font-weight:700}
+.gr-pick .gr-who{min-height:0;font-size:15px;font-weight:600;color:#ffd9b0}
+.gr-acts{display:flex;gap:10px;margin-top:16px}
+.gr-acts>*{flex:1;min-height:56px;display:grid;place-items:center;border-radius:28px;font:700 19px/1.1 var(--f-body);cursor:pointer;text-decoration:none;box-sizing:border-box}
+.gr-go{background:#ffc93c;color:#2a0a0e}.gr-acts button{background:none;border:2px solid #f4ede3;color:#f4ede3}
+.gr-code{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0;padding:12px 18px;background:#5f0a15;color:#f4ede3}
+.gr-code label{flex:1;font:600 17px/1.2 var(--f-body)}
+.gr-code input{width:104px;height:46px;box-sizing:border-box;border:0;border-radius:4px;background:#f4ede3;color:#2a0a0e;font:400 22px/1 Anton,Impact,sans-serif;letter-spacing:.1em;text-align:center;text-transform:uppercase}
+.gr-code input::placeholder{color:#7a5a50;opacity:1;text-transform:none;letter-spacing:.02em}
+.gr-code button{height:46px;padding:0 18px;border:0;border-radius:4px;background:#ffc93c;color:#2a0a0e;font:700 17px/1 var(--f-body);cursor:pointer}
+.gr-code p{flex-basis:100%;margin:0;font-size:16px;color:#ffd9b0}.gr-code p:empty{display:none}
+.gr-find{background:#160a0c;color:#f4ede3;padding:26px 18px 18px}
+.gr-find h3{margin:0 0 12px;font-size:34px;line-height:1.06}
+.gr-find>input{width:100%;max-width:520px;height:50px;box-sizing:border-box;border-radius:25px;border:1px solid #8a6a3c;background:#241013;color:#f4ede3;font:400 17px/1 var(--f-body);padding:0 20px;-webkit-appearance:none;appearance:none}
+.gr-find>input::placeholder{color:#d9c6ac;opacity:1}
+.gr-find>p{margin:10px 0 0;font-size:16px;color:#d9c6ac}.gr-find>p:empty{display:none}
+.gr-find .gr-list{padding:16px 0 0}
+.gr-b{background:var(--bg);color:var(--ink)}
+.gr-band{position:relative;display:block;width:100%;height:124px;padding:0 18px;border:0;background:none;color:inherit;text-align:left;overflow:hidden;cursor:pointer}
+.gr-band strong{position:relative;z-index:2;display:block;font:400 46px/1 Anton,Impact,sans-serif;text-transform:uppercase}
+.gr-band em{position:absolute;z-index:2;right:18px;bottom:10px;padding:5px 9px;border-radius:3px;background:var(--bg);color:var(--ink);font:700 14px/1 var(--f-body)}
+.gr-band img{position:absolute;right:20px;top:16px;width:126px;height:178px;object-fit:cover;object-position:top;border-radius:2px;transform:rotate(-6deg);box-shadow:0 8px 18px rgba(0,0,0,.38);transition:transform .25s}
+.gr-b:nth-child(even) .gr-band img{transform:rotate(6deg)}
+.gr-band:hover img,.gr-b.on .gr-band img{transform:translateY(-8px) rotate(0)}
+.gr-list{list-style:none;margin:0;padding:14px 18px 30px;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:24px 16px}
+.gr-list[hidden]{display:none}
+.gr-g{display:block;color:inherit;text-decoration:none}
+.gr-g img{display:block;width:100%;height:auto;aspect-ratio:480/678;object-fit:cover;object-position:top;border-radius:3px;background:#f4ede3;box-shadow:0 8px 16px rgba(0,0,0,.32);transition:transform .2s}
+.gr-g:hover img,.gr-g:active img{transform:translateY(-5px) rotate(-1deg)}
+.gr-g b{display:block;margin-top:11px;font:400 23px/1.08 Anton,Impact,sans-serif}
+.gr-g span{display:block;margin-top:4px;font:700 15px/1.25 var(--f-body)}
+.gr-g small{display:block;margin-top:2px;font:500 15px/1.3 var(--f-body)}
+.gr-any{background:#160a0c;color:#f4ede3;padding:30px 18px 40px}
+.gr-any h3{margin:0 0 8px;font-size:34px;line-height:1.06}
+.gr-any ul{list-style:none;margin:0;padding:0;border-top:1px solid #5a3a22}
+.gr-any button{display:flex;width:100%;min-height:62px;align-items:center;justify-content:space-between;gap:16px;padding:10px 0;background:none;border:0;border-bottom:1px solid #5a3a22;color:inherit;text-align:left;cursor:pointer}
+.gr-any b{font:600 19px/1.2 var(--f-body)}.gr-any span{font:400 16px/1.25 var(--f-body);color:#d9c6ac;text-align:right}
+#viewGames :focus-visible{outline:3px solid #fff;outline-offset:3px}
+.gr-band:focus-visible{outline-offset:-5px!important;outline-color:currentColor!important}
+@media (min-width:900px){
+  .gr-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:40px;padding:44px max(40px,calc(50vw - 560px)) 48px;align-items:center}
+  .gr-say{align-self:end}.gr-pick{align-self:start;margin-top:24px}.gr-seats{justify-content:flex-start;margin-top:20px}.gr-seats span{margin-right:14px}
+  .gr-say h2{font-size:clamp(90px,10.4vw,132px)}
+  .gr-fan{grid-column:2;grid-row:1/3;height:500px;margin:0}
+  .gr-card{width:324px;height:458px;margin-left:-162px}
+  .gr-card[data-p="1"]{transform:translate(128px,10px) rotate(11deg) scale(.9)}.gr-card[data-p="2"]{transform:translate(-128px,10px) rotate(-13deg) scale(.9)}
+  .gr-pick p{min-height:0}.gr-acts{max-width:440px}
+  .gr-code,.gr-find,.gr-any,.gr-list,.gr-band{padding-inline:max(40px,calc(50vw - 560px))}
+  .gr-find .gr-list{padding-inline:0}
+  .gr-code label{flex:none;margin-right:8px}
+  .gr-band{height:150px}.gr-band br{display:none}.gr-band strong{font-size:68px}
+  .gr-band img{right:max(60px,calc(50vw - 530px));width:170px;height:240px;top:18px}.gr-band em{right:max(250px,calc(50vw - 340px));bottom:50%;transform:translateY(50%);font-size:17px;background:none}
+  .gr-list{grid-template-columns:repeat(auto-fill,minmax(190px,1fr))}
+}
+/* a phone with the browser bars showing: the deal, the name and Play all fit on the first screen */
+@media (max-width:899px) and (max-height:760px){
+  .gr-top{padding:12px 18px 16px}.gr-say h2{font-size:clamp(56px,19.6vw,80px)}.gr-seats{margin-top:8px}.gr-seats button{height:44px}
+  .gr-fan{height:clamp(200px,calc(100svh - 434px),340px);margin-top:8px}
+  .gr-card{top:8px;height:calc(100% - 22px);width:auto;aspect-ratio:232/328;left:50%;margin:0;translate:-50% 0}
+  .gr-card[data-p="1"]{transform:translate(84px,6px) rotate(11deg) scale(.94)}.gr-card[data-p="2"]{transform:translate(-84px,6px) rotate(-13deg) scale(.94)}
+  .gr-pick h3{font-size:30px}.gr-pick p{font-size:16px;margin-top:2px}.gr-pick .gr-who{display:none}.gr-acts{margin-top:8px}.gr-acts>*{min-height:50px}
+}
+@media (max-width:350px){.gr-seats button{width:42px}.gr-band strong{font-size:39px}}
+@media (prefers-reduced-motion:reduce){.gr-card,.gr-band img,.gr-g img{transition:none}.gr-card.fly{animation:none}}
+
+/* ---------- Galaxy Video: shopfront, tonight's wall, one aisle at a time, ask the counter (galaxy-cine.js, 31 Dec 2026) ---------- */
+@font-face{font-family:"Covered By Your Grace";font-style:normal;font-weight:400;font-display:swap;src:url(assets/fonts/files/covered-by-your-grace-46ef71eb3a.woff2) format("woff2")}
+#viewShop.gx{margin-inline:calc(50% - 50vw);width:100vw;box-sizing:border-box;padding:0;border-radius:0;box-shadow:none;background:#1b0f30;overflow:clip}
+#viewShop.gx:not([hidden]){display:block}
+#viewShop.gx h3,.gx-open,.gx-c h2{font-family:"Bungee",Impact,sans-serif;font-weight:400}
+.gx-hot,.gx-line{min-height:56px;padding:0 26px;border:0;border-radius:6px;background:#ff3d8b;color:#21083d;font:700 20px/1.1 var(--f-body);cursor:pointer}
+.gx-line{border:2px solid #7fe3dc;background:none;color:#7fe3dc}
+.gx-front{position:relative;height:min(56svh,480px);min-height:380px;overflow:hidden;background:#05030a}
+.gx-front img{width:100%;height:100%;max-width:none;object-fit:cover;object-position:63% 40%;display:block;transform-origin:42% 62%;transition:transform .5s cubic-bezier(.5,0,.75,0)}
+.gx-front.going img{transform:scale(2.6)}
+.gx-cr{position:absolute;right:6px;top:4px;font:400 9px/1.3 var(--f-body);color:#d9cfe8}
+.gx-front .quick-mute{position:absolute;left:12px;top:12px;right:auto;bottom:auto;border-color:rgba(255,196,46,.6);background:rgba(27,15,48,.75)}
+.gx-door{position:absolute;inset:auto 0 0;padding:70px 18px 18px;background:linear-gradient(rgba(5,3,10,0),rgba(5,3,10,.94) 55%);display:flex;align-items:flex-end;justify-content:space-between;gap:12px}
+.gx-open{margin:0;font-size:44px;line-height:.98;color:#ffc42e;text-transform:uppercase}
+.gx-wall{background:#ffc42e;padding-top:14px}
+.gx-wtop{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 16px 8px;color:#2a1250}
+.gx-wtop h3{margin:0;font-size:20px;line-height:1.05}
+.gx-wtop button{flex:none;min-height:44px;padding:0;border:0;background:none;color:inherit;font:700 16px/1.2 var(--f-body);text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.gx-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px;padding:5px;background:#2a1250}
+.gx-grid button{padding:0;border:0;background:#0c0714;border-radius:2px;overflow:hidden;cursor:pointer}
+.gx-grid img{display:block;width:100%;height:auto;aspect-ratio:2/3;object-fit:cover;transition:transform .2s}
+.gx-grid button:hover img{transform:scale(1.05)}
+.gx-ask{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#13b5a9;color:#1d0a3a;padding:14px 16px}
+.gx-ask p{margin:0;font:400 21px/1.1 "Bungee",Impact,sans-serif}
+.gx-ask button{flex:none;min-height:48px;padding:0 18px;border:0;border-radius:6px;background:#2a1250;color:#ffd75a;font:700 17px/1.1 var(--f-body);cursor:pointer}
+#viewShop.gx .shop-sign,#viewShop.gx .shop-count{display:none}
+#viewShop.gx .shop-head{display:contents}
+#viewShop.gx .shop-tools{position:relative;top:auto!important;z-index:15;margin:0;padding:10px 16px;border-radius:0;background:#1b0f30;box-shadow:none}
+#viewShop.gx .shop-tools input[type=search]{border-color:#7a5fb0;background-color:#fff3d2}
+#viewShop.gx .cal{margin:0;padding:4px 0 10px}.gx-soon{margin-bottom:22px;min-width:0;grid-column:1/-1}.gx-soon:has(.cal[hidden]){display:none}#viewShop.gx .gx-soon h3{margin:0 0 10px;font-size:22px;line-height:1.1;color:#ffc42e}
+#viewShop.gx .aisle-nav{margin:0;padding:0}
+#viewShop.gx .an-row{gap:8px;padding:6px 16px 14px;scroll-snap-type:none}
+#viewShop.gx .an-card{min-width:0;min-height:44px;flex-direction:row;align-items:center;gap:8px;padding:0 14px;border-radius:4px;background:#2a1250;color:#e9defa;box-shadow:none}
+#viewShop.gx .an-card::before,#viewShop.gx .an-card::after{content:none}
+#viewShop.gx .an-card .an-sign{font:600 16px/1.1 var(--f-body);letter-spacing:0}
+#viewShop.gx .an-card .an-n{font-size:0}#viewShop.gx .an-card .an-n{display:none}
+#viewShop.gx .an-card[aria-pressed="true"]{transform:none;background:#ffc42e;color:#2a1250;box-shadow:none}
+.gx-sign{display:flex;align-items:flex-start;justify-content:center;background:#2a1250;padding:0 10px 14px;gap:8px}
+.gx-sign[hidden]{display:none}
+#viewShop.gx .gx-sign h3{position:relative;flex:0 1 auto;margin:16px 0 0;min-width:0;background:var(--neon);color:#21083d;font-size:31px;line-height:1;padding:12px 18px 10px;border-radius:4px;text-align:center;text-transform:uppercase;box-shadow:0 5px 0 rgba(0,0,0,.42)}
+#viewShop.gx .gx-sign h3.long{font-size:19px;line-height:1.1}
+.gx-sign h3::before,.gx-sign h3::after{content:"";position:absolute;top:-16px;width:2px;height:16px;background:#b9a7dc}
+.gx-sign h3::before{left:18px}.gx-sign h3::after{right:18px}
+.gx-sign button{flex:1 1 66px;min-width:66px;min-height:48px;margin-top:16px;padding:0;border:0;background:none;color:#7fe3dc;display:flex;align-items:center;gap:6px;font:700 16px/1.1 var(--f-body);text-align:left;cursor:pointer}
+.gx-sign button svg{flex:none}.gx-sign .gx-next{justify-content:flex-end;text-align:right}
+#viewShop.gx #shopAisles{margin:0}
+#viewShop.gx .aisle,#viewShop.gx #shopAisles.one-aisle .aisle.here{margin:0}
+#viewShop.gx .aisle-top{margin:0;padding:0 16px 12px;background:#2a1250;justify-content:space-between;gap:8px 14px}
+#viewShop.gx .one-aisle .aisle-sign{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);padding:0;margin:0}
+#viewShop.gx #shopAisles:not(.one-aisle) .aisle-top{padding-top:22px}
+#viewShop.gx .aisle-note{flex:1 1 180px;order:1;font:500 16px/1.3 var(--f-body);color:#e0d3f5}
+#viewShop.gx .aisle-spin{order:2;margin-left:auto;min-height:44px;padding:0 16px;border:2px solid #ffc42e;color:#ffc42e;border-radius:6px;font:700 16px/1 var(--f-body);letter-spacing:0}
+#viewShop.gx .shelf{gap:15px;padding:16px 16px 0;border:0;align-items:flex-end;background:linear-gradient(#5a35a0,#2a1555 38%,#21104a);scroll-snap-type:none;scrollbar-width:none}
+#viewShop.gx .shelf::-webkit-scrollbar{display:none}
+#viewShop.gx .aisle:not(.here) .shelf{contain-intrinsic-size:auto 214px}
+.shelf-tag{display:flex;align-items:center;justify-content:space-between;margin:0;height:32px;padding:0 16px;position:relative;z-index:1;background:#ffc42e;color:#2a1250;font:400 14px/1 "Bungee",Impact,sans-serif;box-shadow:0 6px 10px rgba(0,0,0,.45)}
+.shelf-tag span{font:700 15px/1 var(--f-body)}
+#viewShop.gx #shopAisles .tape{width:126px;transform-origin:50% 100%}
+#viewShop.gx #shopAisles .box{width:126px;height:198px;padding:0 0 18px;border-radius:3px 4px 0 0;background:#0c0714;box-shadow:5px 0 0 #07040c,6px 0 0 #3b2468,0 10px 12px rgba(0,0,0,.5)}
+#viewShop.gx #shopAisles .box img{border-radius:3px 4px 0 0;filter:none}
+#viewShop.gx #shopAisles .box::before{content:none}
+#viewShop.gx #shopAisles .box::after{content:"GALAXY";inset:auto 0 0;height:18px;border-radius:0;background:none;text-align:center;font:400 10px/18px "Bungee",Impact,sans-serif;color:#ffc42e}
+#viewShop.gx #shopAisles .clam .box{background:#f4f1ea;box-shadow:5px 0 0 #cfcabd,6px 0 0 #3b2468,0 10px 12px rgba(0,0,0,.5)}
+#viewShop.gx #shopAisles .clam .box::after{color:#5a2a9c}
+#viewShop.gx #shopAisles .tape:hover .box,#viewShop.gx #shopAisles .tape:focus-visible .box{transform:translateY(-8px)}
+#viewShop.gx #shopAisles .tape-t,#viewShop.gx #shopAisles .tape-y{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);margin:0}
+#viewShop.gx #shopAisles .box:not(:has(img))+.tape-t{position:absolute;inset:16px 10px auto;width:auto;height:auto;max-height:none;clip-path:none;font:400 17px/1.15 "Bungee",Impact,sans-serif;color:#ffc42e}
+#viewShop.gx .aisle[data-name="Staff picks"] .shelf{align-items:flex-start;padding-bottom:14px}
+#viewShop.gx .talker{width:auto;margin:10px 0 0;padding:7px 9px 5px;background:#fff06a;color:#1d0a3a;font:400 20px/1 "Covered By Your Grace",cursive}
+#viewShop.gx .talker b{font:700 14px/1.1 var(--f-body);letter-spacing:0;color:#a3114f}
+#viewShop.gx .aisle:not([data-name="Staff picks"]) .talker,#viewShop.gx .aisle[data-name="Staff picks"] .sticker.pick,#viewShop.gx .aisle-sign span{display:none}
+#viewShop.gx .ls-curtain{height:220px;border-radius:0;background:repeating-linear-gradient(90deg,#3d0610 0 6px,#7a0f1f 14px,#98182b 22px,#5a0a16 34px,#3d0610 40px);box-shadow:inset 0 30px 40px -20px rgba(0,0,0,.7)}
+#viewShop.gx .shelf-empty{padding:24px 16px;font-size:17px;font-style:normal;color:#e0d3f5}
+.gx-in::after{content:"";display:block;height:64px;background:#160a2c url("assets/hero/carpet.webp") center/300px}
+.gx-desk{background:#1b0f30;padding:26px 16px 34px}
+#viewShop.gx .gx-desk .cnt-h{margin:0 0 14px}#viewShop.gx .gx-desk .gv-h,#viewShop.gx .gx-desk .gv-sub{margin-inline:0}
+#viewShop.gx .gx-desk #memberCard{margin:18px auto 10px}
+#viewShop.gx :focus-visible,.gx-counter-dlg :focus-visible{outline:3px solid #fff;outline-offset:3px}
+.gx-counter-dlg{width:100%;max-width:none;height:100%;max-height:none;margin:0;padding:0;border:0;background:#160a2c url("assets/hero/carpet.webp") center/320px;color:#1d0a3a;overflow:auto;overscroll-behavior:contain}
+.gx-counter-dlg::backdrop{background:rgba(10,4,22,.86)}
+.gx-c{min-height:100%;display:flex;flex-direction:column}
+.gx-ctop{position:relative;background:#13b5a9;padding:max(18px,env(safe-area-inset-top)) 18px 18px}
+.gx-c h2{margin:0;padding-right:54px;font-size:31px;line-height:1.04;text-transform:none;outline:0!important;color:#1d0a3a}
+.gx-moods{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:14px}
+.gx-moods button{min-height:50px;padding:0 4px;border:0;border-radius:6px;background:#bff3ec;color:#1d0a3a;font:700 16px/1.1 var(--f-body);cursor:pointer}
+.gx-moods button[aria-pressed="true"]{background:#2a1250;color:#ffd75a}
+.gx-pair{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:0 6px;align-content:center;justify-items:center;padding:20px 16px;max-width:560px;width:100%;box-sizing:border-box;margin:auto}
+.gx-tape{width:100%;max-width:min(210px,19svh);padding:0;border:0;border-radius:3px;overflow:hidden;background:#0c0714;box-shadow:0 16px 26px rgba(0,0,0,.6);cursor:pointer;transition:transform .2s}
+.gx-tape.a{transform:rotate(-5deg)}.gx-tape.b{transform:translateY(16px) rotate(4deg)}
+.gx-tape:hover{transform:translateY(-4px)}
+.gx-tape img{display:block;width:100%;height:auto;aspect-ratio:2/3;object-fit:cover}
+.gx-tape span{display:block;font:400 12px/24px "Bungee",Impact,sans-serif;color:#ffc42e}
+.gx-note{grid-column:1/-1;justify-self:stretch;margin:32px 4px 0;padding:14px 16px 11px;background:#fff06a;color:#1d0a3a;border-radius:2px;transform:rotate(-1.5deg);box-shadow:0 10px 18px rgba(0,0,0,.5);font:400 27px/1.04 "Covered By Your Grace",cursive}
+.gx-cacts{position:sticky;bottom:0;display:flex;gap:10px;padding:12px 18px max(18px,env(safe-area-inset-bottom));background:#1b0f30}
+.gx-cacts button{flex:1;padding:0 8px;font-size:18px}
+@media (min-width:900px){
+  .gx-front{height:min(70svh,640px)}.gx-front img{object-position:50% 38%}
+  .gx-door{padding:120px max(40px,calc(50vw - 560px)) 34px}.gx-open{font-size:92px}.gx-hot{min-height:64px;padding:0 40px;font-size:23px}
+  .gx-wtop,.gx-ask,#viewShop.gx .shop-tools,#viewShop.gx .cal,#viewShop.gx .an-row,.gx-sign,#viewShop.gx .aisle-top,.gx-desk{padding-inline:max(40px,calc(50vw - 560px))}
+  .gx-wtop h3{font-size:30px}.gx-grid{grid-template-columns:repeat(10,minmax(0,1fr))}
+  .gx-ask p{font-size:30px}
+  #viewShop.gx .gx-sign h3,#viewShop.gx .gx-sign h3.long{font-size:46px}
+  #viewShop.gx .shelf{gap:20px;padding:22px max(40px,calc(50vw - 560px)) 0}.shelf-tag{padding:0 max(40px,calc(50vw - 560px));height:38px;font-size:17px}
+  #viewShop.gx #shopAisles .tape{width:154px}#viewShop.gx #shopAisles .box{width:154px;height:240px}
+  .gx-desk{display:grid;grid-template-columns:440px minmax(0,1fr);gap:0 30px;align-items:center}.gx-desk>.cnt-h,.gx-desk>.req-line{grid-column:1/-1}
+  dialog.gx-counter-dlg{width:620px!important;height:auto!important;max-height:94vh!important;margin:auto!important;inset:0!important;border-radius:8px}.gx-c{min-height:0}.gx-tape{max-width:min(210px,30svh)}
+}
+@media (prefers-reduced-motion:reduce){.gx-front img,.gx-grid img,.gx-tape,#viewShop.gx .box{transition:none}}
 </style>
 
 <div id="printArea"></div>
@@ -4286,15 +4457,6 @@ body:not(.picked) #motw.on-stage{display:none!important}
     <button type="button" class="quick-mute" id="quickMute" aria-pressed="false" aria-label="Mute sound"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="qm-on" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/><path class="qm-off" d="M17 9l5 6M22 9l-5 6"/></svg></button>
   </header>
   <div class="cine-hold" id="cineHold" aria-hidden="true"></div>
-  <div class="walkin" id="walkin" role="dialog" aria-modal="true" aria-label="Galaxy Video" hidden>
-  <div class="wi-scene" id="wiScene">
-    <img src="assets/hero/galaxy-front-1400.webp" srcset="assets/hero/galaxy-front-1000.webp 1000w, assets/hero/galaxy-front-1400.webp 1400w, assets/hero/galaxy-front.webp 1774w" sizes="(max-width:640px) 900px, 1100px" width="1774" height="1057" loading="lazy" alt="Galaxy Video at night: an old lit sign cabinet on the shop fascia, posters in the windows, wet car park out front">
-  </div>
-  <div class="wi-acts">
-    <button type="button" class="wi-in" id="wiIn">Walk in</button>
-    <button type="button" class="wi-skip" id="wiSkip">Skip</button>
-  </div>
-</div>
   <div class="ambient" id="ambient" aria-hidden="true"></div>
 
   <div class="spinbar" id="spinbar" hidden><button type="button" id="spinbarBtn">Spin the wheel</button></div>
@@ -4317,7 +4479,6 @@ body:not(.picked) #motw.on-stage{display:none!important}
     </div>
     
     <div class="sv-board" id="svBoard"></div>
-    <div class="sv-aisles"><div class="sv-pan"><img src="assets/hero/aisles-1000.webp" srcset="assets/hero/aisles-1000.webp 1000w, assets/hero/aisles-1400.webp 1400w, assets/hero/aisles.webp 1774w" sizes="(max-width:640px) 460px, 1240px" alt="Inside the shop" loading="lazy"><button type="button" class="sv-hang fit" data-go="wall" style="left:9.13%;top:4.51%;width:15.67%;height:9.70%"><span class="fit-t">New releases</span></button><button type="button" class="sv-hang fit" data-go="Comedy and teen" style="left:40.70%;top:10.60%;width:19.05%;height:8.12%"><span class="fit-t">Comedy</span></button><button type="button" class="sv-hang fit" data-go="Family" style="left:64.04%;top:19.50%;width:9.13%;height:5.07%"><span class="fit-t">Family</span></button><button type="button" class="sv-hang fit" data-go="Horror" style="left:39.52%;top:22.44%;width:6.54%;height:3.49%"><span class="fit-t">Horror</span></button><button type="button" class="sv-hang fit" data-go="Sci-fi" style="left:50.68%;top:24.46%;width:5.86%;height:3.04%"><span class="fit-t">Sci-fi</span></button><button type="button" class="sv-hang fit" data-go="Drama" style="left:79.03%;top:25.48%;width:5.36%;height:3.04%"><span class="fit-t">Drama</span></button><div class="sv-more" aria-label="More aisles"><button type="button" class="sv-hang-chip sv-board" data-go="Action and cops">Action</button><button type="button" class="sv-hang-chip sv-board" data-go="Superheroes">Superheroes</button><button type="button" class="sv-hang-chip sv-board" data-go="Romance">Romance</button><button type="button" class="sv-hang-chip sv-board" data-go="Crime and mob">Crime</button><button type="button" class="sv-hang-chip sv-board" data-go="Fantasy and adventure">Fantasy</button><button type="button" class="sv-hang-chip sv-board" data-go="Westerns">Westerns</button><button type="button" class="sv-hang-chip sv-board" data-go="Musicals">Musicals</button><button type="button" class="sv-hang-chip sv-board" data-go="Around the world">World</button><button type="button" class="sv-hang-chip sv-board" data-go="Late Show">Late Show</button></div></div><p class="sv-aisles-k" data-tap>Tap a sign to walk to that aisle</p></div><div class="sv-jump" aria-label="Walk to an aisle"><button type="button" class="sv-hang-chip" data-go="wall">New releases</button><button type="button" class="sv-hang-chip" data-go="Comedy and teen">Comedy</button><button type="button" class="sv-hang-chip" data-go="Family">Family</button><button type="button" class="sv-hang-chip" data-go="Horror">Horror</button><button type="button" class="sv-hang-chip" data-go="Sci-fi">Sci-fi</button><button type="button" class="sv-hang-chip" data-go="Drama">Drama</button></div>
     <div class="cal" id="shopCal" aria-label="Holiday calendar"></div>
     <div class="cnt-h"><h3 class="gv-h">At the counter</h3><p class="gv-sub">Prices, your member card, and tapes we don't have yet.</p></div>
     <div class="member" id="memberCard"></div>
@@ -4467,14 +4628,15 @@ body:not(.picked) #motw.on-stage{display:none!important}
 <script src="formats-core.js?v=996c93d5" defer></script>
 <script src="search.js?v=db80a47a" defer></script>
 <script src="account.js?v=a9edd7c8" defer></script>
-<script src="app.js?v=d388225a" defer></script>
+<script src="app.js?v=668b0603" defer></script>
 <script src="match.js?v=6d4ac0d1" defer></script>
-<script src="friends.js?v=81334589" defer></script>
+<script src="friends.js?v=2589cc45" defer></script>
+<script src="games-room.js?v=6012dd21" defer></script>
 <script src="quiz.js?v=3a8d3bf2" defer></script>
 <script src="namefilm.js?v=c27d5b45" defer></script>
 <script src="mystery.js?v=d44c67d8" defer></script>
 <script src="cinema.js?v=00952de7" defer></script>
-<script src="galaxy-cine.js?v=e6daa674" defer></script>
+<script src="galaxy-cine.js?v=80a55ece" defer></script>
 <script src="popcorn-bar.js?v=00ca5d2a" async fetchpriority="high"></script>
 <script src="candy-cine.js?v=9309c429" async fetchpriority="high"></script>
 <script src="stage-modes.js?v=ed64673d" defer></script>
