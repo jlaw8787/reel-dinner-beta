@@ -40,7 +40,7 @@ const SCB=(T,p,suf)=>`<div class="sc">${ppl(T).map(s=>`<span>${T.esc(T.name(s,fa
 
 const TOP=['Your first job','A holiday','A time you got lost','Your worst meal','A famous person you met','A school memory','A time you won something','A pet','A wedding you went to','A big storm','A time you were really scared','Your first car','A birthday','A time you broke something','A strange neighbour','A night out that went wrong']
 const RN=T=>Math.min(8,Math.max(4,ppl(T).length*2)),ACT=(T,i)=>ppl(T)[i%ppl(T).length]
-const real=(T,i)=>rnd(T.st.g,i,1)%2===0,top=(T,i)=>TOP[rnd(T.st.g,i,2)%TOP.length]
+const real=(T,i)=>rnd(T.st.g,i,1)%2===0,topic=(T,i)=>TOP[rnd(T.st.g,i,2)%TOP.length]
 const pts=T=>{const p={};for(const s of ppl(T))p[s]=0;for(const x of T.st.log||[]){if(p[x.a]==null)continue;const others=ppl(T).filter(s=>s!==x.a);for(const s of others)if(x.r.includes(s))p[s]++;else p[x.a]++}return p}
 const SH='<div class="rk" aria-hidden="true"></div>'
 const T=RDTable({id:'real-or-rekall',film:'Total Recall',title:'Real or Rekall?',min:3,oneMin:3,pace:()=>1500,over:T=>(T.st.i||0)>=RN(T),
@@ -51,11 +51,11 @@ const T=RDTable({id:'real-or-rekall',film:'Total Recall',title:'Real or Rekall?'
  draw(T){
   const st=T.st,i=st.i||0;if(i>=RN(T))return ENDF(T,pts(T),'Memory wiped','the late shift: the dishes','planets','New memories. Get in')
   const A=ACT(T,i),nm=s=>T.esc(T.name(s,false)),p=pts(T),sc=SCB(T,p),bar=T.bar('Memory '+(i+1)+' of '+RN(T)),one=T.mode==='one',isA=one||A===T.me,R=real(T,i)
-  const card=`<div class="card">${R?'REAL':'REKALL'}</div><p class="sub">${R?'Tell a true memory':'Make one up and sell it'} about: <b>${T.esc(top(T,i))}</b></p>`
+  const card=`<div class="card">${R?'REAL':'REKALL'}</div><p class="sub">${R?'Tell a true memory':'Make one up and sell it'} about: <b>${T.esc(topic(T,i))}</b></p>`
   if(!st.ph){if(!isA)return {key:'w'+i,html:SH+bar+`<div class="pg"><p class="tag">${nm(A)} tells the next memory</p><h1 data-head tabindex="-1">Get ready to judge</h1><p class="sub">${nm(A)} is reading their card.</p><div class="fill"></div>${sc}</div>`}
    const pk=T.loc.pk===i
    return {key:'s'+i+'-'+pk,html:SH+bar+`<div class="pg"><p class="tag">${one?nm(A)+' only. Everyone else looks away':'Only you can see this'}</p><h1 data-head tabindex="-1">${nm(A)}, your memory</h1>${pk?card+'<div class="fill"></div><button type="button" class="main" data-do="go">Hide it. I am ready to tell it</button>':'<button type="button" class="flap" data-do="pk">Tap to see your card</button>'}</div>`}}
-  if(st.ph===1)return {key:'t'+i,html:SH+bar+`<div class="pg"><p class="tag">Storyteller: ${nm(A)}</p><h1 data-head tabindex="-1">Tell the memory</h1><p class="sub">Topic: ${T.esc(top(T,i))}. Keep it under a minute. When it is done, everyone says real or Rekall out loud.</p><div class="fill"></div>${sc}<div style="height:12px"></div><button type="button" class="main" data-do="reveal">Everyone has guessed. Reveal it</button></div>`}
+  if(st.ph===1)return {key:'t'+i,html:SH+bar+`<div class="pg"><p class="tag">Storyteller: ${nm(A)}</p><h1 data-head tabindex="-1">Tell the memory</h1><p class="sub">Topic: ${T.esc(topic(T,i))}. Keep it under a minute. When it is done, everyone says real or Rekall out loud.</p><div class="fill"></div>${sc}<div style="height:12px"></div><button type="button" class="main" data-do="reveal">Everyone has guessed. Reveal it</button></div>`}
   return {key:'v'+i+'-'+(st.r||[]).join(','),html:SH+bar+`<div class="pg"><p class="tag">It was</p><div class="big">${R?'REAL':'REKALL'}</div><p class="tag">Tap everyone who guessed right</p><div class="vt">${ppl(T).filter(s=>s!==A).map(s=>`<button type="button" class="${(st.r||[]).includes(s)?'on':''}" data-do="tog:${s}" aria-pressed="${(st.r||[]).includes(s)}">${nm(s)}</button>`).join('')}</div><div class="fill"></div>${sc}<div style="height:12px"></div><button type="button" class="main" data-do="score">Score it</button></div>`}
  },
  on:{pk(T){T.loc.pk=T.st.i||0;T.paint()},
