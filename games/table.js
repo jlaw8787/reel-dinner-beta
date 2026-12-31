@@ -46,19 +46,23 @@
     T.name = (s, you) => you !== false && T.mode === 'many' && s === T.me ? 'You' : (T.seat(s) || { n: 'Someone' }).n;
     T.here = () => T.seats.filter(x => !x.x);
     T.got = (r, s) => T.moves[r] && T.moves[r][s];
+    /* a player walked out before their go in round r. Games played in rounds say which rounds that spoils: dead(T, r). Everyone skips those */
+    T.lost = (s, r) => T.mode === 'many' && T.got(r, s) === undefined && (T.open >= r || (T.seat(s) || { x: 1 }).x);
+    const dead1 = r => T.mode === 'many' && last && r <= last && !!G.dead && !(G.over && G.over({ ...T, at: r })) && G.dead(T, r);
     /* who still has to go this round. A game can narrow it (one reader at a time on one phone) */
-    T.todo = r => (G.needs ? G.needs(T, r) : T.here().map(x => x.s)).filter(s => T.got(r, s) === undefined);
+    T.todo = r => dead1(r) ? [] : (G.needs ? G.needs(T, r) : T.here().map(x => x.s)).filter(s => T.got(r, s) === undefined && !(T.mode === 'many' && (T.seat(s) || { x: 1 }).x));   /* nobody waits on a player who has left */
     /* the seat this phone acts for: mine, or whoever is next when one phone goes round. 0 when there is nothing to do */
     T.actor = r => { const t = T.todo(r); return T.mode === 'one' ? t[0] || 0 : t.includes(T.me) ? T.me : 0 };
     T.done = () => last && T.at > last || !!(G.over && G.over(T));
 
     /* ---------- the wire ---------- */
+    let blank = {};   /* rounds this phone had nothing to do in, and has said so */
     function apply(s) {
       T.skew = s.now - Date.now(); const st = s.state || {};
-      if (T.st.g && st.g !== T.st.g) { if (T.done() && !T.fresh_ok && T.seats.length) { T.fresh = s; return } T.at = 1; T.loc = {}; T.q = [] }
+      if (T.st.g && st.g !== T.st.g) { if (T.done() && !T.fresh_ok && st.g !== T.asked && T.seats.length) { T.fresh = s; return } T.at = 1; T.loc = {}; T.q = [] }
       T.fresh = null; T.fresh_ok = false;
-      T.seats = s.seats; T.open = s.open; T.st = st; T.v = s.v; T.me = s.seat; T.moves = {};
-      for (const m of s.moves) (T.moves[m.r] = T.moves[m.r] || {})[m.s] = m.d == null ? null : m.d;
+      T.seats = s.seats; for (const x of T.seats) if (x.x) x.on = false; T.open = s.open; T.st = st; T.v = s.v; T.me = s.seat; T.moves = {}; blank = {};
+      for (const m of s.moves) if (m.d && m.d.sitout) { if (m.s === T.me) blank[m.r] = 1 } else (T.moves[m.r] = T.moves[m.r] || {})[m.s] = m.d == null ? null : m.d;
       for (const m of T.q) (T.moves[m.r] = T.moves[m.r] || {})[T.me] = m.d;
       if (st.g && T.step === 'lobby') { T.step = 'play'; T.at = last ? Math.min(s.open, last) + 1 : 1; if (T.at > last && last) T.at = last + 1 }
       if (!st.g && T.step === 'play') { T.step = 'lobby' }
@@ -74,8 +78,12 @@
         if (!T.code || dead) return;
         if (!s) { stop(); T.step = 'gone'; T.code = ''; save(); return paint() }
         fails = 0; apply(s);
-        /* a game for two with others watching: the table only turns over when every phone is in, so a watcher hands in a blank */
-        if (G.duel && last && T.st.g && !T.fresh && T.st.p && !T.st.p.includes(T.me) && T.open < 1 && T.got(1, T.me) === undefined) { await rpc('table_move', { p_code: T.code, p_key: T.key, p_moves: [{ r: 1, d: { watching: 1 } }] }); (T.moves[1] = T.moves[1] || {})[T.me] = { watching: 1 } }
+        /* a round only some players act in (a reader, a guesser, a game for two): the table only turns over when every phone is in, so the rest hand in a blank.
+           Blanks never reach T.moves, so a game never sees one */
+        if (G.needs && last && T.st.g && !T.fresh && T.open < last) {
+          const r = T.open + 1, w = G.needs(T, r);
+          if (w.length && (!w.includes(T.me) || dead1(r)) && T.got(r, T.me) === undefined && !blank[r]) { await rpc('table_move', { p_code: T.code, p_key: T.key, p_moves: [{ r, d: { sitout: 1 } }] }); blank[r] = 1 }
+        }
         if (last && T.st.g && !T.fresh) {
           const r = T.open + 1;
           if (r <= last && !T.todo(r).length && T.here().length && !opening) { opening = true; try { if (await rpc('table_open', { p_code: T.code, p_key: T.key, p_round: r })) { const z = await rpc('table_state', { p_code: T.code, p_key: T.key }); if (z) apply(z) } } finally { opening = false } }
@@ -109,6 +117,7 @@
     T.set = async (fn, reset, mine) => {
       const st = JSON.parse(JSON.stringify(T.st)); if (fn(st) === false) return;
       if (T.mode === 'one') { T.st = st; if (reset) { T.moves = {}; T.open = 0; T.at = 1; T.loc = {}; T.held = 0 } save(); return paint() }
+      if (reset) T.asked = st.g;   /* this phone asked for the new game, so it goes straight in however the replies cross */
       try {
         let ok = await rpc('table_set', { p_code: T.code, p_key: T.key, p_v: T.v, p_state: st, p_reset: !!reset });
         for (let n = 0; mine && !ok && n < 8; n++) { await sync(); if (!T.code || dead) return; const z = JSON.parse(JSON.stringify(T.st)); if (fn(z) === false) break; ok = await rpc('table_set', { p_code: T.code, p_key: T.key, p_v: T.v, p_state: z, p_reset: false }) }
@@ -123,9 +132,9 @@
     T.tell = tell;
     function tell(t) { say.textContent = ''; setTimeout(() => { say.textContent = t }, 60) }
     /* "Dan has wandered off" plus a way round it */
-    T.gone = r => { if (T.mode !== 'many') return ''; const t = (r ? T.todo(r) : T.here().map(x => x.s)).filter(s => s !== T.me && !T.seat(s).on); return t.map(s => `<button type="button" class="u" data-do="drop:${s}">${esc(T.name(s))} dropped out. Go on without them</button>`).join('') };
+    T.gone = r => { if (T.mode !== 'many') return ''; /* anybody with nothing in, player or watcher: a sleeping phone holds the round up either way */ const t = T.here().map(x => x.s).filter(s => !r || T.got(r, s) === undefined).filter(s => s !== T.me && !T.seat(s).on); return t.map(s => `<button type="button" class="u" data-do="drop:${s}">${esc(T.name(s))} dropped out. Go on without them</button>`).join('') };
     /* Somebody left, or their phone has been quiet for 20 seconds, and the game is waiting on them.
-       wait(T): the seat, or seats, it needs next. skip(st, s, T): how to go on without them. Left out, their turn is passed over. duel: a game for exactly two */
+       wait(T): the seat, or seats, it needs next. skip(st, s, T): how to go on without them. Left out, their turn is passed over. duel: a game for exactly two. watch: with duel, anybody else sees the board instead of a holding page */
     const quiet = s => { const x = T.seat(s); return !x || x.x || !x.on };
     const pass = st => { for (const k of ['i', 'r', 'k', 'n']) if (typeof st[k] === 'number') { st[k]++; break } for (const k of ['t0', 'ph', 'on']) if (k in st) st[k] = 0 };
     function absent(s) {
@@ -134,6 +143,7 @@
       if (G.duel) {
         const o = p.filter(x => x !== T.me), left = o.find(x => (T.seat(x) || { x: 1 }).x);
         if (left) return { key: 'left', html: T.bar(esc(G.title)) + `<div class="cover"><h2 data-head tabindex="-1">${nm(left)} has left</h2><p>This one needs two players.</p><button type="button" class="main" data-do="leave">Back to movie night</button></div>` };
+        if (!p.includes(T.me) && G.watch) return { ...s, html: s.html + say('This one is for two, so you are watching.') };
         if (!p.includes(T.me)) return { key: 'watch', html: T.bar(esc(G.title)) + `<div class="cover"><h2 data-head tabindex="-1">${nm(p[0])} against ${nm(p[1])}</h2><p>This one is for two, so you are watching. The result comes up here.</p></div>` };
         return s;
       }
@@ -183,8 +193,9 @@
     /* ---------- drawing. A screen is only rebuilt when it really changes, so a slider or a focus ring is never lost to a refresh ---------- */
     function paint() {
       const playing = T.step === 'play' || T.step === 'solo';
+      if (T.step === 'play' && !T.fresh) while (T.open >= T.at && dead1(T.at)) { T.at++; T.loc = {}; if (T.open < T.at) save() }
       if (playing && G.clear) { const c = T.st.g + '-' + G.clear(T); if (c !== T.turn) { if (T.turn) T.loc = {}; T.turn = c } }   /* a new turn: forget what this phone had ticked or opened */
-      const s = playing ? (T.step === 'solo' ? G.solo(T) : absent(G.draw(T))) : lobby();
+      const s = playing ? (T.step === 'solo' ? G.solo(T) : T.step === 'play' && !T.fresh && dead1(T.at) ? { key: 'skip' + T.at, html: T.bar(esc(G.title)) + '<div class="cover"><h2 data-head tabindex="-1">One turn short</h2><p>Somebody left before their go. Moving on to the next one.</p></div>' } : absent(G.draw(T))) : lobby();
       document.body.classList.toggle('lobby', !playing); document.body.dataset.k = s.tone || '';
       const moved = s.key !== lastKey;
       if (moved || s.html !== lastHTML) {
