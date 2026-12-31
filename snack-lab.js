@@ -21,17 +21,35 @@
   let cat="all";
   /* a row can be swiped, stepped with the arrows, or opened out with See all, so no dish is ever stuck off the side */
   const wide=new Set(),ARROWS='<button type="button" class="sl-ar l" data-sl-step="-1" aria-label="Back along the row" hidden></button><button type="button" class="sl-ar r" data-sl-step="1" aria-label="More along the row"></button>';
-  function arrows(w){const r=w.querySelector(".sl-rail,.pb-row"),[l,n]=w.querySelectorAll(".sl-ar");if(!r||!n)return;l.hidden=r.scrollLeft<8;n.hidden=r.scrollLeft+r.clientWidth>r.scrollWidth-8}
+  function arrows(w){const r=w.querySelector(".sl-rail,.pb-row"),[l,n]=w.querySelectorAll(".sl-ar");if(!r||!n)return;if(r.classList.contains("gl")){l.hidden=true;n.hidden=false;return}l.hidden=r.scrollLeft<8;n.hidden=r.scrollLeft+r.clientWidth>r.scrollWidth-8}
   const allArrows=()=>doc.querySelectorAll("#viewCrave .sl-rw").forEach(arrows);
   doc.addEventListener("scroll",e=>{const w=e.target.closest&&e.target.closest(".sl-rw");if(w)arrows(w)},true);addEventListener("resize",allArrows);
-  /* the row in the middle of the screen moves along by itself. One touch, tap or key in a row and that row stays put from then on */
-  const held=new Set(),rowKey=r=>r.dataset.rail||"hits",hold=e=>{const w=e.target.closest&&e.target.closest("#viewCrave .sl-rw");if(w){const r=w.querySelector(".sl-rail,.pb-row");if(r)held.add(rowKey(r))}};
-  ["pointerdown","touchstart","wheel","focusin"].forEach(t=>doc.addEventListener(t,hold,{capture:true,passive:true}));
-  const calm=matchMedia("(prefers-reduced-motion:reduce)");
-  setInterval(()=>{const v=$("viewCrave");if(!v||v.hidden||doc.hidden||calm.matches||doc.querySelector("dialog[open]"))return;let best=null,bd=1e9;const mid=innerHeight*.55;
-    v.querySelectorAll(".sl-rw").forEach(w=>{const r=w.querySelector(".sl-rail,.pb-row");if(!r||r.scrollWidth<r.clientWidth+20)return;const b=r.getBoundingClientRect();if(b.top<headH()||b.bottom>innerHeight+40)return;const d=Math.abs((b.top+b.bottom)/2-mid);if(d<bd){bd=d;best=r}});
-    if(!best||held.has(rowKey(best))||best.matches(":hover")&&matchMedia("(hover:hover)").matches)return;
-    const k=best.children,step=k.length>1?k[1].offsetLeft-k[0].offsetLeft:200,end=best.scrollLeft+best.clientWidth>best.scrollWidth-8;best.scrollTo({left:end?0:best.scrollLeft+step,behavior:"smooth"})},3000);
+  /* The row in the middle of the screen glides like a film strip: one slow, even movement that loops with no jump.
+     It runs as one transform on the whole strip, so the phone draws it smoothly. Grab it and it becomes a normal swipe row, and stays put from then on */
+  const held=new Set(),strips=new Map(),calm=matchMedia("(prefers-reduced-motion:reduce)"),PACE=34;
+  const rowKey=r=>r.dataset.rail||"hits",rowOf=w=>w.querySelector(".sl-rail,.pb-row");
+  function strip(r){let g=strips.get(r);if(g&&r.querySelector("[data-twin]"))return g;if(g){g.a.cancel();unstrip(r)}
+    const own=[...r.children],k=own.length;if(k<3)return null;const w=r.parentNode,x0=r.scrollLeft;
+    own.forEach(li=>{const c=li.cloneNode(true);c.dataset.twin="";c.setAttribute("aria-hidden","true");c.querySelectorAll("a,button").forEach(b=>{b.tabIndex=-1});r.appendChild(c)});
+    r.classList.add("gl");w.classList.add("gl");const L=r.children[k].offsetLeft-r.children[0].offsetLeft;
+    const a=r.animate([{transform:"translate3d(0,0,0)"},{transform:`translate3d(${-L}px,0,0)`}],{duration:L/PACE*1000,iterations:Infinity});
+    a.currentTime=x0/PACE*1000;a.playbackRate=.001;g={a,L,rate:0,want:0};strips.set(r,g);return g}
+  function unstrip(r){r.classList.remove("gl");r.parentNode.classList.remove("gl");strips.delete(r)}
+  /* hand the strip over to normal scrolling at the exact spot it was at */
+  function grab(r){const g=strips.get(r);held.add(rowKey(r));if(!g)return;const x=(g.a.currentTime||0)/1000*PACE%g.L;g.a.cancel();unstrip(r);r.style.scrollSnapType="none";r.scrollLeft=x;arrows(r.parentNode)}
+  let ramp=0;function ease(){ramp=0;let more=false;strips.forEach((g,r)=>{if(!r.isConnected){g.a.cancel();strips.delete(r);return}const d=g.want-g.rate;if(Math.abs(d)<.02)g.rate=g.want;else{g.rate+=d*.06;more=true}
+      if(g.rate<.02&&!g.want){if(g.a.playState==="running")g.a.pause()}else{if(g.a.playState!=="running")g.a.play();g.a.playbackRate=g.rate}});if(more)ramp=requestAnimationFrame(ease)}
+  function choose(){const v=$("viewCrave");let best=null,bd=1e9;if(v&&!v.hidden&&!doc.hidden&&!calm.matches&&!doc.querySelector("dialog[open]"))v.querySelectorAll(".sl-rw").forEach(w=>{const r=rowOf(w);if(!r||held.has(rowKey(r)))return;const b=w.getBoundingClientRect();if(b.bottom<headH()+90||b.top>innerHeight-90)return;const d=Math.abs((b.top+b.bottom)/2-innerHeight*.55);if(d<bd){bd=d;best=r}});
+    if(best&&!strips.has(best)&&best.scrollWidth<best.clientWidth+20)best=null;
+    if(best)strip(best);strips.forEach((g,r)=>{g.want=r===best&&!(matchMedia("(hover:hover)").matches&&r.matches(":hover"))?1:0});if(!ramp)ramp=requestAnimationFrame(ease)}
+  let ct=0;const soon=()=>{if(!ct)ct=setTimeout(()=>{ct=0;choose()},160)};addEventListener("scroll",soon,{passive:true});doc.addEventListener("visibilitychange",soon);setInterval(choose,900);
+  /* a finger that lands on a moving strip drags it straight away, with a bit of roll when it lets go */
+  doc.addEventListener("touchstart",e=>{const w=e.target.closest&&e.target.closest("#viewCrave .sl-rw"),r=w&&rowOf(w);if(!r)return;if(!strips.has(r)){held.add(rowKey(r));return}
+    grab(r);if(e.touches.length!==1||e.target.closest(".sl-ar"))return;const t=e.touches[0],x0=t.clientX,y0=t.clientY,s0=r.scrollLeft;let side=0,lx=x0,lt=e.timeStamp,v=0;
+    const mv=m=>{const q=m.touches[0],dx=q.clientX-x0,dy=q.clientY-y0;if(!side&&Math.hypot(dx,dy)>8)side=Math.abs(dx)>Math.abs(dy)?1:2;if(side!==1)return;if(m.cancelable)m.preventDefault();r.scrollLeft=s0-dx;const dt=m.timeStamp-lt;if(dt>0)v=v*.6+(lx-q.clientX)/dt*.4;lx=q.clientX;lt=m.timeStamp},
+      up=m=>{r.removeEventListener("touchmove",mv);r.removeEventListener("touchend",up);r.removeEventListener("touchcancel",up);if(side!==1)return;if(m.cancelable)m.preventDefault();let p=0,x=r.scrollLeft;if(m.timeStamp-lt>80)return;const roll=n=>{const d=Math.min(34,n-(p||n));p=n;x+=v*d;v*=Math.pow(.996,d);r.scrollLeft=x;if(Math.abs(v)>.03)requestAnimationFrame(roll)};requestAnimationFrame(roll)};
+    r.addEventListener("touchmove",mv,{passive:false});r.addEventListener("touchend",up,{passive:false});r.addEventListener("touchcancel",up)},{capture:true,passive:true});
+  ["mousedown","wheel","focusin"].forEach(t=>doc.addEventListener(t,e=>{const w=e.target.closest&&e.target.closest("#viewCrave .sl-rw"),r=w&&rowOf(w);if(r&&(t!=="wheel"||Math.abs(e.deltaX)>Math.abs(e.deltaY)))grab(r)},{capture:true,passive:true}));
 
   /* snack of the week: turns over on Mondays */
   const WEEK=["gildas","caramel-popcorn","karaage","miso-popcorn","samosas","pao-de-queijo","churros","halloumi-fries","esquites","souvlaki"];
@@ -47,7 +65,7 @@
   function render(){
     const box=$("snackCounter");if(!box)return;box.style.setProperty("--sl-top",headH()+"px");
     const f=snackFilm(),on=new Set(f?snackPicks(f):[]),all=window.SNACKS.filter(ok),make=all.filter(x=>made(x)&&x.img),keep={};
-    box.querySelectorAll("[data-rail]").forEach(r=>{keep[r.dataset.rail]=r.scrollLeft});
+    box.querySelectorAll("[data-rail]").forEach(r=>{const g=strips.get(r);keep[r.dataset.rail]=g?(g.a.currentTime||0)/1000*PACE%g.L:r.scrollLeft});
     let h="";
     if(f&&on.size)h+=`<div class="sl-tonight"><p><b>${on.size} snack${on.size===1?"":"s"}</b> with ${esc(f.title)}</p><button type="button" data-sl-list>Shopping list</button></div>`;
     h+=`<div class="sl-chips" role="group" aria-label="Choose snacks" data-rail="chips">${FILTERS.map(([k,n,t])=>`<button type="button" data-sl-cat="${k}" aria-pressed="${k===cat}">${n}</button>`).join("")}</div>`;
@@ -169,6 +187,7 @@ body.in-crave #spinbar{display:none}
 .sl-rail,.sl-grid{list-style:none;margin:0;padding:0}
 .sl-rail{display:grid;grid-auto-flow:column;grid-auto-columns:min(62vw,250px);gap:14px;overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity;scrollbar-width:none;margin:0 -14px;padding:0 14px 4px;scroll-padding:0 14px}
 .sl-rw{position:relative}
+.sl-rw.gl{overflow:hidden;overflow:clip;margin:0 -14px}.sl-rw.gl>ul{overflow:visible!important;width:max-content;margin:0!important;will-change:transform}.sl-rw.gl .sl-ar.r{right:8px}
 .sl-ar{position:absolute;z-index:3;top:min(23vw,94px);translate:0 -50%;width:48px;height:48px;padding:0;border:0;border-radius:50%;background:#f4ede3;cursor:pointer;box-shadow:0 2px 14px rgba(0,0,0,.45)}.sl-ar[hidden]{display:none}
 .sl-ar.r{right:-6px}.sl-ar.l{left:-6px}.sl-ar::before{content:"";position:absolute;inset:0;margin:auto;width:12px;height:12px;border:solid #1d0a0c;border-width:3.5px 3.5px 0 0;rotate:45deg;translate:-3px 0}.sl-ar.l::before{rotate:-135deg;translate:3px 0}
 .sl-rw:has(.buy) .sl-ar{top:58px}.sl-rw:has(.pb-row) .sl-ar{top:auto;bottom:24px;translate:0 0}

@@ -4,12 +4,12 @@
   "use strict";
   const doc=document,A="assets/snacks/popcorn/";
   /* name, what's on it, link, colour, text colour (same as HITS in popcorn.html). Pictures in h/ are the lab's own popcorn */
-  const HITS=[["Candy Drop","Butter, M&amp;M's, pretzels","butter.mnm","#1f46e0","#fff"],["Buffalo Bill","Buffalo and blue cheese","buff.blue","#cfe0ea","#10244a"],["The Charcuterie","Hot honey, prosciutto","honey.board","#74122c","#ffe9d6"],["Smokehouse","Caramel and barbecue","caramel.bbq","#a92c08","#fff"],["Chicago Rules","Caramel and cheese","caramel.pec","#ffcf1a","#1d0a0c"],["Wing Night","Hot honey barbecue","honey.bbq","#a92c08","#fff"],["Big Dill","Butter and dill pickle","butter.pickle","#0f7d4e","#fff"],["Surf and Turf","Half charcuterie, half nori","honey.board,butter.nori","#0b5d4e","#f4ede3"],["The Truce","Half cheese, half M&amp;M's","butter.pec,caramel.mnm","#1f46e0","#fff"]];
+  const HITS=[["The Big Breakfast","Maple, bacon and pecans","maple.bacon","#f2a08a","#1d0a0c"],["The Villa","Truffle parmesan, olive oil","oil.truf","#17120f","#f4ede3"],["Cacio e Popcorn","Pecorino, black pepper","oil.pec","#ffcf1a","#1d0a0c"],["Candy Drop","Butter, M&amp;M's, pretzels","butter.mnm","#1f46e0","#fff"],["Buffalo Bill","Buffalo and blue cheese","buff.blue","#cfe0ea","#10244a"],["The Charcuterie","Hot honey, prosciutto","honey.board","#74122c","#ffe9d6"],["Smokehouse","Caramel and barbecue","caramel.bbq","#a92c08","#fff"],["Chicago Rules","Caramel and cheese","caramel.pec","#ffcf1a","#1d0a0c"],["Wing Night","Hot honey barbecue","honey.bbq","#a92c08","#fff"],["Big Dill","Butter and dill pickle","butter.pickle","#0f7d4e","#fff"],["Surf and Turf","Half charcuterie, half nori","honey.board,butter.nori","#0b5d4e","#f4ede3"],["The Truce","Half cheese, half M&amp;M's","butter.pec,caramel.mnm","#1f46e0","#fff"]];
   const vegOnly=()=>typeof DIET!=="undefined"&&DIET.veg;
   function build(){
     const sc=doc.getElementById("snackCounter");if(!sc||doc.getElementById("popLab"))return;
     const s=doc.createElement("section");s.id="popLab";s.className="pb";s.setAttribute("aria-labelledby","pbH");
-    s.innerHTML=`<a class="pb-card" href="popcorn.html"><h3 id="pbH"><span>Popcorn</span> <span>Lab</span></h3><p>Pop it, pour it, season it. 117 mixes, each with a recipe and a film.</p><span class="pb-go">Start popping</span><img src="${A}heap.webp" alt="" width="1000" height="570" decoding="async"></a>
+    s.innerHTML=`<a class="pb-card" href="popcorn.html"><h3 id="pbH"><span>Popcorn</span> <span>Lab</span></h3><p>Pop it, pour it, season it. 126 mixes, each with a recipe and a film.</p><span class="pb-go">Start popping</span><img src="${A}heap.webp" alt="" width="1000" height="570" decoding="async"></a>
       <h3 class="pb-t">Big hits</h3><p class="pb-s">Tap one and it pops up ready made</p><div class="sl-rw"><ul class="pb-row"></ul><button type="button" class="sl-ar l" data-sl-step="-1" aria-label="Back along the row" hidden></button><button type="button" class="sl-ar r" data-sl-step="1" aria-label="More along the row"></button></div>`;
     sc.parentNode.insertBefore(s,sc);row();
     /* renderSnacks() runs when the diet switches change, so the row follows it */
@@ -19,7 +19,7 @@
   const kids=()=>typeof kidsMode!=="undefined"&&kidsMode;
   function row(){const v=vegOnly(),kd=kids(),key=v+"|"+kd;if(key===last)return;last=key;
     /* Kids mode: only the hits whose film is G or PG */
-    doc.querySelector("#popLab .pb-row").innerHTML=HITS.filter(h=>(!v||!/board/.test(h[2]))&&(!kd||h[2]==="butter.mnm")).map(([n,w,m,c,t])=>`<li><a href="popcorn.html?mix=${m}" style="--c:${c};--t:${t}"><img src="${A}h/${m.replace(/[.,]/g,"-")}.webp" alt="" width="400" height="300" loading="lazy" decoding="async"><span><b>${n}</b>${w}</span></a></li>`).join("")}
+    doc.querySelector("#popLab .pb-row").innerHTML=HITS.filter(h=>(!v||!/board|bacon/.test(h[2]))&&(!kd||/^(butter\.mnm|maple\.bacon|oil\.pec)$/.test(h[2]))).map(([n,w,m,c,t])=>`<li><a href="popcorn.html?mix=${m}" style="--c:${c};--t:${t}"><img src="${A}h/${m.replace(/[.,]/g,"-")}.webp" alt="" width="400" height="300" loading="lazy" decoding="async"><span><b>${n}</b>${w}</span></a></li>`).join("")}
   const css=doc.createElement("style");css.textContent=`
 .pb{margin:0 0 26px;scroll-margin-top:110px}
 .pb-card{position:relative;display:block;overflow:hidden;border-radius:18px;background:#1f46e0;color:#fff;text-decoration:none;padding:24px 22px 0}
