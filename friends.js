@@ -777,7 +777,17 @@ const GAMES={
  'fargo-1996':['/games/stay-polite.html','Stay polite','Complain about it, nicely'],
  'fletch-1985':['/games/alias.html','Alias','Stay in character, do not get caught'],
  'cliffhanger-1993':['/games/rope-team.html','Rope team','Word chain, hesitate and you drop off'],
- 'big-fish-2003':['/games/fish-story.html','Fish story','True story or tall tale']}
+ 'big-fish-2003':['/games/fish-story.html','Fish story','True story or tall tale'],
+ 'the-truman-show-1998':['/games/product-placement.html','Product placement','Slip a secret product into the chat without getting caught'],
+ 'up-2009':['/games/badge-hunt.html','Badge hunt','Earn silly badges, the table decides'],
+ 'inception-2010':['/games/keep-it-spinning.html','Keep it spinning','Name five things before the coin falls'],
+ 'the-mummy-1999':['/games/hide-the-scarab.html','Hide the scarab','Three cups, one coin, fool the table'],
+ 'the-fugitive-1993':['/games/hot-and-cold.html','Hot and cold','Find the hidden coin with hot and cold only'],
+ 'wall-e-2008':['/games/beep-talk.html','Beep talk','Beeps and gestures only, no words'],
+ 'kung-fu-panda-2008':['/games/chopstick-challenge.html','Chopstick challenge','Move peanuts with chopsticks against the clock'],
+ 'night-at-the-museum-2006':['/games/statues.html','Statues','Move when the guard looks away, freeze when they turn'],
+ 'mission-impossible-1996':['/games/the-vault.html','The vault','Creep up on the guard without a sound'],
+ 'iron-man-2008':['/games/the-invention.html','The invention','Explain the invention, the table names it']}
 function play(k){if(friend)try{sessionStorage.setItem('espFriend',JSON.stringify({name:friend.name,at:Date.now()}))}catch{}location.assign(GAMES[k][0])}
 function games(){close();goView('games')}
 /* the Games room itself is games-room.js. It reads the list from here */
