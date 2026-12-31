@@ -94,13 +94,13 @@ const T=RDTable({id:'breaking-news',film:'Anchorman',title:'Breaking News',min:2
  input(T,el){const m=/^w(\d+)$/.exec(el.id);if(!m||!T.loc.v)return;T.loc.v[+m[1]]=el.value;const left=T.loc.v.filter(x=>!x.trim()).length,b=document.querySelector('[data-l=go]');if(b){b.disabled=!!left;b.textContent=left?left+' to go':'File my words'}},
  on:{file(T){const w=T.loc.v.map(x=>x.trim().slice(0,28));if(w.some(x=>!x))return;T.loc={};T.play([[1,{w}]],T.actor(1))},
   read(T){if(T.mode==='one')T.loc.k=(T.loc.k||0)+1;else T.loc.read=1;T.paint()},
-  hold(T){const r=document.querySelector('.roll');if(r){r.classList.toggle('hold');T.tell(r.classList.contains('hold')?'Paused':'Rolling')}},
+  pauseRoll(T){const r=document.querySelector('.roll');if(r){r.classList.toggle('hold');T.tell(r.classList.contains('hold')?'Paused':'Rolling')}},
   rerun(T){const r=document.querySelector('.roll');if(r){r.style.animation='none';void r.offsetWidth;r.style.animation='';r.classList.remove('hold')}},
   vote(T,s){T.play([[2,+s]],T.actor(2))},
   again(T){T.loc={};T.again()}}})
 function pro(T,s,line,btn){
  const L=bulletin(T,s)
- return {key:'pro'+T.st.g+'-'+s,html:T.bar('On air')+chy('THE SIX O\'CLOCK NEWS')+`<div class="pg"><h1 data-head tabindex="-1" class="sr">${T.esc(T.name(s,false))}'s bulletin</h1><p class="sub" style="padding-top:0">${line}</p><div class="pro"><div class="roll" aria-live="off"><p>Good evening. I'm ${T.esc(T.name(s,false))}, and here's what's happening in your world tonight.</p>${L.map(x=>`<p>${x}</p>`).join('')}<p class="sign">That's the news. You stay classy, everybody.</p></div></div><div class="ctl"><button type="button" data-do="hold">Pause</button><button type="button" data-do="rerun">From the top</button></div><button type="button" class="main" data-do="read">${btn}</button></div>`}
+ return {key:'pro'+T.st.g+'-'+s,html:T.bar('On air')+chy('THE SIX O\'CLOCK NEWS')+`<div class="pg"><h1 data-head tabindex="-1" class="sr">${T.esc(T.name(s,false))}'s bulletin</h1><p class="sub" style="padding-top:0">${line}</p><div class="pro"><div class="roll" aria-live="off"><p>Good evening. I'm ${T.esc(T.name(s,false))}, and here's what's happening in your world tonight.</p>${L.map(x=>`<p>${x}</p>`).join('')}<p class="sign">That's the news. You stay classy, everybody.</p></div></div><div class="ctl"><button type="button" data-do="pauseRoll">Pause</button><button type="button" data-do="rerun">From the top</button></div><button type="button" class="main" data-do="read">${btn}</button></div>`}
 }
 function end(T){
  const v=votes(T),o=ppl(T).sort((a,b)=>v[b]-v[a]),w=o.filter(s=>v[s]===v[o[0]]),nm=s=>T.esc(T.name(s)),two=ppl(T).length<3,you=w.length>1||T.name(w[0])==='You'
