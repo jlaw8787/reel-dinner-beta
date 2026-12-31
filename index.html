@@ -3558,9 +3558,10 @@ body:not(.in-shop) :is(.mn-go,.mn-ghost,.qz-ck,.mn-fc-t b,.mn-who,.mn-rk,.week-k
 .kb-big.line{top:33%;z-index:3;color:transparent;-webkit-text-stroke:2px rgba(255,255,255,.62);filter:drop-shadow(0 0 12px rgba(var(--kg),.45));font-size:clamp(130px,40vw,360px);animation-delay:.12s}
 @keyframes kbIn{from{opacity:0;translate:0 30px}to{opacity:1;translate:0 0}}
 .kb-float{position:absolute;left:50%;top:14%;height:46%;width:min(100%,640px);transform:translateX(-50%);z-index:2;pointer-events:none}
-.kb-pop{position:absolute;left:50%;bottom:0;height:100%;width:auto;max-width:none;translate:-50% 0;filter:drop-shadow(0 30px 40px rgba(0,0,0,.7));animation:kbFloat 6s ease-in-out infinite}
+.kb-pop{position:absolute;left:46%;bottom:0;height:100%;width:auto;max-width:none;translate:-50% 0;filter:drop-shadow(0 30px 40px rgba(0,0,0,.7));animation:kbFloat 6s ease-in-out infinite}
 .kb-side{position:absolute;bottom:8%;width:clamp(84px,25vw,170px);aspect-ratio:1;border-radius:50%;overflow:hidden;box-shadow:0 22px 40px rgba(0,0,0,.7),0 0 0 3px rgba(244,237,227,.9),0 0 40px rgba(var(--kg),.45);animation:kbFloat 7s ease-in-out infinite;background:#1a0f12}
 .kb-side:empty{display:none}
+.kb-cr{position:absolute;right:8px;bottom:4px;z-index:9;font:400 9px/1.2 Jost,sans-serif;color:rgba(244,237,227,.5);text-decoration:none}
 .kb-side img{width:100%;height:100%;object-fit:cover;display:block}
 .kb-side.a{left:4%;--r:-8deg;animation-delay:-2s}
 .kb-side.b{right:4%;bottom:22%;--r:9deg;animation-delay:-4.5s}
@@ -4339,7 +4340,7 @@ body:not(.picked) #motw.on-stage{display:none!important}
           <p class="cb-k">Tap a treat and we'll find the films that serve it</p>
           <div class="crave-chips" id="craveChips" role="group" aria-label="Foods"></div>
         </div>
-        <img class="cb-pop" id="cbPop" src="assets/hero/popcorn.webp" alt="" aria-hidden="true" loading="lazy">
+        <img class="cb-pop" id="cbPop" src="assets/hero/popcorn-bucket.webp" alt="" aria-hidden="true" loading="lazy">
       </div>
       <div class="shop-tools cb-search"><input type="search" id="craveSearch" placeholder="Not on the board? Type any food, like lasagne" aria-label="Type a food"></div>
       <div class="crave-bar"><p class="shop-count" id="craveCount" aria-live="polite"></p><button class="aisle-spin" id="craveSpin" type="button" hidden>Spin a combo</button></div>
@@ -4475,7 +4476,7 @@ body:not(.picked) #motw.on-stage{display:none!important}
 <script src="cinema.js?v=00952de7" defer></script>
 <script src="galaxy-cine.js?v=e6daa674" defer></script>
 <script src="popcorn-bar.js?v=7cdc1983" async fetchpriority="high"></script>
-<script src="candy-cine.js?v=4ec91257" async fetchpriority="high"></script>
+<script src="candy-cine.js?v=9309c429" async fetchpriority="high"></script>
 <script src="stage-modes.js?v=ed64673d" defer></script>
 <script src="acct-cine.js?v=7e90b5ce" defer></script>
 

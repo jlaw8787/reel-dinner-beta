@@ -17,11 +17,11 @@
     const st=doc.createElement("div");st.className="kb-stage";st.id="kbStage";
     st.innerHTML=`<div class="kb-glow" aria-hidden="true"></div><div class="cine-grain" aria-hidden="true"></div>
       <div class="kb-big" aria-hidden="true">CANDY</div>
-      <div class="kb-float" aria-hidden="true"><span class="kb-side a"></span><img class="kb-pop" src="assets/hero/popcorn.webp" alt="" width="500" height="625" decoding="async"><span class="kb-side b"></span></div>
+      <div class="kb-float" aria-hidden="true"><span class="kb-side a"></span><img class="kb-pop" src="assets/hero/popcorn-bucket.webp" alt="" width="676" height="780" decoding="async"><span class="kb-side b"></span></div>
       <div class="kb-big line" aria-hidden="true">BAR</div>
       <div class="kb-fade" aria-hidden="true"></div>
       <div class="kb-copy"><p class="kb-kick" id="kbKick"></p><h2 class="kb-h" id="kbH">The candy bar</h2><p class="kb-line" id="kbLine"></p>
-        <div class="kb-actions"><a class="cine-btn gold" href="popcorn.html" style="text-decoration:none">Popcorn Lab</a><a class="cine-btn gold" href="choctop.html" style="text-decoration:none">Choc Top Lab</a><button type="button" class="cine-btn ghost" id="kbBrowse">See the recipes</button></div></div>`;
+        <div class="kb-actions"><a class="cine-btn gold" href="popcorn.html" style="text-decoration:none">Popcorn Lab</a><a class="cine-btn gold" href="choctop.html" style="text-decoration:none">Choc Top Lab</a><button type="button" class="cine-btn ghost" id="kbBrowse">See the recipes</button></div></div><a class="kb-cr" href="https://unsplash.com/photos/spilled-popcorn-bucket-on-a-dark-movie-theater-floor-0JKnQPebXSw" target="_blank" rel="noopener">Andrii Solok, Unsplash</a>`;
     view.insertBefore(st,view.firstChild);
     view.classList.add("kb-on");
 
