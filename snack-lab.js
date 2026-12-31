@@ -19,6 +19,19 @@
   /* the weaker photos sit at the end of their row */
   const LAST={"golden-syrup-popcorn":2,"cheese-twists":2,"coconut-ice":2};
   let cat="all";
+  /* a row can be swiped, stepped with the arrows, or opened out with See all, so no dish is ever stuck off the side */
+  const wide=new Set(),ARROWS='<button type="button" class="sl-ar l" data-sl-step="-1" aria-label="Back along the row" hidden></button><button type="button" class="sl-ar r" data-sl-step="1" aria-label="More along the row"></button>';
+  function arrows(w){const r=w.querySelector(".sl-rail,.pb-row"),[l,n]=w.querySelectorAll(".sl-ar");if(!r||!n)return;l.hidden=r.scrollLeft<8;n.hidden=r.scrollLeft+r.clientWidth>r.scrollWidth-8}
+  const allArrows=()=>doc.querySelectorAll("#viewCrave .sl-rw").forEach(arrows);
+  doc.addEventListener("scroll",e=>{const w=e.target.closest&&e.target.closest(".sl-rw");if(w)arrows(w)},true);addEventListener("resize",allArrows);
+  /* the row in the middle of the screen moves along by itself. One touch, tap or key in a row and that row stays put from then on */
+  const held=new Set(),rowKey=r=>r.dataset.rail||"hits",hold=e=>{const w=e.target.closest&&e.target.closest("#viewCrave .sl-rw");if(w){const r=w.querySelector(".sl-rail,.pb-row");if(r)held.add(rowKey(r))}};
+  ["pointerdown","touchstart","wheel","focusin"].forEach(t=>doc.addEventListener(t,hold,{capture:true,passive:true}));
+  const calm=matchMedia("(prefers-reduced-motion:reduce)");
+  setInterval(()=>{const v=$("viewCrave");if(!v||v.hidden||doc.hidden||calm.matches||doc.querySelector("dialog[open]"))return;let best=null,bd=1e9;const mid=innerHeight*.55;
+    v.querySelectorAll(".sl-rw").forEach(w=>{const r=w.querySelector(".sl-rail,.pb-row");if(!r||r.scrollWidth<r.clientWidth+20)return;const b=r.getBoundingClientRect();if(b.top<headH()||b.bottom>innerHeight+40)return;const d=Math.abs((b.top+b.bottom)/2-mid);if(d<bd){bd=d;best=r}});
+    if(!best||held.has(rowKey(best))||best.matches(":hover")&&matchMedia("(hover:hover)").matches)return;
+    const k=best.children,step=k.length>1?k[1].offsetLeft-k[0].offsetLeft:200,end=best.scrollLeft+best.clientWidth>best.scrollWidth-8;best.scrollTo({left:end?0:best.scrollLeft+step,behavior:"smooth"})},3000);
 
   /* snack of the week: turns over on Mondays */
   const WEEK=["gildas","caramel-popcorn","karaage","miso-popcorn","samosas","pao-de-queijo","churros","halloumi-fries","esquites","souvlaki"];
@@ -38,20 +51,20 @@
     let h="";
     if(f&&on.size)h+=`<div class="sl-tonight"><p><b>${on.size} snack${on.size===1?"":"s"}</b> with ${esc(f.title)}</p><button type="button" data-sl-list>Shopping list</button></div>`;
     h+=`<div class="sl-chips" role="group" aria-label="Choose snacks" data-rail="chips">${FILTERS.map(([k,n,t])=>`<button type="button" data-sl-cat="${k}" aria-pressed="${k===cat}">${n}</button>`).join("")}</div>`;
-    const rail=(k,t,s,l)=>l.length?`<section class="sl-sec sl-c ${k}" aria-labelledby="sl-${k}"><h3 id="sl-${k}">${t}</h3><p>${s}</p><ul class="sl-rail" data-rail="${k}">${l.map(x=>card(x,on)).join("")}</ul></section>`:"";
+    const rail=(k,t,s,l)=>l.length?`<section class="sl-sec sl-c ${k}" aria-labelledby="sl-${k}"><h3 id="sl-${k}">${t}</h3><p>${s}</p><div class="sl-rw"><ul class="${wide.has(k)?"sl-grid":"sl-rail"}" data-rail="${k}">${l.map(x=>card(x,on)).join("")}</ul>${wide.has(k)?"":ARROWS}</div>${l.length>2?`<button type="button" class="sl-all" data-sl-all="${k}" aria-expanded="${wide.has(k)}">${wide.has(k)?"Back to one row":`See all ${l.length}`}</button>`:""}</section>`:"";
     if(cat==="all"){
       const w=week();
       if(w)h+=`<button type="button" class="sl-week" data-sl="${esc(w.id)}" aria-haspopup="dialog">${pic(w,960,720)}<span class="sl-wk">Snack of the week</span><span class="sl-wn">${esc(w.n)}</span><span class="sl-wf">${esc(w.fact||w.note)}</span><span class="sl-wb">Get the recipe</span></button>`;
       if(f){const l=snackPref(f).map(id=>by()[id]).filter(x=>x&&made(x)&&x.img).slice(0,6);h+=rail("film",`Good with ${esc(f.title)}`,"Picked to sit next to tonight's menu",l)}
       h+=RAILS.map(([k,t,s,test])=>rail(k,t,s,make.filter(x=>test(x)&&x!==w).sort((a,b)=>(LAST[a.id]||0)-(LAST[b.id]||0)))).join("");
       const buy=all.filter(x=>!made(x)&&x.img);
-      h+=`<section class="sl-sec" aria-labelledby="sl-buy"><h3 id="sl-buy">Grab it from the shop</h3><p>${f?`Tap one and it goes on the list for ${esc(f.title)}`:"No recipe, no shame"}</p><p class="sl-need" role="status" hidden>Pick tonight's film first, then these go on its shopping list. <button type="button" data-sl-wheel>Spin a film</button></p><ul class="sl-rail buy" data-rail="buy">${buy.map(x=>`<li><button type="button" class="sl-buy" ${f?`data-sl-add="${esc(x.id)}" aria-pressed="${on.has(x.id)}"`:"data-sl-need"}>${pic(x,160,160)}<span>${esc(x.n)}</span><small>${on.has(x.id)?"On the list":"Add"}</small></button></li>`).join("")}</ul></section>`;
+      h+=`<section class="sl-sec" aria-labelledby="sl-buy"><h3 id="sl-buy">Grab it from the shop</h3><p>${f?`Tap one and it goes on the list for ${esc(f.title)}`:"No recipe, no shame"}</p><p class="sl-need" role="status" hidden>Pick tonight's film first, then these go on its shopping list. <button type="button" data-sl-wheel>Spin a film</button></p><div class="sl-rw"><ul class="sl-rail buy" data-rail="buy">${buy.map(x=>`<li><button type="button" class="sl-buy" ${f?`data-sl-add="${esc(x.id)}" aria-pressed="${on.has(x.id)}"`:"data-sl-need"}>${pic(x,160,160)}<span>${esc(x.n)}</span><small>${on.has(x.id)?"On the list":"Add"}</small></button></li>`).join("")}</ul>${ARROWS}</div></section>`;
     }else{
       const F=FILTERS.find(x=>x[0]===cat),l=make.filter(F[2]);
       h+=`<section class="sl-sec" aria-labelledby="sl-g"><h3 id="sl-g">${F[1]}</h3><p>${l.length} recipe${l.length===1?"":"s"}</p><ul class="sl-grid">${l.map(x=>card(x,on)).join("")}</ul></section>`;
     }
     box.innerHTML=h+snackCredits();
-    box.querySelectorAll("[data-rail]").forEach(r=>{if(keep[r.dataset.rail])r.scrollLeft=keep[r.dataset.rail]});
+    box.querySelectorAll("[data-rail]").forEach(r=>{if(keep[r.dataset.rail])r.scrollLeft=keep[r.dataset.rail]});allArrows();
   }
 
   /* ingredient lines, scaled from 4 */
@@ -104,6 +117,8 @@
   doc.addEventListener("click",e=>{
     const view=$("viewCrave");if(!view||!view.contains(e.target))return;
     const s=e.target.closest("[data-sl]");if(s){open(s.dataset.sl,s);return}
+    const st=e.target.closest("[data-sl-step]");if(st){const r=st.parentNode.querySelector(".sl-rail,.pb-row");r.scrollBy({left:st.dataset.slStep*Math.max(200,r.clientWidth*.72),behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"});return}
+    const al=e.target.closest("[data-sl-all]");if(al){const k=al.dataset.slAll,shut=wide.has(k);shut?wide.delete(k):wide.add(k);render();const n=view.querySelector(`[data-sl-all="${k}"]`);if(n){n.focus({preventScroll:true});if(shut){const y=n.closest(".sl-sec").getBoundingClientRect().top+scrollY-headH()-70;scrollTo({top:y})}}return}
     const c=e.target.closest("[data-sl-cat]");
     if(c){cat=c.dataset.slCat;render();const b=view.querySelector(`[data-sl-cat="${cat}"]`);if(b){b.focus({preventScroll:true});b.scrollIntoView({block:"nearest",inline:"center"})}const ch=view.querySelector(".sl-chips"),y=ch.getBoundingClientRect().top;if(y<=headH()+2)scrollTo({top:$("snackCounter").getBoundingClientRect().top+scrollY-headH()});return}
     const a=e.target.closest("[data-sl-add]");if(a){const id=a.dataset.slAdd;toggle(id);const b=view.querySelector(`[data-sl-add="${CSS.escape(id)}"]`);if(b)b.focus({preventScroll:true});return}
@@ -152,7 +167,12 @@ body.in-crave #spinbar{display:none}
 .sl-c.film{background:#5e1420}.sl-c.world{background:#0b5d4e}.sl-c.chef{background:#1f46e0}.sl-c.hot{background:#b83406}.sl-c.party{background:#c00e5e;margin-bottom:38px}
 .sl-need{padding:12px 16px;border-radius:12px;background:#f4ede3;color:#1d1404!important}.sl-need button{min-height:44px;padding:0 4px;border:0;background:none;color:inherit;font:600 16px/1 var(--f-body);text-decoration:underline;text-underline-offset:4px;cursor:pointer}
 .sl-rail,.sl-grid{list-style:none;margin:0;padding:0}
-.sl-rail{display:grid;grid-auto-flow:column;grid-auto-columns:min(62vw,250px);gap:14px;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none;margin:0 -14px;padding:0 14px 4px;scroll-padding:0 14px}
+.sl-rail{display:grid;grid-auto-flow:column;grid-auto-columns:min(62vw,250px);gap:14px;overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity;scrollbar-width:none;margin:0 -14px;padding:0 14px 4px;scroll-padding:0 14px}
+.sl-rw{position:relative}
+.sl-ar{position:absolute;z-index:3;top:min(23vw,94px);translate:0 -50%;width:48px;height:48px;padding:0;border:0;border-radius:50%;background:#f4ede3;cursor:pointer;box-shadow:0 2px 14px rgba(0,0,0,.45)}.sl-ar[hidden]{display:none}
+.sl-ar.r{right:-6px}.sl-ar.l{left:-6px}.sl-ar::before{content:"";position:absolute;inset:0;margin:auto;width:12px;height:12px;border:solid #1d0a0c;border-width:3.5px 3.5px 0 0;rotate:45deg;translate:-3px 0}.sl-ar.l::before{rotate:-135deg;translate:3px 0}
+.sl-rw:has(.buy) .sl-ar{top:58px}.sl-rw:has(.pb-row) .sl-ar{top:auto;bottom:24px;translate:0 0}
+.sl-all{display:block;min-height:48px;margin-top:20px;padding:0 24px;border:2px solid currentColor;border-radius:24px;background:none;color:#fff;font:600 17px/1 var(--f-body);cursor:pointer}
 .sl-rail li{scroll-snap-align:start;min-width:0}
 .sl-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:24px 14px}
 .sl-card{position:relative;display:block;width:100%;padding:0;border:0;background:none;color:#f4ede3;text-align:left;cursor:pointer}
@@ -167,7 +187,7 @@ button.sl-buy{cursor:pointer}
 .sl-buy img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:12px;background:#241013;margin-bottom:8px}
 .sl-buy span,.sl-buy small{display:block}.sl-buy small{font:600 14px/1.3 var(--f-body);color:#ffd987;margin-top:3px}
 .sl-buy[aria-pressed=true] img{outline:3px solid #d9a441;outline-offset:-3px}
-#viewCrave :is(.sl-card,.sl-week,.sl-buy,.sl-chips button,.sl-tonight button):focus-visible,.sl-dlg :focus-visible{outline:3px solid #ffe3a1;outline-offset:3px}
+#viewCrave :is(.sl-ar,.sl-all,.sl-card,.sl-week,.sl-buy,.sl-chips button,.sl-tonight button):focus-visible,.sl-dlg :focus-visible{outline:3px solid #ffe3a1;outline-offset:3px}
 .sl-dlg{position:fixed;inset:0;padding:0;background:rgba(5,2,3,.8);color:#f4ede3}
 .sl-dlg[open]{display:flex;flex-direction:column;align-items:center}
 .sl-dlg::backdrop{background:none}

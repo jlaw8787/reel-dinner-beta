@@ -10,7 +10,7 @@
     const sc=doc.getElementById("snackCounter");if(!sc||doc.getElementById("popLab"))return;
     const s=doc.createElement("section");s.id="popLab";s.className="pb";s.setAttribute("aria-labelledby","pbH");
     s.innerHTML=`<a class="pb-card" href="popcorn.html"><h3 id="pbH"><span>Popcorn</span> <span>Lab</span></h3><p>Pop it, pour it, season it. 117 mixes, each with a recipe and a film.</p><span class="pb-go">Start popping</span><img src="${A}heap.webp" alt="" width="1000" height="570" decoding="async"></a>
-      <h3 class="pb-t">Big hits</h3><p class="pb-s">Tap one and it pops up ready made</p><ul class="pb-row"></ul>`;
+      <h3 class="pb-t">Big hits</h3><p class="pb-s">Tap one and it pops up ready made</p><div class="sl-rw"><ul class="pb-row"></ul><button type="button" class="sl-ar l" data-sl-step="-1" aria-label="Back along the row" hidden></button><button type="button" class="sl-ar r" data-sl-step="1" aria-label="More along the row"></button></div>`;
     sc.parentNode.insertBefore(s,sc);row();
     /* renderSnacks() runs when the diet switches change, so the row follows it */
     new MutationObserver(row).observe(sc,{childList:true});
@@ -31,7 +31,7 @@
 .pb-card:active img{transform:scale(1.04)}
 .pb-t{margin:30px 0 0;font:400 28px/1.1 Anton,Impact,sans-serif;color:#f4ede3;letter-spacing:.01em;text-transform:none}
 .pb-s{margin:4px 0 14px;font:400 16px/1.4 var(--f-body);color:#d9c6ac}
-.pb-row{list-style:none;display:grid;grid-auto-flow:column;grid-auto-columns:min(46vw,200px);gap:12px;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none;margin:0 -14px;padding:4px 14px;scroll-padding:0 14px}
+.pb-row{list-style:none;display:grid;grid-auto-flow:column;grid-auto-columns:min(46vw,200px);gap:12px;overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity;scrollbar-width:none;margin:0 -14px;padding:4px 14px;scroll-padding:0 14px}
 .pb-row::-webkit-scrollbar{display:none}
 .pb-row li{scroll-snap-align:start;min-width:0}
 .pb-row a{display:flex;flex-direction:column-reverse;justify-content:space-between;height:100%;border-radius:14px;overflow:hidden;background:var(--c);color:var(--t);text-decoration:none;font:400 15px/1.25 var(--f-body)}
