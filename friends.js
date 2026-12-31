@@ -767,7 +767,17 @@ const GAMES={
  'cool-runnings-1993':['/games/bobsled-run.html','Bobsled run','The whole table leans together on the calls. Do not crash.'],
  'field-of-dreams-1989':['/games/cornfield-ball.html','Cornfield ball','Baseball on the table. Flick a napkin into the cups.'],
  'edward-scissorhands-1990':['/games/tear-it.html','Tear it','Tear a napkin into a secret shape. No scissors.'],
- 'catch-me-if-you-can-2002':['/games/bluff-the-expert.html','Bluff the expert','Talk like an expert in a job you have never done.']}
+ 'catch-me-if-you-can-2002':['/games/bluff-the-expert.html','Bluff the expert','Talk like an expert in a job you have never done.'],
+ 'babe-1995':['/games/ask-nicely.html','Ask nicely','The flock only moves for a please'],
+ 'cars-2006':['/games/engine-noise.html','Engine noise','Make the noise, the table names the vehicle'],
+ 'chicken-run-2000':['/games/coop-charades.html','Coop charades','Act out the escape with no sound'],
+ 'city-slickers-1991':['/games/campfire-clues.html','Campfire clues','Describe it without saying the word'],
+ 'demolition-man-1993':['/games/fine-machine.html','Fine machine','Say the banned word and get fined'],
+ 'commando-1985':['/games/eleven-seconds.html','Eleven seconds','Name five things before the clock runs out'],
+ 'fargo-1996':['/games/stay-polite.html','Stay polite','Complain about it, nicely'],
+ 'fletch-1985':['/games/alias.html','Alias','Stay in character, do not get caught'],
+ 'cliffhanger-1993':['/games/rope-team.html','Rope team','Word chain, hesitate and you drop off'],
+ 'big-fish-2003':['/games/fish-story.html','Fish story','True story or tall tale']}
 function play(k){if(friend)try{sessionStorage.setItem('espFriend',JSON.stringify({name:friend.name,at:Date.now()}))}catch{}location.assign(GAMES[k][0])}
 function games(){close();goView('games')}
 /* the Games room behind the header tab: film games first, then the ones that work for any film */
