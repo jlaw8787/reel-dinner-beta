@@ -4225,6 +4225,32 @@ body.in-games .spinbar{display:none!important}
 .gm-more button{display:flex;width:100%;min-height:62px;align-items:center;justify-content:space-between;gap:16px;padding:10px 2px;background:none;border:0;border-bottom:1px solid rgba(217,164,65,.3);color:#f4ede3;font:600 18px/1.25 var(--f-body);text-align:left;cursor:pointer}
 .gm-more span{font-weight:400;font-size:15px;color:#d9c6ac;text-align:right}
 body.in-crave .cine,body.in-games .cine,body.in-games .cine-head,body.in-games .feature{display:none!important}
+/* 31 Dec tidy up. Box office: one path under the wheel. Settings sits by the programme, requests are in the footer, Name that film keeps its own card,
+   and Menu of the week steps aside while the same film leads the front stage */
+.ctl-top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.set-link{min-height:44px;padding:0 2px;border:0;background:none;color:#e6b552;font:600 16px/1 var(--f-body);text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.req-foot{padding:0;border:0;background:none;color:inherit;font:inherit;text-decoration:underline;cursor:pointer}
+.set-link:focus-visible,.req-foot:focus-visible{outline:2px solid #ffe3a1;outline-offset:3px}
+body:not(.picked) #motw.on-stage{display:none!important}
+/* Galaxy Video: tapes first. Logo, search, aisles, shelves, then the counter (prices, member card, requests) and the shopfront on the way out */
+#viewShop #svBoard{padding:16px 18px 18px;gap:6px;font-size:15px;border-radius:12px;border:0;cursor:default}
+#viewShop #svBoard::before,#viewShop #svBoard::after{content:none}
+#viewShop .svb-row{padding:8px 0;gap:16px}#viewShop .svb-row b{flex:none;line-height:1.25}#viewShop .svb-row span{line-height:1.35}
+#viewShop .svb-fri{margin-top:12px;min-height:48px;padding:12px 16px;line-height:1.35}
+#viewShop .cnt-h{margin:34px 0 4px}
+#viewShop .gv-stage .quick-mute{border-color:rgba(255,196,46,.6);background:rgba(27,15,48,.6)}
+@media (max-width:959px){
+  #viewShop .gv-stage{height:clamp(330px,44svh,430px)}
+  #viewShop .gv-stage picture{top:7%;width:min(68vw,400px)}#viewShop .gv-stage .gv-big.line{bottom:25%;font-size:clamp(48px,14vw,140px)}
+  #viewShop .shop-sign{display:none}
+  #viewShop .gv-walk{order:4;margin-top:8px}#viewShop .sv-aisles{order:5}
+  #viewShop .cnt-h{order:20}#viewShop #svBoard{order:21}#viewShop #memberCard{order:22}#viewShop .req-line{order:23}#viewShop .sv-front{order:24;margin:18px 0 0;border-radius:14px}
+}
+@media (max-width:700px){#viewShop .sv-aisles .sv-aisles-k::after{content:" Or pick an aisle above."}}
+@media (min-width:960px){
+  #viewShop>.gv-walk{order:2}
+  #viewShop>.cnt-h{order:20}#viewShop>#memberCard,#viewShop>#svBoard{order:21}#viewShop>.req-line{order:22}#viewShop>.sv-front{order:23;margin-top:18px;border-radius:14px}
+}
 </style>
 
 <div id="printArea"></div>
@@ -4292,6 +4318,7 @@ body.in-crave .cine,body.in-games .cine,body.in-games .cine-head,body.in-games .
     <div class="sv-board" id="svBoard"></div>
     <div class="sv-aisles"><div class="sv-pan"><img src="assets/hero/aisles-1000.webp" srcset="assets/hero/aisles-1000.webp 1000w, assets/hero/aisles-1400.webp 1400w, assets/hero/aisles.webp 1774w" sizes="(max-width:640px) 460px, 1240px" alt="Inside the shop" loading="lazy"><button type="button" class="sv-hang fit" data-go="wall" style="left:9.13%;top:4.51%;width:15.67%;height:9.70%"><span class="fit-t">New releases</span></button><button type="button" class="sv-hang fit" data-go="Comedy and teen" style="left:40.70%;top:10.60%;width:19.05%;height:8.12%"><span class="fit-t">Comedy</span></button><button type="button" class="sv-hang fit" data-go="Family" style="left:64.04%;top:19.50%;width:9.13%;height:5.07%"><span class="fit-t">Family</span></button><button type="button" class="sv-hang fit" data-go="Horror" style="left:39.52%;top:22.44%;width:6.54%;height:3.49%"><span class="fit-t">Horror</span></button><button type="button" class="sv-hang fit" data-go="Sci-fi" style="left:50.68%;top:24.46%;width:5.86%;height:3.04%"><span class="fit-t">Sci-fi</span></button><button type="button" class="sv-hang fit" data-go="Drama" style="left:79.03%;top:25.48%;width:5.36%;height:3.04%"><span class="fit-t">Drama</span></button><div class="sv-more" aria-label="More aisles"><button type="button" class="sv-hang-chip sv-board" data-go="Action and cops">Action</button><button type="button" class="sv-hang-chip sv-board" data-go="Superheroes">Superheroes</button><button type="button" class="sv-hang-chip sv-board" data-go="Romance">Romance</button><button type="button" class="sv-hang-chip sv-board" data-go="Crime and mob">Crime</button><button type="button" class="sv-hang-chip sv-board" data-go="Fantasy and adventure">Fantasy</button><button type="button" class="sv-hang-chip sv-board" data-go="Westerns">Westerns</button><button type="button" class="sv-hang-chip sv-board" data-go="Musicals">Musicals</button><button type="button" class="sv-hang-chip sv-board" data-go="Around the world">World</button><button type="button" class="sv-hang-chip sv-board" data-go="Late Show">Late Show</button></div></div><p class="sv-aisles-k" data-tap>Tap a sign to walk to that aisle</p></div><div class="sv-jump" aria-label="Walk to an aisle"><button type="button" class="sv-hang-chip" data-go="wall">New releases</button><button type="button" class="sv-hang-chip" data-go="Comedy and teen">Comedy</button><button type="button" class="sv-hang-chip" data-go="Family">Family</button><button type="button" class="sv-hang-chip" data-go="Horror">Horror</button><button type="button" class="sv-hang-chip" data-go="Sci-fi">Sci-fi</button><button type="button" class="sv-hang-chip" data-go="Drama">Drama</button></div>
     <div class="cal" id="shopCal" aria-label="Holiday calendar"></div>
+    <div class="cnt-h"><h3 class="gv-h">At the counter</h3><p class="gv-sub">Prices, your member card, and tapes we don't have yet.</p></div>
     <div class="member" id="memberCard"></div>
     <p class="req-line">Not on the shelves? <button class="req-shop" data-req type="button" aria-haspopup="dialog">Request a movie</button></p>
     <p class="shop-count" id="shopCount" aria-live="polite"></p>
@@ -4340,14 +4367,11 @@ body.in-crave .cine,body.in-games .cine,body.in-games .cine-head,body.in-games .
       </div>
       <div class="controls">
         <div class="field">
-          <label for="themeSel">Tonight's programme</label>
+          <div class="ctl-top"><label for="themeSel">Tonight's programme</label><button class="set-link" id="setBtn" type="button" aria-haspopup="dialog">Settings</button></div>
           <select id="themeSel"></select>
         </div>
         <button class="toggle df-btn" id="dfBtn" type="button">Double feature</button>
         <button class="toggle df-btn" id="mysBtn" type="button" aria-haspopup="dialog">Mystery night</button>
-        <button class="toggle df-btn" id="trivBtn" type="button" aria-haspopup="dialog">Name that film</button>
-        <button class="toggle df-btn" data-req type="button" aria-haspopup="dialog">Request a movie</button>
-        <button class="toggle set-btn" id="setBtn" type="button" aria-haspopup="dialog">Settings</button>
       </div>
       <div class="count" id="count"></div>
     </section>
@@ -4427,7 +4451,7 @@ body.in-crave .cine,body.in-games .cine,body.in-games .cine-head,body.in-games .
     </section>
   </div>
 </div>
-<p class="credit credit-priv"><a href='/privacy'>Privacy policy</a><span class="credit-sep" aria-hidden="true">·</span><a href='/support'>Help and support</a><span class="credit-sep web-menus" aria-hidden="true">·</span><a class="web-menus" href="/menu/">All 1,000 film menus</a><span class="credit-sep ig-sep" aria-hidden="true">·</span><a class="ig-link" href="https://www.instagram.com/reeldinner/" rel="noopener" target="_blank" aria-label="Reel Dinner on Instagram (opens in a new tab)"><svg class="ig-glyph" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></svg>@reeldinner</a></p>
+<p class="credit credit-priv"><a href='/privacy'>Privacy policy</a><span class="credit-sep" aria-hidden="true">·</span><a href='/support'>Help and support</a><span class="credit-sep" aria-hidden="true">·</span><button type="button" class="req-foot" data-req aria-haspopup="dialog">Request a movie</button><span class="credit-sep web-menus" aria-hidden="true">·</span><a class="web-menus" href="/menu/">All 1,000 film menus</a><span class="credit-sep ig-sep" aria-hidden="true">·</span><a class="ig-link" href="https://www.instagram.com/reeldinner/" rel="noopener" target="_blank" aria-label="Reel Dinner on Instagram (opens in a new tab)"><svg class="ig-glyph" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></svg>@reeldinner</a></p>
 <p class="credit"><a class="tmdb-logo" href="https://www.themoviedb.org/" rel="noopener" target="_blank" aria-label="TMDB, The Movie Database (opens in a new tab)"><img src="assets/tmdb/tmdb-logo.svg" alt="TMDB" width="120" height="16"></a> Film posters come from <a href="https://www.themoviedb.org/" rel="noopener" target="_blank">TMDB</a>. This product uses the TMDB API but is not endorsed or certified by TMDB. Where to watch data by <a href="https://www.justwatch.com/au" rel="noopener" target="_blank">JustWatch</a>. Cinema photo by SecretName101 via <a href="https://commons.wikimedia.org/wiki/File:Orpheum_Theatre_marquee_on_election_night_2024_IMG_2517.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener" target="_blank">CC BY 4.0</a>, signs changed. Shopfront photo by Mathias Reding on <a href="https://unsplash.com/photos/0rgZp-E8iIs" rel="noopener" target="_blank">Unsplash</a>, signs changed. <button class="howlink" id="howBtn" type="button">How it works</button></p>
 
 <!-- the snack recipes first, so the Candy bar works on a weak signal while the rest comes in. films.js holds the snacks too -->
@@ -4442,14 +4466,14 @@ body.in-crave .cine,body.in-games .cine,body.in-games .cine-head,body.in-games .
 <script src="formats-core.js?v=996c93d5" defer></script>
 <script src="search.js?v=db80a47a" defer></script>
 <script src="account.js?v=a9edd7c8" defer></script>
-<script src="app.js?v=b97e8d85" defer></script>
+<script src="app.js?v=d388225a" defer></script>
 <script src="match.js?v=6d4ac0d1" defer></script>
 <script src="friends.js?v=ac2f4252" defer></script>
 <script src="quiz.js?v=3a8d3bf2" defer></script>
 <script src="namefilm.js?v=c27d5b45" defer></script>
 <script src="mystery.js?v=d44c67d8" defer></script>
 <script src="cinema.js?v=00952de7" defer></script>
-<script src="galaxy-cine.js?v=59f4a39a" defer></script>
+<script src="galaxy-cine.js?v=e6daa674" defer></script>
 <script src="popcorn-bar.js?v=7cdc1983" async fetchpriority="high"></script>
 <script src="candy-cine.js?v=4ec91257" async fetchpriority="high"></script>
 <script src="stage-modes.js?v=ed64673d" defer></script>

@@ -3471,7 +3471,8 @@ function renderMotw(){
   const f=weekPick()||FILMS.find(x=>x.id===ids[weekNo(new Date())%ids.length]);
   if(week&&week.id===f.id){box.hidden=true;return}
   const sp={fmt:FMT_INDEX[f.id]},p=lobbyPoster(f);
-  box.hidden=false;
+  /* the pick of the week already leads the front stage, so this card only shows once another film is up (.on-stage in index.html) */
+  box.hidden=false;box.classList.toggle("on-stage",f===weekPick());
   box.innerHTML=`${p?`<img alt="" src="https://image.tmdb.org/t/p/w154${ESC(p)}" loading="lazy">`:"<span></span>"}<p class="week-k">Menu of the week</p><p class="week-t${f.title.length>26?" long":""}"><span class="motw-n">${ESC(f.title)} (${f.year})</span><small>${ESC(MOTW_KIND[sp.fmt]||"A printed menu from the film")}</small></p><div class="week-acts"><button class="go" type="button" id="motwOpen">Open the menu</button><button type="button" id="motwLock">Lock it in</button></div>`;
   $("motwOpen").addEventListener("click",()=>{setView("wheel");replay(f);addHistory(f);toMenu();seeWholeMenu(f,$("motwOpen"))});
   $("motwLock").addEventListener("click",()=>{setWeek(f);replay(f);lockAsk(f,$("weekSet"))});
@@ -6493,7 +6494,7 @@ function openWalkin(){
     document.removeEventListener("keydown",key);
     const close=()=>{w.hidden=true;w.classList.remove("going");document.body.style.overflow="";document.dispatchEvent(new Event("walkin-done"));
       /* you are through the door now: land at the counter, past the shopfront photo you just walked through */
-      {const fr=$("svFront");if(fr&&!$("viewShop").hidden)window.scrollTo({top:fr.getBoundingClientRect().bottom+scrollY-topH()-8,behavior:"auto"})}const b=document.getElementById("viewShopBtn");try{(b||prev).focus({preventScroll:true})}catch(e){}};
+      {/* past the logo, straight to the aisles: they have just walked in from the shopfront */const fr=$("gvStage")||$("svFront");if(fr&&!$("viewShop").hidden)window.scrollTo({top:fr.getBoundingClientRect().bottom+scrollY-topH()-8,behavior:"auto"})}const b=document.getElementById("viewShopBtn");try{(b||prev).focus({preventScroll:true})}catch(e){}};
     if(walk){try{sfx.chime()}catch(e){}if(reduce){close();return}w.classList.add("going");setTimeout(close,900)}else close();
   };
   const key=e=>{if(e.key==="Escape"){e.preventDefault();done(false)}else if(e.key==="Tab"){const f=[document.getElementById("wiIn"),document.getElementById("wiSkip")];const i=f.indexOf(document.activeElement);e.preventDefault();f[(i+(e.shiftKey?f.length-1:1))%f.length].focus()}};
