@@ -1,7 +1,7 @@
 /* The Games room: Play the movie (31 Dec 2026, after the six reviewer check, docs/games-room-review.md).
    A ring of real film posters turns once when you arrive, then your thumb drives it. The front film's game card slides out from behind it.
    Under it, every game as a poster with its card tucked behind, with filters for players and the sort of fun. The search at the top finds games in here.
-   The games themselves are listed in friends.js (RDPlay.games). Card pictures are card.webp (ring) and card-s.webp (wall) in the kits repo.
+   The games themselves are listed in friends.js (RDPlay.games). Card pictures are card.webp (480 wide, the ring) and card-s.webp (200 wide, the wall) in the kits repo. No card-s? It uses card.webp.
    Adding a game: put its page name in one line of BANDS, and in ONE, THREE, FOUR or PAIR if it does not suit two or more. A game in no line still shows under All games. */
 (function(){
   "use strict";
@@ -116,7 +116,7 @@
 
   /* ---------- every game ---------- */
   const tag=g=>g.max===2?"Just for two":g.min>2?g.min+" or more":"";
-  const tile=g=>`<li><a class="pm-t" href="${E(g.url)}"><span class="pm-pair"><img class="pm-c" src="${E(base()+g.k)}/card-s.webp" alt="" width="200" height="283" loading="lazy" decoding="async" onerror="this.remove()">${pimg(g,"(min-width:900px) 128px, 26vw",1)}</span><b>${E(g.name)}</b><span class="pm-f">${E(g.f.title)}</span>${tag(g)?`<small>${tag(g)}</small>`:""}</a></li>`;
+  const tile=g=>`<li><a class="pm-t" href="${E(g.url)}"><span class="pm-pair"><img class="pm-c" src="${E(base()+g.k)}/card-s.webp" alt="" width="200" height="283" loading="lazy" decoding="async" onerror="if(this.src.includes('card-s')){this.src=this.src.replace('card-s','card')}else this.remove()">${pimg(g,"(min-width:900px) 128px, 26vw",1)}</span><b>${E(g.name)}</b><span class="pm-f">${E(g.f.title)}</span>${tag(g)?`<small>${tag(g)}</small>`:""}</a></li>`;
   const kinds=()=>[["all","All games"],...BANDS.map(b=>[b[0],SHORT[b[0]]||b[1].replace("|"," ")])];
   function wall(){
     const T=L.filter(g=>fits(g,pl,kind)).sort((x,y)=>az?x.az.localeCompare(y.az):(x.star<0)-(y.star<0)||(x.star<0?x.az.localeCompare(y.az):x.star-y.star));
