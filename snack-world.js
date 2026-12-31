@@ -165,5 +165,20 @@
   /* bigger, sharper copies of the photos that were only 240px wide (same photos, same credits), and one better popcorn photo */
   const BIG=["butter-popcorn","golden-syrup-popcorn","fairy-bread","coconut-ice","rocky-road","cheerios","dagwood-dogs","hot-chips","nachos","pretzels","spider","slushies","milkshakes","caramel-popcorn"];
   window.SNACKS.forEach(x=>{if(BIG.includes(x.id))x.img=`assets/snacks/lab/${x.id}.webp`;if(x.id==="caramel-popcorn")x.credit=PHOTO[x.id]});
+  /* 31 Dec review: photos that showed the wrong food or were too small, replaced with real ones that match the recipe */
+  const U=(by,slug)=>({by,lic:"Unsplash",url:"https://unsplash.com/photos/"+slug});
+  const NEWPIC={"choc-tops":U("Phil Hearing","ice-cream-cone-dipped-in-chocolate-DZ29kqNt3J4"),"slushies":U("Edge2Edge Media","clear-drinking-glass-with-ice-and-red-straw-0KxfiWujzyY"),"milkshakes":U("Knight Duong","chocolate-ice-cream-on-brown-wooden-coaster-BjUq2rdl9_s"),"pretzels":U("Mariah Hewines","brown-cookies-on-black-ceramic-bowl-Ua3MJ6imXaE"),"hot-chips":U("Durenne Loris","a-pile-of-french-fries-sitting-on-top-of-a-table-VzGdnv5URPI"),"cheerios":U("charlesdeluvio","hotdogs-in-white-ceramic-bowl-AKgU49tlVLw"),"dagwood-dogs":U("Blake Guidry","selective-focus-photography-of-baked-bread-2KgCckEeF2g"),"chips-dip":U("sheri silver","a-jar-of-dip-surrounded-by-potato-chips-QrqlUxI5K2A"),"butter-popcorn":U("LexScope","a-close-up-of-a-bowl-of-popcorn-hzFiyGYBN8w")};
+  /* time the food sits by itself, in minutes, and how to say it. The quick filter counts it */
+  const WAIT={"slushies":[600,"overnight"],"coconut-ice":[120,"2 hr chilling"],"chips-dip":[30,"30 min chilling"],"choc-tops":[60,"1 hr freezing"],"rocky-road":[120,"2 hr chilling"],"chocolate-crackles":[30,"30 min chilling"],"pretzels":[45,"45 min resting"],"samosas":[30,"30 min resting"]};
+  const HOT=" It is hotter than boiling water, so no fingers.",OIL=" Fill the pan no more than a third with oil and never leave it alone.";
+  const step=(id,n,f)=>{const x=window.SNACKS.find(x=>x.id===id);if(x&&x.steps[n]){x.steps=x.steps.map((s,i)=>i===n?Object.assign({},s,{text:f(s.text)}):s)}};
+  step("caramel-popcorn",1,t=>t+HOT);step("golden-syrup-popcorn",1,t=>t+HOT);
+  step("dagwood-dogs",0,()=>"Keep back 2 tablespoons of the self-raising flour. Whisk the rest with the fine polenta, egg and 180ml of the milk into a thick batter. If it won't coat a spoon, whisk in more milk.");
+  step("dagwood-dogs",1,()=>"Push a wooden skewer into each frankfurt, pat dry and dust with the flour you kept back.");
+  step("dagwood-dogs",2,t=>t+OIL);
+  window.SNACKS.forEach(x=>{const p=NEWPIC[x.id],w=WAIT[x.id];if(p){x.img=`assets/snacks/lab/${x.id}.webp`;x.credit=p}if(w){x.wait_min=w[0];x.wait=w[1]}
+    if(x.id==="dagwood-dogs"){x.n="Dagwood dogs";x.note="Straight from sideshow alley, dunked in tomato sauce"}
+    if(x.id==="scotch-eggs"){x.from="UK";x.fact="The great British pub snack, made for eating with one hand."}
+    if(x.id==="golden-syrup-popcorn")x.chef=true});
   window._snackBy=null;
 })();

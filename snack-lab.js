@@ -6,27 +6,25 @@
   const doc=document,$=id=>doc.getElementById(id);
   if(!window.SNACKS||!$("snackCounter"))return;
   const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-  const by=()=>SNACK_BY(),mins=x=>(x.prep_min||0)+(x.cook_min||0),made=x=>x.kind==="make";
+  const by=()=>SNACK_BY(),mins=x=>(x.prep_min||0)+(x.cook_min||0),full=x=>mins(x)+(x.wait_min||0),made=x=>x.kind==="make";
   const vegOnly=()=>typeof DIET!=="undefined"&&DIET.veg,ok=x=>!vegOnly()||x.veg;
   const FILTERS=[
-    ["all","All",()=>true],["world","Round the world",x=>!!x.from],["chef","Chef's snacks",x=>x.chef],["quick","15 minutes or less",x=>mins(x)<=15],
+    ["all","All",()=>true],["world","Round the world",x=>!!x.from],["chef","Chef's snacks",x=>x.chef],["quick","15 minutes or less",x=>full(x)<=15],
     ["nocook","No cooking",x=>!x.cook_min],["crowd","Feed a crowd",x=>x.crowd],["kids","Kids can help",x=>x.kids]];
   const RAILS=[
     ["world","Round the world","What the rest of the planet snacks on",x=>!!x.from],
     ["chef","Chef's snacks","A bit more care, a lot more flavour",x=>x.chef&&!x.from],
-    ["pop","The popcorn pot","Start with the classic, then go further",x=>x.cat==="Popcorn"&&!x.from&&!x.chef],
     ["hot","Hot from the kitchen","For when popcorn won't cut it",x=>(x.cat==="Hot"||x.cat==="Savoury")&&!x.from&&!x.chef],
-    ["party","Birthday party table","The ones you grew up on",x=>x.cat==="Retro"||x.cat==="Chocolate"],
-    ["drink","Floats, slushies and shakes","In a tall glass, with a straw",x=>x.cat==="Drinks"]];
+    ["party","Party table","The ones you grew up on, and something tall with a straw",x=>!x.from&&(x.cat==="Retro"||x.cat==="Chocolate"||x.cat==="Drinks")]];
   /* the weaker photos sit at the end of their row */
-  const LAST={"cheerios":3,"pretzels":2,"dagwood-dogs":1};
+  const LAST={"golden-syrup-popcorn":2,"cheese-twists":2,"coconut-ice":2,"honey-joys":3,"chocolate-crackles":3};
   let cat="all";
 
   /* snack of the week: turns over on Mondays */
   const WEEK=["gildas","caramel-popcorn","karaage","miso-popcorn","samosas","pao-de-queijo","churros","halloumi-fries","esquites","souvlaki"];
   function week(){const n=Math.floor((Date.now()-new Date(2026,11,28))/6048e5),l=WEEK.map(id=>by()[id]).filter(x=>x&&ok(x));return l.length?l[((n%l.length)+l.length)%l.length]:null}
 
-  const time=x=>{const m=mins(x);return m>=60?`${Math.floor(m/60)} hr${m%60?` ${m%60} min`:""}`:`${m} min`};
+  const time=x=>{const m=mins(x);return (m>=60?`${Math.floor(m/60)} hr${m%60?` ${m%60} min`:""}`:`${m} min`)+(x.wait?`, plus ${x.wait}`:"")};
   const pic=(x,w,h)=>`<img src="${esc(x.img)}" alt="" width="${w}" height="${h}" loading="lazy" decoding="async">`;
   const card=(x,on)=>`<li><button type="button" class="sl-card" data-sl="${esc(x.id)}" aria-haspopup="dialog">${pic(x,360,270)}<span class="sl-n">${esc(x.n)}</span><span class="sl-m">${time(x)}${x.from?`, ${esc(x.from)}`:""}</span>${on.has(x.id)?'<span class="sl-on">On tonight</span>':""}</button></li>`;
 
@@ -40,14 +38,14 @@
     let h="";
     if(f&&on.size)h+=`<div class="sl-tonight"><p><b>${on.size} snack${on.size===1?"":"s"}</b> with ${esc(f.title)}</p><button type="button" data-sl-list>Shopping list</button></div>`;
     h+=`<div class="sl-chips" role="group" aria-label="Choose snacks" data-rail="chips">${FILTERS.map(([k,n,t])=>`<button type="button" data-sl-cat="${k}" aria-pressed="${k===cat}">${n}</button>`).join("")}</div>`;
-    const rail=(k,t,s,l)=>l.length?`<section class="sl-sec" aria-labelledby="sl-${k}"><h3 id="sl-${k}">${t}</h3><p>${s}</p><ul class="sl-rail" data-rail="${k}">${l.map(x=>card(x,on)).join("")}</ul></section>`:"";
+    const rail=(k,t,s,l)=>l.length?`<section class="sl-sec sl-c ${k}" aria-labelledby="sl-${k}"><h3 id="sl-${k}">${t}</h3><p>${s}</p><ul class="sl-rail" data-rail="${k}">${l.map(x=>card(x,on)).join("")}</ul></section>`:"";
     if(cat==="all"){
       const w=week();
       if(w)h+=`<button type="button" class="sl-week" data-sl="${esc(w.id)}" aria-haspopup="dialog">${pic(w,960,720)}<span class="sl-wk">Snack of the week</span><span class="sl-wn">${esc(w.n)}</span><span class="sl-wf">${esc(w.fact||w.note)}</span><span class="sl-wb">Get the recipe</span></button>`;
       if(f){const l=snackPref(f).map(id=>by()[id]).filter(x=>x&&made(x)&&x.img).slice(0,6);h+=rail("film",`Good with ${esc(f.title)}`,"Picked to sit next to tonight's menu",l)}
       h+=RAILS.map(([k,t,s,test])=>rail(k,t,s,make.filter(x=>test(x)&&x!==w).sort((a,b)=>(LAST[a.id]||0)-(LAST[b.id]||0)))).join("");
       const buy=all.filter(x=>!made(x)&&x.img);
-      h+=`<section class="sl-sec" aria-labelledby="sl-buy"><h3 id="sl-buy">Grab it from the shop</h3><p>${f?`Tap one and it goes on the list for ${esc(f.title)}`:"No recipe, no shame"}</p><ul class="sl-rail buy" data-rail="buy">${buy.map(x=>`<li>${f?`<button type="button" class="sl-buy" data-sl-add="${esc(x.id)}" aria-pressed="${on.has(x.id)}">`:'<div class="sl-buy">'}${pic(x,160,160)}<span>${esc(x.n)}</span>${f?`<small>${on.has(x.id)?"On the list":"Add"}</small></button>`:"</div>"}</li>`).join("")}</ul></section>`;
+      h+=`<section class="sl-sec" aria-labelledby="sl-buy"><h3 id="sl-buy">Grab it from the shop</h3><p>${f?`Tap one and it goes on the list for ${esc(f.title)}`:"No recipe, no shame"}</p><p class="sl-need" role="status" hidden>Pick tonight's film first, then these go on its shopping list. <button type="button" data-sl-wheel>Spin a film</button></p><ul class="sl-rail buy" data-rail="buy">${buy.map(x=>`<li><button type="button" class="sl-buy" ${f?`data-sl-add="${esc(x.id)}" aria-pressed="${on.has(x.id)}"`:"data-sl-need"}>${pic(x,160,160)}<span>${esc(x.n)}</span><small>${on.has(x.id)?"On the list":"Add"}</small></button></li>`).join("")}</ul></section>`;
     }else{
       const F=FILTERS.find(x=>x[0]===cat),l=make.filter(F[2]);
       h+=`<section class="sl-sec" aria-labelledby="sl-g"><h3 id="sl-g">${F[1]}</h3><p>${l.length} recipe${l.length===1?"":"s"}</p><ul class="sl-grid">${l.map(x=>card(x,on)).join("")}</ul></section>`;
@@ -57,13 +55,14 @@
   }
 
   /* ingredient lines, scaled from 4 */
-  const FR={.25:"¼",.5:"½",.75:"¾"},PL=[["egg","eggs"],["lemon","lemons"],["lime","limes"],["corn cob","corn cobs"],["garlic clove","garlic cloves"],["long green chilli","long green chillies"],["small hot red chilli","small hot red chillies"],["pita bread","pita breads"],["spring onion","spring onions"],["nori sheet","nori sheets"]];
+  const FR={.25:"¼",.5:"½",.75:"¾"},PL=[["egg","eggs"],["lemon","lemons"],["lime","limes"],["corn cob","corn cobs"],["garlic clove","garlic cloves"],["long green chilli","long green chillies"],["small hot red chilli","small hot red chillies"],["pita bread","pita breads"],["avocado","avocados"],["spring onion","spring onions"],["nori sheet","nori sheets"]];
   function line(i,k){
-    let q=i.q*k,u=i.u,n=i.item;
-    if(u==="g"||u==="ml"){q=q<20?Math.round(q):Math.round(q/5)*5;if(q>=1000){q=Math.round(q/100)/10;u=u==="g"?"kg":" litres"}else if(u==="ml")u="ml";return `${q}${u} ${n}`}
+    if(/for frying/.test(i.item))k=1; /* the pan sets how much oil, not the guests */
+    let q=i.q*k,u=i.u,n=i.item;const pk=/^(tin|jar) (.*)/.exec(n);if(pk&&u==="g"){const c=Math.max(1,Math.ceil(k-.01));return `${c>1?c+" x ":""}${i.q}g ${pk[1]}${c>1?"s":""} ${pk[2]}`}
+    if(u==="g"||u==="ml"){q=q<20?Math.round(q):Math.round(q/5)*5;if(q>=1000){q=Math.round(q/100)/10;u=u==="g"?"kg":q>1?" litres":" litre"}else if(u==="ml")u="ml";return `${q}${u} ${n}`}
     q=u?Math.round(q*4)/4:(q<1?Math.max(.5,Math.round(q*2)/2):Math.ceil(q-.01));
     const w=Math.floor(q),t=(w||"")+(FR[q-w]||"")||"¼";
-    if(!u){const p=PL.find(p=>p[0]===n||p[1]===n);if(p)n=q>1?p[1]:p[0];else if(q>1)n=n.replace(/^bunch /,"bunches ").replace(/^piece /,"pieces ")}
+    if(!u){const p=PL.find(p=>p[0]===n||p[1]===n);if(p)n=q>1?p[1]:p[0];else if(q>1)n=n.replace(/^bunch /,"bunches ").replace(/^piece /,"pieces ").replace(/^packet /,"packets ")}
     if(u==="l")return `${t} litre${q>1?"s":""} ${n}`;
     return `${t}${u?" "+u+(u==="cup"&&q>1?"s":""):""} ${n}`;
   }
@@ -74,13 +73,13 @@
     let G=4,said="";const got=new Set();
     const text=()=>`${x.n} (serves ${G})\n\n${x.ingredients.map(i=>"- "+line(i,G/4)).join("\n")}\n\n${location.origin}/?snack=${encodeURIComponent(x.id)}`;
     const draw=()=>{const f=snackFilm(),on=f&&snackPicks(f).includes(x.id),sc=o.querySelector(".sl-sheet"),top=sc?sc.scrollTop:0,act=doc.activeElement&&o.contains(doc.activeElement)?doc.activeElement.getAttribute("data-k"):null;
-      o.innerHTML=`<div class="sl-sheet"><div class="sl-hero"><img src="${esc(x.img)}" alt="${esc(x.n)}" width="960" height="720">${x.credit?`<a class="sl-cr" href="${esc(x.credit.url)}" target="_blank" rel="noopener">Photo: ${esc(x.credit.by)}, ${esc(x.credit.lic)}</a>`:""}<button type="button" class="x sl-x" aria-label="Close" data-a="x" data-k="x">&times;</button></div>
+      o.innerHTML=`<div class="sl-sheet"><div class="sl-bar"><b>${esc(x.n)}</b><button type="button" class="x sl-x" aria-label="Close" data-a="x" data-k="x">&times;</button></div><div class="sl-hero"><img src="${esc(x.img)}" alt="${esc(x.n)}" width="960" height="720">${x.credit?`<a class="sl-cr" href="${esc(x.credit.url)}" target="_blank" rel="noopener">Photo: ${esc(x.credit.by)}, ${esc(x.credit.lic)}</a>`:""}</div>
       <div class="sl-body"><h2>${esc(x.n)}</h2><p class="sl-note">${esc(x.note)}</p>
       <p class="sl-facts">${[time(x),x.from,x.veg?"Vegetarian":""].filter(Boolean).map(s=>`<span>${esc(s)}</span>`).join("")}</p>
       ${x.fact?`<p class="sl-fact">${esc(x.fact)}</p>`:""}
       <div class="sl-h"><h3>What you need</h3><div class="sl-serve" role="group" aria-label="Serves"><button type="button" data-a="-" data-k="-" aria-label="Fewer people"${G<=2?" disabled":""}>&minus;</button><output aria-live="polite">Serves ${G}</output><button type="button" data-a="+" data-k="+" aria-label="More people"${G>=40?" disabled":""}>+</button></div></div>
       <ul class="sl-ing">${x.ingredients.map((i,n)=>`<li><label><input type="checkbox" data-i="${n}" data-k="i${n}"${got.has(n)?" checked":""}><span>${esc(line(i,G/4))}</span></label></li>`).join("")}</ul>
-      <h3>How to make it</h3>${G!==4?'<p class="sl-small">The steps are written for 4, so scale any amounts in them too.</p>':""}
+      <h3>How to make it</h3>${G!==4?'<p class="sl-small">Amounts in the steps are for 4.</p>':""}
       <ol class="sl-steps">${x.steps.map(s=>`<li><p>${esc(s.text)}</p></li>`).join("")}</ol>
       ${x.tip?`<div class="sl-tip"><h3>Chef's tip</h3><p>${esc(x.tip)}</p></div>`:""}
       ${x.make_ahead?`<p class="sl-ahead"><b>Get ahead:</b> ${esc(x.make_ahead)}.</p>`:""}</div></div>
@@ -92,12 +91,14 @@
       const b=e.target.closest("[data-a]");if(!b)return;const a=b.dataset.a;said="";
       if(a==="x")dismissModal(o);
       else if(a==="-"||a==="+"){G=Math.min(40,Math.max(2,G+(a==="+"?2:-2)));draw()}
-      else if(a==="add"){toggle(x.id);draw()}
-      else if(a==="spin"){dismissModal(o);goView("wheel")}
-      else if(a==="share"){try{if(navigator.share)await navigator.share({title:x.n,text:text()});else{await navigator.clipboard.writeText(text());said="Recipe list copied.";draw()}}catch(err){if(!err||err.name!=="AbortError"){said="Couldn't share that. Try again.";draw()}}}
+      else if(a==="add"){toggle(x.id);const f=snackFilm();if(f&&snackPicks(f).includes(x.id)&&typeof PLAN!=="undefined"&&f===current&&PLAN.guests!==G)said=`Added. The shopping list is set for ${PLAN.guests}, you can change that on the list.`;draw()}
+      else if(a==="spin"){toWheel(()=>dismissModal(o))}
+      else if(a==="share"){try{if(navigator.share)await navigator.share({title:x.n,text:text()});else{await navigator.clipboard.writeText(text());said="Ingredients copied.";draw()}}catch(err){if(!err||err.name!=="AbortError"){said="Couldn't share that. Try again.";draw()}}}
     });
     draw();mountModal(o,".sl-x",trigger);
   }
+  /* closing a pop-up steps the history back a moment later, so the wheel waits for that, then opens at its top */
+  function toWheel(close){let done=false;const go=()=>{if(done)return;done=true;setTimeout(()=>goView("wheel"),40)};if(close){addEventListener("popstate",go,{once:true});close();setTimeout(go,500)}else go()}
   function toggle(id){const f=snackFilm();if(!f)return;const ids=snackPicks(f),i=ids.indexOf(id);if(i<0)ids.push(id);else ids.splice(i,1);snackSet(f,ids,`${by()[id].n} ${i<0?"added to":"taken off"} tonight's list`)}
 
   doc.addEventListener("click",e=>{
@@ -106,8 +107,22 @@
     const c=e.target.closest("[data-sl-cat]");
     if(c){cat=c.dataset.slCat;render();const b=view.querySelector(`[data-sl-cat="${cat}"]`);if(b){b.focus({preventScroll:true});b.scrollIntoView({block:"nearest",inline:"center"})}const ch=view.querySelector(".sl-chips"),y=ch.getBoundingClientRect().top;if(y<=headH()+2)scrollTo({top:$("snackCounter").getBoundingClientRect().top+scrollY-headH()});return}
     const a=e.target.closest("[data-sl-add]");if(a){const id=a.dataset.slAdd;toggle(id);const b=view.querySelector(`[data-sl-add="${CSS.escape(id)}"]`);if(b)b.focus({preventScroll:true});return}
+    if(e.target.closest("[data-sl-need]")){const n=view.querySelector(".sl-need");if(n){n.hidden=false;n.scrollIntoView({block:"nearest"})}return}
+    if(e.target.closest("[data-sl-wheel]")){toWheel();return}
     if(e.target.closest("[data-sl-list]")){const f=snackFilm();if(f)openTrolley(f)}
   });
+
+  /* the search at the top finds snacks and the Popcorn Lab too, above the films */
+  (function(){const inp=$("findFilm"),box=$("findList");if(!inp||!box)return;const nm=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9 ]+/g," ").trim();
+    const add=()=>{if(box.hidden||box.querySelector("[data-snk]"))return;const q=nm(inp.value);if(q.length<3)return;const l=window.SNACKS.filter(x=>made(x)&&x.img&&ok(x)&&nm(x.n).split(" ").some(w=>w.startsWith(q))||(made(x)&&x.img&&ok(x)&&q.includes(" ")&&nm(x.n).includes(q))).slice(0,3).map(x=>[x.id,x.n,"Recipe"]);
+      if("popcorn lab".startsWith(q)||q==="popcorn")l.unshift(["lab","Popcorn Lab","Make it"]);if(!l.length)return;const none=box.querySelector(".none");if(none)none.remove();
+      box.insertAdjacentHTML("afterbegin",l.map(x=>`<button type="button" role="option" aria-selected="false" data-snk="${esc(x[0])}"><span>${esc(x[1])}</span><small>${x[2]}</small></button>`).join(""))};
+    new MutationObserver(add).observe(box,{childList:true});
+    box.addEventListener("click",e=>{const b=e.target.closest("[data-snk]");if(!b)return;e.stopPropagation();const id=b.dataset.snk;inp.value="";box.hidden=true;box.innerHTML="";if(id==="lab"){location.href="popcorn.html";return}goView("crave",true);open(id,inp)});
+  })();
+
+  /* opened straight on the Candy bar: tell Back which room this was */
+  try{if(location.hash==="#crave"&&(history.state||{}).v!=="crave")history.replaceState(Object.assign({},history.state||{},{v:"crave"}),"")}catch(e){}
 
   window.renderSnacks=render;
   window.snackLab={open,random(){const l=window.SNACKS.filter(x=>made(x)&&x.img&&ok(x));return l[Math.floor(Math.random()*l.length)].id}};
@@ -132,6 +147,10 @@ body.in-crave #spinbar{display:none}
 .sl-sec{margin:0 0 38px;min-width:0}
 .sl-sec h3{margin:0;font:400 28px/1.1 Anton,Impact,sans-serif;color:#f4ede3;text-wrap:balance;letter-spacing:.01em;text-transform:none}
 .sl-sec>p{margin:4px 0 14px;font:400 16px/1.4 var(--f-body);color:#d9c6ac}
+.cb-fold:not([open])>summary span::after{content:"\\00a0+"!important}
+.sl-c{margin:0 -14px;padding:30px 14px 32px}.sl-c h3{font-size:clamp(38px,11vw,60px);line-height:1.04}.sl-c>p,.sl-c .sl-m{color:#fff}
+.sl-c.film{background:#5e1420}.sl-c.world{background:#0b5d4e}.sl-c.chef{background:#1f46e0}.sl-c.hot{background:#b83406}.sl-c.party{background:#c00e5e;margin-bottom:38px}
+.sl-need{padding:12px 16px;border-radius:12px;background:#f4ede3;color:#1d1404!important}.sl-need button{min-height:44px;padding:0 4px;border:0;background:none;color:inherit;font:600 16px/1 var(--f-body);text-decoration:underline;text-underline-offset:4px;cursor:pointer}
 .sl-rail,.sl-grid{list-style:none;margin:0;padding:0}
 .sl-rail{display:grid;grid-auto-flow:column;grid-auto-columns:min(62vw,250px);gap:14px;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none;margin:0 -14px;padding:0 14px 4px;scroll-padding:0 14px}
 .sl-rail li{scroll-snap-align:start;min-width:0}
@@ -156,7 +175,8 @@ button.sl-buy{cursor:pointer}
 .sl-hero{position:relative}
 .sl-hero img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;background:#241013}
 .sl-cr{position:absolute;right:0;bottom:0;padding:3px 7px;background:rgba(0,0,0,.6);color:#f4ede3;font:400 10px/1.3 var(--f-body);text-decoration:none;max-width:80%}
-.sl-dlg .sl-x{position:fixed;top:max(12px,env(safe-area-inset-top));right:max(12px,calc(50% - 308px));z-index:3;width:46px;height:46px;border:0;border-radius:50%;background:#14080b;color:#f4ede3;font:400 28px/1 var(--f-body);cursor:pointer}
+.sl-bar{position:sticky;top:0;z-index:4;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:max(4px,env(safe-area-inset-top)) 6px 4px 20px;background:#d9a441;color:#1d1404}.sl-bar b{font:400 21px/1.1 Anton,Impact,sans-serif;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.sl-dlg .sl-x{position:static;flex:none;width:48px;height:48px;border:0;background:none;color:inherit;font:400 32px/1 var(--f-body);cursor:pointer}
 .sl-body{padding:24px 20px 32px;font:400 17px/1.5 var(--f-body)}
 .sl-body h2{margin:0;font:400 clamp(38px,10.5vw,54px)/1.04 Anton,Impact,sans-serif;color:#f4ede3;text-wrap:balance;letter-spacing:.01em;text-transform:none}
 .sl-body h3{margin:0;font:400 24px/1.15 Anton,Impact,sans-serif;color:#f4ede3;letter-spacing:.01em;text-transform:none}
@@ -187,7 +207,7 @@ button.sl-buy{cursor:pointer}
 .sl-foot .gold{flex:1;background:#d9a441;border-color:#d9a441;color:#1d1404}
 .sl-foot .gold[aria-pressed=true]{background:#f4ede3;border-color:#f4ede3}
 .sl-msg{margin:0 0 8px;font:400 15px/1.3 var(--f-body)}.sl-msg:empty{display:none}
-@media (min-width:760px){.sl-chips{flex-wrap:wrap}.sl-week{min-height:480px;padding:40px;justify-content:center}.sl-week img{left:auto;right:0;width:62%;height:100%;aspect-ratio:auto}.sl-week::after{background:linear-gradient(90deg,#1a0d10 38%,rgba(26,13,16,.5) 52%,transparent 66%)}.sl-wf{max-width:17em}.sl-sec h3{font-size:34px}.sl-grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}.sl-rail.buy{grid-auto-columns:140px}.sl-dlg[open]{padding:3vh 0}.sl-sheet{border-radius:16px 16px 0 0}.sl-foot{border-radius:0 0 16px 16px}.sl-dlg .sl-x{top:calc(3vh + 14px)}}
+@media (min-width:760px){.sl-chips{flex-wrap:wrap}.sl-week{min-height:480px;padding:40px;justify-content:center}.sl-week img{left:auto;right:0;width:62%;height:100%;aspect-ratio:auto}.sl-week::after{background:linear-gradient(90deg,#1a0d10 38%,rgba(26,13,16,.5) 52%,transparent 66%)}.sl-wf{max-width:17em}.sl-sec h3{font-size:34px}.sl-grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}.sl-rail.buy{grid-auto-columns:140px}.sl-dlg[open]{padding:3vh 0}.sl-sheet{border-radius:16px 16px 0 0}.sl-foot{border-radius:0 0 16px 16px}}
 `;doc.head.appendChild(css);
 
   if(!$("viewCrave").hidden)render();

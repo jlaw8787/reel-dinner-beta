@@ -53,7 +53,7 @@
     const n=(window.SNACKS||[]).filter(x=>x.kind==="make"&&x.img).length;
     $("kbKick").textContent=f?`Now showing: ${f.title}`:"The snack lab";
     $("kbH").innerHTML=f?`Snacks for <span>${T}</span>`:"Make something good";
-    $("kbLine").textContent=`117 popcorn mixes and ${n} snack recipes, from the classic choc top to a skewer named after Rita Hayworth.`;
+    $("kbLine").textContent=`117 popcorn mixes and ${n} snack recipes, from the classic choc top to a skewer named after a Rita Hayworth film.`;
     const [a,b]=sides(f),pic=(x,el)=>{el.innerHTML=x?`<img src="${esc(x.img)}" alt="" width="200" height="200" loading="lazy" decoding="async">`:""};
     pic(a,st.querySelector(".kb-side.a"));pic(b,st.querySelector(".kb-side.b"));
   }
