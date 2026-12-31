@@ -1,7 +1,7 @@
 /* Candy bar stage (cinematic upgrade, step 7).
    A dark stage like the landing: a giant CANDY behind a floating popcorn box, an outline BAR over the top,
    tonight's snacks floating either side, all lit in tonight's film colour.
-   Surprise me opens a random snack recipe; See the recipes scrolls to them.
+   Popcorn Lab opens the lab (popcorn.html); See the recipes scrolls to them.
    Everything under it (the Snack Lab) is drawn by snack-lab.js. */
 (function(){
   "use strict";
@@ -21,11 +21,10 @@
       <div class="kb-big line" aria-hidden="true">BAR</div>
       <div class="kb-fade" aria-hidden="true"></div>
       <div class="kb-copy"><p class="kb-kick" id="kbKick"></p><h2 class="kb-h" id="kbH">The candy bar</h2><p class="kb-line" id="kbLine"></p>
-        <div class="kb-actions"><button type="button" class="cine-btn gold" id="kbSpin">Surprise me</button><button type="button" class="cine-btn ghost" id="kbBrowse">See the recipes</button></div></div>`;
+        <div class="kb-actions"><a class="cine-btn gold" href="popcorn.html" style="text-decoration:none">Popcorn Lab</a><button type="button" class="cine-btn ghost" id="kbBrowse">See the recipes</button></div></div>`;
     view.insertBefore(st,view.firstChild);
     view.classList.add("kb-on");
 
-    $("kbSpin").onclick=e=>{if(window.snackLab)window.snackLab.open(window.snackLab.random(),e.currentTarget)};
     $("kbBrowse").onclick=()=>{if(typeof toEl==="function")toEl(sc);else sc.scrollIntoView({behavior:RM?"auto":"smooth"})};
 
     /* renderSnacks() redraws the counter every time the film or the tray changes, so the stage follows it */
@@ -54,7 +53,7 @@
     const n=(window.SNACKS||[]).filter(x=>x.kind==="make"&&x.img).length;
     $("kbKick").textContent=f?`Now showing: ${f.title}`:"The snack lab";
     $("kbH").innerHTML=f?`Snacks for <span>${T}</span>`:"Make something good";
-    $("kbLine").textContent=`${n} snack recipes, from the classic choc top to a skewer named after Rita Hayworth.`;
+    $("kbLine").textContent=`117 popcorn mixes and ${n} snack recipes, from the classic choc top to a skewer named after Rita Hayworth.`;
     const [a,b]=sides(f),pic=(x,el)=>{el.innerHTML=x?`<img src="${esc(x.img)}" alt="" width="200" height="200" loading="lazy" decoding="async">`:""};
     pic(a,st.querySelector(".kb-side.a"));pic(b,st.querySelector(".kb-side.b"));
   }
