@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow">
 <title>Coat Check • Reel Dinner</title><meta name="theme-color" content="#1a0f1f">
-<link rel="icon" href="/assets/app/favicon-48.png"><link rel="stylesheet" href="/games/table.css?v=593cb553">
+<link rel="icon" href="/assets/app/favicon-48.png"><link rel="stylesheet" href="/games/table.css?v=3d30cbb7">
 <style>
 @font-face{font-family:'Playfair Display SC';font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/files/playfair-display-sc-a3d9330d84.woff2) format('woff2')}
 @font-face{font-family:'Playfair Display SC';font-style:normal;font-weight:700;font-display:swap;src:url(/assets/fonts/files/playfair-display-sc-76356dcae9.woff2) format('woff2')}
@@ -24,15 +24,15 @@ h1{font:700 clamp(28px,9vw,36px)/1.05 'Playfair Display SC',serif;color:#ff4f9a}
 .sum{font-size:18px;line-height:1.35;padding-top:12px}
 </style></head>
 <body class="lobby"><main id="g"></main><div id="say" class="sr" role="status"></div>
-<script src="/assets/lib/qrcode-2.0.4.js"></script><script src="/account.js?v=a9edd7c8"></script><script src="/games/table.js?v=6045fef7"></script>
+<script src="/assets/lib/qrcode-2.0.4.js"></script><script src="/account.js?v=a9edd7c8"></script><script src="/games/table.js?v=bbb1f768"></script>
 <script>
 const COATS=['a white suit jacket','a pink feather boa','a gold watch','a tiger print scarf','a straw hat','sunglasses with gold arms','a red silk shirt','a satin handbag','a pair of loafers','a cigar case','a fur stole','a palm tree umbrella']
 const NO=[7,23,41,12,88,35,64,19,50,9,77,30],LOOK=60000,N=COATS.length,ppl=T=>T.seats.map(x=>x.s)
 /* the same shuffle on every phone, new each game */
-const mix=(g,a)=>{let x=(g*2654435761)>>>0;const b=a.slice();for(let i=b.length-1;i>0;i--){x=(x*1103515245+12345)>>>0;const j=x%(i+1);[b[i],b[j]]=[b[j],b[i]]}return b}
+const mix=(g,a)=>{let x=(g*2654435761)>>>0;const b=a.slice();for(let i=b.length-1;i>0;i--){x=RDTable.mix(x);const j=x%(i+1);[b[i],b[j]]=[b[j],b[i]]}return b}
 const ask=T=>mix(T.st.g||1,COATS.map((_,i)=>i)),opts=(T,i)=>mix((T.st.g||1)*31+i,[i,...mix(i+7,COATS.map((_,k)=>k).filter(k=>k!==i)).slice(0,3)])
 const sc=a=>a?a.filter((v,i)=>v===i).length:0
-const T=RDTable({id:'coat-check',film:'Scarface',title:'Coat Check',min:1,oneMin:1,rounds:1,
+const T=RDTable({id:'coat-check',film:'Scarface',title:'Coat Check',min:1,oneMin:1,rounds:1,over:T=>T.open>=1,
  how:'Twelve coat check tickets. You get one minute to learn what was handed in for each number. Then the tickets come back in a new order and you pick what goes with each one. A point for each. Most points picks the film.',
  eg:["Ticket 41 comes back. You remember the gold watch. One point.", "Ticket 9 comes back. You pick the straw hat. It was the cigar case. No point."],
  invite:'twelve tickets, one minute to learn them. Then the coats come back.',

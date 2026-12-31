@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow">
 <title>Who is the rat? • Reel Dinner</title><meta name="theme-color" content="#0b1210">
-<link rel="icon" href="/assets/app/favicon-48.png"><link rel="stylesheet" href="/games/table.css?v=593cb553">
+<link rel="icon" href="/assets/app/favicon-48.png"><link rel="stylesheet" href="/games/table.css?v=3d30cbb7">
 <style>
 @font-face{font-family:'Oswald';font-style:normal;font-weight:500;font-display:swap;src:url(/assets/fonts/files/oswald-aabe123b52.woff2) format('woff2')}
 @font-face{font-family:'Oswald';font-style:normal;font-weight:600;font-display:swap;src:url(/assets/fonts/files/oswald-aabe123b52.woff2) format('woff2')}
@@ -21,13 +21,13 @@ h1{font:600 clamp(24px,8vw,32px)/1.08 'Oswald',sans-serif;text-transform:upperca
 .sum{font-size:18px;line-height:1.35;padding-top:12px}
 </style></head>
 <body class="lobby"><main id="g"></main><div id="say" class="sr" role="status"></div>
-<script src="/assets/lib/qrcode-2.0.4.js"></script><script src="/account.js?v=a9edd7c8"></script><script src="/games/table.js?v=6045fef7"></script>
+<script src="/assets/lib/qrcode-2.0.4.js"></script><script src="/account.js?v=a9edd7c8"></script><script src="/games/table.js?v=bbb1f768"></script>
 <script>
 const PLACES=['A fish market','A police academy','An Irish pub','A cinema','A hospital waiting room','A baseball stadium','A harbour ferry','A barber shop','A pizza shop','A laundromat','A gym','A bowling alley']
 const RN=4,ppl=T=>(T.st.p&&T.st.p.length?T.st.p:T.seats.map(x=>x.s)),nn=v=>isNaN(+v)?v:+v
-const deal=(T,r)=>{const a=ppl(T);let x=((T.st.g||1)*7919+r*104729+13)>>>0;x=(x*1103515245+12345)>>>0;const rat=a[x%a.length];x=(x*1103515245+12345)>>>0;return {rat,place:PLACES[(x+r*5)%PLACES.length]}}
+const deal=(T,r)=>{const a=ppl(T);let x=((T.st.g||1)*7919+r*104729+13)>>>0;x=RDTable.mix(x);const rat=a[x%a.length];return {rat,place:PLACES[T.deal(PLACES.length,r,5)]}}
 const pts=T=>{const p={};for(const s of ppl(T))p[s]=0;for(const x of T.st.log||[]){if(x.caught){for(const s of ppl(T))if(s!==x.rat)p[s]++;if(x.guess)p[x.rat]+=2}else p[x.rat]+=3}return p}
-const T=RDTable({id:'the-rat',film:'The Departed',title:'Who is the rat?',min:4,oneMin:4,pace:()=>1500,over:T=>(T.st.r||0)>=RN,
+const T=RDTable({dealt:true,id:'the-rat',film:'The Departed',title:'Who is the rat?',min:4,oneMin:4,pace:()=>1500,over:T=>(T.st.r||0)>=RN,
  begin(st,T){st.p=(T.here?T.here():T.seats).map(x=>x.s);st.r=0;st.ph=0;st.acc=null;st.log=[]},
  how:'Everyone secretly gets the same place, except one player, who is the rat and gets nothing. Go round the table twice. Each person says one word about the place, without giving it away. The rat has to bluff. Then talk it over and name one suspect. Catch the rat and everyone else scores a point. Name the wrong person and the rat scores three. A caught rat can still steal two points by guessing the place. Four rounds.',
  eg:["The place is a barber shop. Bex says: scissors. Dan says: mirror. Sam is the rat and says: queue. Close enough to pass.","The table names Sam. Right. Sam guesses a laundromat. Wrong, so no steal."],
@@ -37,7 +37,7 @@ const T=RDTable({id:'the-rat',film:'The Departed',title:'Who is the rat?',min:4,
   const D=deal(T,r),nm=s=>T.esc(T.name(s,false)),p=pts(T),sc=`<div class="sc">${ppl(T).map(s=>`<span>${nm(s)} ${p[s]}</span>`).join('')}</div>`,top='<div class="clov" aria-hidden="true"></div>',bar=T.bar('Round '+(r+1)+' of '+RN)
   const card=s=>s===D.rat?`<div class="role rat"><b>You are the rat</b><p>You do not know the place. Listen, bluff your word, and do not get caught.</p></div>`:`<div class="role"><b>${T.esc(D.place)}</b><p>One word about it when it is your turn. Not too obvious. There is a rat listening.</p></div>`
   if(st.acc!=null){const caught=nn(st.acc)===D.rat
-   if(caught&&st.ph<3)return {key:'g'+r,html:top+bar+`<div class="pg"><p class="tag">Caught</p><h1 data-head tabindex="-1">${nm(D.rat)} was the rat</h1><p class="sub">One last chance. ${nm(D.rat)} guesses the place out loud. Was it right? The place was <b>${T.esc(D.place)}</b>.</p><div class="vt"><button type="button" data-do="guess:1">Right. Steal 2</button><button type="button" data-do="guess:0">Wrong</button></div><div class="fill"></div>${sc}</div>`}
+   if(caught&&st.ph<3)return {key:'g'+r+(T.loc.sp===r?'s':''),html:top+bar+`<div class="pg"><p class="tag">Caught</p><h1 data-head tabindex="-1">${nm(D.rat)} was the rat</h1><p class="sub">One last chance. ${nm(D.rat)} guesses the place out loud.${T.mode==='many'&&T.me===D.rat?' That is you. No looking at the other phones.':''}</p>${T.mode==='many'&&T.me===D.rat?'':T.loc.sp===r?`<p class="sub">The place was <b>${T.esc(D.place)}</b>. Was the guess right?</p><div class="vt"><button type="button" data-do="guess:1">Right. Steal 2</button><button type="button" data-do="guess:0">Wrong</button></div>`:'<button type="button" class="flap" data-do="sp">They have guessed. Show the place</button>'}<div class="fill"></div>${sc}</div>`}
    return {key:'r'+r,html:top+bar+`<div class="pg"><p class="tag">${caught?'The rat is caught':'Wrong suspect'}</p><h1 data-head tabindex="-1">${nm(D.rat)} was the rat</h1><p class="sub">The place was ${T.esc(D.place)}. ${caught?'A point to everyone else'+(st.gs?'. The rat guessed it, so two to the rat too.':'.'):'The table named '+nm(nn(st.acc))+'. Three points to the rat.'}</p><div class="fill"></div>${sc}<div style="height:12px"></div><button type="button" class="main" data-do="nextr">${r+1>=RN?'Count the points':'Next round'}</button></div>`}}
   if(T.mode==='one'&&!st.ph){const k=T.loc.r===r?T.loc.seen||0:0;if(T.loc.r!==r){T.loc={r,seen:0,peek:0}}
    if(k<ppl(T).length){const s=ppl(T)[k]
@@ -48,11 +48,12 @@ const T=RDTable({id:'the-rat',film:'The Departed',title:'Who is the rat?',min:4,
   return {key:'v'+r,html:top+bar+`<div class="pg"><p class="tag">Agree as a table</p><h1 data-head tabindex="-1">Who is the rat?</h1><ul class="gl">${ppl(T).map(s=>`<li>${nm(s)}<button type="button" data-do="acc:${s}">Name</button></li>`).join('')}</ul><div class="fill"></div>${sc}</div>`}
  },
  on:{peek(T){T.loc.peek=1;T.paint()},seen(T){T.loc.seen=(T.loc.seen||0)+1;T.loc.peek=0;T.paint()},pk(T){T.loc.pk=T.st.r||0;T.paint()},hide(T){T.loc.pk=-1;T.paint()},
+  sp(T){T.loc.sp=T.st.r||0;T.paint()},
   vote(T){const r=T.st.r||0;T.set(s=>{if((s.r||0)!==r||s.ph)return false;s.ph=1})},
   acc(T,x){x=nn(x);const r=T.st.r||0;T.set(s=>{if((s.r||0)!==r||s.acc!=null)return false;s.acc=x;s.ph=2;s.gs=0})},
   guess(T,v){const r=T.st.r||0;T.set(s=>{if((s.r||0)!==r||s.ph!==2)return false;s.gs=+v;s.ph=3})},
   nextr(T){const r=T.st.r||0,D=deal(T,r);T.loc={};T.set(s=>{if((s.r||0)!==r||s.acc==null)return false;const caught=nn(s.acc)===D.rat;s.log=(s.log||[]).concat({rat:D.rat,caught,guess:caught&&!!s.gs});s.r=r+1;s.ph=0;s.acc=null;s.gs=0})},
   again(T){T.loc={};T.again(st=>{st.r=0;st.ph=0;st.acc=null;st.gs=0;st.log=[];st.p=ppl(T)})}}})
 function end(T){const p=pts(T),o=ppl(T).slice().sort((a,b)=>p[b]-p[a]),w=o.filter(s=>p[s]===p[o[0]]),lo=o.filter(s=>p[s]===p[o[o.length-1]]),L=a=>T.esc(T.list(a.map(s=>T.name(s)))),pl=a=>a.length>1||T.name(a[0])==='You'
- return {key:'end'+T.st.g,html:'<div class="clov" aria-hidden="true"></div>'+T.bar('Case closed')+`<div class="pg"><h1 data-head tabindex="-1">${L(w)} pick${pl(w)?'':'s'} the film</h1><ul class="res">${o.map(s=>`<li>${T.esc(T.name(s))}<b>${p[s]}</b><span>points</span></li>`).join('')}</ul><p class="sum">${lo.length&&lo.length<o.length?L(lo)+(pl(lo)?' do':' does')+' the dishes. Nobody trusts them anyway.':'All square. Everyone does a dish.'} Now give dinner its shamrocks, out of five.</p><div class="fill"></div><button type="button" class="main" data-do="again">${T.fresh?'New files are out. Get in':'Play again'}</button><button type="button" class="u" data-do="exit">Back to movie night</button></div>`}}
+ return {key:'end'+T.st.g,html:'<div class="clov" aria-hidden="true"></div>'+T.bar('Case closed')+`<div class="pg"><h1 data-head tabindex="-1">${L(w)} pick${pl(w)?'':'s'} the film</h1><ul class="res">${o.map(s=>`<li>${T.esc(T.name(s))}<b>${p[s]}</b><span>point${p[s]===1?'':'s'}</span></li>`).join('')}</ul><p class="sum">${lo.length&&lo.length<o.length?L(lo)+(pl(lo)?' do':' does')+' the dishes. Nobody trusts them anyway.':'All square. Everyone does a dish.'} Now give dinner its shamrocks, out of five.</p><div class="fill"></div><button type="button" class="main" data-do="again">${T.fresh?'New files are out. Get in':'Play again'}</button><button type="button" class="u" data-do="exit">Back to movie night</button></div>`}}
 </script></body></html>

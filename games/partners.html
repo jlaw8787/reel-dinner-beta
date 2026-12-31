@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow">
 <title>Partners • Reel Dinner</title><meta name="theme-color" content="#0d1424">
-<link rel="icon" href="/assets/app/favicon-48.png"><link rel="stylesheet" href="/games/table.css?v=593cb553">
+<link rel="icon" href="/assets/app/favicon-48.png"><link rel="stylesheet" href="/games/table.css?v=3d30cbb7">
 <style>
 @font-face{font-family:'Bevan';font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/files/bevan-6069a3d0e3.woff2) format('woff2')}
 @font-face{font-family:'Barlow Condensed';font-style:normal;font-weight:500;font-display:swap;src:url(/assets/fonts/files/barlow-condensed-fe2f6553fb.woff2) format('woff2')}
@@ -21,15 +21,15 @@ h1{font:400 clamp(24px,8vw,32px)/1.08 'Bevan',serif;color:#f8ca28}
 .sum{font-size:18px;line-height:1.35;padding-top:12px}
 </style></head>
 <body class="lobby"><main id="g"></main><div id="say" class="sr" role="status"></div>
-<script src="/assets/lib/qrcode-2.0.4.js"></script><script src="/account.js?v=a9edd7c8"></script><script src="/games/table.js?v=6045fef7"></script>
+<script src="/assets/lib/qrcode-2.0.4.js"></script><script src="/account.js?v=a9edd7c8"></script><script src="/games/table.js?v=bbb1f768"></script>
 <script>
 const WORDS=['Cheeseburger','Surfboard','Fishing boat','Moving van','Swimming pool','Nail gun','Cupcake','Pickup truck','Golden retriever','Motorbike','Car wash','Shoelace','Tow truck','Hot tub','Fire station','Toothbrush','Rollercoaster','Sunglasses','Trampoline','Lighthouse','Barbecue','Umbrella','Parking ticket','Ice cream van','Helicopter','Pizza oven','Baseball cap','Garden hose','Vending machine','Wedding cake','Traffic light','Shopping trolley','Bubble bath','Hammock','Microwave','Skateboard','Phone box','Teddy bear','Fridge magnet','Doughnut']
 const SEC=30,ppl=T=>(T.st.p&&T.st.p.length?T.st.p:T.seats.map(x=>x.s)),nn=v=>isNaN(+v)?v:+v
 const teams=T=>{const a=ppl(T),t=[];for(let i=0;i<a.length;i+=2)t.push(a.slice(i,i+2));if(t.length>1&&t[t.length-1].length===1)t[t.length-2].push(t.pop()[0]);return t}
 const turns=T=>{const t=teams(T),o=[];for(let k=0;k<3;k++)t.forEach((m,i)=>{if(k<m.length)o.push([i,m[k]])});return o.slice(0,Math.max(4,t.length*2))}
-const deck=T=>{let x=((T.st.g||1)*2654435761)>>>0;const b=WORDS.map((_,i)=>i);for(let i=b.length-1;i>0;i--){x=(x*1103515245+12345)>>>0;const j=x%(i+1);[b[i],b[j]]=[b[j],b[i]]}return b}
+const deck=T=>{let x=((T.st.g||1)*2654435761)>>>0;const b=WORDS.map((_,i)=>i);for(let i=b.length-1;i>0;i--){x=RDTable.mix(x);const j=x%(i+1);[b[i],b[j]]=[b[j],b[i]]}return b}
 const tp=T=>{const p=teams(T).map(()=>0);for(const x of T.st.log||[])if(p[x.t]!=null)p[x.t]+=x.n;return p}
-const T=RDTable({id:'partners',film:'Lethal Weapon 2',title:'Partners',min:4,oneMin:4,pace:()=>1500,over:T=>(T.st.i||0)>=turns(T).length,
+const T=RDTable({dealt:true,wait:T=>(turns(T)[T.st.i||0]||[])[1],id:'partners',film:'Lethal Weapon 2',title:'Partners',min:4,oneMin:4,pace:()=>1500,over:T=>(T.st.i||0)>=turns(T).length,
  begin(st,T){st.p=(T.here?T.here():T.seats).map(x=>x.s);st.i=0;st.w=0;st.n=0;st.t0=0;st.log=[]},
  how:'The phone pairs you up into partners. Take turns describing. The describer holds the phone and has thirty seconds to get their partner to say as many words as they can, without saying the word, rhyming or pointing. Tap Got it for each one, or Skip. Then the next team goes. Every partner describes once. The team with the most words picks the film.',
  eg:["Bex has: car wash. She says: soapy place you drive through. Dan says car wash. Got it.","Sam has: hammock. He gets stuck and skips. Next word."],

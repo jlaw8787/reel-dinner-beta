@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow">
 <title>Guilty or not? • Reel Dinner</title><meta name="theme-color" content="#121524">
-<link rel="icon" href="/assets/app/favicon-48.png"><link rel="stylesheet" href="/games/table.css?v=593cb553">
+<link rel="icon" href="/assets/app/favicon-48.png"><link rel="stylesheet" href="/games/table.css?v=3d30cbb7">
 <style>
 @font-face{font-family:'Playfair Display SC';font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/files/playfair-display-sc-a3d9330d84.woff2) format('woff2')}
 @font-face{font-family:'Playfair Display SC';font-style:normal;font-weight:700;font-display:swap;src:url(/assets/fonts/files/playfair-display-sc-76356dcae9.woff2) format('woff2')}
@@ -22,14 +22,14 @@ h1{font:700 clamp(24px,8vw,32px)/1.08 'Playfair Display SC',serif;color:#d9b45a}
 .sum{font-size:18px;line-height:1.35;padding-top:12px}
 </style></head>
 <body class="lobby"><main id="g"></main><div id="say" class="sr" role="status"></div>
-<script src="/assets/lib/qrcode-2.0.4.js"></script><script src="/account.js?v=a9edd7c8"></script><script src="/games/table.js?v=6045fef7"></script>
+<script src="/assets/lib/qrcode-2.0.4.js"></script><script src="/account.js?v=a9edd7c8"></script><script src="/games/table.js?v=bbb1f768"></script>
 <script>
 const TOP=['A trip you took','A food you once ate','Someone famous you met','A job you once had','Something you broke','A prize you won','A bad haircut','A pet you had','A sport you played','A night you got lost','A time you got in trouble at school','Your first car','A strange gift you were given','A time you were on TV or in the paper']
-const ppl=T=>(T.st.p&&T.st.p.length?T.st.p:T.seats.map(x=>x.s)),nn=v=>isNaN(+v)?v:+v,RN=T=>Math.min(6,ppl(T).length)
-const topic=(T,r)=>{let x=((T.st.g||1)*2246822519+r*3266489917)>>>0;x=(x*1103515245+12345)>>>0;return TOP[(x+r*3)%TOP.length]}
+const ppl=T=>(T.st.p&&T.st.p.length?T.st.p:T.seats.map(x=>x.s)),nn=v=>isNaN(+v)?v:+v,RN=T=>ppl(T).length
+const topic=(T,r)=>TOP[T.deal(TOP.length,r,1)]
 const wit=(T,r)=>ppl(T)[r%ppl(T).length]
 const pts=T=>{const p={};for(const s of ppl(T))p[s]=0;for(const x of T.st.log||[]){const jury=ppl(T).filter(s=>s!==x.w);for(const j of jury){const saidLie=x.g.includes(j),right=saidLie===!x.t;if(right)p[j]++;else p[x.w]++}}return p}
-const T=RDTable({id:'guilty-or-not',film:'My Cousin Vinny',title:'Guilty or not?',min:3,oneMin:3,pace:()=>1500,over:T=>(T.st.r||0)>=RN(T),
+const T=RDTable({dealt:true,clear:T=>T.st.r||0,wait:T=>wit(T,T.st.r||0),id:'guilty-or-not',film:'My Cousin Vinny',title:'Guilty or not?',min:3,oneMin:3,pace:()=>1500,over:T=>(T.st.r||0)>=RN(T),
  begin(st,T){st.p=(T.here?T.here():T.seats).map(x=>x.s);st.r=0;st.ph=0;st.t=null;st.log=[]},
  how:'Everyone takes the stand once. The phone gives you a topic. Secretly choose to tell a true story or a made up one, then tell it to the table. The jury asks two questions each. Then everyone votes: guilty of lying, or not guilty. Jurors who get it right score a point. The witness scores a point for every juror fooled.',
  eg:["Bex gets: a prize you won. She picks made up and says she won a pie eating contest in 2009. Dan votes not guilty. Fooled. A point to Bex.","Sam votes guilty of lying. Right. A point to Sam."],
@@ -52,5 +52,5 @@ const T=RDTable({id:'guilty-or-not',film:'My Cousin Vinny',title:'Guilty or not?
   nextw(T){const r=T.st.r||0;T.loc={};T.set(s=>{if((s.r||0)!==r||s.ph!==3)return false;s.r=r+1;s.ph=0;s.t=null})},
   again(T){T.loc={};T.again(st=>{st.r=0;st.ph=0;st.t=null;st.log=[];st.p=ppl(T)})}}})
 function end(T){const p=pts(T),o=ppl(T).slice().sort((a,b)=>p[b]-p[a]),w=o.filter(s=>p[s]===p[o[0]]),lo=o.filter(s=>p[s]===p[o[o.length-1]]),L=a=>T.esc(T.list(a.map(s=>T.name(s)))),pl=a=>a.length>1||T.name(a[0])==='You'
- return {key:'end'+T.st.g,html:'<div class="wood" aria-hidden="true"></div>'+T.bar('Court is adjourned')+`<div class="pg"><h1 data-head tabindex="-1">${L(w)} pick${pl(w)?'':'s'} the film</h1><ul class="res">${o.map(s=>`<li>${T.esc(T.name(s))}<b>${p[s]}</b><span>points</span></li>`).join('')}</ul><p class="sum">${lo.length&&lo.length<o.length?L(lo)+(pl(lo)?' do':' does')+' the dishes. The court has spoken.':'All square. Everyone does a dish.'} Now give dinner its gavels, out of five.</p><div class="fill"></div><button type="button" class="main" data-do="again">${T.fresh?'A new trial. Get in':'Play again'}</button><button type="button" class="u" data-do="exit">Back to movie night</button></div>`}}
+ return {key:'end'+T.st.g,html:'<div class="wood" aria-hidden="true"></div>'+T.bar('Court is adjourned')+`<div class="pg"><h1 data-head tabindex="-1">${L(w)} pick${pl(w)?'':'s'} the film</h1><ul class="res">${o.map(s=>`<li>${T.esc(T.name(s))}<b>${p[s]}</b><span>point${p[s]===1?'':'s'}</span></li>`).join('')}</ul><p class="sum">${lo.length&&lo.length<o.length?L(lo)+(pl(lo)?' do':' does')+' the dishes. The court has spoken.':'All square. Everyone does a dish.'} Now give dinner its gavels, out of five.</p><div class="fill"></div><button type="button" class="main" data-do="again">${T.fresh?'A new trial. Get in':'Play again'}</button><button type="button" class="u" data-do="exit">Back to movie night</button></div>`}}
 </script></body></html>

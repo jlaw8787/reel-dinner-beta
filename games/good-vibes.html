@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow">
 <title>Good Vibes Only • Reel Dinner</title><meta name="theme-color" content="#13161e">
-<link rel="icon" href="/assets/app/favicon-48.png"><link rel="stylesheet" href="/games/table.css?v=593cb553">
+<link rel="icon" href="/assets/app/favicon-48.png"><link rel="stylesheet" href="/games/table.css?v=3d30cbb7">
 <style>
 @font-face{font-family:'Bangers';font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/files/bangers-2bc90bd84c.woff2) format('woff2')}
 @font-face{font-family:'Barlow Condensed';font-style:normal;font-weight:500;font-display:swap;src:url(/assets/fonts/files/barlow-condensed-fe2f6553fb.woff2) format('woff2')}
@@ -22,14 +22,14 @@ h1{font:400 clamp(30px,9.4vw,40px)/1.05 'Bangers',cursive;color:#8ee03c;letter-s
 .sum{font-size:18px;line-height:1.35;padding-top:12px}
 </style></head>
 <body class="lobby"><main id="g"></main><div id="say" class="sr" role="status"></div>
-<script src="/assets/lib/qrcode-2.0.4.js"></script><script src="/account.js?v=a9edd7c8"></script><script src="/games/table.js?v=6045fef7"></script>
+<script src="/assets/lib/qrcode-2.0.4.js"></script><script src="/account.js?v=a9edd7c8"></script><script src="/games/table.js?v=bbb1f768"></script>
 <script>
 const ITEMS=['Cold soup','A parking ticket','Monday mornings','A wet sock','Traffic on a bridge','A haunted painting','The last slice taken','A slow lift','Rain on your birthday','An overdue library book','A toaster that burns everything','A film with no ending']
 const SEC=10000,ppl=T=>(T.st.p&&T.st.p.length?T.st.p:T.seats.map(x=>x.s)),turns=T=>Math.min(ITEMS.length,ppl(T).length*Math.max(1,Math.floor(ITEMS.length/ppl(T).length)>3?3:Math.floor(ITEMS.length/ppl(T).length)))
 const who=(T,k)=>ppl(T)[k%ppl(T).length],item=(T,k)=>ITEMS[(k+((T.st.g||1)-1)*5)%ITEMS.length]
 const pts=T=>{const p={};for(const s of ppl(T))p[s]=0;for(const r of T.st.log||[])p[r.s]+=r.n;return p}
 const drop='<svg viewBox="0 0 20 26" aria-hidden="true"><path d="M10 1C10 1 2 12 2 17a8 8 0 0016 0C18 12 10 1 10 1z"/></svg>'
-const T=RDTable({id:'good-vibes',film:'Ghostbusters II',title:'Good Vibes Only',min:2,oneMin:2,pace:T=>T.st.on?1000:2000,over:T=>(T.st.k||0)>=turns(T),
+const T=RDTable({dealt:true,wait:T=>who(T,T.st.k||0),id:'good-vibes',film:'Ghostbusters II',title:'Good Vibes Only',min:2,oneMin:2,pace:T=>T.st.on?1000:2000,over:T=>(T.st.k||0)>=turns(T),
  begin(st,T){st.p=(T.here?T.here():T.seats).map(x=>x.s);st.k=0;st.on=0;st.log=[]},
  how:'The slime feeds on bad moods, so keep it nice. On your turn the phone hands you something gloomy. You have ten seconds to say something good about it. Manage it and the table cheers. Freeze, frown or moan and you get a drop of slime. Fewest drops picks the film.',
  eg:["You get cold soup. You say it is perfect for a hot night. Good vibes.", "Dan gets a wet sock. He sighs. A drop of slime for Dan."],

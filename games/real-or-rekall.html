@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow">
 <title>Real or Rekall? • Reel Dinner</title><meta name="theme-color" content="#1c0d0a">
-<link rel="icon" href="/assets/app/favicon-48.png"><link rel="stylesheet" href="/games/table.css?v=593cb553">
+<link rel="icon" href="/assets/app/favicon-48.png"><link rel="stylesheet" href="/games/table.css?v=3d30cbb7">
 <style>
 @font-face{font-family:'Oswald';font-style:normal;font-weight:500;font-display:swap;src:url(/assets/fonts/files/oswald-aabe123b52.woff2) format('woff2')}
 @font-face{font-family:'Oswald';font-style:normal;font-weight:600;font-display:swap;src:url(/assets/fonts/files/oswald-aabe123b52.woff2) format('woff2')}
@@ -28,22 +28,22 @@ h1{font:600 clamp(26px,8vw,34px)/1.05 'Oswald',sans-serif;color:#e2aa78}
 .rows{list-style:none;padding:0}.rows li{display:flex;justify-content:space-between;font-size:18px;font-weight:700;padding:5px 0;border-bottom:1px solid var(--line)}
 </style></head>
 <body class="lobby"><main id="g"></main><div id="say" class="sr" role="status"></div>
-<script src="/assets/lib/qrcode-2.0.4.js"></script><script src="/account.js?v=a9edd7c8"></script><script src="/games/table.js?v=6045fef7"></script>
+<script src="/assets/lib/qrcode-2.0.4.js"></script><script src="/account.js?v=a9edd7c8"></script><script src="/games/table.js?v=bbb1f768"></script>
 <script>
 const ppl=T=>(T.st.p&&T.st.p.length?T.st.p:T.seats.map(x=>x.s)),nn=v=>isNaN(+v)?v:+v
-const rnd=(g,i,k)=>{let x=(((g||1)*2654435761)^((i+1)*40503)^((k+7)*9973))>>>0;for(let j=0;j<3;j++)x=(x*1103515245+12345)>>>0;return x}
+const rnd=(g,i,k)=>{let x=(((g||1)*2654435761)^((i+1)*40503)^((k+7)*9973))>>>0;for(let j=0;j<3;j++)x=RDTable.mix(x);return x}
 let AC=null;const ac=()=>{try{return AC=AC||new (window.AudioContext||window.webkitAudioContext)()}catch(e){return null}}
 const blip=(f,d)=>{const a=ac();if(!a)return;try{const o=a.createOscillator(),g=a.createGain(),t=a.currentTime;o.type='square';o.frequency.setValueAtTime(f||660,t);o.connect(g);g.connect(a.destination);g.gain.setValueAtTime(.2,t);g.gain.exponentialRampToValueAtTime(.001,t+(d||.3));o.start(t);o.stop(t+(d||.3)+.02)}catch(e){}}
 const ENDF=(T,p,bar,dish,rate,fresh,low)=>{const o=ppl(T).slice().sort((a,b)=>low?p[a]-p[b]:p[b]-p[a]),w=o.filter(s=>p[s]===p[o[0]]),lo=o.filter(s=>p[s]===p[o[o.length-1]]),L=a=>T.esc(T.list(a.map(s=>T.name(s)))),pl=a=>a.length>1||T.name(a[0])==='You'
- return {key:'end'+T.st.g,html:SH+T.bar(bar)+`<div class="pg"><h1 data-head tabindex="-1">${L(w)} pick${pl(w)?'':'s'} the film</h1><ul class="res">${o.map(s=>`<li>${T.esc(T.name(s))}<b>${p[s]}</b><span>${low?'strikes':'points'}</span></li>`).join('')}</ul><p class="sum">${lo.length&&lo.length<o.length?L(lo)+(pl(lo)?' do':' does')+' '+dish+'.':'All square. Everyone does a dish.'} Now give dinner its ${rate}, out of five.</p><div class="fill"></div><button type="button" class="main" data-do="again">${T.fresh?fresh:'Play again'}</button><button type="button" class="u" data-do="exit">Back to movie night</button></div>`}}
-const SCB=(T,p,suf)=>`<div class="sc">${ppl(T).map(s=>`<span>${T.esc(T.name(s,false))} ${p[s]}${suf||''}</span>`).join('')}</div>`
+ return {key:'end'+T.st.g,html:SH+T.bar(bar)+`<div class="pg"><h1 data-head tabindex="-1">${L(w)} pick${pl(w)?'':'s'} the film</h1><ul class="res">${o.map(s=>`<li>${T.esc(T.name(s))}<b>${p[s]}</b><span>${low?'strike':'point'}${p[s]===1?'':'s'}</span></li>`).join('')}</ul><p class="sum">${lo.length&&lo.length<o.length?L(lo)+(pl(lo)?' do':' does')+' '+dish+'.':'All square. Everyone does a dish.'} Now give dinner its ${rate}, out of five.</p><div class="fill"></div><button type="button" class="main" data-do="again">${T.fresh?fresh:'Play again'}</button><button type="button" class="u" data-do="exit">Back to movie night</button></div>`}}
+const SCB=(T,p,suf)=>`<div class="sc">${ppl(T).map(s=>`<span>${T.esc(T.name(s,false))} ${p[s]}${suf?p[s]===1?suf.replace(/s$/,''):suf:''}</span>`).join('')}</div>`
 
 const TOP=['Your first job','A holiday','A time you got lost','Your worst meal','A famous person you met','A school memory','A time you won something','A pet','A wedding you went to','A big storm','A time you were really scared','Your first car','A birthday','A time you broke something','A strange neighbour','A night out that went wrong']
-const RN=T=>Math.min(8,Math.max(4,ppl(T).length*2)),ACT=(T,i)=>ppl(T)[i%ppl(T).length]
-const real=(T,i)=>rnd(T.st.g,i,1)%2===0,topic=(T,i)=>TOP[rnd(T.st.g,i,2)%TOP.length]
+const RN=T=>T.even(ppl(T).length,4,8),ACT=(T,i)=>ppl(T)[i%ppl(T).length]
+const real=(T,i)=>rnd(T.st.g,i,1)%2===0,topic=(T,i)=>TOP[T.deal(TOP.length,i,2)]
 const pts=T=>{const p={};for(const s of ppl(T))p[s]=0;for(const x of T.st.log||[]){if(p[x.a]==null)continue;const others=ppl(T).filter(s=>s!==x.a);for(const s of others)if(x.r.includes(s))p[s]++;else p[x.a]++}return p}
 const SH='<div class="rk" aria-hidden="true"></div>'
-const T=RDTable({id:'real-or-rekall',film:'Total Recall',title:'Real or Rekall?',min:3,oneMin:3,pace:()=>1500,over:T=>(T.st.i||0)>=RN(T),
+const T=RDTable({dealt:true,wait:T=>ACT(T,T.st.i||0),id:'real-or-rekall',film:'Total Recall',title:'Real or Rekall?',min:3,oneMin:3,pace:()=>1500,over:T=>(T.st.i||0)>=RN(T),
  begin(st,T){st.p=(T.here?T.here():T.seats).map(x=>x.s);st.i=0;st.ph=0;st.r=[];st.log=[]},
  how:'Take turns telling a short memory. The phone secretly tells the storyteller whether it must be real or a made up Rekall memory, and gives a topic. Everyone else says real or Rekall out loud. Tap who guessed right. Each right guess scores a point, and the storyteller scores a point for every person fooled.',
  eg:["Dan's card says Rekall: a pet. He tells a long story about a goat called Kevin. Bex says real, Sam says Rekall. Sam scores one, Dan scores one for fooling Bex."],

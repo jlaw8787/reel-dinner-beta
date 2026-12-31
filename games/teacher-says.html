@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow">
 <title>Teacher says • Reel Dinner</title><meta name="theme-color" content="#1c2a1e">
-<link rel="icon" href="/assets/app/favicon-48.png"><link rel="stylesheet" href="/games/table.css?v=593cb553">
+<link rel="icon" href="/assets/app/favicon-48.png"><link rel="stylesheet" href="/games/table.css?v=3d30cbb7">
 <style>
 @font-face{font-family:'Bevan';font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/files/bevan-6069a3d0e3.woff2) format('woff2')}
 @font-face{font-family:'Gochi Hand';font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/files/gochi-hand-39c01c2534.woff2) format('woff2')}
@@ -19,15 +19,15 @@ h1{font:400 clamp(24px,8vw,32px)/1.08 'Bevan',serif;color:#f6cc3c}
 .sum{font-size:18px;line-height:1.35;padding-top:12px}
 </style></head>
 <body class="lobby"><main id="g"></main><div id="say" class="sr" role="status"></div>
-<script src="/assets/lib/qrcode-2.0.4.js"></script><script src="/account.js?v=a9edd7c8"></script><script src="/games/table.js?v=6045fef7"></script>
+<script src="/assets/lib/qrcode-2.0.4.js"></script><script src="/account.js?v=a9edd7c8"></script><script src="/games/table.js?v=bbb1f768"></script>
 <script>
 const CMD=['touch your nose','pat your head','wave at the host','stand up','sit down','clap twice','put your hands on your shoulders','point at the ceiling','hop on one foot','touch your toes','make a silly face','say your name backwards','wiggle your fingers','blink three times','give a thumbs up','rub your tummy','stick out your tongue','fold your arms','touch your ears','spin around once']
 const ppl=T=>(T.st.p&&T.st.p.length?T.st.p:T.seats.map(x=>x.s)),nn=v=>isNaN(+v)?v:+v,RN=T=>Math.min(5,ppl(T).length)
-const call=(T,r,n)=>{let x=((T.st.g||1)*2654435761+r*7919+n*104729)>>>0;x=(x*1103515245+12345)>>>0;const c=CMD[x%CMD.length];x=(x*1103515245+12345)>>>0;return {c,says:n<2||x%10>=3}}
+const call=(T,r,n)=>{let x=((T.st.g||1)*2654435761+r*7919+n*104729)>>>0;x=RDTable.mix(x);const c=CMD[x%CMD.length];x=RDTable.mix(x);return {c,says:n<2||x%10>=3}}
 const teach=T=>T.st.t!=null?T.st.t:ppl(T)[0]
 const wins=T=>{const p={};for(const s of ppl(T))p[s]=0;for(const x of T.st.log||[])if(p[x]!=null)p[x]++;return p}
 const SH='<div class="abc" aria-hidden="true">'+'<i></i>'.repeat(12)+'</div>'
-const T=RDTable({id:'teacher-says',film:'Kindergarten Cop',title:'Teacher says',min:3,oneMin:3,pace:()=>1000,over:T=>(T.st.r||0)>=RN(T),
+const T=RDTable({dealt:true,wait:T=>teach(T),skip:(st,s,T)=>{const n=T.here().find(x=>x.s!==s&&st.p.includes(x.s));if(!n)return false;st.t=n.s;st.out=(st.out||[]).filter(x=>x!==n.s).concat(s)},id:'teacher-says',film:'Kindergarten Cop',title:'Teacher says',min:3,oneMin:3,pace:()=>1000,over:T=>(T.st.r||0)>=RN(T),
  begin(st,T){st.p=(T.here?T.here():T.seats).map(x=>x.s);st.r=0;st.n=0;st.out=[];st.log=[];st.t=st.p[0]},
  how:'One of you is the teacher and holds the phone. Everyone else is the class. The phone gives the teacher calls to read out, fast. Only do it if the call starts with teacher says. Do it when it does not, or miss it when it does, and the teacher taps you out. The last one in wins the round, scores a point and becomes the next teacher.',
  eg:["The teacher reads: teacher says, pat your head. Everyone pats their head.","The teacher reads: clap twice. Dan claps. Dan is out."],
@@ -44,5 +44,5 @@ const T=RDTable({id:'teacher-says',film:'Kindergarten Cop',title:'Teacher says',
   nextr(T){const r=T.st.r||0,Te=teach(T),left=ppl(T).filter(s=>s!==Te&&!(T.st.out||[]).includes(s));T.set(s=>{if((s.r||0)!==r)return false;const win=left.length===1?left[0]:null;s.log=(s.log||[]).concat(win);if(win!=null)s.t=win;s.r=r+1;s.n=0;s.out=[]})},
   again(T){T.again(st=>{st.r=0;st.n=0;st.out=[];st.log=[];st.p=ppl(T);st.t=st.p[0]})}}})
 function end(T){const w=wins(T),o=ppl(T).slice().sort((a,b)=>w[b]-w[a]),top=o.filter(s=>w[s]===w[o[0]]),lo=o.filter(s=>w[s]===w[o[o.length-1]]),L=a=>T.esc(T.list(a.map(s=>T.name(s)))),pl=a=>a.length>1||T.name(a[0])==='You'
- return {key:'end'+T.st.g,html:SH+T.bar('Home time')+`<div class="pg"><h1 data-head tabindex="-1">${L(top)} pick${pl(top)?'':'s'} the film</h1><ul class="res">${o.map(s=>`<li>${T.esc(T.name(s))}<b>${w[s]}</b><span>gold stars</span></li>`).join('')}</ul><p class="sum">${lo.length&&lo.length<o.length?L(lo)+(pl(lo)?' pack':' packs')+' away the toys: clearing the table.':'All square. Everyone packs away.'} Now give dinner its gold stars, out of five.</p><div class="fill"></div><button type="button" class="main" data-do="again">${T.fresh?'Back to class. Get in':'Play again'}</button><button type="button" class="u" data-do="exit">Back to movie night</button></div>`}}
+ return {key:'end'+T.st.g,html:SH+T.bar('Home time')+`<div class="pg"><h1 data-head tabindex="-1">${L(top)} pick${pl(top)?'':'s'} the film</h1><ul class="res">${o.map(s=>`<li>${T.esc(T.name(s))}<b>${w[s]}</b><span>gold star${w[s]===1?'':'s'}</span></li>`).join('')}</ul><p class="sum">${lo.length&&lo.length<o.length?L(lo)+(pl(lo)?' pack':' packs')+' away the toys: clearing the table.':'All square. Everyone packs away.'} Now give dinner its gold stars, out of five.</p><div class="fill"></div><button type="button" class="main" data-do="again">${T.fresh?'Back to class. Get in':'Play again'}</button><button type="button" class="u" data-do="exit">Back to movie night</button></div>`}}
 </script></body></html>

@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow">
 <title>Over or under • Reel Dinner</title><meta name="theme-color" content="#0d1a12">
-<link rel="icon" href="/assets/app/favicon-48.png"><link rel="stylesheet" href="/games/table.css?v=593cb553">
+<link rel="icon" href="/assets/app/favicon-48.png"><link rel="stylesheet" href="/games/table.css?v=3d30cbb7">
 <style>
 @font-face{font-family:'Playfair Display SC';font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/files/playfair-display-sc-a3d9330d84.woff2) format('woff2')}
 @font-face{font-family:'Playfair Display SC';font-style:normal;font-weight:700;font-display:swap;src:url(/assets/fonts/files/playfair-display-sc-76356dcae9.woff2) format('woff2')}
@@ -21,14 +21,14 @@ h1{font:700 clamp(24px,8vw,32px)/1.08 'Playfair Display SC',serif;color:#e2b84a}
 .sum{font-size:18px;line-height:1.35;padding-top:12px}
 </style></head>
 <body class="lobby"><main id="g"></main><div id="say" class="sr" role="status"></div>
-<script src="/assets/lib/qrcode-2.0.4.js"></script><script src="/account.js?v=a9edd7c8"></script><script src="/games/table.js?v=6045fef7"></script>
+<script src="/assets/lib/qrcode-2.0.4.js"></script><script src="/account.js?v=a9edd7c8"></script><script src="/games/table.js?v=bbb1f768"></script>
 <script>
 const RN=10,ppl=T=>(T.st.p&&T.st.p.length?T.st.p:T.seats.map(x=>x.s)),nn=v=>isNaN(+v)?v:+v
 const PIP={1:[4],2:[0,8],3:[0,4,8],4:[0,2,6,8],5:[0,2,4,6,8],6:[0,2,3,5,6,8]}
 const die=n=>`<div class="die" aria-hidden="true">${Array.from({length:9},(_,i)=>PIP[n].includes(i)?'<i></i>':'<span></span>').join('')}</div>`
 const call=t=>t>7?'Over':t<7?'Under':'Lucky seven',pay=t=>t===7?4:1
 const chips=T=>{const c={};for(const s of ppl(T))c[s]=0;for(const r of T.st.log||[])for(const s of r.w)if(c[s]!=null)c[s]+=r.p;return c}
-const T=RDTable({id:'over-or-under',film:'Casino',title:'Over or under',min:2,oneMin:2,pace:()=>1200,over:T=>(T.st.r||0)>=RN,
+const T=RDTable({dealt:true,clear:T=>T.st.r||0,id:'over-or-under',film:'Casino',title:'Over or under',min:2,oneMin:2,pace:()=>1200,over:T=>(T.st.r||0)>=RN,
  begin(st,T){st.p=(T.here?T.here():T.seats).map(x=>x.s);st.r=0;st.d=null;st.log=[]},
  how:'Ten rolls of two dice. Before each roll, everyone calls it out loud: over seven, under seven, or lucky seven. Then roll. Over or under pays one chip if you were right. Lucky seven pays four. The dealer taps everyone who called it right. Most chips picks the film. The house always wins, so the lowest stack clears the table.',
  eg:["Bex calls over, Dan calls lucky seven. The dice land 5 and 4. Nine. Over. Bex gets a chip.","Next roll lands 3 and 4. Seven. Dan gets four chips."],
@@ -45,5 +45,5 @@ const T=RDTable({id:'over-or-under',film:'Casino',title:'Over or under',min:2,on
   payout(T){const r=T.st.r||0,d=T.st.d;if(!d)return;const w=(T.loc.sel||[]).slice(),p=pay(d[0]+d[1]);T.loc={};T.set(s=>{if((s.r||0)!==r||!s.d)return false;s.log=(s.log||[]).concat({w,p});s.r=r+1;s.d=null})},
   again(T){T.loc={};T.again(st=>{st.r=0;st.d=null;st.log=[];st.p=ppl(T)})}}})
 function end(T){const c=chips(T),o=ppl(T).slice().sort((a,b)=>c[b]-c[a]),w=o.filter(s=>c[s]===c[o[0]]),lo=o.filter(s=>c[s]===c[o[o.length-1]]),L=a=>T.esc(T.list(a.map(s=>T.name(s)))),pl=a=>a.length>1||T.name(a[0])==='You'
- return {key:'end'+T.st.g,html:'<div class="felt" aria-hidden="true"></div>'+T.bar('Cash out')+`<div class="pg"><h1 data-head tabindex="-1">${L(w)} pick${pl(w)?'':'s'} the film</h1><ul class="res">${o.map(s=>`<li>${T.esc(T.name(s))}<b>${c[s]}</b><span>chips</span></li>`).join('')}</ul><p class="sum">${lo.length&&lo.length<o.length?L(lo)+(pl(lo)?' clear':' clears')+' the table. The house always wins.':'All square. The house clears its own table tonight.'} Now give dinner its chips, out of five.</p><div class="fill"></div><button type="button" class="main" data-do="again">${T.fresh?'New shoe. Get in':'Play again'}</button><button type="button" class="u" data-do="exit">Back to movie night</button></div>`}}
+ return {key:'end'+T.st.g,html:'<div class="felt" aria-hidden="true"></div>'+T.bar('Cash out')+`<div class="pg"><h1 data-head tabindex="-1">${L(w)} pick${pl(w)?'':'s'} the film</h1><ul class="res">${o.map(s=>`<li>${T.esc(T.name(s))}<b>${c[s]}</b><span>chip${c[s]===1?'':'s'}</span></li>`).join('')}</ul><p class="sum">${lo.length&&lo.length<o.length?L(lo)+(pl(lo)?' clear':' clears')+' the table. The house always wins.':'All square. The house clears its own table tonight.'} Now give dinner its chips, out of five.</p><div class="fill"></div><button type="button" class="main" data-do="again">${T.fresh?'New shoe. Get in':'Play again'}</button><button type="button" class="u" data-do="exit">Back to movie night</button></div>`}}
 </script></body></html>

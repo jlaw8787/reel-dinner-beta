@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow">
 <title>Motion tracker • Reel Dinner</title><meta name="theme-color" content="#0c120e">
-<link rel="icon" href="/assets/app/favicon-48.png"><link rel="stylesheet" href="/games/table.css?v=593cb553">
+<link rel="icon" href="/assets/app/favicon-48.png"><link rel="stylesheet" href="/games/table.css?v=3d30cbb7">
 <style>
 @font-face{font-family:'Special Elite';font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/files/special-elite-f6a504bc19.woff2) format('woff2')}
 @font-face{font-family:'Barlow Condensed';font-style:normal;font-weight:500;font-display:swap;src:url(/assets/fonts/files/barlow-condensed-fe2f6553fb.woff2) format('woff2')}
@@ -25,15 +25,15 @@ h1{font:400 clamp(24px,8vw,32px)/1.08 'Special Elite',monospace;color:#5ae07a}
 .sum{font-size:18px;line-height:1.35;padding-top:12px}
 </style></head>
 <body class="lobby"><main id="g"></main><div id="say" class="sr" role="status"></div>
-<script src="/assets/lib/qrcode-2.0.4.js"></script><script src="/account.js?v=a9edd7c8"></script><script src="/games/table.js?v=6045fef7"></script>
+<script src="/assets/lib/qrcode-2.0.4.js"></script><script src="/account.js?v=a9edd7c8"></script><script src="/games/table.js?v=bbb1f768"></script>
 <script>
-const SEC=60,ppl=T=>(T.st.p&&T.st.p.length?T.st.p:T.seats.map(x=>x.s)),nn=v=>isNaN(+v)?v:+v,RN=T=>Math.min(6,ppl(T).length)
+const SEC=60,ppl=T=>(T.st.p&&T.st.p.length?T.st.p:T.seats.map(x=>x.s)),nn=v=>isNaN(+v)?v:+v,RN=T=>ppl(T).length
 const hunt=(T,r)=>ppl(T)[r%ppl(T).length],hide=(T,r)=>ppl(T)[(r+1)%ppl(T).length]
 const pts=T=>{const p={};for(const s of ppl(T))p[s]=0;for(const x of T.st.log||[])if(x.f&&p[x.h]!=null)p[x.h]++;else if(!x.f&&p[x.d]!=null)p[x.d]++;return p}
 let AC=null;const ac=()=>{try{return AC=AC||new (window.AudioContext||window.webkitAudioContext)()}catch(e){return null}}
 const blip=()=>{const a=ac();if(!a)return;try{const o=a.createOscillator(),g=a.createGain(),t=a.currentTime;o.type='sine';o.frequency.setValueAtTime(1180,t);o.connect(g);g.connect(a.destination);g.gain.setValueAtTime(.25,t);g.gain.exponentialRampToValueAtTime(.001,t+.12);o.start(t);o.stop(t+.14)}catch(e){}}
 const SH='<div class="haz" aria-hidden="true"></div>'
-const T=RDTable({id:'motion-tracker',film:'Aliens',title:'Motion tracker',min:2,oneMin:2,pace:()=>1500,over:T=>(T.st.r||0)>=RN(T),
+const T=RDTable({dealt:true,wait:T=>hide(T,T.st.r||0),id:'motion-tracker',film:'Aliens',title:'Motion tracker',min:2,oneMin:2,pace:()=>1500,over:T=>(T.st.r||0)>=RN(T),
  begin(st,T){st.p=(T.here?T.here():T.seats).map(x=>x.s);st.r=0;st.t0=0;st.log=[]},
  how:'The hunter leaves the room. The hider hides a small object, like a spoon, then holds the phone. It is the motion tracker. When the hunter comes back, slide it toward NEAR as they get closer and the pings get faster. Slide toward FAR as they move away. The hunter has sixty seconds. Find it and the hunter scores. Run out and the hider scores.',
  eg:["Dan hides a spoon in the bookcase. Bex walks toward it and the pings speed up. She finds it with twenty seconds left. A point to Bex.","Sam runs out of time. A point to the hider."],
@@ -51,5 +51,5 @@ const T=RDTable({id:'motion-tracker',film:'Aliens',title:'Motion tracker',min:2,
 function ping(T){clearTimeout(window.PG);const s=document.querySelector('[data-scope]');if(!s||!T.st.t0)return;const d=T.loc.d==null?2:T.loc.d,gap=1500-d*130,i=s.querySelector('i');if(i){i.classList.remove('p');void i.offsetWidth;i.classList.add('p')}blip();window.PG=setTimeout(()=>ping(T),gap)}
 function tick(T){const el=document.querySelector('[data-clock]');clearTimeout(window.TK);if(!el||!T.st.t0)return;const left=SEC*1000-(T.now()-T.st.t0),s=Math.max(0,Math.ceil(left/1000));el.textContent=s>0?s:'Time';el.classList.toggle('lo',s<=10);if(left<=0){if(!el.dataset.told){el.dataset.told=1;T.tell('Time is up');clearTimeout(window.PG)}return}window.TK=setTimeout(()=>tick(T),250)}
 function end(T){clearTimeout(window.TK);clearTimeout(window.PG);const p=pts(T),o=ppl(T).slice().sort((a,b)=>p[b]-p[a]),w=o.filter(s=>p[s]===p[o[0]]),lo=o.filter(s=>p[s]===p[o[o.length-1]]),L=a=>T.esc(T.list(a.map(s=>T.name(s)))),pl=a=>a.length>1||T.name(a[0])==='You'
- return {key:'end'+T.st.g,html:SH+T.bar('Mission over')+`<div class="pg"><h1 data-head tabindex="-1">${L(w)} pick${pl(w)?'':'s'} the film</h1><ul class="res">${o.map(s=>`<li>${T.esc(T.name(s))}<b>${p[s]}</b><span>points</span></li>`).join('')}</ul><p class="sum">${lo.length&&lo.length<o.length?L(lo)+(pl(lo)?' take':' takes')+' galley duty: the dishes.':'All square. Everyone does a dish.'} Now give dinner its trackers, out of five.</p><div class="fill"></div><button type="button" class="main" data-do="again">${T.fresh?'Back on the hunt. Get in':'Play again'}</button><button type="button" class="u" data-do="exit">Back to movie night</button></div>`}}
+ return {key:'end'+T.st.g,html:SH+T.bar('Mission over')+`<div class="pg"><h1 data-head tabindex="-1">${L(w)} pick${pl(w)?'':'s'} the film</h1><ul class="res">${o.map(s=>`<li>${T.esc(T.name(s))}<b>${p[s]}</b><span>point${p[s]===1?'':'s'}</span></li>`).join('')}</ul><p class="sum">${lo.length&&lo.length<o.length?L(lo)+(pl(lo)?' take':' takes')+' galley duty: the dishes.':'All square. Everyone does a dish.'} Now give dinner its trackers, out of five.</p><div class="fill"></div><button type="button" class="main" data-do="again">${T.fresh?'Back on the hunt. Get in':'Play again'}</button><button type="button" class="u" data-do="exit">Back to movie night</button></div>`}}
 </script></body></html>

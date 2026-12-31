@@ -22,7 +22,7 @@
   const THREE="first-clean-shot wishes barbershop-debate most-likely incident-report objection explain-yourself mother-says last-brownie sneak-up caption-contest who-bears-it sit-in-a-circle last-standing freeze guilty-or-not sharp-eyes talk-your-way-in the-swap teacher-says real-or-rekall spot-the-replicant mission-fix bluff-the-expert statues the-vault ask-nicely".split(" ");
   const FOUR="the-wink the-rat partners".split(" ");
   /* made for exactly two */
-  const PAIR="contraband dice-baseball dig-at-tanis gopher-holes heat-vision jungle-run multiply storm-duel ten-foods twenty-questions".split(" ");
+  const PAIR="contraband dice-baseball dig-at-tanis gopher-holes heat-vision jungle-run multiply ten-foods twenty-questions".split(" ");
   /* the films that take turns on the ring, and lead the wall */
   const STARS="jaws-1975 ghostbusters-1984 jurassic-park-1993 back-to-the-future-1985 home-alone-1990 grease-1978 the-big-lebowski-1998 die-hard-1988 jumanji-1995 pulp-fiction-1994 the-goonies-1985 e-t-the-extra-terrestrial-1982 star-wars-1977 shrek-2001 top-gun-1986 the-matrix-1999 dirty-dancing-1987 beetlejuice-1988 toy-story-1995 rocky-1976 the-princess-bride-1987 titanic-1997 gremlins-1984 the-lion-king-1994 dumb-and-dumber-1994 the-karate-kid-1984 forrest-gump-1994 the-breakfast-club-1985 alien-1979 goodfellas-1990".split(" ");
   const slug=u=>u.replace(/^.*\/|\.html$/g,"");
