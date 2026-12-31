@@ -314,7 +314,7 @@ async function turnOn(){asked=true;$('hint').hidden=true;try{if(await DeviceMoti
 function say(t){$('hint').hidden=true;const s=$('say');s.textContent=t;clearTimeout(sayT);sayT=setTimeout(()=>s.textContent='',3200)}
 
 /* ---------- share: the mix as a picture, with a link that opens on it ---------- */
-const link=()=>(/(^|\.)reeldinner\.com$|^localhost$|^127\./.test(location.hostname)?location.origin:'https://reeldinner.com')+'/popcorn?mix='+code();
+const link=()=>(/(^|\.)reeldinner\.com$/.test(location.hostname)?location.origin:'https://reeldinner.com')+'/popcorn?mix='+code();
 function sharePic(){const c=document.createElement('canvas'),w=c.width=1080,h=c.height=1350,x=c.getContext('2d'),S=sides.slice(0,half?2:1),cw=w/S.length,F2=150;
   S.forEach((s,i)=>{const d=tone(s),ls=pack(mix(s).name.toUpperCase().split(' '));x.fillStyle=d.h;x.fillRect(i*cw,0,cw,h);x.fillStyle=d.t;x.textAlign='center';x.textBaseline='alphabetic';x.font='100px Anton,Impact,sans-serif';
     const z=Math.min(330,...ls.map(l=>(cw-70)/x.measureText(l).width*100)),q=Math.min(z,560/(ls.length*1.14));x.font=q+'px Anton,Impact,sans-serif';ls.forEach((l,j)=>x.fillText(l,i*cw+cw/2,70+q*1.14*(j+1)-q*.14))});

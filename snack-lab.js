@@ -1,13 +1,19 @@
 /* Snack Lab: the Candy bar as a snack recipe section (replaces the price board, combos, glass case and tray drawn by app.js).
    Reads window.SNACKS (films.js + snack-world.js). Adding a snack still goes through snackSet() in app.js,
-   so the prep sheet, shopping list and "goes well with" keep working. renderSnacks() is replaced here; app.js is untouched. */
+   so the prep sheet, shopping list and "goes well with" keep working. renderSnacks() in app.js hands over to render() here.
+   Loads straight after films.js and snack-world.js, well before app.js, so the recipes are up and open on a weak signal while
+   the other 700KB of the site comes in. Until then (early) there is no film, and anything that needs the site waits in later(). */
 (function(){
   "use strict";
   const doc=document,$=id=>doc.getElementById(id);
   if(!window.SNACKS||!$("snackCounter"))return;
   const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-  const by=()=>SNACK_BY(),mins=x=>(x.prep_min||0)+(x.cook_min||0),full=x=>mins(x)+(x.wait_min||0),made=x=>x.kind==="make";
-  const vegOnly=()=>typeof DIET!=="undefined"&&DIET.veg,ok=x=>!vegOnly()||x.veg;
+  let early=true;const waiting=[],later=fn=>{early?waiting.push(fn):fn()};
+  const by=()=>{if(!window._snackBy){window._snackBy={};window.SNACKS.forEach(x=>{window._snackBy[x.id]=x})}return window._snackBy},film=()=>early?null:snackFilm();
+  /* the Candy bar is on screen: opened by the site, or by the boot script in index.html before the site is in */
+  const shown=()=>!$("viewCrave").hidden||doc.documentElement.classList.contains("boot-crave");
+  const mins=x=>(x.prep_min||0)+(x.cook_min||0),full=x=>mins(x)+(x.wait_min||0),made=x=>x.kind==="make";
+  const savedVeg=(()=>{try{return !!JSON.parse(localStorage.getItem("mns-diet")||"{}").veg}catch(e){return false}})(),vegOnly=()=>early?savedVeg:DIET.veg,ok=x=>!vegOnly()||x.veg;
   const FILTERS=[
     ["all","All",()=>true],["world","Round the world",x=>!!x.from],["chef","Chef's snacks",x=>x.chef],["quick","15 minutes or less",x=>full(x)<=15],
     ["nocook","No cooking",x=>!x.cook_min],["crowd","Feed a crowd",x=>x.crowd],["kids","Kids can help",x=>x.kids]];
@@ -40,7 +46,7 @@
   function grab(r){const g=strips.get(r);hold(r);if(!g)return;const x=(g.a.currentTime||0)/1000*PACE%g.L;g.a.cancel();unstrip(r);r.style.scrollSnapType="none";r.scrollLeft=x;arrows(r.parentNode)}
   let ramp=0;function ease(){ramp=0;let more=false;strips.forEach((g,r)=>{if(!r.isConnected){g.a.cancel();strips.delete(r);return}const d=g.want-g.rate;if(!d)return;if(Math.abs(d)<.02)g.rate=g.want;else{g.rate+=d*.06;more=true}
       if(g.rate<.02&&!g.want){if(g.a.playState==="running")g.a.pause()}else{if(g.a.playState!=="running")g.a.play();g.a.playbackRate=g.rate}});if(more)ramp=requestAnimationFrame(ease)}
-  function choose(){const v=$("viewCrave");let best=null,bd=1e9;if(v&&!v.hidden&&!doc.hidden&&!calm.matches&&!doc.querySelector("dialog[open]"))v.querySelectorAll(".sl-rw").forEach(w=>{const r=rowOf(w);if(!r||!free(r))return;const b=w.getBoundingClientRect();if(b.bottom<headH()+90||b.top>innerHeight-90)return;const d=Math.abs((b.top+b.bottom)/2-innerHeight*.55);if(d<bd){bd=d;best=r}});
+  function choose(){const v=$("viewCrave");let best=null,bd=1e9;if(v&&shown()&&!doc.hidden&&!calm.matches&&!doc.querySelector("dialog[open]"))v.querySelectorAll(".sl-rw").forEach(w=>{const r=rowOf(w);if(!r||!free(r))return;const b=w.getBoundingClientRect();if(b.bottom<headH()+90||b.top>innerHeight-90)return;const d=Math.abs((b.top+b.bottom)/2-innerHeight*.55);if(d<bd){bd=d;best=r}});
     if(best&&!strips.has(best)&&best.scrollWidth<best.clientWidth+20)best=null;
     if(best)strip(best);strips.forEach((g,r)=>{g.want=r===best&&!(matchMedia("(hover:hover)").matches&&r.matches(":hover"))?1:0});let due=false;strips.forEach((g,r)=>{if(g.want!==g.rate||!r.isConnected)due=true});if(due&&!ramp)ramp=requestAnimationFrame(ease)}
   let ct=0;const soon=()=>{if(!ct)ct=setTimeout(()=>{ct=0;choose()},160)};addEventListener("scroll",soon,{passive:true});doc.addEventListener("visibilitychange",soon);setInterval(choose,900);
@@ -65,7 +71,7 @@
   addEventListener("resize",()=>{const b=$("snackCounter");if(b)b.style.setProperty("--sl-top",headH()+"px")});
   function render(){
     const box=$("snackCounter");if(!box)return;box.style.setProperty("--sl-top",headH()+"px");
-    const f=snackFilm(),on=new Set(f?snackPicks(f):[]),all=window.SNACKS.filter(ok),make=all.filter(x=>made(x)&&x.img),keep={};
+    const f=film(),on=new Set(f?snackPicks(f):[]),all=window.SNACKS.filter(ok),make=all.filter(x=>made(x)&&x.img),keep={};
     box.querySelectorAll("[data-rail]").forEach(r=>{const g=strips.get(r);keep[r.dataset.rail]=g?(g.a.currentTime||0)/1000*PACE%g.L:r.scrollLeft});
     let h="";
     if(f&&on.size)h+=`<div class="sl-tonight"><p><b>${on.size} snack${on.size===1?"":"s"}</b> with ${esc(f.title)}</p><button type="button" data-sl-list>Shopping list</button></div>`;
@@ -76,13 +82,13 @@
       if(w)h+=`<button type="button" class="sl-week" data-sl="${esc(w.id)}" aria-haspopup="dialog">${pic(w,960,720)}<span class="sl-wk">Snack of the week</span><span class="sl-wn">${esc(w.n)}</span><span class="sl-wf">${esc(w.fact||w.note)}</span><span class="sl-wb">Get the recipe</span></button>`;
       if(f){const l=snackPref(f).map(id=>by()[id]).filter(x=>x&&made(x)&&x.img).slice(0,6);h+=rail("film",`Good with ${esc(f.title)}`,"Picked to sit next to tonight's menu",l)}
       h+=RAILS.map(([k,t,s,test])=>rail(k,t,s,make.filter(x=>test(x)&&x!==w).sort((a,b)=>(LAST[a.id]||0)-(LAST[b.id]||0)))).join("");
-      const buy=all.filter(x=>!made(x)&&x.img);
-      h+=`<section class="sl-sec" aria-labelledby="sl-buy"><h3 id="sl-buy">Grab it from the shop</h3><p>${f?`Tap one and it goes on the list for ${esc(f.title)}`:"No recipe, no shame"}</p><p class="sl-need" role="status" hidden>Pick tonight's film first, then these go on its shopping list. <button type="button" data-sl-wheel>Spin a film</button></p><div class="sl-rw"><ul class="sl-rail buy" data-rail="buy">${buy.map(x=>`<li><button type="button" class="sl-buy" ${f?`data-sl-add="${esc(x.id)}" aria-pressed="${on.has(x.id)}"`:"data-sl-need"}>${pic(x,160,160)}<span>${esc(x.n)}</span><small>${on.has(x.id)?"On the list":"Add"}</small></button></li>`).join("")}</ul>${ARROWS}</div></section>`;
+      const buy=early?[]:all.filter(x=>!made(x)&&x.img);
+      if(buy.length)h+=`<section class="sl-sec" aria-labelledby="sl-buy"><h3 id="sl-buy">Grab it from the shop</h3><p>${f?`Tap one and it goes on the list for ${esc(f.title)}`:"No recipe, no shame"}</p><p class="sl-need" role="status" hidden>Pick tonight's film first, then these go on its shopping list. <button type="button" data-sl-wheel>Spin a film</button></p><div class="sl-rw"><ul class="sl-rail buy" data-rail="buy">${buy.map(x=>`<li><button type="button" class="sl-buy" ${f?`data-sl-add="${esc(x.id)}" aria-pressed="${on.has(x.id)}"`:"data-sl-need"}>${pic(x,160,160)}<span>${esc(x.n)}</span><small>${on.has(x.id)?"On the list":"Add"}</small></button></li>`).join("")}</ul>${ARROWS}</div></section>`;
     }else{
       const F=FILTERS.find(x=>x[0]===cat),l=make.filter(F[2]);
       h+=`<section class="sl-sec" aria-labelledby="sl-g"><h3 id="sl-g">${F[1]}</h3><p>${l.length} recipe${l.length===1?"":"s"}</p><ul class="sl-grid">${l.map(x=>card(x,on)).join("")}</ul></section>`;
     }
-    box.innerHTML=h+snackCredits();
+    box.innerHTML=h+(early?"":snackCredits());
     box.querySelectorAll("[data-rail]").forEach(r=>{if(keep[r.dataset.rail])r.scrollLeft=keep[r.dataset.rail]});allArrows();
   }
 
@@ -99,12 +105,14 @@
     return `${t}${u?" "+u+(u==="cup"&&q>1?"s":""):""} ${n}`;
   }
 
-  function open(id,trigger){
+  /* the open recipe, so one opened early can be handed to the site's own pop-ups once they are in */
+  let up=null;
+  function open(id,trigger,was){
     const x=by()[id];if(!x||!made(x))return;
     const o=doc.createElement("dialog");o.className="sl-dlg";o.setAttribute("aria-modal","true");o.setAttribute("aria-label",`${x.n} recipe`);
-    let G=4,said="";const got=new Set();
-    const text=()=>`${x.n} (serves ${G})\n\n${x.ingredients.map(i=>"- "+line(i,G/4)).join("\n")}\n\n${location.origin}/?snack=${encodeURIComponent(x.id)}`;
-    const draw=()=>{const f=snackFilm(),on=f&&snackPicks(f).includes(x.id),sc=o.querySelector(".sl-sheet"),top=sc?sc.scrollTop:0,act=doc.activeElement&&o.contains(doc.activeElement)?doc.activeElement.getAttribute("data-k"):null;
+    let G=was?was.G:4,said="";const got=new Set(was&&was.got),shut=()=>o._soon?closeSoon():dismissModal(o);
+    const text=()=>`${x.n} (serves ${G})\n\n${x.ingredients.map(i=>"- "+line(i,G/4)).join("\n")}\n\n${/(^|\.)reeldinner\.com$/.test(location.hostname)?location.origin:"https://reeldinner.com"}/?snack=${encodeURIComponent(x.id)}`;
+    const draw=()=>{const f=film(),on=f&&snackPicks(f).includes(x.id),sc=o.querySelector(".sl-sheet"),top=sc?sc.scrollTop:0,act=doc.activeElement&&o.contains(doc.activeElement)?doc.activeElement.getAttribute("data-k"):null;
       o.innerHTML=`<div class="sl-sheet"><div class="sl-bar"><b>${esc(x.n)}</b><button type="button" class="x sl-x" aria-label="Close" data-a="x" data-k="x">&times;</button></div><div class="sl-hero"><img src="${esc(x.img)}" alt="${esc(x.n)}" width="960" height="720">${x.credit?`<a class="sl-cr" href="${esc(x.credit.url)}" target="_blank" rel="noopener">Photo: ${esc(x.credit.by)}, ${esc(x.credit.lic)}</a>`:""}</div>
       <div class="sl-body"><h2>${esc(x.n)}</h2><p class="sl-note">${esc(x.note)}</p>
       <p class="sl-facts">${[time(x),x.from,x.veg?"Vegetarian":""].filter(Boolean).map(s=>`<span>${esc(s)}</span>`).join("")}</p>
@@ -119,19 +127,42 @@
       o.querySelector(".sl-sheet").scrollTop=top;if(act){const b=o.querySelector(`[data-k="${act}"]`);if(b)b.focus({preventScroll:true})}};
     o.addEventListener("change",e=>{const n=e.target.dataset.i;if(n==null)return;e.target.checked?got.add(+n):got.delete(+n)});
     o.addEventListener("click",async e=>{
-      if(e.target===o){dismissModal(o);return}
+      if(e.target===o){shut();return}
       const b=e.target.closest("[data-a]");if(!b)return;const a=b.dataset.a;said="";
-      if(a==="x")dismissModal(o);
+      if(a==="x")shut();
       else if(a==="-"||a==="+"){G=Math.min(40,Math.max(2,G+(a==="+"?2:-2)));draw()}
-      else if(a==="add"){toggle(x.id);const f=snackFilm();if(f&&snackPicks(f).includes(x.id)&&typeof PLAN!=="undefined"&&f===current&&PLAN.guests!==G)said=`Added. The shopping list is set for ${PLAN.guests}, you can change that on the list.`;draw()}
-      else if(a==="spin"){toWheel(()=>dismissModal(o))}
+      else if(a==="add"){toggle(x.id);const f=film();if(f&&snackPicks(f).includes(x.id)&&typeof PLAN!=="undefined"&&f===current&&PLAN.guests!==G)said=`Added. The shopping list is set for ${PLAN.guests}, you can change that on the list.`;draw()}
+      else if(a==="spin"){if(early){said="Getting the wheel ready. It opens as soon as it is in.";draw();spin=true}else toWheel(()=>dismissModal(o))}
       else if(a==="share"){try{if(navigator.share)await navigator.share({title:x.n,text:text()});else{await navigator.clipboard.writeText(text());said="Ingredients copied.";draw()}}catch(err){if(!err||err.name!=="AbortError"){said="Couldn't share that. Try again.";draw()}}}
     });
-    draw();mountModal(o,".sl-x",trigger);
+    draw();const me={id,trigger,o,got,get G(){return G},top:()=>o.querySelector(".sl-sheet").scrollTop};
+    if(early)mountSoon(o,trigger);else mountModal(o,".sl-x",trigger,()=>{if(up===me)up=null});up=me;
+    if(was){o.querySelector(".sl-sheet").scrollTop=was.top;const b=was.key&&o.querySelector(`[data-k="${was.key}"]`);if(b)b.focus({preventScroll:true})}
+  }
+  /* before the site is in: a plain pop-up that Back and Esc still close */
+  let spin=false,manual=false;
+  function mountSoon(o,trigger){o._soon=true;Object.assign(o.style,{margin:"0",border:"0",maxWidth:"none",maxHeight:"none",width:"100%",height:"100%",boxSizing:"border-box"});
+    o.addEventListener("cancel",e=>{e.preventDefault();closeSoon()});doc.body.appendChild(o);o.showModal();
+    /* a Back made while the page is still loading would jump it to the top once loaded, so the browser leaves the scroll alone until then */
+    try{history.scrollRestoration="manual";if(!manual){manual=true;addEventListener("load",()=>setTimeout(()=>{history.scrollRestoration="auto"},300))}history.pushState(Object.assign({},history.state||{},{m:1}),"")}catch(e){}const x=o.querySelector(".sl-x");if(x)x.focus({preventScroll:true})}
+  function closeSoon(popped){const u=up;if(!u)return;up=null;spin=false;u.o.close();u.o.remove();if(u.trigger&&u.trigger.isConnected)u.trigger.focus({preventScroll:true});
+    if(!popped){window.__ignorePop=(window.__ignorePop||0)+1;history.back()}}
+  addEventListener("popstate",()=>{if(!early)return;if(window.__ignorePop>0){window.__ignorePop--;return}if(up)closeSoon(true)});
+  /* the whole site is in: put tonight's film on the counter without moving the page, and hand over an open recipe where it was left */
+  function ready(){
+    if(!early)return;const v=$("viewCrave"),drawn=!!doc.querySelector("#snackCounter .sl-chips"),mark=()=>[...doc.querySelectorAll("#snackCounter .sl-week,#snackCounter .sl-sec")],name=e=>e.getAttribute("aria-labelledby")||"week";
+    const at=drawn&&mark().find(e=>e.getBoundingClientRect().bottom>headH()+60),y=at&&at.getBoundingClientRect().top,k=at&&name(at),moved=scrollY>40;
+    early=false;
+    if(!v.hidden){render();const n=k&&moved&&mark().find(e=>name(e)===k);if(n)scrollBy({top:n.getBoundingClientRect().top-y,behavior:"instant"})}
+    const u=up,go=spin;spin=false;
+    if(u){const a=doc.activeElement,was={G:u.G,got:u.got,top:u.top(),key:a&&u.o.contains(a)?a.getAttribute("data-k"):null};u.o.close();u.o.remove();up=null;
+      /* mountModal() takes over the history step the early pop-up already made */
+      window.__histHandoff=setTimeout(()=>{},0);open(u.id,doc.querySelector(`#snackCounter [data-sl="${CSS.escape(u.id)}"]`),was);if(go&&up){const o=up.o;toWheel(()=>dismissModal(o))}}
+    waiting.splice(0).forEach(fn=>{try{fn()}catch(e){console.error(e)}});
   }
   /* closing a pop-up steps the history back a moment later, so the wheel waits for that, then opens at its top */
   function toWheel(close){let done=false;const go=()=>{if(done)return;done=true;setTimeout(()=>goView("wheel"),40)};if(close){addEventListener("popstate",go,{once:true});close();setTimeout(go,500)}else go()}
-  function toggle(id){const f=snackFilm();if(!f)return;const ids=snackPicks(f),i=ids.indexOf(id);if(i<0)ids.push(id);else ids.splice(i,1);snackSet(f,ids,`${by()[id].n} ${i<0?"added to":"taken off"} tonight's list`)}
+  function toggle(id){const f=film();if(!f)return;const ids=snackPicks(f),i=ids.indexOf(id);if(i<0)ids.push(id);else ids.splice(i,1);snackSet(f,ids,`${by()[id].n} ${i<0?"added to":"taken off"} tonight's list`)}
 
   doc.addEventListener("click",e=>{
     const view=$("viewCrave");if(!view||!view.contains(e.target))return;
@@ -142,8 +173,8 @@
     if(c){cat=c.dataset.slCat;render();const b=view.querySelector(`[data-sl-cat="${cat}"]`);if(b){b.focus({preventScroll:true});b.scrollIntoView({block:"nearest",inline:"center"})}const ch=view.querySelector(".sl-chips"),y=ch.getBoundingClientRect().top;if(y<=headH()+2)scrollTo({top:$("snackCounter").getBoundingClientRect().top+scrollY-headH()});return}
     const a=e.target.closest("[data-sl-add]");if(a){const id=a.dataset.slAdd;toggle(id);const b=view.querySelector(`[data-sl-add="${CSS.escape(id)}"]`);if(b)b.focus({preventScroll:true});return}
     if(e.target.closest("[data-sl-need]")){const n=view.querySelector(".sl-need");if(n){n.hidden=false;n.scrollIntoView({block:"nearest"})}return}
-    if(e.target.closest("[data-sl-wheel]")){toWheel();return}
-    if(e.target.closest("[data-sl-list]")){const f=snackFilm();if(f)openTrolley(f)}
+    if(e.target.closest("[data-sl-wheel]")){later(()=>toWheel());return}
+    if(e.target.closest("[data-sl-list]")){const f=film();if(f)openTrolley(f)}
   });
 
   /* the search at the top finds snacks and the Popcorn Lab too, above the films */
@@ -156,10 +187,9 @@
   })();
 
   /* opened straight on the Candy bar: tell Back which room this was */
-  try{if(location.hash==="#crave"&&(history.state||{}).v!=="crave")history.replaceState(Object.assign({},history.state||{},{v:"crave"}),"")}catch(e){}
+  later(()=>{try{if(location.hash==="#crave"&&(history.state||{}).v!=="crave")history.replaceState(Object.assign({},history.state||{},{v:"crave"}),"")}catch(e){}});
 
-  window.renderSnacks=render;
-  window.snackLab={open,random(){const l=window.SNACKS.filter(x=>made(x)&&x.img&&ok(x));return l[Math.floor(Math.random()*l.length)].id}};
+  window.snackLab={open,render,early:()=>early,random(){const l=window.SNACKS.filter(x=>made(x)&&x.img&&ok(x));return l[Math.floor(Math.random()*l.length)].id}};
 
   const css=doc.createElement("style");css.textContent=`
 #viewCrave.kb-on .sc{gap:0;display:block}
@@ -250,9 +280,13 @@ button.sl-buy{cursor:pointer}
 @media (min-width:760px){.sl-chips{flex-wrap:wrap}.sl-week{min-height:480px;padding:40px;justify-content:center}.sl-week img{left:auto;right:0;width:62%;height:100%;aspect-ratio:auto}.sl-week::after{background:linear-gradient(90deg,#1a0d10 38%,rgba(26,13,16,.5) 52%,transparent 66%)}.sl-wf{max-width:17em}.sl-sec h3{font-size:34px}.sl-grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}.sl-rail.buy{grid-auto-columns:140px}.sl-dlg[open]{padding:3vh 0}.sl-sheet{border-radius:16px 16px 0 0}.sl-foot{border-radius:0 0 16px 16px}}
 `;doc.head.appendChild(css);
 
-  if(!$("viewCrave").hidden)render();
+  /* a shared recipe link opens on its recipe, in the Candy bar */
+  let asked=null;try{asked=new URLSearchParams(location.search).get("snack")}catch(e){}
+  if(asked&&by()[asked]&&made(by()[asked])){if(location.hash!=="#crave")try{history.replaceState(history.state,"",location.pathname+location.search+"#crave")}catch(e){}}else asked=null;
+  if(shown())render();
+  if(asked)open(asked,null);
   /* "See the list" in the Popcorn Lab opens that film's shopping list */
-  try{const q=new URLSearchParams(location.search);if(q.get("list")&&q.get("film")){const f=FILMS.find(x=>x.id===q.get("film"));if(f)window.addEventListener("load",()=>setTimeout(()=>openTrolley(f),500))}}catch(e){}
-  /* a shared recipe link opens on its recipe */
-  try{const id=new URLSearchParams(location.search).get("snack");if(id&&by()[id]&&made(by()[id]))window.addEventListener("load",()=>setTimeout(()=>{doc.querySelectorAll("dialog.welcome[open]").forEach(d=>dismissModal(d));goView("crave",true);open(id,null)},400))}catch(e){}
+  later(()=>{const q=new URLSearchParams(location.search);if(q.get("list")&&q.get("film")){const f=FILMS.find(x=>x.id===q.get("film"));if(f)window.addEventListener("load",()=>setTimeout(()=>openTrolley(f),500))}});
+  /* every deferred file has run by now, app.js included. If app.js never arrived, the recipes carry on as they are */
+  doc.addEventListener("DOMContentLoaded",()=>{if(typeof snackFilm==="function"&&typeof goView==="function")ready()});
 })();

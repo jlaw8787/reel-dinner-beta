@@ -6385,6 +6385,8 @@ function snackTray(f,combos){const by=SNACK_BY(),ids=snackPicks(f),left=new Set(
   ids.filter(id=>left.has(id)).forEach(id=>rows.push({key:id,name:by[id].n,cost:snackCost(by[id].price,f)}));return rows}
 const snackPic=(x,cls,w)=>x.img?`<img class="${cls}" src="${ESC(x.img)}" alt="" width="${w}" height="${w}" loading="lazy" decoding="async">`:`<span class="${cls} sc-noimg" aria-hidden="true"></span>`;
 function renderSnacks(){
+  /* snack-lab.js is in before this file now and draws the counter itself. It waits until the whole site is up before it asks for tonight's film */
+  if(window.snackLab){if(!snackLab.early())snackLab.render();return}
   const box=$("snackCounter");if(!box)return;const f=snackFilm(),locked=!!(f&&week&&week.id===f.id);
   /* a locked-in film may not be loaded yet: fetch it once, then draw its combos */
   if(f&&!f._full&&!f._snackWait&&typeof ensureExact==="function"){f._snackWait=true;ensureExact(f).then(()=>{try{if(!$("viewCrave").hidden)renderSnacks()}catch(e){}})}
