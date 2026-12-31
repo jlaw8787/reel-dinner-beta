@@ -26,6 +26,7 @@ h1{font:600 clamp(26px,8vw,34px)/1.05 'Oswald',sans-serif;color:#f08c1e}
 .ideas{list-style:none;padding:0}.ideas li{font-size:18px;padding:4px 0;border-bottom:1px solid var(--line)}
 .meter{height:16px;border:2px solid var(--ink);border-radius:8px;overflow:hidden;margin:4px 0 10px}.meter i{display:block;height:100%;background:var(--ac)}
 .rows{list-style:none;padding:0}.rows li{display:flex;justify-content:space-between;font-size:18px;font-weight:700;padding:5px 0;border-bottom:1px solid var(--line)}
+.big:focus,.big:focus-visible{outline:none;background:none;box-shadow:none}
 </style></head>
 <body class="lobby"><main id="g"></main><div id="say" class="sr" role="status"></div>
 <script src="/assets/lib/qrcode-2.0.4.js"></script><script src="/account.js?v=a9edd7c8"></script><script src="/games/table.js?v=c12cdc7a"></script>
@@ -38,7 +39,7 @@ const ENDF=(T,p,bar,dish,rate,fresh,low)=>{const o=ppl(T).slice().sort((a,b)=>lo
  return {key:'end'+T.st.g,html:SH+T.bar(bar)+`<div class="pg"><h1 data-head tabindex="-1">${L(w)} pick${pl(w)?'':'s'} the film</h1><ul class="res">${o.map(s=>`<li>${T.esc(T.name(s))}<b>${p[s]}</b><span>${low?'strikes':'points'}</span></li>`).join('')}</ul><p class="sum">${lo.length&&lo.length<o.length?L(lo)+(pl(lo)?' do':' does')+' '+dish+'.':'All square. Everyone does a dish.'} Now give dinner its ${rate}, out of five.</p><div class="fill"></div><button type="button" class="main" data-do="again">${T.fresh?fresh:'Play again'}</button><button type="button" class="u" data-do="exit">Back to movie night</button></div>`}}
 const SCB=(T,p,suf)=>`<div class="sc">${ppl(T).map(s=>`<span>${T.esc(T.name(s,false))} ${p[s]}${suf||''}</span>`).join('')}</div>`
 
-const DUD=['Grab','Now','Gravy','Dinner','Grapes','Super','Garlic','Goal','Gone','Glow','Ready','Grandma','Steady','Gold','Toast','Gate']
+const DUD=['Now','Gravy','Dinner','Grapes','Super','Garlic','Goal','Gone','Glow','Ready','Grandma','Steady','Gold','Toast','Gate']
 const RN=T=>Math.min(10,Math.max(6,ppl(T).length*2)),STEP=1300
 const seq=(T,i)=>{const n=3+rnd(T.st.g,i,7)%6,a=[];for(let k=0;k<n;k++)a.push(DUD[rnd(T.st.g,i,10+k)%DUD.length]);a.push('GO!');return a}
 const pts=T=>{const p={};for(const s of ppl(T))p[s]=0;for(const x of T.st.log||[]){if(x.w!=null&&p[x.w]!=null)p[x.w]++;if(x.f!=null&&p[x.f]!=null)p[x.f]--}return p}
