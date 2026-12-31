@@ -727,7 +727,17 @@ const GAMES={
  'ghostbusters-ii-1989':['/games/good-vibes.html','Good Vibes Only','Say something nice. The slime is listening.'],
  'austin-powers-international-man-of-mystery-1997':['/games/freeze.html','Freeze!','Musical statues, spy style.'],
  'rush-hour-1998':['/games/la-or-hk.html','LA or Hong Kong?','Twelve places, quick fire. Shout it.'],
- 'con-air-1997':['/games/bunny-home.html','Get the Bunny Home','A dice race from the airfield to home.']}
+ 'con-air-1997':['/games/bunny-home.html','Get the Bunny Home','A dice race from the airfield to home.'],
+ 'the-godfather-part-ii-1974':['/games/then-or-now.html','Then or now?','Two stories, one family. Shout which era each moment is from.'],
+ 'casino-1995':['/games/over-or-under.html','Over or under','Call each roll of the dice. Lucky seven pays four.'],
+ 'the-departed-2006':['/games/the-rat.html','Who is the rat?','Everyone knows the place except the rat. Find them.'],
+ 'taxi-driver-1976':['/games/where-to.html','Where to?','Yes or no questions to find the secret destination before the meter runs out.'],
+ 'my-cousin-vinny-1992':['/games/guilty-or-not.html','Guilty or not?','Take the stand with a true story or a made up one. The jury decides.'],
+ 'l-on-the-professional-1994':['/games/sharp-eyes.html','Sharp eyes','One thing changes at the table. Thirty seconds to spot it.'],
+ 'die-hard-with-a-vengeance-1995':['/games/answer-the-phone.html','Answer the phone','Twelve riddles, ten seconds each. First to shout it scores.'],
+ 'trading-places-1983':['/games/buy-or-sell.html','Buy or sell?','Ten rounds on the orange juice market. Call it before the bell.'],
+ 'big-trouble-in-little-china-1986':['/games/storm-duel.html','Thunder, lightning, rain','A three way hand duel. First to three throws wins.'],
+ 'lethal-weapon-2-1989':['/games/partners.html','Partners','Pair up. Thirty seconds to describe as many words as you can.']}
 function play(k){if(friend)try{sessionStorage.setItem('espFriend',JSON.stringify({name:friend.name,at:Date.now()}))}catch{}location.assign(GAMES[k][0])}
 function games(){close();goView('games')}
 /* the Games room behind the header tab: film games first, then the ones that work for any film */
