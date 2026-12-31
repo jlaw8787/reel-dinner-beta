@@ -46,7 +46,7 @@ const T=RDTable({id:'mother-says',film:'Psycho',title:'Mother Says',min:3,oneMin
   const rows=ppl(T).map(s=>`<div class="r"><span>${nm(s)}<div class="cab" aria-label="${l[s]} lights on">${Array.from({length:CAB},(_,i)=>`<i class="${i<l[s]?'':'off'}"></i>`).join('')}</div></span>${mine&&s!==c&&l[s]>0?`<button type="button" data-do="x:${s}" aria-pressed="${out.includes(s)}">Got it wrong</button>`:''}</div>`).join('')
   return {key:'k'+k+'-'+out.length+'-'+out.join('.'),html:rn+T.bar('Call '+(k+1)+' of '+CALLS(T))+`<div class="pg"><p class="tag">${nm(c)} is the caller</p><h1 data-head tabindex="-1">${mine?'Read it out':'Listen. Only if Mother says'}</h1>${mine?`<div class="ord"><small>${ms?'SAY IT LIKE THIS':'NO MOTHER SAYS. SAY IT PLAIN'}</small>${ms?'<span class="ms">Mother says,</span> ':''}${o}</div><p class="sub">Then tap anyone who got it wrong. ${ms?'Obey, so anyone who did not move is wrong.':'Nobody should move, so anyone who did is wrong.'}</p>`:''}<div class="mot">${rows}</div><div class="fill" style="min-height:14px"></div>${mine?'<button type="button" class="main" data-do="go">Next caller</button>':''}</div>`}
  },
- on:{x(T,s){s=nn(s);const o=T.loc.o,i=o.indexOf(s);if(i<0)o.push(s);else o.splice(i,1);T.paint()},
+ on:{x(T,s){s=nn(s);const o=T.loc.o;if(!o)return;const i=o.indexOf(s);if(i<0)o.push(s);else o.splice(i,1);T.paint()},
   go(T){const k=T.st.k||0,o=(T.loc.k===k?T.loc.o:[]).slice();T.loc={};T.set(st=>{if((st.k||0)!==k)return false;st.log=(st.log||[]).concat([o]);st.k=k+1})},
   again(T){T.loc={};T.again(st=>{st.k=0;st.log=[];st.p=ppl(T)})}}})
 function end(T){const l=lights(T),o=ppl(T).slice().sort((a,b)=>l[b]-l[a]),w=o.filter(s=>l[s]===l[o[0]]),pl=w.length>1||T.name(w[0])==='You'

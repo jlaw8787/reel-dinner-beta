@@ -37,15 +37,15 @@ const R=16,GOAL=5,ppl=T=>T.seats.map(x=>x.s),teller=(T,r)=>ppl(T)[(r-1)%ppl(T).l
 const deck=g=>{const a=JK.map((_,i)=>i);let x=g*6151+9;for(let i=a.length-1;i>0;i--){x=(x*9301+49297)%233280;const j=Math.floor(x/233280*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 const jk=(T,r)=>JK[deck(T.st.g||1)[r-1]]
 function pts(T,upto){const p={};for(const s of ppl(T))p[s]=0;for(let r=1;r<=upto;r++){const v=T.got(r,teller(T,r));if(v)p[teller(T,r)]+=v}return p}
-const top=T=>{const p=pts(T,Math.min(T.open,R));return Math.max(...Object.values(p))}
+const best=T=>{const p=pts(T,Math.min(T.open,R));return Math.max(...Object.values(p))}
 const STONE='<svg viewBox="0 0 140 140" aria-hidden="true"><circle cx="70" cy="70" r="62" fill="#f1ead8"/><circle cx="48" cy="58" r="7" fill="#1b1426"/><circle cx="92" cy="58" r="7" fill="#1b1426"/><path d="M42 96h56" stroke="#1b1426" stroke-width="7" stroke-linecap="round"/><path d="M36 42l20 4M104 42l-20 4" stroke="#1b1426" stroke-width="5" stroke-linecap="round"/></svg>'
 const T=RDTable({id:'bad-jokes',film:'Batman',title:'Bad Jokes',min:2,oneMin:2,rounds:R,
- needs:(T,r)=>[teller(T,r)],over:T=>top(T)>=GOAL,
+ needs:(T,r)=>[teller(T,r)],over:T=>best(T)>=GOAL,
  how:'Take turns reading a terrible joke to the person next to you, face perfectly straight. If they smile, even a little, you score one. If they laugh out loud, two. First to five picks the film.',
  eg:["You read: Why did the bicycle fall over? It was two tired. Dan smirks. One point.", "Dan snorts out loud? Two points. Dan stays stone faced? Nothing."],
  invite:'I have some terrible jokes. Keep a straight face if you can.',
  draw(T){
-  const r=T.at;if(r>R||top(T)>=GOAL&&T.open<r)return end(T)
+  const r=T.at;if(r>R||best(T)>=GOAL&&T.open<r)return end(T)
   if(T.open>=r)return shown(T,r)
   const a=teller(T,r),b=mark(T,r),j=jk(T,r),nm=s=>T.esc(T.name(s)),p=pts(T,r-1),who='Joke '+r
   const sc=`<div class="sc">${ppl(T).map(s=>`<span>${nm(s)} <b>${p[s]}</b></span>`).join('')}<span>first to ${GOAL}</span></div>`
