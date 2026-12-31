@@ -737,7 +737,17 @@ const GAMES={
  'die-hard-with-a-vengeance-1995':['/games/answer-the-phone.html','Answer the phone','Twelve riddles, ten seconds each. First to shout it scores.'],
  'trading-places-1983':['/games/buy-or-sell.html','Buy or sell?','Ten rounds on the orange juice market. Call it before the bell.'],
  'big-trouble-in-little-china-1986':['/games/storm-duel.html','Thunder, lightning, rain','A three way hand duel. First to three throws wins.'],
- 'lethal-weapon-2-1989':['/games/partners.html','Partners','Pair up. Thirty seconds to describe as many words as you can.']}
+ 'lethal-weapon-2-1989':['/games/partners.html','Partners','Pair up. Thirty seconds to describe as many words as you can.'],
+ 'beverly-hills-cop-ii-1987':['/games/talk-your-way-in.html','Talk your way in','Not on the list? Thirty seconds to talk the doorman round.'],
+ 'bad-boys-1995':['/games/the-swap.html','The swap','Everyone secretly plays someone else at the table. Guess who.'],
+ 'the-rock-1996':['/games/find-the-pea.html','Find the green pea','Three cups, one pea, eight shuffles. Keep your eyes on it.'],
+ 'face-off-1997':['/games/hero-or-villain.html','Hero or villain?','Twelve film characters. Shout which side they are on.'],
+ 'the-naked-gun-from-the-files-of-police-squad-1988':['/games/straight-face.html','Straight face','Perform something silly with a totally serious face.'],
+ 'police-academy-1984':['/games/sound-check.html','Sound check','Make the noise with your mouth. The table guesses.'],
+ 'kindergarten-cop-1990':['/games/teacher-says.html','Teacher says','Only do it if the teacher says so. Last one in wins.'],
+ 'the-terminator-1984':['/games/before-or-after.html','Before or after?','Twelve gadgets. Did each arrive before or after 1984?'],
+ 'aliens-1986':['/games/motion-tracker.html','Motion tracker','Hide a spoon. The phone pings faster as the hunter gets close.'],
+ 'robocop-1987':['/games/twenty-seconds.html','Twenty seconds','Name five things before the robot countdown runs out.']}
 function play(k){if(friend)try{sessionStorage.setItem('espFriend',JSON.stringify({name:friend.name,at:Date.now()}))}catch{}location.assign(GAMES[k][0])}
 function games(){close();goView('games')}
 /* the Games room behind the header tab: film games first, then the ones that work for any film */
