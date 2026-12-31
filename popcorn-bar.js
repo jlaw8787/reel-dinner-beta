@@ -1,17 +1,23 @@
-/* Popcorn Lab in the Candy bar: the big card and the Big hits row at the top, straight under the stage.
-   The lab itself is its own page, popcorn.html. This file only draws the way in, so app.js and snack-lab.js stay as they are. */
+/* Popcorn Lab and Choc Top Lab in the Candy bar: a big card and a row of ready-made ones each, straight under the stage.
+   The labs are their own pages, popcorn.html and choctop.html. This file only draws the way in, so app.js and snack-lab.js stay as they are. */
 (function(){
   "use strict";
   const doc=document,A="assets/snacks/popcorn/";
   /* name, what's on it, link, colour, text colour (same as HITS in popcorn.html). Pictures in h/ are the lab's own popcorn */
   const HITS=[["The Big Breakfast","Maple, bacon and pecans","maple.bacon","#f2a08a","#1d0a0c"],["The Villa","Truffle parmesan, olive oil","oil.truf","#17120f","#f4ede3"],["Cacio e Popcorn","Pecorino, black pepper","oil.pec","#ffcf1a","#1d0a0c"],["Candy Drop","Butter, M&amp;M's, pretzels","butter.mnm","#1f46e0","#fff"],["Buffalo Bill","Buffalo and blue cheese","buff.blue","#cfe0ea","#10244a"],["The Charcuterie","Hot honey, prosciutto","honey.board","#74122c","#ffe9d6"],["Smokehouse","Caramel and barbecue","caramel.bbq","#a92c08","#fff"],["Chicago Rules","Caramel and cheese","caramel.pec","#ffcf1a","#1d0a0c"],["Wing Night","Hot honey barbecue","honey.bbq","#a92c08","#fff"],["Big Dill","Butter and dill pickle","butter.pickle","#0f7d4e","#fff"],["Surf and Turf","Half charcuterie, half nori","honey.board,butter.nori","#0b5d4e","#f4ede3"],["The Truce","Half cheese, half M&amp;M's","butter.pec,caramel.mnm","#1f46e0","#fff"]];
+  /* choc tops: name, what's on it, link, colour, text colour, kids mode ok (same as HITS in choctop.html). Pictures in h/ are the lab's own cones */
+  const CT="assets/snacks/choctop/",TOPS=[["Around the Fire","S'mores: crackers, toasted fluff","van.dark.smore","#ff6f1a","#1d0a0c",1],["Bedrock Breakfast","Bubblegum, Fruity Pebbles","bub.white.pebb","#00a3e0","#1d0a0c",1],["Lolly Scramble","Hokey pokey, Maltesers","hok.milk.malt","#d3121b","#fff",1],["Rocket Fuel","Choc orange, honeycomb","choc.jaf.hcmb","#ffb01f","#1d0a0c",1],["Iced VoVo","Raspberry, dark choc, coconut","rsb.dark.shred","#1b9aaa","#1d0a0c",1],["Slimed","Mint, dark choc, Oreo","mint.dark.oreo","#cfe0ea","#10244a",1],["Biscuit Tin","Cookies on cookies","cnc.ccs.cook","#5b3214","#fff",1],["Bollywood Ending","Mango, pistachio","mango.gold.pista","#5c7a12","#fff",1],["Unicorn Horn","Bubblegum, fruit loops","bub.white.loop","#7a1fa8","#fff",1],["Small Fry","Vanilla, M&amp;M's Minis","van.gold.mini","#ffd400","#1d0a0c",1],["Rocky Road Trip","Chocolate, marshmallows","choc.milk.marsh","#ff8fb1","#1d0a0c",0],["Six Degrees","Caramel, crispy bacon","car.pb.bacon","#f2a08a","#1d0a0c",0]];
   const vegOnly=()=>typeof DIET!=="undefined"&&DIET.veg;
   function build(){
     const sc=doc.getElementById("snackCounter");if(!sc||doc.getElementById("popLab"))return;
     const s=doc.createElement("section");s.id="popLab";s.className="pb";s.setAttribute("aria-labelledby","pbH");
     s.innerHTML=`<a class="pb-card" href="popcorn.html"><h3 id="pbH"><span>Popcorn</span> <span>Lab</span></h3><p>Pop it, pour it, season it. 126 mixes, each with a recipe and a film.</p><span class="pb-go">Start popping</span><img src="${A}heap.webp" alt="" width="1000" height="570" decoding="async"></a>
       <h3 class="pb-t">Big hits</h3><p class="pb-s">Tap one and it pops up ready made</p><div class="sl-rw"><ul class="pb-row"></ul><button type="button" class="sl-ar l" data-sl-step="-1" aria-label="Back along the row" hidden></button><button type="button" class="sl-ar r" data-sl-step="1" aria-label="More along the row"></button></div>`;
-    sc.parentNode.insertBefore(s,sc);row();
+    sc.parentNode.insertBefore(s,sc);
+    const c=doc.createElement("section");c.id="ctLab";c.className="pb ct";c.setAttribute("aria-labelledby","ctH");
+    c.innerHTML=`<a class="pb-card" href="choctop.html"><h3 id="ctH"><span>Choc Top</span> <span>Lab</span></h3><p>Scoop it, dip it, top it. 12 ice creams, 11 shells, 22 toppings, and a film for every one.</p><span class="pb-go">Grab a cone</span><img src="${CT}cones.webp" alt="" width="1000" height="620" loading="lazy" decoding="async"></a>
+      <h3 class="pb-t">Ready-made choc tops</h3><p class="pb-s">Tap one and watch it get made</p><div class="sl-rw"><ul class="pb-row" data-rail="ct"></ul><button type="button" class="sl-ar l" data-sl-step="-1" aria-label="Back along the row" hidden></button><button type="button" class="sl-ar r" data-sl-step="1" aria-label="More along the row"></button></div>`;
+    sc.parentNode.insertBefore(c,sc);row();
     /* renderSnacks() runs when the diet switches change, so the row follows it */
     new MutationObserver(row).observe(sc,{childList:true});
   }
@@ -19,7 +25,8 @@
   const kids=()=>typeof kidsMode!=="undefined"&&kidsMode;
   function row(){const v=vegOnly(),kd=kids(),key=v+"|"+kd;if(key===last)return;last=key;
     /* Kids mode: only the hits whose film is G or PG */
-    doc.querySelector("#popLab .pb-row").innerHTML=HITS.filter(h=>(!v||!/board|bacon/.test(h[2]))&&(!kd||/^(butter\.mnm|maple\.bacon|oil\.pec)$/.test(h[2]))).map(([n,w,m,c,t])=>`<li><a href="popcorn.html?mix=${m}" style="--c:${c};--t:${t}"><img src="${A}h/${m.replace(/[.,]/g,"-")}.webp" alt="" width="400" height="300" loading="lazy" decoding="async"><span><b>${n}</b>${w}</span></a></li>`).join("")}
+    doc.querySelector("#popLab .pb-row").innerHTML=HITS.filter(h=>(!v||!/board|bacon/.test(h[2]))&&(!kd||/^(butter\.mnm|maple\.bacon|oil\.pec)$/.test(h[2]))).map(([n,w,m,c,t])=>`<li><a href="popcorn.html?mix=${m}" style="--c:${c};--t:${t}"><img src="${A}h/${m.replace(/[.,]/g,"-")}.webp" alt="" width="400" height="300" loading="lazy" decoding="async"><span><b>${n}</b>${w}</span></a></li>`).join("");
+    doc.querySelector("#ctLab .pb-row").innerHTML=TOPS.filter(h=>(!v||!/bacon|marsh/.test(h[2]))&&(!kd||h[5])).map(([n,w,m,c,t])=>`<li><a href="choctop.html?mix=${m}" style="--c:${c};--t:${t}"><img src="${CT}h/${m.replace(/\./g,"-")}.webp" alt="" width="400" height="300" loading="lazy" decoding="async"><span><b>${n}</b>${w}</span></a></li>`).join("")}
   const css=doc.createElement("style");css.textContent=`
 .pb{margin:0 0 26px;scroll-margin-top:110px}
 .pb-card{position:relative;display:block;overflow:hidden;border-radius:18px;background:#1f46e0;color:#fff;text-decoration:none;padding:24px 22px 0}
@@ -39,8 +46,9 @@
 .pb-row span{padding:12px 12px 2px}
 .pb-row b{display:block;margin-bottom:3px;font:400 27px/1.08 Anton,Impact,sans-serif;letter-spacing:.01em}
 .pb a:focus-visible{outline:3px solid #ffe3a1;outline-offset:3px}
+#ctLab .pb-card{background:#e5127d}#ctLab .pb-card img{margin-top:-6px}
 @media (hover:hover){.pb-card:hover img{transform:scale(1.03)}}
-@media (min-width:760px){.pb-card{padding:34px 40px 0}.pb-card h3{font-size:clamp(100px,14.5vw,190px)}.pb-card h3 span{display:inline}.pb-card img{width:calc(100% + 80px);height:330px;object-fit:cover;object-position:50% 0;margin:-60px -40px 0}.pb-row{grid-auto-columns:200px}.pb-t{font-size:34px}}
+@media (min-width:760px){.pb-card{padding:34px 40px 0}.pb-card h3{font-size:clamp(100px,14.5vw,190px)}.pb-card h3 span{display:inline}.pb-card img{width:calc(100% + 80px);height:330px;object-fit:cover;object-position:50% 0;margin:-60px -40px 0}.pb-row{grid-auto-columns:200px}#ctLab .pb-card img{height:auto;margin-top:-120px}.pb-t{font-size:34px}}
 @media (prefers-reduced-motion:reduce){.pb-card img{transition:none}}
 `;doc.head.appendChild(css);
   /* async, like candy-cine.js: up as soon as the page is parsed */
