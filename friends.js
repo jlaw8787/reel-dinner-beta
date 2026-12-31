@@ -747,7 +747,17 @@ const GAMES={
  'kindergarten-cop-1990':['/games/teacher-says.html','Teacher says','Only do it if the teacher says so. Last one in wins.'],
  'the-terminator-1984':['/games/before-or-after.html','Before or after?','Twelve gadgets. Did each arrive before or after 1984?'],
  'aliens-1986':['/games/motion-tracker.html','Motion tracker','Hide a spoon. The phone pings faster as the hunter gets close.'],
- 'robocop-1987':['/games/twenty-seconds.html','Twenty seconds','Name five things before the robot countdown runs out.']}
+ 'robocop-1987':['/games/twenty-seconds.html','Twenty seconds','Name five things before the robot countdown runs out.'],
+ 'total-recall-1990':['/games/real-or-rekall.html','Real or Rekall?','Tell a memory, real or made up. The table decides which.'],
+ 'blade-runner-1982':['/games/spot-the-replicant.html','Spot the replicant','Everyone shares a secret word except one. Find the replicant.'],
+ 'armageddon-1998':['/games/drill-deep.html','Drill deep','Push your luck to 800 feet. Roll a 1 and you hit iron.'],
+ 'tremors-1990':['/games/feet-up.html','Feet up!','When the phone rumbles, get your feet off the floor. Last one loses.'],
+ 'honey-i-shrunk-the-kids-1989':['/games/ants-eye-view.html','Ant\'s eye view','Describe everyday things like you are the size of an ant.'],
+ 'the-empire-strikes-back-1980':['/games/stack-training.html','Stack training','Build a tower in turns under strange training rules.'],
+ 'return-of-the-jedi-1983':['/games/forest-talk.html','Forest talk','Explain things with made up words only. No real words allowed.'],
+ 'superman-1978':['/games/spot-the-change.html','Spot the change','Change one thing about how you look. Can the table spot it?'],
+ 'the-mask-1994':['/games/big-face.html','Big face','Pull the biggest face you can. The table guesses the feeling.'],
+ 'the-incredibles-2004':['/games/grab-it.html','Grab it!','Grab the salt shaker when the phone says go. Not before.']}
 function play(k){if(friend)try{sessionStorage.setItem('espFriend',JSON.stringify({name:friend.name,at:Date.now()}))}catch{}location.assign(GAMES[k][0])}
 function games(){close();goView('games')}
 /* the Games room behind the header tab: film games first, then the ones that work for any film */
