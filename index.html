@@ -4322,7 +4322,7 @@ body.in-games,body.in-shop{overflow-x:clip}
 .gx-front{position:relative;height:min(56svh,480px);min-height:380px;overflow:hidden;background:#05030a}
 .gx-front img{width:100%;height:100%;max-width:none;object-fit:cover;object-position:63% 40%;display:block;transform-origin:42% 62%;transition:transform .5s cubic-bezier(.5,0,.75,0)}
 .gx-front.going img{transform:scale(2.6)}
-.gx-cr{position:absolute;right:6px;top:4px;font:400 9px/1.3 var(--f-body);color:#d9cfe8}
+.gx-cr{position:absolute;right:6px;bottom:3px;z-index:1;font:400 9px/1.3 var(--f-body);color:#d9cfe8}
 .gx-front .quick-mute{position:absolute;left:12px;top:12px;right:auto;bottom:auto;border-color:rgba(255,196,46,.6);background:rgba(27,15,48,.75)}
 .gx-door{position:absolute;inset:auto 0 0;padding:70px 18px 18px;background:linear-gradient(rgba(5,3,10,0),rgba(5,3,10,.94) 55%);display:flex;align-items:flex-end;justify-content:space-between;gap:12px}
 .gx-open{margin:0;font-size:44px;line-height:.98;color:#ffc42e;text-transform:uppercase}
@@ -4420,6 +4420,31 @@ body.in-games,body.in-shop{overflow-x:clip}
   dialog.gx-counter-dlg{width:620px!important;height:auto!important;max-height:94vh!important;margin:auto!important;inset:0!important;border-radius:8px}.gx-c{min-height:0}.gx-tape{max-width:min(210px,30svh)}
 }
 @media (prefers-reduced-motion:reduce){.gx-front img,.gx-grid img,.gx-tape,#viewShop.gx .box{transition:none}}
+/* Reviewer fixes, 31 Dec 2026 */
+.sf-done{display:none}
+#viewShop .shop-tools input[type=search]{color-scheme:light}
+#viewShop .opening,#viewCrave .opening{animation:gxOpening .7s ease-in-out infinite alternate}
+@keyframes gxOpening{to{opacity:.45}}
+.vb-fun{grid-column:1/-1;margin:0;text-align:center;font:400 13px/1.3 var(--f-body);color:#d9c9f2}
+.case.vhs .acts,.slip .acts{bottom:calc(-1*max(16px,env(safe-area-inset-bottom,0px)))!important}
+.slip .hirecase{isolation:isolate;z-index:0}
+.slip .acts{position:sticky;z-index:10;flex-wrap:wrap;margin:14px -20px -18px;padding:12px 20px calc(12px + env(safe-area-inset-bottom,0px));background:#fbfaf3;border-top:2px dashed #b9b4a6}
+.slip .slip-fun{flex:1 0 100%;margin:0;text-align:center;font:500 13px/1.3 var(--f-body);color:#4a4458}
+@media (max-width:700px){
+  #viewShop .sf-done{display:block;min-height:46px;border:0;border-radius:6px;background:#ff3d8b;color:#21083d;font:700 17px/1.1 var(--f-body);cursor:pointer}
+  .gx-sign button{flex:0 0 48px;min-width:48px}.gx-sign button span{display:none}.gx-sign .gx-prev{justify-content:flex-start}
+  #viewShop.gx .gx-sign{justify-content:space-between}
+}
+dialog.reqm.gxreq{background:radial-gradient(70% 50% at 50% 30%,rgba(150,90,255,.28),transparent 70%),rgba(10,5,24,.92)}
+dialog.reqm.gxreq .trolley-in{background:#241046;box-shadow:inset 0 0 0 1.5px rgba(46,211,200,.55),0 30px 70px rgba(0,0,0,.6)}
+dialog.reqm.gxreq h3,dialog.reqm.gxreq .req-thanks h4{font-family:"Bungee",Impact,sans-serif;font-weight:400;font-size:clamp(20px,5.8vw,27px);color:#ffc42e;letter-spacing:0}
+dialog.reqm.gxreq label{color:#2ed3c8}
+dialog.reqm.gxreq label small,dialog.reqm.gxreq .tp,dialog.reqm.gxreq .req-thanks p{color:#d9c9f2}
+dialog.reqm.gxreq input[type=text],dialog.reqm.gxreq input[type=number],dialog.reqm.gxreq textarea{color:#fff4dc;background:rgba(255,244,220,.05);box-shadow:inset 0 0 0 1px rgba(46,211,200,.5)}
+dialog.reqm.gxreq input:focus-visible,dialog.reqm.gxreq textarea:focus-visible{outline-color:#2ed3c8}
+dialog.reqm.gxreq .req-priv a{color:#2ed3c8}
+dialog.reqm.gxreq .req-go,dialog.reqm.gxreq .req-go:hover{border-radius:6px;background:#ff3d8b;color:#21083d;box-shadow:none}
+@media (prefers-reduced-motion:reduce){#viewShop .opening,#viewCrave .opening{animation:none;opacity:.6}}
 </style>
 
 <div id="printArea"></div>
@@ -4471,6 +4496,7 @@ body.in-games,body.in-shop{overflow-x:clip}
         <select id="shopSvc" aria-label="Streaming on"><option value="">Any service</option></select>
         <label><input type="checkbox" role="switch" id="shopUnwatched"> Not seen yet</label>
         <label><input type="checkbox" role="switch" id="shopKids"> Kids mode</label>
+        <button type="button" class="sf-done" id="shopFiltDone">Show tapes</button>
         </div></details>
       </div>
     </div>
@@ -4625,7 +4651,7 @@ body.in-games,body.in-shop{overflow-x:clip}
 <script src="formats-core.js?v=996c93d5" defer></script>
 <script src="search.js?v=db80a47a" defer></script>
 <script src="account.js?v=a9edd7c8" defer></script>
-<script src="app.js?v=668b0603" defer></script>
+<script src="app.js?v=affe6040" defer></script>
 <script src="match.js?v=6d4ac0d1" defer></script>
 <script src="friends.js?v=7082f927" defer></script>
 <script src="games-room.js?v=fa4c0575" defer></script>
@@ -4633,7 +4659,7 @@ body.in-games,body.in-shop{overflow-x:clip}
 <script src="namefilm.js?v=c27d5b45" defer></script>
 <script src="mystery.js?v=d44c67d8" defer></script>
 <script src="cinema.js?v=00952de7" defer></script>
-<script src="galaxy-cine.js?v=80a55ece" defer></script>
+<script src="galaxy-cine.js?v=b8a9bd08" defer></script>
 <script src="popcorn-bar.js?v=00ca5d2a" async fetchpriority="high"></script>
 <script src="candy-cine.js?v=9309c429" async fetchpriority="high"></script>
 <script src="stage-modes.js?v=ed64673d" defer></script>
@@ -4673,7 +4699,7 @@ body.in-games,body.in-shop{overflow-x:clip}
     <div class="set-top"><h3>Request a movie</h3><button type="button" class="x" id="reqClose" aria-label="Close">×</button></div>
     <form id="reqForm" name="movie-request">
       <p hidden><label>Leave this empty <input type="text" name="bot-field" tabindex="-1" autocomplete="off"></label></p>
-      <p class="tp">Tell us which film is missing from the wheel and we will have a look.</p>
+      <p class="tp" id="reqLead">Tell us which film is missing from the wheel and we will have a look.</p>
       <label for="reqTitle">Film title</label>
       <input type="text" id="reqTitle" name="title" required maxlength="120" autocomplete="off">
       <div class="req-row">

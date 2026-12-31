@@ -48,6 +48,7 @@
   const pairs=()=>NIGHTS.map(([n,l])=>[n,l.filter(p=>okNow(film(p[0]))&&okNow(film(p[1])))]).filter(x=>x[1].length);
 
   function counter(){
+    if(doc.querySelector(".gx-counter-dlg[open]"))return;
     const trig=doc.activeElement,N=pairs();if(!N.length)return;
     let m=0,s=0;const day=new Date().getDate(),o=doc.createElement("dialog");
     o.className="gx-counter-dlg";o.setAttribute("aria-label","Ask the counter");
