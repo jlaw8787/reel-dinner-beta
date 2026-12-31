@@ -717,7 +717,17 @@ const GAMES={
  'wayne-s-world-1992':['/games/categories.html','Categories','One letter, four categories, two minutes.'],
  'when-harry-met-sally-1989':['/games/ten-foods.html','Ten Foods','Rank ten foods, then guess theirs.'],
  'willy-wonka-the-chocolate-factory-1971':['/games/up-and-down.html','Up and Down','Word ladders. One letter at a time.'],
- 'zoolander-2001':['/games/pull-a-face.html','Pull a Face','Pull a look, no words. First to five.']}
+ 'zoolander-2001':['/games/pull-a-face.html','Pull a Face','Pull a look, no words. First to five.'],
+ 'back-to-the-future-part-ii-1989':['/games/what-year.html','What Year Is It?','Twelve moments. 1955, 1985 or 2015?',1],
+ 'caddyshack-1980':['/games/gopher-holes.html','Gopher Holes','Three gophers each. Find theirs first.'],
+ 'scarface-1983':['/games/coat-check.html','Coat Check','Twelve tickets. One minute to learn them.'],
+ 'predator-1987':['/games/heat-vision.html','Heat Vision','Hot, warm or cold. Find them in the jungle.'],
+ 'the-castle-1997':['/games/whats-it-worth.html','What\'s It Worth?','Guess the asking price. Spot on scores three.'],
+ 'tommy-boy-1995':['/games/sell-it.html','Sell It','Thirty seconds to sell the table something odd.'],
+ 'ghostbusters-ii-1989':['/games/good-vibes.html','Good Vibes Only','Say something nice. The slime is listening.'],
+ 'austin-powers-international-man-of-mystery-1997':['/games/freeze.html','Freeze!','Musical statues, spy style.'],
+ 'rush-hour-1998':['/games/la-or-hk.html','LA or Hong Kong?','Twelve places, quick fire. Shout it.'],
+ 'con-air-1997':['/games/bunny-home.html','Get the Bunny Home','A dice race from the airfield to home.']}
 function play(k){if(friend)try{sessionStorage.setItem('espFriend',JSON.stringify({name:friend.name,at:Date.now()}))}catch{}location.assign(GAMES[k][0])}
 function games(){close();goView('games')}
 /* the Games room behind the header tab: film games first, then the ones that work for any film */
