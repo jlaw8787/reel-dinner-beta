@@ -9,7 +9,7 @@
   function build(){
     const sc=doc.getElementById("snackCounter");if(!sc||doc.getElementById("popLab"))return;
     const s=doc.createElement("section");s.id="popLab";s.className="pb";s.setAttribute("aria-labelledby","pbH");
-    s.innerHTML=`<a class="pb-card" href="popcorn.html"><h3 id="pbH"><span>Popcorn</span> <span>Lab</span></h3><p>Pop it, pour it, season it. 117 mixes, and every one comes with a film.</p><span class="pb-go">Start popping</span><img src="${A}heap.webp" alt="" width="1000" height="570" decoding="async"></a>
+    s.innerHTML=`<a class="pb-card" href="popcorn.html"><h3 id="pbH"><span>Popcorn</span> <span>Lab</span></h3><p>Pop it, pour it, season it. 117 mixes, each with a recipe and a film.</p><span class="pb-go">Start popping</span><img src="${A}heap.webp" alt="" width="1000" height="570" decoding="async"></a>
       <h3 class="pb-t">Big hits</h3><p class="pb-s">Tap one and it pops up ready made</p><ul class="pb-row"></ul>`;
     sc.parentNode.insertBefore(s,sc);row();
     /* renderSnacks() runs when the diet switches change, so the row follows it */
@@ -43,5 +43,6 @@
 @media (min-width:760px){.pb-card{padding:34px 40px 0}.pb-card h3{font-size:clamp(100px,14.5vw,190px)}.pb-card h3 span{display:inline}.pb-card img{width:calc(100% + 80px);height:330px;object-fit:cover;object-position:50% 0;margin:-60px -40px 0}.pb-row{grid-auto-columns:200px}.pb-t{font-size:34px}}
 @media (prefers-reduced-motion:reduce){.pb-card img{transition:none}}
 `;doc.head.appendChild(css);
-  build();
+  /* async, like candy-cine.js: up as soon as the page is parsed */
+  if(doc.getElementById("snackCounter"))build();else doc.addEventListener("readystatechange",build,{once:true});
 })();

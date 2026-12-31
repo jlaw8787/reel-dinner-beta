@@ -29,7 +29,7 @@
 
     /* renderSnacks() redraws the counter every time the film or the tray changes, so the stage follows it */
     new MutationObserver(()=>{clearTimeout(update.t);update.t=setTimeout(update,30)}).observe(sc,{childList:true});
-    fetch("data/cine.json").then(r=>r.ok?r.json():null).catch(()=>null).then(p=>{palette=p||{};lastKey="";update()});
+    (doc.readyState==="complete"?Promise.resolve():new Promise(r=>addEventListener("load",r))).then(()=>fetch("data/cine.json")).then(r=>r.ok?r.json():null).catch(()=>null).then(p=>{palette=p||{};lastKey="";update()});
     update();
   }
 
@@ -45,12 +45,11 @@
 
   function update(){
     const st=$("kbStage");if(!st)return;
-    const f=film(),key=(f?fid(f):"")+"|"+(palette?1:0);
+    const f=film(),n=(window.SNACKS||[]).filter(x=>x.kind==="make"&&x.img).length||30,key=(f?fid(f):"")+"|"+(palette?1:0)+"|"+n+"|"+(typeof SNACK_BY==="function");
     const g=f&&palette&&palette[fid(f)]&&typeof window.cineGlowOf==="function"?window.cineGlowOf(palette[fid(f)].g):BRASS;
     $("viewCrave").style.setProperty("--kg",g);
     if(key===lastKey)return;lastKey=key;
     const T=f?esc(f.title):"";
-    const n=(window.SNACKS||[]).filter(x=>x.kind==="make"&&x.img).length;
     $("kbKick").textContent=f?`Now showing: ${f.title}`:"The snack lab";
     $("kbH").innerHTML=f?`Snacks for <span>${T}</span>`:"Make something good";
     $("kbLine").textContent=`117 popcorn mixes and ${n} snack recipes, from the classic choc top to a skewer named after a Rita Hayworth film.`;
@@ -58,5 +57,6 @@
     pic(a,st.querySelector(".kb-side.a"));pic(b,st.querySelector(".kb-side.b"));
   }
 
-  if(doc.readyState==="loading")doc.addEventListener("DOMContentLoaded",build);else build();
+  /* loads async, so it draws as soon as the page is parsed and never waits for the rest of the site */
+  if($("snackCounter"))build();else doc.addEventListener("readystatechange",build,{once:true});
 })();

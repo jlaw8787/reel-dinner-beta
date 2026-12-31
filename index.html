@@ -19,6 +19,10 @@ addEventListener("error",function(e){keep(e.message,e.filename,e.lineno)});addEv
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Reel Dinner">
+<script>/* opening straight on the Candy bar: show it from the first paint, not the wheel, while the rest of the site loads. app.js takes over once it is in */
+(function(){var D=document.documentElement,h=location.hash,v="";try{v=localStorage.getItem("mns-view")||""}catch(e){}if(/[?&](film|games)=/.test(location.search))return;
+if(h==="#crave"||(!h&&v==="crave")){D.classList.add("boot-crave");addEventListener("DOMContentLoaded",function(){D.classList.remove("boot-crave")})}})();</script>
+<style>.boot-crave #viewWheel{display:none!important}.boot-crave #viewCrave{display:block!important}.boot-crave #snackCounter::before{content:"Getting the recipes ready";display:block;padding:8px 0 60px;font:600 17px/1.4 Jost,sans-serif;color:#d9c6ac}</style>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="prefetch" href="trailers.js?v=9f2a236d">
 <link rel="icon" href="assets/app/favicon-48.png" sizes="48x48">
@@ -4324,11 +4328,11 @@ body.in-crave .cine,body.in-games .cine,body.in-games .cine-head,body.in-games .
       <section class="match quiz" id="quizPanel" aria-label="Quiz night" hidden></section>
       <p class="sr-only" id="quizLive" aria-live="polite"></p>
       <div class="wheel-wrap">
-        <div class="pointer" id="pointer" aria-hidden="true"><img src="assets/hero/pointer.webp" alt=""></div>
+        <div class="pointer" id="pointer" aria-hidden="true"><img src="assets/hero/pointer.webp" loading="lazy" alt=""></div>
         <div class="wheel-box">
           <canvas id="wheel" role="img" aria-label="Movie wheel"></canvas>
           <div class="gloss" aria-hidden="true"></div>
-          <img class="rim" src="assets/hero/rim.webp" alt="" aria-hidden="true">
+          <img class="rim" src="assets/hero/rim.webp" loading="lazy" alt="" aria-hidden="true">
           <div class="bulbs-glow" id="bulbGlow" aria-hidden="true"></div>
           <button class="hub" id="spin" type="button">Spin</button>
         </div>
@@ -4431,7 +4435,7 @@ body.in-crave .cine,body.in-games .cine,body.in-games .cine-head,body.in-games .
 <script src="aisles.js?v=9681ee44" defer></script>
 <script src="providers.js?v=ecbdcca9" defer></script>
 <script src="films.js?v=36fb61d2" defer></script>
-<script src="snack-world.js?v=5504d6b7" defer></script>
+<script src="snack-world.js?v=b7b0720a" defer></script>
 <script src="assets/fonts/fonts.js?v=093a601f" defer></script>
 <script src="formats-core.js?v=996c93d5" defer></script>
 <script src="search.js?v=db80a47a" defer></script>
@@ -4444,9 +4448,9 @@ body.in-crave .cine,body.in-games .cine,body.in-games .cine-head,body.in-games .
 <script src="mystery.js?v=d44c67d8" defer></script>
 <script src="cinema.js?v=00952de7" defer></script>
 <script src="galaxy-cine.js?v=59f4a39a" defer></script>
-<script src="snack-lab.js?v=5d755944" defer></script>
-<script src="popcorn-bar.js?v=ad5195c4" defer></script>
-<script src="candy-cine.js?v=cd7e5137" defer></script>
+<script src="snack-lab.js?v=f5a9f91a" defer></script>
+<script src="popcorn-bar.js?v=1b58ea84" async fetchpriority="high"></script>
+<script src="candy-cine.js?v=25c2c8c2" async fetchpriority="high"></script>
 <script src="stage-modes.js?v=ed64673d" defer></script>
 <script src="acct-cine.js?v=7e90b5ce" defer></script>
 

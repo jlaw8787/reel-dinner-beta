@@ -17,7 +17,7 @@
     ["hot","Hot from the kitchen","For when popcorn won't cut it",x=>(x.cat==="Hot"||x.cat==="Savoury")&&!x.from&&!x.chef],
     ["party","Party table","The ones you grew up on, and something tall with a straw",x=>!x.from&&(x.cat==="Retro"||x.cat==="Chocolate"||x.cat==="Drinks")]];
   /* the weaker photos sit at the end of their row */
-  const LAST={"golden-syrup-popcorn":2,"cheese-twists":2,"coconut-ice":2,"honey-joys":3,"chocolate-crackles":3};
+  const LAST={"golden-syrup-popcorn":2,"cheese-twists":2,"coconut-ice":2};
   let cat="all";
 
   /* snack of the week: turns over on Mondays */
@@ -211,6 +211,8 @@ button.sl-buy{cursor:pointer}
 `;doc.head.appendChild(css);
 
   if(!$("viewCrave").hidden)render();
+  /* "See the list" in the Popcorn Lab opens that film's shopping list */
+  try{const q=new URLSearchParams(location.search);if(q.get("list")&&q.get("film")){const f=FILMS.find(x=>x.id===q.get("film"));if(f)window.addEventListener("load",()=>setTimeout(()=>openTrolley(f),500))}}catch(e){}
   /* a shared recipe link opens on its recipe */
   try{const id=new URLSearchParams(location.search).get("snack");if(id&&by()[id]&&made(by()[id]))window.addEventListener("load",()=>setTimeout(()=>{doc.querySelectorAll("dialog.welcome[open]").forEach(d=>dismissModal(d));goView("crave",true);open(id,null)},400))}catch(e){}
 })();
