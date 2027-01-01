@@ -28,7 +28,7 @@ h1,h2,h3,p,ul,ol{margin:0;padding:0}ul,ol{list-style:none}
 .name.in span{animation:slam .5s cubic-bezier(.2,1.5,.4,1) both}.name.in span:nth-child(2){animation-delay:.06s}.name.in span:nth-child(3){animation-delay:.12s}
 @keyframes slam{from{transform:translateY(-40%) scale(1.25);opacity:0}}
 #bar{position:absolute;z-index:4;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:max(8px,env(safe-area-inset-top)) calc(8px + env(safe-area-inset-right)) 0 calc(4px + env(safe-area-inset-left));color:var(--ta);transition:color .45s;pointer-events:none}
-#back{pointer-events:auto;width:44px;height:44px;display:grid;place-items:center;color:inherit}#bar h1{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-right:auto;font:600 17px/1.2 Jost,sans-serif;white-space:nowrap}
+#back{pointer-events:auto;min-width:44px;height:44px;display:flex;align-items:center;gap:4px;padding:0 10px 0 9px;margin-right:auto;color:inherit;text-decoration:none;font:600 17px/1 Jost,sans-serif;white-space:nowrap}#backt:empty{display:none}#bar:has(#backt:empty) #back{margin-right:0;padding-right:0}#bar h1{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-right:auto;font:600 17px/1.2 Jost,sans-serif;white-space:nowrap}
 #bar button{pointer-events:auto;min-height:44px;padding:0 10px;font-weight:600;font-size:16px;color:inherit}
 #snd{width:44px;display:grid;place-items:center;padding:0!important}#snd .m,#snd[aria-pressed=false] .w{display:none}#snd[aria-pressed=false] .m{display:block}
 #go{position:absolute;z-index:4;left:50%;bottom:max(56px,9%);translate:-50% 0;min-width:240px;height:72px;border-radius:36px;background:var(--cream);color:#1d0a0c;font:400 32px/1 Anton,Impact,sans-serif;box-shadow:0 6px 26px rgba(0,0,0,.35);animation:beat 1.1s ease-in-out infinite}
@@ -243,7 +243,7 @@ figcaption{position:absolute;z-index:2;right:6px;bottom:2px;font-size:9px;line-h
 <section id="stage" aria-label="The drinks station">
   <div class="name" id="na"></div>
   <canvas id="cv" aria-hidden="true"></canvas>
-  <div id="bar"><a id="back" href="/#crave" aria-label="Back to the Candy bar"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M15 4 7 12l8 8" fill="none" stroke="currentColor" stroke-width="3"/></svg></a><h1>Refreshment Station</h1><button id="again" hidden>Start again</button><button id="share" hidden>Share</button><button id="snd" aria-label="Sound" aria-pressed="true"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M3 9v6h4l5 4V5L7 9z" fill="currentColor" stroke-linejoin="round"/><path class="w" d="M15.5 8.5a5 5 0 0 1 0 7M18.5 6a9 9 0 0 1 0 12"/><path class="m" d="m16 9 6 6m0-6-6 6"/></svg></button></div>
+  <div id="bar"><a id="back" href="/#crave" aria-label="Back to the Candy bar"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M15 4 7 12l8 8" fill="none" stroke="currentColor" stroke-width="3"/></svg><span id="backt" aria-hidden="true"></span></a><h1>Refreshment Station</h1><button id="again" hidden>Start again</button><button id="share" hidden>Share</button><button id="snd" aria-label="Sound" aria-pressed="true"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M3 9v6h4l5 4V5L7 9z" fill="currentColor" stroke-linejoin="round"/><path class="w" d="M15.5 8.5a5 5 0 0 1 0 7M18.5 6a9 9 0 0 1 0 12"/><path class="m" d="m16 9 6 6m0-6-6 6"/></svg></button></div>
   
   
   
@@ -816,7 +816,7 @@ const card=(d,on,v,img,body,tag)=>`<button ${d} aria-pressed="${on}" style="--c:
 const tx=(a,b)=>`<span class="tx"><b>${a}</b><small>${b}</small></span>`;
 const finLabel=k=>{const v=FIN[k],kd=P().kind;if(k==='scoop')return kd==='soda'?['Scoop of ice cream','Makes it a spider']:kd==='coffee'?['Scoop of ice cream','Milk bar style']:kd==='shake'?['Extra scoop','One more on top']:[v.n,'Half slushie, half float'];return[v.n,v.f]};
 function ui(scroll){paint();const done=step==='done',r=$('row');$('panel').classList.toggle('wait',!!busy);$('panel').classList.toggle('done',done);$('app').classList.toggle('fin',done);$('app').classList.toggle('all',seeAll&&!WIDE.matches);$('mock').hidden=!started||!TEST;
-  $('share').hidden=!done||!started;$('line').hidden=$('acts').hidden=!done;$('alt').hidden=done||step==='flav'&&!!sel.p&&optsFor(sel.p).some(x=>x!=='ice');$('bar').querySelector('h1').textContent=done?'Refreshments':'Refreshment Station';
+  $('share').hidden=!done||!started;$('line').hidden=$('acts').hidden=!done;$('alt').hidden=done||step==='flav'&&!!sel.p&&optsFor(sel.p).some(x=>x!=='ice');barUI();
   $('seeall').hidden=done||sub==='ice'&&step==='pour'||step==='flav'&&(sel.f.length>0||sel.lot);r.classList.toggle('grid',seeAll);$('seeall').textContent=seeAll?'See less':'See all';$('seeall').setAttribute('aria-pressed',seeAll);remember();
   r.hidden=done;if(!busy)$('ask').textContent=question();
   const os=step==='flav'&&sel.p&&!sel.film?optsFor(sel.p).filter(x=>x!=='ice'):[],op=$('opts');op.hidden=!os.length;
@@ -854,6 +854,8 @@ let making=0,turn=0;function next(st,words,job){busy=1;seeAll=false;making=st===
   job(()=>{if(me!==turn)return;busy=0;making=0;push(st);step=st;names(true);ui(true);if(st==='done')bow(1500);else $('ask').focus({preventScroll:true});wake()});names(true)}
 function to(st){if(busy)return;seeAll=false;if(st==='pour'&&sel.pour)sub='';if(st!==step)push(st);step=st;names(true);ui(true);$('ask').focus({preventScroll:true});wake()}
 let wipe=false,hold=false;const depth=()=>(history.state&&history.state.n)||0,push=st=>{if(st!==step&&started&&!hold)try{history.pushState({n:depth()+1},'')}catch(e){}hold=false};
+/* the arrow says where it goes: Back a step, or out to the Candy bar */
+function barUI(){const on=started&&(busy||depth()>0||sub==='ice');$('backt').textContent=!started?'':on?'Back':'Candy bar';$('bar').querySelector('h1').classList.toggle('sr',started);$('back').setAttribute('aria-label',on?'Back a step':'Back to the Candy bar')}
 function remember(){if(busy||!started)return;try{history.replaceState({n:depth(),step,sub,sips,sel:JSON.parse(JSON.stringify(sel))},'',location.pathname+(step==='done'?'?mix='+code()+(TEST?'&test':''):TEST?'?test':''))}catch(e){}}
 function restore(h){turn++;busy=0;making=0;clear();showOff(false);sel=Object.assign(fresh(),h.sel);if(sel.film&&!FILMS[sel.film]){another();return}step=h.step;sub=h.sub||'';sips=h.sips||0;if(sel.p&&sub!=='ice'){makeBub();makeIce(true);setLayers(false);if(sel.pour||sel.film){fill=[1,.68,.4,.15,0][sips]||0;dome=liquid()||sips?0:G.cs*26}}
   if(step==='done'){straw=1;strawY=0}if(sel.fin&&sel.fin!=='plain'&&fill){finIn=1;foamT=9;creamT=9;makeBits(sel.fin)}seeAll=false;names(true);ui(true);size();if(step==='tap')$('row').scrollLeft=tapX;$('ask').focus({preventScroll:true});wake();need(sel.fin,sel.mx).then(wake).catch(()=>{})}
@@ -861,7 +863,7 @@ function restore(h){turn++;busy=0;making=0;clear();showOff(false);sel=Object.ass
 let guard=false,skip=false;
 function shield(){if(started&&!depth())try{history.pushState({...history.state,n:1},'');guard=true}catch(e){}}
 for(const id of ['dlg','cab'])$(id).addEventListener('close',()=>{if(guard){guard=false;skip=true;history.back()}});
-addEventListener('popstate',e=>{const h=e.state;if(skip){skip=false;remember();return}if(wipe){wipe=false;try{history.replaceState({n:0,step,sub,sips,sel:JSON.parse(JSON.stringify(sel))},'',location.pathname)}catch(_){}return}
+addEventListener('popstate',e=>{const h=e.state;if(skip){skip=false;remember();barUI();return}if(wipe){wipe=false;try{history.replaceState({n:0,step,sub,sips,sel:JSON.parse(JSON.stringify(sel))},'',location.pathname)}catch(_){}barUI();return}
   const o=['dlg','cab','test'].map($).find(d=>d.open);if(o){o.close();if(guard){guard=false;return}try{history.pushState({n:(h&&h.n||0)+1,step,sub,sips,sel:JSON.parse(JSON.stringify(sel))},'',location.pathname+(step==='done'?'?mix='+code():''))}catch(_){}return}
   if(started&&h&&h.step)restore(h)});
 $('seeall').onclick=()=>{if(busy)return;seeAll=!seeAll;ui(true);$('panel').scrollTop=0};
@@ -1084,7 +1086,9 @@ if(TEST)window.RS={FL,sharePic,time(n){const t=performance.now();for(let i=0;i<n
 
 /* ---------- start ---------- */
 function begin(){clear();sel=fresh();started=true;$('app').classList.add('on');$('go').hidden=true;$('again').hidden=false;$('panel').classList.remove('off');size();step='pour';names(true);ui(true);$('ask').focus({preventScroll:true});wake()}
-$('go').onclick=()=>{if(!ready){location.reload();return}const l=linked;linked=null;begin();if(l){const adult=cabOk()&&age()==='y';hold=true;if(l.film)pourFilm(l.film,l.top&&adult);else{build(l.p,l.f,l.fin,adult?l.spike:null,l.lot,l.mx,l.o,l.ice);if(l.spike&&!adult)after(4200,()=>say('Open the liquor cabinet to add the '+BOT[l.spike.b].nl))}}};
+$('go').onclick=()=>{if(!ready){location.reload();return}const l=linked;linked=null;begin();if(l){const adult=cabOk()&&age()==='y';/* put the ready-made list behind it, so Back goes there first */
+  if(depth())hold=true;else{step='tap';try{history.replaceState({n:0,step:'tap',sub:'',sips:0,sel:fresh()},'',location.pathname+(TEST?'?test':''))}catch(e){}}
+  if(l.film)pourFilm(l.film,l.top&&adult);else{build(l.p,l.f,l.fin,adult?l.spike:null,l.lot,l.mx,l.o,l.ice);if(l.spike&&!adult)after(4200,()=>say('Open the liquor cabinet to add the '+BOT[l.spike.b].nl))}}};
 RMQ.onchange=()=>RM=RMQ.matches;WIDE.onchange=()=>{if(started&&!busy)ui(true)};
 paint();size();{const ro=new ResizeObserver(size);ro.observe(stage);ro.observe($('panel'))}
 async function rest(){const c=navigator.connection;if(c&&(c.saveData||/2g/.test(c.effectiveType||'')))return;for(const n of ['s-van','whip','f-lemon','f-mint','f-orange','m-pop','b-salt','cone','d-dark',...Object.values(MX).map(v=>v.sp).filter(Boolean)])await load(n).catch(()=>{})}
