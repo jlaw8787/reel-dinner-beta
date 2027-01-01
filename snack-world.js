@@ -214,6 +214,105 @@
     if(x.id==="dagwood-dogs"){x.n="Dagwood dogs";x.note="Straight from sideshow alley, dunked in tomato sauce"}
     if(x.id==="scotch-eggs"){x.from="UK";x.fact="The great British pub snack, made for eating with one hand."}
     if(x.id==="golden-syrup-popcorn")x.chef=true});
+
+  /* Candy bar expansion (2 Jan 2027): easy classics, more chef's and world snacks, and a line plus a film to watch with every recipe.
+     Same shape as NEW above. Photos are real, from Unsplash, cropped only. */
+  const MORE=[
+    {id:"hot-dogs",n:"Cinema hot dogs",cat:"Hot",kind:"make",price:4,crowd:true,kids:true,veg:false,af:true,prep_min:5,cook_min:12,
+      note:"Frankfurts, soft rolls, sticky fried onions and a zigzag of mustard",
+      tip:"Never boil a frankfurt hard. A gentle simmer keeps the skin from splitting.",
+      make_ahead:"Fry the onions up to a day ahead and warm them through in the pan",
+      ingredients:[I(8,"","frankfurts","Deli"),I(8,"","hot dog rolls","Bakery"),I(2,"","brown onions","Produce"),I(20,"g","butter","Dairy"),I(1,"tbsp","neutral oil","Pantry"),I(4,"tbsp","American mustard","Pantry"),I(4,"tbsp","tomato sauce","Pantry")],
+      steps:[S("Slice the onions thinly. Cook them in the butter and oil in a frying pan over medium-low heat, stirring now and then, for 10 minutes until soft and golden.",10),S("Bring a saucepan of water to a gentle simmer, slip in the frankfurts and heat them for 5 minutes. Keep it below a boil.",5),S("Warm the rolls in a 160C oven for 3 minutes so they go soft, not crisp.",3),S("Put a frankfurt in each roll, pile on the onions and finish with a zigzag of mustard and tomato sauce.",2)]},
+
+    {id:"loaded-fries",n:"Loaded fries",cat:"Hot",kind:"make",price:5,crowd:true,veg:false,af:true,prep_min:12,cook_min:25,
+      note:"Crisp fries and corn chips under spiced beef, melted cheese, sour cream and fresh salsa",
+      tip:"Melt the cheese on before the cold toppings go on, so everything stays where you put it.",
+      make_ahead:"Cook the beef and chop the salsa ahead; bake the fries and build it when the film starts",
+      ingredients:[I(1,"kg","frozen chips","Frozen"),I(100,"g","corn chips","Lollies and snacks"),I(400,"g","beef mince","Meat"),I(1,"tbsp","neutral oil","Pantry"),I(2,"tsp","ground cumin","Spices"),I(2,"tsp","smoked paprika","Spices"),I(1,"tsp","chilli powder","Spices"),I(2,"tbsp","tomato paste","Pantry"),I(150,"g","cheddar, grated","Dairy"),I(2,"","tomatoes","Produce"),I(0.5,"","red onion","Produce"),I(1,"","lime","Produce"),I(0.5,"","bunch coriander","Produce"),I(1,"","avocado","Produce"),I(150,"g","sour cream","Dairy")],
+      steps:[S("Bake the chips on a tray at 220C for about 25 minutes, or as the packet says, until crisp.",3),S("Meanwhile heat the oil in a frying pan over high heat and brown the mince for 6 minutes, breaking it up. Add the cumin, paprika, chilli powder, tomato paste and 125ml water and simmer for 5 minutes until thick. Season with salt.",12),S("For the salsa, dice the tomatoes and red onion, chop half the coriander and mix with half the lime juice and a pinch of salt. Mash the avocado with the rest of the lime juice.",6),S("Tip the hot chips into a baking dish, tuck in the corn chips, spoon over the beef and scatter with the cheese. Back in the oven for 3 minutes until the cheese melts.",4),S("Top with the sour cream, salsa, avocado and the rest of the coriander. Serve straight away.",3)]},
+
+    {id:"toasties",n:"Cheese toasties in the pan",cat:"Hot",kind:"make",price:3,kids:true,veg:true,af:true,prep_min:5,cook_min:16,
+      note:"Sourdough, sharp cheddar and a proper cheese pull, done in a frying pan",
+      tip:"Low and slow. High heat burns the bread before the cheese has melted.",
+      make_ahead:"Build the toasties ahead and keep them covered in the fridge; cook them to order",
+      ingredients:[I(8,"","slices sourdough","Bakery"),I(40,"g","butter, softened","Dairy"),I(200,"g","vintage cheddar, grated","Dairy"),I(50,"g","mozzarella, grated","Dairy"),I(2,"tsp","Dijon mustard","Pantry")],
+      steps:[S("Butter one side of each slice of sourdough. Turn 4 slices butter side down and spread the other side thinly with the mustard.",2),S("Mix the two cheeses and pile them on the mustard slices. Top with the other slices, butter side up.",2),S("Cook 2 at a time in a frying pan over medium-low heat for 4 minutes a side, pressing down with a spatula, until deep golden and the cheese has melted.",16),S("Rest for 1 minute so the cheese sets a little, then cut in half and serve.",1)]},
+
+    {id:"mozzarella-sticks",n:"Mozzarella sticks",cat:"Hot",kind:"make",price:4,kids:true,veg:true,af:true,prep_min:20,cook_min:10,wait_min:30,wait:"30 min freezing",
+      note:"Golden crumb, stretchy middle and a warm tomato sauce to dunk them in",
+      tip:"Crumb them twice and freeze them before frying, or the cheese bursts out before the crumb is golden.",
+      make_ahead:"Crumb them up to a week ahead and keep them frozen; fry straight from the freezer",
+      ingredients:[I(250,"g","block mozzarella","Dairy"),I(50,"g","plain flour","Pantry"),I(2,"","eggs","Dairy"),I(120,"g","panko breadcrumbs","Pantry"),I(1,"tsp","dried oregano","Spices"),I(1,"l","neutral oil, for frying","Pantry"),I(400,"g","jar tomato pasta sauce","Pantry")],
+      steps:[S("Cut the mozzarella into 12 fingers. Set out three bowls: the flour, the beaten eggs, and the panko mixed with the oregano.",4),S("Roll each finger in flour, then egg, then crumbs. Dip it in the egg and crumbs a second time so it is fully sealed.",12),S("Lay them on a tray and freeze for 30 minutes.",2),S("Warm the pasta sauce in a small pan.",3),S("Pour the oil into a deep pan, no more than a third full, and heat it to 180C. Never leave hot oil alone. Fry the sticks in batches for 1 to 2 minutes until golden, then drain on paper towel and serve with the sauce.",8)]},
+
+    {id:"pistachio-bark",n:"Pistachio crunch bark",cat:"Chocolate",kind:"make",price:5,chef:true,crowd:true,veg:true,af:true,prep_min:15,cook_min:10,wait_min:60,wait:"1 hr chilling",
+      note:"Dark chocolate with toasted kataifi and pistachio cream inside, the Dubai chocolate way",
+      fact:"It takes its lead from the Dubai chocolate bar that went viral online: pistachio, tahini and crunchy kataifi pastry in chocolate.",
+      tip:"Toast the kataifi until it is properly golden. Pale pastry goes soft once the chocolate is on.",
+      make_ahead:"Keeps a week in an airtight container in the fridge",
+      ingredients:[I(300,"g","dark chocolate","Baking"),I(100,"g","kataifi pastry","Frozen"),I(30,"g","butter","Dairy"),I(120,"g","pistachio spread","Pantry"),I(1,"tbsp","tahini","Pantry"),I(60,"g","shelled pistachios","Baking"),I(1,"pinch","sea salt flakes","Pantry")],
+      steps:[S("Line a 20 x 30cm tray with baking paper. Pull the kataifi apart and snip it into short strands.",4),S("Melt the butter in a frying pan over medium heat and toast the kataifi, stirring all the time, for 6 to 8 minutes until deep golden. Tip it into a bowl and cool for 5 minutes, then stir in the pistachio spread and tahini.",10),S("Melt the chocolate in short bursts in the microwave, stirring between each. Spread half of it over the tray and chill for 10 minutes until just set.",5),S("Spread the kataifi mix over the chocolate, pour the rest of the chocolate over the top and smooth it out.",3),S("Chop the pistachios and scatter them over with the salt. Chill for 1 hour, then snap into shards.",3)]},
+
+    {id:"arancini",n:"Arancini",cat:"Hot",kind:"make",price:5,from:"Sicily, Italy",crowd:true,veg:false,af:true,prep_min:30,cook_min:35,wait_min:60,wait:"1 hr cooling",
+      note:"Crisp risotto balls with a melting mozzarella middle, on warm tomato sauce",
+      fact:"The name means little oranges. In Sicily they are street food, eaten hot from a paper bag.",
+      tip:"The risotto has to be completely cold before you roll it, or the balls slump and split in the oil.",
+      make_ahead:"Roll and crumb them the day before and keep them in the fridge; fry before the film",
+      ingredients:[I(300,"g","arborio rice","Pantry"),I(1,"l","chicken stock","Pantry"),I(1,"","small brown onion","Produce"),I(20,"g","butter","Dairy"),I(50,"g","parmesan, finely grated","Dairy"),I(100,"g","mozzarella","Dairy"),I(75,"g","plain flour","Pantry"),I(2,"","eggs","Dairy"),I(150,"g","dry breadcrumbs","Pantry"),I(1,"l","neutral oil, for frying","Pantry"),I(400,"g","jar tomato pasta sauce","Pantry")],
+      steps:[S("Finely chop the onion and soften it in the butter in a wide pan over medium heat for 4 minutes. Add the rice and stir for 1 minute.",6),S("Bring the stock to a simmer in another pan. Add it to the rice a ladle at a time, stirring, letting each ladle soak in before the next, for about 18 minutes until the rice is just tender.",18),S("Stir in the parmesan, spread the risotto on a tray and leave it to cool completely, about 1 hour.",3),S("Cut the mozzarella into 16 cubes. With wet hands, wrap a golf ball of risotto around each cube and roll it smooth.",12),S("Roll each ball in flour, then beaten egg, then breadcrumbs.",8),S("Heat the oil in a deep pan, no more than a third full, to 170C. Never leave hot oil alone. Fry in batches for 4 to 5 minutes until deep golden and hot right through. Warm the sauce and serve the arancini on top.",15)]},
+
+    {id:"falafel",n:"Falafel with tahini",cat:"Hot",kind:"make",price:4,from:"Middle East",crowd:true,veg:true,af:true,prep_min:25,cook_min:15,wait_min:720,wait:"overnight soaking",
+      note:"Crisp outside, bright green inside, with a lemony tahini sauce for dunking",
+      tip:"Use dried chickpeas, soaked overnight. Tinned ones are too wet and the falafel fall apart in the oil.",
+      make_ahead:"Blend the mix up to a day ahead and keep it covered in the fridge; add the bicarb just before shaping",
+      ingredients:[I(250,"g","dried chickpeas","Pantry"),I(1,"","small brown onion","Produce"),I(3,"","garlic cloves","Produce"),I(1,"","bunch flat-leaf parsley","Produce"),I(0.5,"","bunch coriander","Produce"),I(2,"tsp","ground cumin","Spices"),I(1,"tsp","ground coriander","Spices"),I(0.5,"tsp","bicarbonate of soda","Pantry"),I(1,"l","neutral oil, for frying","Pantry"),I(80,"g","tahini","Pantry"),I(1,"","lemon","Produce")],
+      steps:[S("Cover the chickpeas with plenty of cold water and soak them overnight. Drain them well.",2),S("Blitz the chickpeas in a food processor with the onion, 2 garlic cloves, the herbs, spices and 1 tsp salt until it looks like damp, coarse crumbs. Stop before it turns to paste.",8),S("Stir in the bicarbonate of soda and rest the mix for 15 minutes. Shape it into 20 small balls.",10),S("For the sauce, whisk the tahini with the lemon juice, the last garlic clove, crushed, a pinch of salt and enough cold water to make it pour.",5),S("Heat the oil in a deep pan, no more than a third full, to 175C. Never leave hot oil alone. Fry in batches for 3 to 4 minutes until deep brown, drain on paper towel and serve with the sauce.",15)]}
+  ];
+  const MOREPIC={"hot-dogs":U("engin akyurt","hot-dog-with-mustard-in-a-bun-L6FM5ZPkQ7U"),"loaded-fries":U("Taine Noble","a-wooden-table-topped-with-a-bowl-of-fries-aii_jyCufzY"),"toasties":U("Ashwini Chaudhary (Monty)","grilled-cheese-sandwiches-in-frying-pan-1NaUnl-mTLM"),"mozzarella-sticks":U("Shoeib Abolhassani","several-breaded-mozzarella-sticks-with-melted-cheese-pTwN-C1w1Vc"),"pistachio-bark":U("Tamanna Rumee","dark-chocolate-bar-with-chopped-pistachios-on-white-background-aWkHB4LJ0yk"),"arancini":U("Zoshua Colah","fried-food-balls-with-tomato-sauce-are-served-M3Vax7A5Hac"),"falafel":U("Rodrigo Rodrigues","bowl-of-falafel-with-dipping-sauce-and-parsley-MlcewVImrOM")};
+  {const have=new Set(window.SNACKS.map(x=>x.id));MORE.forEach(x=>{if(!have.has(x.id)&&MOREPIC[x.id])window.SNACKS.push(Object.assign(x,{img:`assets/snacks/lab/${x.id}.webp`,credit:MOREPIC[x.id]}))})}
+
+  /* one line for the card, and a film from the 1,000 to watch it with (title as in films.js) */
+  const HOOK={
+    "butter-popcorn":["The smell of every cinema foyer, made at home","Grease (1978)"],
+    "caramel-popcorn":["Crunchy, sticky and gone before the trailers end","Big (1988)"],
+    "golden-syrup-popcorn":["An Aussie pantry staple doing its best toffee","The Castle (1997)"],
+    "miso-popcorn":["Salty, nutty and a little bit fancy","Lost in Translation (2003)"],
+    "choc-tops":["The Aussie cinema classic, dipped at home","Muriel's Wedding (1994)"],
+    "fairy-bread":["Every Aussie kid's birthday, on a plate","Babe (1995)"],
+    "chocolate-crackles":["Copha, cocoa and crackle. Party rules apply","Matilda (1996)"],
+    "honey-joys":["The crunchy one at every school fete","Storm Boy (1976)"],
+    "coconut-ice":["Pink, white and very sweet","Strictly Ballroom (1992)"],
+    "rocky-road":["The road is rocky. The marshmallows help","Willy Wonka & the Chocolate Factory (1971)"],
+    "cheerios":["Little red saveloys and a squeeze of sauce","The Dish (2000)"],
+    "dagwood-dogs":["Straight from sideshow alley","Crocodile Dundee (1986)"],
+    "hot-chips":["Chicken salt is not optional","Red Dog (2011)"],
+    "nachos":["Made to share, fought over anyway","Napoleon Dynamite (2004)"],
+    "pretzels":["Chewy, salty and made for mustard","The Warriors (1979)"],
+    "spider":["Fizz, foam and a scoop going under","The Sapphires (2012)"],
+    "slushies":["Brain freeze is part of the deal","Heathers (1988)"],
+    "milkshakes":["Thick enough to stand a straw in","Pulp Fiction (1994)"],
+    "chips-dip":["Two ingredients. Nobody leaves any","Wayne's World (1992)"],
+    "cheese-twists":["The canteen favourite, warm from the oven","Kenny (2006)"],
+    "gildas":["Green, salty, spicy, on a stick","Casablanca (1942)"],
+    "halloumi-fries":["Squeaky cheese, hot honey, no regrets","My Big Fat Greek Wedding (2002)"],
+    "karaage":["Fried twice. That's the whole secret","Spirited Away (2001)"],
+    "chips-caviar":["The poshest thing a packet of chips can do","Trading Places (1983)"],
+    "churros":["Dunk, bite, repeat","The Mask of Zorro (1998)"],
+    "samosas":["Hot, crisp and made for the interval","Lion (2016)"],
+    "souvlaki":["Lemon, oregano and a hot grill","Mamma Mia! (2008)"],
+    "scotch-eggs":["The pub snack you eat with one hand","Shaun of the Dead (2004)"],
+    "esquites":["Corn, lime and chilli, eaten with a spoon","Coco (2017)"],
+    "pao-de-queijo":["Chewy, cheesy and gone in minutes","Ratatouille (2007)"],
+    "hot-dogs":["Fried onions, mustard, done","Ferris Bueller's Day Off (1986)"],
+    "loaded-fries":["Fries with everything on top","Superbad (2007)"],
+    "toasties":["Crunchy outside, cheese pull inside","Chef (2014)"],
+    "mozzarella-sticks":["Pull one apart for the stretch","Mean Girls (2004)"],
+    "pistachio-bark":["The chocolate bar that broke the internet, as bark","Charlie and the Chocolate Factory (2005)"],
+    "arancini":["Crunchy rice, melting cheese","The Godfather (1972)"],
+    "falafel":["Crisp outside, green inside","Aladdin (1992)"]};
+  window.SNACKS.forEach(x=>{const h=HOOK[x.id];if(h){x.line=h[0];x.watch=h[1]}if(x.id==="scotch-eggs")x.chef=true});
+
   window._snackBy=null;
 
   /* mixes put on a film's list in the Popcorn Lab (popcorn.html saves them as rd-lab-mixes). They have no photo, so they only show on the prep sheet and shopping list */
