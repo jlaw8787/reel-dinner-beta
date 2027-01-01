@@ -26,7 +26,9 @@
   const SN={asia:["karaage"],it:["arancini"],mx:["esquites","churros"],in:["samosas"],fr:["chips-caviar"]};
   const slugOf=t=>t.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
   /* the weaker photos sit at the end of their row */
-  const LAST={"golden-syrup-popcorn":2,"cheese-twists":2,"coconut-ice":2};
+  const LAST={"golden-syrup-popcorn":2,"cheese-twists":2,"coconut-ice":2,"miso-popcorn":1,
+    /* the strongest of each row lead it */
+    "hot-dogs":-4,"loaded-fries":-3,"toasties":-2,"mozzarella-sticks":-1,"karaage":-4,"scotch-eggs":-3,"halloumi-fries":-2,"pistachio-bark":-1,"arancini":-2,"falafel":-1};
   let cat="all";
   /* a row can be swiped, stepped with the arrows, or opened out with See all, so no dish is ever stuck off the side */
   const wide=new Set(),ARROWS='<button type="button" class="sl-ar l" data-sl-step="-1" aria-label="Back along the row" hidden></button><button type="button" class="sl-ar r" data-sl-step="1" aria-label="More along the row"></button>';
