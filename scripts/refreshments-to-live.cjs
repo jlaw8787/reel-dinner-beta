@@ -30,6 +30,15 @@ if (!seo.includes("'choctop', 'refreshments']")) {
   seo = seo.replace("['popcorn', 'choctop']", "['popcorn', 'choctop', 'refreshments']").replace('the two snack labs', 'the snack labs');
 }
 fs.writeFileSync(seoP, seo);
+/* live's privacy page has words beta's does not, so only the drinks order line goes across */
+const privP = path.join(L, 'privacy.html'), line = fs.readFileSync(path.join(B, 'privacy.html'), 'utf8').match(/<li>Your drinks order from the Refreshment Station.*<\/li>\n/)[0];
+let priv = fs.readFileSync(privP, 'utf8');
+if (!priv.includes(line)) {
+  const after = priv.match(/<li>Your Mystery night:.*<\/li>\n/);
+  if (!after) die('the device list in privacy.html has moved');
+  priv = priv.replace(after[0], after[0] + line);
+}
+fs.writeFileSync(privP, priv);
 fs.writeFileSync(path.join(L, 'refreshments.html'), h);
 for (const f of Object.keys(WAS)) fs.copyFileSync(path.join(B, f), path.join(L, f));
 fs.rmSync(path.join(L, 'assets/snacks/drinks'), { recursive: true, force: true });
