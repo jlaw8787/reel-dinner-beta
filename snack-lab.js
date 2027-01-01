@@ -23,12 +23,13 @@
     ["world","Round the world","What the rest of the planet snacks on",x=>!!x.from&&!x.chef],
     ["party","Party table","The ones you grew up on, and something tall with a straw",x=>!x.from&&!x.chef&&(x.cat==="Retro"||x.cat==="Chocolate"||x.cat==="Drinks")]];
   /* tonight's film's country: its own snacks go first in the Good with row */
-  const SN={asia:["karaage"],it:["arancini"],mx:["esquites","churros"],in:["samosas"],fr:["chips-caviar"]};
+  const SN={asia:["karaage","gyoza","satay","takoyaki","korean-corn-dogs"],it:["arancini"],mx:["esquites","churros"],in:["samosas","pakoras"],fr:["chips-caviar"]};
   const slugOf=t=>t.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
   /* the weaker photos sit at the end of their row */
   const LAST={"golden-syrup-popcorn":2,"cheese-twists":2,"coconut-ice":2,"miso-popcorn":1,
     /* the strongest of each row lead it */
-    "hot-dogs":-4,"loaded-fries":-3,"toasties":-2,"mozzarella-sticks":-1,"karaage":-4,"scotch-eggs":-3,"halloumi-fries":-2,"pistachio-bark":-1,"arancini":-2,"falafel":-1};
+    "wings":-6,"hot-dogs":-5,"loaded-fries":-4,"sausage-rolls":-3,"garlic-bread":-2,"mozzarella-sticks":-1,"karaage":-4,"scotch-eggs":-3,"salt-pepper-squid":-2.5,"halloumi-fries":-2,"pistachio-bark":-1,
+    "satay":-6,"gyoza":-5,"korean-corn-dogs":-4,"bitterballen":-3,"arancini":-2,"empanadas":-1.5,"falafel":-1,"mini-pavlovas":-3,"lamingtons":-2};
   let cat="all";
   /* a row can be swiped, stepped with the arrows, or opened out with See all, so no dish is ever stuck off the side */
   const wide=new Set(),ARROWS='<button type="button" class="sl-ar l" data-sl-step="-1" aria-label="Back along the row" hidden></button><button type="button" class="sl-ar r" data-sl-step="1" aria-label="More along the row"></button>';
